@@ -1,0 +1,32 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_dma_buf",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074291200
+    },
+    {
+      "elem": {
+        "size": 8,
+        "type": "flags",
+        "values": [
+          0,
+          1,
+          2,
+          4
+        ]
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$DMA_BUF_IOCTL_SYNC"
+}

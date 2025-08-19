@@ -1,0 +1,16 @@
+{
+  "args": [
+    {
+      "name": "code",
+      "size": 8,
+      "type": "const",
+      "value": 4133
+    },
+    {
+      "name": "arg",
+      "size": 8,
+      "type": "int"
+    }
+  ],
+  "name": "arch_prctl$ARCH_REQ_XCOMP_GUEST_PERM"
+}

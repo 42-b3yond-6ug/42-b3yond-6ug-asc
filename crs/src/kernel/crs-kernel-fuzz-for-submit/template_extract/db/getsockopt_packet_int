@@ -1,0 +1,110 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 17
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                2,
+                3
+              ]
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 768
+            }
+          ],
+          "name": "socket$packet"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 17
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                2,
+                3
+              ]
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 768
+            }
+          ],
+          "name": "socket$packet"
+        }
+      ],
+      "resource_type_name": "sock_packet",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "level",
+      "size": 4,
+      "type": "const",
+      "value": 263
+    },
+    {
+      "name": "optname",
+      "size": 4,
+      "type": "flags",
+      "values": [
+        3,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "elem": {
+        "size": 4,
+        "type": "int"
+      },
+      "name": "optval",
+      "type": "ptr"
+    },
+    {
+      "elem": {
+        "offset": false,
+        "size": 4,
+        "sizeof": "optval",
+        "type": "len"
+      },
+      "name": "optlen",
+      "type": "ptr"
+    }
+  ],
+  "name": "getsockopt$packet_int"
+}

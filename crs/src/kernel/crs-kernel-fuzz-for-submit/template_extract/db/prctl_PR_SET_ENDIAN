@@ -1,0 +1,21 @@
+{
+  "args": [
+    {
+      "name": "option",
+      "size": 8,
+      "type": "const",
+      "value": 20
+    },
+    {
+      "name": "arg",
+      "size": 8,
+      "type": "flags",
+      "values": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "name": "prctl$PR_SET_ENDIAN"
+}

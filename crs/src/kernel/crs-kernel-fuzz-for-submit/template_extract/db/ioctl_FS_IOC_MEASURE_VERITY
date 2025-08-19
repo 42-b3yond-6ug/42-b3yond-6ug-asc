@@ -1,0 +1,45 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3221513862
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "digest_algorithm",
+            "size": 2,
+            "type": "flags"
+          },
+          {
+            "name": "digest_size",
+            "offset": false,
+            "size": 2,
+            "sizeof": "digest",
+            "type": "len"
+          },
+          {
+            "name": "digest",
+            "size": -1,
+            "type": "buffer"
+          }
+        ],
+        "type": "struct",
+        "type_name": "fsverity_digest_AIXCC_FUZZ_fsverity_digest"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$FS_IOC_MEASURE_VERITY"
+}

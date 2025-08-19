@@ -1,0 +1,162 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074554389
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "version",
+            "size": 1,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "candidates": [
+              {
+                "fields": [
+                  {
+                    "name": "contents_encryption_mode",
+                    "size": 1,
+                    "type": "const",
+                    "value": 1
+                  },
+                  {
+                    "name": "filenames_encryption_mode",
+                    "size": 1,
+                    "type": "const",
+                    "value": 4
+                  }
+                ],
+                "name": "aes256",
+                "size": 2,
+                "type": "struct",
+                "type_name": "fscrypt_policy_mode_t_AIXCC_FUZZ_fscrypt_policy_mode_t_FSCRYPT_MODE_AES_256_XTS__FSCRYPT_MODE_AES_256_CTS_"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "contents_encryption_mode",
+                    "size": 1,
+                    "type": "const",
+                    "value": 5
+                  },
+                  {
+                    "name": "filenames_encryption_mode",
+                    "size": 1,
+                    "type": "const",
+                    "value": 6
+                  }
+                ],
+                "name": "aes128",
+                "size": 2,
+                "type": "struct",
+                "type_name": "fscrypt_policy_mode_t_AIXCC_FUZZ_fscrypt_policy_mode_t_FSCRYPT_MODE_AES_128_CBC__FSCRYPT_MODE_AES_128_CTS_"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "contents_encryption_mode",
+                    "size": 1,
+                    "type": "const",
+                    "value": 9
+                  },
+                  {
+                    "name": "filenames_encryption_mode",
+                    "size": 1,
+                    "type": "const",
+                    "value": 9
+                  }
+                ],
+                "name": "adiantum",
+                "size": 2,
+                "type": "struct",
+                "type_name": "fscrypt_policy_mode_t_AIXCC_FUZZ_fscrypt_policy_mode_t_FSCRYPT_MODE_ADIANTUM__FSCRYPT_MODE_ADIANTUM_"
+              }
+            ],
+            "name": "modes",
+            "size": 2,
+            "type": "union",
+            "type_name": "fscrypt_policy_modes_AIXCC_FUZZ_fscrypt_policy_modes"
+          },
+          {
+            "name": "flags",
+            "size": 1,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              8,
+              16
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "name": "auto",
+                "size": 8,
+                "type": "buffer"
+              },
+              {
+                "name": "desc1",
+                "size": 8,
+                "type": "buffer",
+                "values": [
+                  "\u0000\u0000\u0011\u0011\"\"33"
+                ]
+              },
+              {
+                "name": "desc2",
+                "size": 8,
+                "type": "buffer",
+                "values": [
+                  "\ufffdU\ufffdj\u0011\ufffd\ufffd\u0018"
+                ]
+              },
+              {
+                "name": "desc3",
+                "size": 8,
+                "type": "buffer",
+                "values": [
+                  "\ufffdڹ\ufffd4\ufffd1."
+                ]
+              },
+              {
+                "name": "desc4",
+                "size": 8,
+                "type": "buffer",
+                "values": [
+                  "\ufffd\ufffd\ufffdt\ufffd\ufffd\u0011B"
+                ]
+              }
+            ],
+            "name": "master_key_descriptor",
+            "size": 8,
+            "type": "union",
+            "type_name": "fscrypt_key_descriptor_AIXCC_FUZZ_fscrypt_key_descriptor"
+          }
+        ],
+        "size": 12,
+        "type": "struct",
+        "type_name": "fscrypt_policy_v1_AIXCC_FUZZ_fscrypt_policy_v1"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$FS_IOC_GET_ENCRYPTION_POLICY"
+}

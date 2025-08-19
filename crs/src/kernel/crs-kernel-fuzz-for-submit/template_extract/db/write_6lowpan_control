@@ -1,0 +1,110 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 44,
+                "type": "buffer",
+                "values": [
+                  "/sys/kernel/debug/bluetooth/6lowpan_control\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$6lowpan_control"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 44,
+                "type": "buffer",
+                "values": [
+                  "/sys/kernel/debug/bluetooth/6lowpan_control\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$6lowpan_control"
+        }
+      ],
+      "resource_type_name": "fd_6lowpan_control",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer",
+        "values": [
+          "connect aa:aa:aa:aa:aa:10 0",
+          "connect aa:aa:aa:aa:aa:10 1",
+          "connect aa:aa:aa:aa:aa:10 2",
+          "connect aa:aa:aa:aa:aa:11 0",
+          "connect aa:aa:aa:aa:aa:11 1",
+          "connect aa:aa:aa:aa:aa:11 2",
+          "disconnect aa:aa:aa:aa:aa:10 0",
+          "disconnect aa:aa:aa:aa:aa:10 1",
+          "disconnect aa:aa:aa:aa:aa:10 2",
+          "disconnect aa:aa:aa:aa:aa:11 0",
+          "disconnect aa:aa:aa:aa:aa:11 1",
+          "disconnect aa:aa:aa:aa:aa:11 2"
+        ]
+      },
+      "name": "data",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "data",
+      "type": "len"
+    }
+  ],
+  "name": "write$6lowpan_control"
+}

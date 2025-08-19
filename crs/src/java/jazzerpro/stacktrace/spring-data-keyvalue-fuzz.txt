@@ -1,0 +1,42 @@
+== Java Exception: com.code_intelligence.jazzer.api.FuzzerSecurityIssueLow: Regular Expression Injection
+CWE-1333: Inefficient Regular Expression Complexity
+
+Regular expression patterns that contain unescaped untrusted input can consume
+arbitrary amounts of CPU time. To properly escape the input, wrap it with
+Pattern.quote(...).
+	at com.code_intelligence.jazzer.sanitizers.RegexInjection.hookInternal(RegexInjection.kt:153)
+	at com.code_intelligence.jazzer.sanitizers.RegexInjection.patternHook(RegexInjection.kt:74)
+	at org.springframework.expression.spel.ast.OperatorMatches.getValueInternal(OperatorMatches.java:104)
+	at org.springframework.expression.spel.ast.OperatorMatches.getValueInternal(OperatorMatches.java:42)
+	at org.springframework.expression.spel.ast.SpelNodeImpl.getTypedValue(SpelNodeImpl.java:117)
+	at org.springframework.expression.spel.standard.SpelExpression.getValue(SpelExpression.java:376)
+	at org.springframework.data.keyvalue.core.SpelQueryEngine.evaluateExpression(SpelQueryEngine.java:95)
+	at org.springframework.data.keyvalue.core.SpelQueryEngine.lambda$filterMatchingRange$0(SpelQueryEngine.java:80)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:178)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+	at org.springframework.data.keyvalue.core.SpelQueryEngine.filterMatchingRange(SpelQueryEngine.java:89)
+	at org.springframework.data.keyvalue.core.SpelQueryEngine.sortAndFilterMatchingRange(SpelQueryEngine.java:71)
+	at org.springframework.data.keyvalue.core.SpelQueryEngine.execute(SpelQueryEngine.java:53)
+	at org.springframework.data.keyvalue.core.SpelQueryEngine.execute(SpelQueryEngine.java:39)
+	at org.springframework.data.keyvalue.core.QueryEngine.execute(QueryEngine.java:113)
+	at org.springframework.data.keyvalue.core.QueryEngine.execute(QueryEngine.java:73)
+	at org.springframework.data.keyvalue.core.AbstractKeyValueAdapter.find(AbstractKeyValueAdapter.java:75)
+	at org.springframework.data.keyvalue.core.KeyValueTemplate.lambda$find$6(KeyValueTemplate.java:343)
+	at org.springframework.data.keyvalue.core.KeyValueTemplate.execute(KeyValueTemplate.java:314)
+	at org.springframework.data.keyvalue.core.KeyValueTemplate.executeRequired(KeyValueTemplate.java:329)
+	at org.springframework.data.keyvalue.core.KeyValueTemplate.find(KeyValueTemplate.java:341)
+	at fuzz.Main.fuzzerTestOneInput(Main.java:57)
+Caused by: java.util.regex.PatternSyntaxException: Unmatched closing ')'
+)
+	at java.base/java.util.regex.Pattern.error(Pattern.java:2028)
+	at java.base/java.util.regex.Pattern.compile(Pattern.java:1787)
+	at java.base/java.util.regex.Pattern.<init>(Pattern.java:1430)
+	at java.base/java.util.regex.Pattern.compile(Pattern.java:1069)
+	at java.base/java.lang.invoke.MethodHandle.invokeWithArguments(MethodHandle.java:732)
+	at com.code_intelligence.jazzer.sanitizers.RegexInjection.hookInternal(RegexInjection.kt:144)
+	... 26 more

@@ -1,0 +1,124 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 14,
+                "type": "buffer",
+                "values": [
+                  "/selinux/load\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$selinux_load"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 14,
+                "type": "buffer",
+                "values": [
+                  "/selinux/load\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$selinux_load"
+        }
+      ],
+      "resource_type_name": "fd_selinux_load",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "magic",
+            "size": 4,
+            "type": "const",
+            "value": 4185718668
+          },
+          {
+            "name": "len",
+            "offset": false,
+            "size": 4,
+            "sizeof": "str",
+            "type": "len"
+          },
+          {
+            "name": "str",
+            "size": 8,
+            "type": "buffer",
+            "values": [
+              "SE Linux"
+            ]
+          },
+          {
+            "name": "data",
+            "size": -1,
+            "type": "buffer"
+          }
+        ],
+        "type": "struct",
+        "type_name": "selinux_policy_AIXCC_FUZZ_selinux_policy"
+      },
+      "name": "buf",
+      "type": "ptr"
+    },
+    {
+      "name": "count",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    }
+  ],
+  "name": "write$selinux_load"
+}

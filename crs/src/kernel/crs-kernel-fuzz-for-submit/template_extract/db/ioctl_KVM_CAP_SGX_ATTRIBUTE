@@ -1,0 +1,127 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmvm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1080602275
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "cap",
+            "size": 4,
+            "type": "const",
+            "value": 196
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "args",
+            "resource_ctors": [
+              {
+                "args": [
+                  {
+                    "name": "fd",
+                    "size": 8,
+                    "type": "const",
+                    "value": 18446744073709551516
+                  },
+                  {
+                    "elem": {
+                      "size": 19,
+                      "type": "buffer",
+                      "values": [
+                        "/dev/sgx_provision\u0000"
+                      ]
+                    },
+                    "name": "file",
+                    "type": "ptr"
+                  },
+                  {
+                    "name": "flags",
+                    "size": 8,
+                    "type": "flags"
+                  },
+                  {
+                    "name": "mode",
+                    "size": 8,
+                    "type": "const",
+                    "value": 0
+                  }
+                ],
+                "name": "openat$sgx_provision"
+              },
+              {
+                "args": [
+                  {
+                    "name": "fd",
+                    "size": 8,
+                    "type": "const",
+                    "value": 18446744073709551516
+                  },
+                  {
+                    "elem": {
+                      "size": 19,
+                      "type": "buffer",
+                      "values": [
+                        "/dev/sgx_provision\u0000"
+                      ]
+                    },
+                    "name": "file",
+                    "type": "ptr"
+                  },
+                  {
+                    "name": "flags",
+                    "size": 8,
+                    "type": "flags"
+                  },
+                  {
+                    "name": "mode",
+                    "size": 8,
+                    "type": "const",
+                    "value": 0
+                  }
+                ],
+                "name": "openat$sgx_provision"
+              }
+            ],
+            "resource_type_name": "fd_sgx_provision",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "",
+            "size": 88,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 104,
+        "type": "struct",
+        "type_name": "kvm_enable_cap_AIXCC_FUZZ_kvm_enable_cap_KVM_CAP_SGX_ATTRIBUTE__fd_sgx_provision_"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_CAP_SGX_ATTRIBUTE"
+}

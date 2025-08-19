@@ -1,0 +1,231 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 17,
+                "type": "buffer",
+                "values": [
+                  "/dev/vhost-vsock\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$vhost_vsock"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 17,
+                "type": "buffer",
+                "values": [
+                  "/dev/vhost-vsock\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$vhost_vsock"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 15,
+                "type": "buffer",
+                "values": [
+                  "/dev/vhost-net\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$vnet"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 15,
+                "type": "buffer",
+                "values": [
+                  "/dev/vhost-net\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$vnet"
+        }
+      ],
+      "resource_type_name": "fd_vhost",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074310915
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "nregions",
+            "offset": false,
+            "size": 4,
+            "sizeof": "regions",
+            "type": "len"
+          },
+          {
+            "name": "padding",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "guest_phys_addr",
+                  "size": 8,
+                  "type": "flags",
+                  "values": [
+                    0,
+                    1,
+                    2,
+                    4,
+                    4096,
+                    8192,
+                    12288,
+                    16384,
+                    20480,
+                    24576,
+                    53248,
+                    61440,
+                    65536,
+                    1048576
+                  ]
+                },
+                {
+                  "name": "memory_size",
+                  "offset": false,
+                  "size": 8,
+                  "sizeof": "userspace_addr",
+                  "type": "len"
+                },
+                {
+                  "elem": {
+                    "size": -1,
+                    "type": "buffer"
+                  },
+                  "name": "userspace_addr",
+                  "type": "ptr"
+                },
+                {
+                  "name": "flags_padding",
+                  "size": 8,
+                  "type": "const",
+                  "value": 0
+                }
+              ],
+              "size": 32,
+              "type": "struct",
+              "type_name": "vhost_memory_region_AIXCC_FUZZ_vhost_memory_region"
+            },
+            "name": "regions",
+            "type": "array"
+          }
+        ],
+        "type": "struct",
+        "type_name": "vhost_memory_AIXCC_FUZZ_vhost_memory"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$VHOST_SET_MEM_TABLE"
+}

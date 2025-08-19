@@ -1,0 +1,115 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 42,
+                "type": "buffer",
+                "values": [
+                  "/proc/sys/net/ipv4/tcp_congestion_control\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$tcp_congestion"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 42,
+                "type": "buffer",
+                "values": [
+                  "/proc/sys/net/ipv4/tcp_congestion_control\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$tcp_congestion"
+        }
+      ],
+      "resource_type_name": "fd_tcp_congestion",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer",
+        "values": [
+          "reno\u0000",
+          "bbr\u0000",
+          "bic\u0000",
+          "cdg\u0000",
+          "cubic\u0000",
+          "dctcp\u0000",
+          "westwood\u0000",
+          "highspeed\u0000",
+          "hybla\u0000",
+          "htcp\u0000",
+          "vegas\u0000",
+          "nv\u0000",
+          "veno\u0000",
+          "scalable\u0000",
+          "lp\u0000",
+          "yeah\u0000",
+          "illinois\u0000"
+        ]
+      },
+      "name": "val",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "val",
+      "type": "len"
+    }
+  ],
+  "name": "write$tcp_congestion"
+}

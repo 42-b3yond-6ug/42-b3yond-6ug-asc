@@ -1,0 +1,19 @@
+{
+  "args": [
+    {
+      "name": "option",
+      "size": 8,
+      "type": "const",
+      "value": 9
+    },
+    {
+      "elem": {
+        "size": 4,
+        "type": "int"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "prctl$PR_GET_FPEMU"
+}

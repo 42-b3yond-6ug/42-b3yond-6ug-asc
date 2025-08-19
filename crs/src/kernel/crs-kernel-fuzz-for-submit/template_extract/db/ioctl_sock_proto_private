@@ -1,0 +1,25 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "sock",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "int"
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$sock_proto_private"
+}

@@ -1,0 +1,230 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 19,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/snd/controlC#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$sndctrl"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 19,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/snd/controlC#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$sndctrl"
+                }
+            ],
+            "resource_type_name": "fd_sndctrl",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 3239073048
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "fields": [
+                            {
+                                "name": "numid",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "iface",
+                                "size": 4,
+                                "type": "flags",
+                                "values": [
+                                    0,
+                                    1,
+                                    2,
+                                    3,
+                                    4,
+                                    5,
+                                    6
+                                ]
+                            },
+                            {
+                                "name": "dev",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "subdev",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "name",
+                                "size": 44,
+                                "type": "buffer",
+                                "values": [
+                                    "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                    "syz0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                    "syz1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                ]
+                            },
+                            {
+                                "name": "index",
+                                "size": 4,
+                                "type": "int"
+                            }
+                        ],
+                        "name": "id",
+                        "size": 64,
+                        "type": "struct",
+                        "type_name": "snd_ctl_elem_id_AIXCC_FUZZ_snd_ctl_elem_id"
+                    },
+                    {
+                        "name": "type",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "access",
+                        "size": 4,
+                        "type": "flags",
+                        "values": [
+                            1,
+                            2,
+                            3,
+                            4,
+                            16,
+                            32,
+                            48,
+                            64,
+                            256,
+                            512,
+                            1024,
+                            268435456,
+                            536870912
+                        ]
+                    },
+                    {
+                        "name": "count",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "owner",
+                        "resource_ctors": [],
+                        "resource_type_name": "pid",
+                        "size": 4,
+                        "type": "resource"
+                    },
+                    {
+                        "name": "items",
+                        "offset": false,
+                        "size": 4,
+                        "sizeof": "names_ptr",
+                        "type": "len"
+                    },
+                    {
+                        "name": "item",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "name",
+                        "size": 64,
+                        "type": "buffer",
+                        "values": [
+                            "syz0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                            "syz1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                        ]
+                    },
+                    {
+                        "elem": {
+                            "elem": {
+                                "size": -1,
+                                "type": "buffer"
+                            },
+                            "type": "array"
+                        },
+                        "name": "names_ptr",
+                        "type": "ptr"
+                    },
+                    {
+                        "name": "names_length",
+                        "offset": false,
+                        "size": 4,
+                        "sizeof": "names_ptr",
+                        "type": "len"
+                    },
+                    {
+                        "name": "pad1",
+                        "size": 44,
+                        "type": "buffer",
+                        "values": [
+                            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                        ]
+                    },
+                    {
+                        "name": "pad",
+                        "size": 64,
+                        "type": "buffer",
+                        "values": [
+                            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                        ]
+                    }
+                ],
+                "size": 272,
+                "type": "struct",
+                "type_name": "snd_ctl_elem_info_AIXCC_FUZZ_snd_ctl_elem_info"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$SNDRV_CTL_IOCTL_ELEM_REPLACE"
+}

@@ -1,0 +1,191 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 9,
+                "type": "buffer",
+                "values": [
+                  "/dev/msm\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$msm"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 9,
+                "type": "buffer",
+                "values": [
+                  "/dev/msm\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$msm"
+        }
+      ],
+      "resource_type_name": "fd_msm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1075340353
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "pipe",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              16
+            ]
+          },
+          {
+            "name": "param",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "fields": [
+                  {
+                    "name": "value",
+                    "size": 8,
+                    "type": "int"
+                  },
+                  {
+                    "name": "len",
+                    "size": 4,
+                    "type": "const",
+                    "value": 0
+                  },
+                  {
+                    "name": "",
+                    "size": 4,
+                    "type": "const",
+                    "value": 0
+                  }
+                ],
+                "name": "imm",
+                "size": 16,
+                "type": "struct",
+                "type_name": "drm_msm_param_set_imm_AIXCC_FUZZ_drm_msm_param_set_imm"
+              },
+              {
+                "fields": [
+                  {
+                    "elem": {
+                      "size": -1,
+                      "type": "buffer"
+                    },
+                    "name": "value",
+                    "type": "ptr"
+                  },
+                  {
+                    "name": "len",
+                    "offset": false,
+                    "size": 4,
+                    "sizeof": "value",
+                    "type": "len"
+                  },
+                  {
+                    "name": "",
+                    "size": 4,
+                    "type": "const",
+                    "value": 0
+                  }
+                ],
+                "name": "ptr",
+                "size": 16,
+                "type": "struct",
+                "type_name": "drm_msm_param_set_ptr_AIXCC_FUZZ_drm_msm_param_set_ptr"
+              }
+            ],
+            "name": "vallen",
+            "size": 16,
+            "type": "union",
+            "type_name": "drm_msm_param_set_union_AIXCC_FUZZ_drm_msm_param_set_union"
+          },
+          {
+            "name": "pad",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 32,
+        "type": "struct",
+        "type_name": "drm_msm_param_DRM_IOCTL_MSM_SET_PARAM_AIXCC_FUZZ_drm_msm_param_DRM_IOCTL_MSM_SET_PARAM"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$DRM_IOCTL_MSM_SET_PARAM"
+}

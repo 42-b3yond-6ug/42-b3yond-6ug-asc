@@ -1,0 +1,71 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 35
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 5
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 2
+            }
+          ],
+          "name": "socket$phonet_pipe"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 35
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 5
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 2
+            }
+          ],
+          "name": "socket$phonet_pipe"
+        }
+      ],
+      "resource_type_name": "sock_phonet_pipe",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 35309
+    },
+    {
+      "name": "arg",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    }
+  ],
+  "name": "ioctl$SIOCPNENABLEPIPE"
+}

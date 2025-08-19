@@ -1,0 +1,36 @@
+{
+  "args": [
+    {
+      "name": "domain",
+      "size": 8,
+      "type": "const",
+      "value": 34
+    },
+    {
+      "name": "type",
+      "size": 8,
+      "type": "const",
+      "value": 3
+    },
+    {
+      "name": "proto",
+      "size": 4,
+      "type": "flags",
+      "values": [
+        1,
+        2,
+        3,
+        4,
+        16,
+        17,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ]
+    }
+  ],
+  "name": "socket$isdn"
+}

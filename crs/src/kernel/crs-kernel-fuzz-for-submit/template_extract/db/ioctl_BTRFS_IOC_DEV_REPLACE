@@ -1,0 +1,120 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3391657013
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "cmd",
+            "size": 8,
+            "type": "flags",
+            "values": [
+              0,
+              0,
+              1,
+              1,
+              2,
+              2,
+              3
+            ]
+          },
+          {
+            "name": "result",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "candidates": [
+              {
+                "fields": [
+                  {
+                    "name": "srcdevid",
+                    "resource_ctors": [],
+                    "resource_type_name": "devid",
+                    "size": 8,
+                    "type": "resource"
+                  },
+                  {
+                    "name": "cont_reading_from_srcdev_mode",
+                    "size": 8,
+                    "type": "flags",
+                    "values": [
+                      0,
+                      1
+                    ]
+                  },
+                  {
+                    "name": "srcdev_name",
+                    "size": 1025,
+                    "type": "buffer"
+                  },
+                  {
+                    "name": "tgtdev_name",
+                    "size": 1025,
+                    "type": "buffer"
+                  },
+                  {
+                    "name": "",
+                    "size": 6,
+                    "type": "const",
+                    "value": 0
+                  }
+                ],
+                "name": "start",
+                "size": 2072,
+                "type": "struct",
+                "type_name": "btrfs_ioctl_dev_replace_start_params_AIXCC_FUZZ_btrfs_ioctl_dev_replace_start_params"
+              },
+              {
+                "fields": [
+                  {
+                    "elem": {
+                      "size": 8,
+                      "type": "int"
+                    },
+                    "name": "dummys",
+                    "type": "array"
+                  }
+                ],
+                "name": "status",
+                "size": 48,
+                "type": "struct",
+                "type_name": "btrfs_ioctl_dev_replace_status_params_AIXCC_FUZZ_btrfs_ioctl_dev_replace_status_params"
+              }
+            ],
+            "name": "union1",
+            "size": 2072,
+            "type": "union",
+            "type_name": "btrfs_ioctl_dev_replace_args_u_AIXCC_FUZZ_btrfs_ioctl_dev_replace_args_u"
+          },
+          {
+            "elem": {
+              "size": 8,
+              "type": "int"
+            },
+            "name": "spare",
+            "type": "array"
+          }
+        ],
+        "size": 2600,
+        "type": "struct",
+        "type_name": "btrfs_ioctl_dev_replace_args_AIXCC_FUZZ_btrfs_ioctl_dev_replace_args"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$BTRFS_IOC_DEV_REPLACE"
+}

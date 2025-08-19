@@ -1,0 +1,35 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_cgroup",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "size": 19,
+        "type": "buffer",
+        "values": [
+          "net_prio.ifpriomap\u0000"
+        ]
+      },
+      "name": "file",
+      "type": "ptr"
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "const",
+      "value": 2
+    },
+    {
+      "name": "mode",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    }
+  ],
+  "name": "openat$cgroup_netprio_ifpriomap"
+}

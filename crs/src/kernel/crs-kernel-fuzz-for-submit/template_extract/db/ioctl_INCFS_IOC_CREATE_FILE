@@ -1,0 +1,217 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3227019038
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "fields": [
+              {
+                "name": "zeros",
+                "size": 15,
+                "type": "buffer",
+                "values": [
+                  "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                ]
+              },
+              {
+                "name": "id",
+                "size": 1,
+                "type": "int"
+              }
+            ],
+            "name": "file_id",
+            "size": 16,
+            "type": "struct",
+            "type_name": "incfs_uuid_t_AIXCC_FUZZ_incfs_uuid_t"
+          },
+          {
+            "fields": [
+              {
+                "name": "v",
+                "size": 8,
+                "type": "int"
+              }
+            ],
+            "name": "size",
+            "size": 8,
+            "type": "struct",
+            "type_name": "align64_AIXCC_FUZZ_align64_int64_"
+          },
+          {
+            "name": "mode",
+            "size": 2,
+            "type": "flags"
+          },
+          {
+            "name": "reserved1",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "reserved2",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "size": -1,
+              "type": "buffer"
+            },
+            "name": "directory_path",
+            "type": "ptr"
+          },
+          {
+            "elem": {
+              "size": -1,
+              "type": "buffer"
+            },
+            "name": "file_name",
+            "type": "ptr"
+          },
+          {
+            "elem": {
+              "size": -1,
+              "type": "buffer"
+            },
+            "name": "file_attr",
+            "type": "ptr"
+          },
+          {
+            "name": "file_attr_len",
+            "offset": false,
+            "size": 4,
+            "sizeof": "file_attr",
+            "type": "len"
+          },
+          {
+            "name": "reserved4",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "version",
+                  "size": 4,
+                  "type": "const",
+                  "value": 2
+                },
+                {
+                  "name": "hash_info_size",
+                  "offset": false,
+                  "size": 4,
+                  "sizeof": "hash_info",
+                  "type": "len"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "hash_algorithm",
+                      "size": 4,
+                      "type": "flags",
+                      "values": [
+                        0,
+                        1
+                      ]
+                    },
+                    {
+                      "name": "log2_blocksize",
+                      "size": 1,
+                      "type": "const",
+                      "value": 12
+                    },
+                    {
+                      "name": "salt_size",
+                      "offset": false,
+                      "size": 4,
+                      "sizeof": "salt",
+                      "type": "len"
+                    },
+                    {
+                      "name": "salt",
+                      "size": -1,
+                      "type": "buffer"
+                    },
+                    {
+                      "name": "hash_size",
+                      "offset": false,
+                      "size": 4,
+                      "sizeof": "root_hash",
+                      "type": "len"
+                    },
+                    {
+                      "name": "root_hash",
+                      "size": -1,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "hash_info",
+                  "type": "struct",
+                  "type_name": "incfs_hash_info_section_AIXCC_FUZZ_incfs_hash_info_section"
+                },
+                {
+                  "name": "signing_info_size",
+                  "offset": false,
+                  "size": 4,
+                  "sizeof": "signing_info",
+                  "type": "len"
+                },
+                {
+                  "name": "signing_info",
+                  "size": -1,
+                  "type": "buffer"
+                }
+              ],
+              "type": "struct",
+              "type_name": "incfs_signature_info_AIXCC_FUZZ_incfs_signature_info"
+            },
+            "name": "signature_info",
+            "type": "ptr"
+          },
+          {
+            "name": "signature_size",
+            "offset": false,
+            "size": 8,
+            "sizeof": "signature_info",
+            "type": "len"
+          },
+          {
+            "name": "reserved6",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "",
+            "size": 6,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 88,
+        "type": "struct",
+        "type_name": "incfs_new_file_args_AIXCC_FUZZ_incfs_new_file_args"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$INCFS_IOC_CREATE_FILE"
+}

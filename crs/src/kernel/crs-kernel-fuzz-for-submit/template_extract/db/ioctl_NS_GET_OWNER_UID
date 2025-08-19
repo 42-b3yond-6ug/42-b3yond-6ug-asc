@@ -1,0 +1,28 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_namespace",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 46852
+    },
+    {
+      "elem": {
+        "resource_ctors": [],
+        "resource_type_name": "uid",
+        "size": 4,
+        "type": "resource"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$NS_GET_OWNER_UID"
+}

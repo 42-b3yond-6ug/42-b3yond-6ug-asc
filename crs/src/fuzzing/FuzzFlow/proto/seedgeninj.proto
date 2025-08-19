@@ -1,0 +1,63 @@
+syntax = "proto3";
+
+package seedgeninj;
+
+option go_package = "SeedGen/seedgen-injected/internal/runtime";
+
+service SeedGen {
+    rpc Compile(CompileRequest) returns (CompileResponse);
+    rpc Locate(LocateRequest) returns (LocateResponse);
+    rpc View(ViewRequest) returns (ViewResponse);
+    rpc Run(RunRequest) returns (RunResponse);
+    rpc Execute(ExecuteRequest) returns (ExecuteResponse);
+}
+
+message CompileRequest {
+    repeated string expected_harness_binaries = 1;
+}
+
+message CompileResponse {
+    bool success = 1;
+    repeated string harness_binaries = 2;
+}
+
+message LocateRequest {
+    string harness_binary = 1;
+    string function_name = 2;
+}
+
+message LocateResponse {
+    bool success = 1;
+    string filename = 2;
+    uint32 line = 3;
+}
+
+message ViewRequest {
+    string filename = 1;
+    uint32 line = 2;
+}
+
+message ViewResponse {
+    bool success = 1;
+    string source = 2;
+}
+
+message RunRequest {
+    string harness_binary = 1;
+    repeated string seeds_path = 2;
+}
+
+message RunResponse {
+    bool success = 1;
+    string coverage = 2;
+}
+
+message ExecuteRequest {
+    string command = 1;
+}
+
+message ExecuteResponse {
+    int32 return_value = 1;
+    string stdout = 2;
+    string stderr = 3;
+}

@@ -1,0 +1,457 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 16
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 12
+            }
+          ],
+          "name": "socket$nl_netfilter"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 16
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 12
+            }
+          ],
+          "name": "socket$nl_netfilter"
+        }
+      ],
+      "resource_type_name": "sock_nl_netfilter",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "len",
+            "offset": false,
+            "size": 4,
+            "sizeof": "parent",
+            "type": "len"
+          },
+          {
+            "name": "type",
+            "size": 1,
+            "type": "const",
+            "value": 19
+          },
+          {
+            "name": "subsys",
+            "size": 1,
+            "type": "const",
+            "value": 10
+          },
+          {
+            "name": "flags",
+            "size": 2,
+            "type": "flags",
+            "values": [
+              3,
+              5,
+              257,
+              257,
+              513,
+              513,
+              769,
+              1025,
+              2049
+            ]
+          },
+          {
+            "name": "seq",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "pid",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "fields": [
+              {
+                "name": "nfgen_family",
+                "size": 1,
+                "type": "flags",
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  5,
+                  7,
+                  10
+                ]
+              },
+              {
+                "name": "version",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "res_id",
+                "size": 2,
+                "type": "int"
+              }
+            ],
+            "name": "hdr",
+            "size": 4,
+            "type": "struct",
+            "type_name": "nfgenmsg_AIXCC_FUZZ_nfgenmsg"
+          },
+          {
+            "elem": {
+              "candidates": [
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 1
+                    },
+                    {
+                      "name": "payload",
+                      "size": 5,
+                      "type": "buffer",
+                      "values": [
+                        "syz0\u0000",
+                        "syz1\u0000"
+                      ]
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    },
+                    {
+                      "name": "",
+                      "size": 3,
+                      "type": "const",
+                      "value": 0
+                    }
+                  ],
+                  "name": "NFTA_OBJ_TABLE",
+                  "size": 12,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NFTA_OBJ_TABLE__int16___string_nft_table_name__"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 2
+                    },
+                    {
+                      "name": "payload",
+                      "size": 5,
+                      "type": "buffer",
+                      "values": [
+                        "syz0\u0000",
+                        "syz1\u0000",
+                        "syz2\u0000"
+                      ]
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    },
+                    {
+                      "name": "",
+                      "size": 3,
+                      "type": "const",
+                      "value": 0
+                    }
+                  ],
+                  "name": "NFTA_OBJ_NAME",
+                  "size": 12,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NFTA_OBJ_NAME__int16___string_nft_obj_name__"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 1,
+                      "type": "const",
+                      "value": 3
+                    },
+                    {
+                      "name": "NLA_F_NET_BYTEORDER",
+                      "size": 0,
+                      "type": "const",
+                      "value": 1
+                    },
+                    {
+                      "name": "NLA_F_NESTED",
+                      "size": 1,
+                      "type": "const",
+                      "value": 0
+                    },
+                    {
+                      "name": "payload",
+                      "size": 4,
+                      "type": "flags",
+                      "values": [
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10
+                      ]
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "NFTA_OBJ_TYPE",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_NFTA_OBJ_TYPE__int16_14___1__0__flags_nft_obj_type__int32be__"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 1,
+                      "type": "const",
+                      "value": 6
+                    },
+                    {
+                      "name": "NLA_F_NET_BYTEORDER",
+                      "size": 0,
+                      "type": "const",
+                      "value": 1
+                    },
+                    {
+                      "name": "NLA_F_NESTED",
+                      "size": 1,
+                      "type": "const",
+                      "value": 0
+                    },
+                    {
+                      "name": "payload",
+                      "size": 8,
+                      "type": "int"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "NFTA_OBJ_HANDLE",
+                  "size": 12,
+                  "type": "struct",
+                  "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_NFTA_OBJ_HANDLE__int16_14___1__0__nft_handle_"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 8
+                    },
+                    {
+                      "name": "payload",
+                      "size": -1,
+                      "type": "buffer"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "NFTA_OBJ_USERDATA",
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NFTA_OBJ_USERDATA__int16___array_int8__0_NFT_USERDATA_MAXLEN__"
+                }
+              ],
+              "type": "union",
+              "type_name": "nft_obj_policy_AIXCC_FUZZ_nft_obj_policy"
+            },
+            "name": "attrs",
+            "type": "array"
+          }
+        ],
+        "type": "struct",
+        "type_name": "netlink_msg_netfilter_tt_AIXCC_FUZZ_netlink_msg_netfilter_tt_NFNL_SUBSYS_NFTABLES__NFT_MSG_GETOBJ__array_nft_obj_policy__"
+      },
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    },
+    {
+      "name": "f",
+      "size": 8,
+      "type": "flags"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "nl_family",
+            "size": 2,
+            "type": "const",
+            "value": 16
+          },
+          {
+            "name": "nl_pad",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "nl_pid",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "nl_groups",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              64,
+              128,
+              256,
+              512,
+              1024,
+              2048,
+              4096,
+              8192,
+              16384,
+              32768,
+              65536,
+              131072,
+              262144,
+              524288,
+              1048576,
+              2097152,
+              4194304,
+              8388608,
+              16777216,
+              33554432,
+              67108864,
+              134217728,
+              268435456,
+              536870912,
+              1073741824,
+              2147483648
+            ]
+          }
+        ],
+        "size": 12,
+        "type": "struct",
+        "type_name": "sockaddr_nl_t_AIXCC_FUZZ_sockaddr_nl_t_AF_NETLINK__const_0__int32___flags_netlink_group_bitmap__int32__"
+      },
+      "name": "addr",
+      "type": "ptr"
+    },
+    {
+      "name": "addrlen",
+      "offset": false,
+      "size": 8,
+      "sizeof": "addr",
+      "type": "len"
+    }
+  ],
+  "name": "sendto$NFT_MSG_GETOBJ"
+}

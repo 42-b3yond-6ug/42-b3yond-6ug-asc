@@ -1,0 +1,231 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/uverbs0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uverbs0"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/uverbs0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uverbs0"
+        }
+      ],
+      "resource_type_name": "fd_rdma",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "command",
+            "size": 4,
+            "type": "const",
+            "value": 2147483700
+          },
+          {
+            "name": "in_words",
+            "size": 2,
+            "type": "const",
+            "value": 5
+          },
+          {
+            "name": "out_words",
+            "offset": false,
+            "size": 2,
+            "sizeof": "response",
+            "type": "len"
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "comp_mask",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "response_length",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "wq_handle",
+                  "resource_ctors": [],
+                  "resource_type_name": "wq_handle",
+                  "size": 4,
+                  "type": "resource"
+                },
+                {
+                  "name": "max_wr",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_sge",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "wqn",
+                  "size": 4,
+                  "type": "int"
+                }
+              ],
+              "size": 24,
+              "type": "struct",
+              "type_name": "create_wq_resp_AIXCC_FUZZ_create_wq_resp"
+            },
+            "name": "response",
+            "type": "ptr"
+          },
+          {
+            "name": "provider_in_words",
+            "size": 2,
+            "type": "const",
+            "value": 6
+          },
+          {
+            "name": "provider_out_words",
+            "size": 2,
+            "type": "const",
+            "value": 1
+          },
+          {
+            "name": "cmd_hdr_reserved",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "comp_mask",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "wq_type",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "user_handle",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "pd_handle",
+            "resource_ctors": [],
+            "resource_type_name": "pd_handle",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "cq_handle",
+            "resource_ctors": [],
+            "resource_type_name": "cq_handle",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "max_wr",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "max_sge",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "create_flags",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "reserved",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 64,
+        "type": "struct",
+        "type_name": "create_wq_cmd_AIXCC_FUZZ_create_wq_cmd"
+      },
+      "name": "buf",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    }
+  ],
+  "name": "write$CREATE_WQ"
+}

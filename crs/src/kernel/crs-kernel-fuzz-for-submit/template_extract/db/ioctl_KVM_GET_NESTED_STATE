@@ -1,0 +1,137 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmcpu",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3229658814
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "fields": [
+              {
+                "name": "flags",
+                "size": 2,
+                "type": "flags"
+              },
+              {
+                "name": "format",
+                "size": 2,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "size",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "vmxon_pa",
+                    "size": 8,
+                    "type": "flags",
+                    "values": [
+                      0,
+                      1,
+                      2,
+                      4,
+                      4096,
+                      8192,
+                      12288,
+                      16384,
+                      20480,
+                      24576,
+                      53248,
+                      61440,
+                      65536,
+                      1048576
+                    ]
+                  },
+                  {
+                    "name": "vmcs_pa",
+                    "size": 8,
+                    "type": "flags",
+                    "values": [
+                      0,
+                      1,
+                      2,
+                      4,
+                      4096,
+                      8192,
+                      12288,
+                      16384,
+                      20480,
+                      24576,
+                      53248,
+                      61440,
+                      65536,
+                      1048576
+                    ]
+                  },
+                  {
+                    "name": "smm_flags",
+                    "size": 2,
+                    "type": "flags"
+                  },
+                  {
+                    "name": "",
+                    "size": 6,
+                    "type": "const",
+                    "value": 0
+                  },
+                  {
+                    "name": "",
+                    "size": 96,
+                    "type": "const",
+                    "value": 0
+                  }
+                ],
+                "name": "hdr",
+                "size": 120,
+                "type": "struct",
+                "type_name": "kvm_vmx_nested_state_AIXCC_FUZZ_kvm_vmx_nested_state"
+              },
+              {
+                "name": "data",
+                "size": 0,
+                "type": "buffer"
+              }
+            ],
+            "name": "state",
+            "size": 128,
+            "type": "struct",
+            "type_name": "kvm_nested_state_AIXCC_FUZZ_kvm_nested_state"
+          },
+          {
+            "name": "current_vmcs",
+            "size": 4096,
+            "type": "buffer"
+          },
+          {
+            "name": "shadow_vmcs",
+            "size": 4096,
+            "type": "buffer"
+          }
+        ],
+        "size": 8320,
+        "type": "struct",
+        "type_name": "kvm_nested_state_arg_AIXCC_FUZZ_kvm_nested_state_arg"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_GET_NESTED_STATE"
+}

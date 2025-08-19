@@ -1,0 +1,556 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 16
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "proto",
+                            "size": 4,
+                            "type": "flags",
+                            "values": [
+                                0,
+                                1,
+                                2,
+                                4,
+                                4,
+                                5,
+                                6,
+                                7,
+                                8,
+                                9,
+                                10,
+                                11,
+                                12,
+                                14,
+                                15,
+                                16,
+                                18,
+                                19,
+                                20,
+                                21
+                            ]
+                        }
+                    ],
+                    "name": "socket$netlink"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 16
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "proto",
+                            "size": 4,
+                            "type": "flags",
+                            "values": [
+                                0,
+                                1,
+                                2,
+                                4,
+                                4,
+                                5,
+                                6,
+                                7,
+                                8,
+                                9,
+                                10,
+                                11,
+                                12,
+                                14,
+                                15,
+                                16,
+                                18,
+                                19,
+                                20,
+                                21
+                            ]
+                        }
+                    ],
+                    "name": "socket$netlink"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 16
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "proto",
+                            "size": 4,
+                            "type": "const",
+                            "value": 9
+                        }
+                    ],
+                    "name": "socket$nl_audit"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 16
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "proto",
+                            "size": 4,
+                            "type": "const",
+                            "value": 9
+                        }
+                    ],
+                    "name": "socket$nl_audit"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 16
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "proto",
+                            "size": 4,
+                            "type": "const",
+                            "value": 21
+                        }
+                    ],
+                    "name": "socket$nl_crypto"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 16
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "proto",
+                            "size": 4,
+                            "type": "const",
+                            "value": 21
+                        }
+                    ],
+                    "name": "socket$nl_crypto"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 16
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "proto",
+                            "size": 4,
+                            "type": "const",
+                            "value": 16
+                        }
+                    ],
+                    "name": "socket$nl_generic"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 16
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "proto",
+                            "size": 4,
+                            "type": "const",
+                            "value": 16
+                        }
+                    ],
+                    "name": "socket$nl_generic"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 16
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "proto",
+                            "size": 4,
+                            "type": "const",
+                            "value": 12
+                        }
+                    ],
+                    "name": "socket$nl_netfilter"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 16
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "proto",
+                            "size": 4,
+                            "type": "const",
+                            "value": 12
+                        }
+                    ],
+                    "name": "socket$nl_netfilter"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 16
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "proto",
+                            "size": 4,
+                            "type": "const",
+                            "value": 20
+                        }
+                    ],
+                    "name": "socket$nl_rdma"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 16
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "proto",
+                            "size": 4,
+                            "type": "const",
+                            "value": 20
+                        }
+                    ],
+                    "name": "socket$nl_rdma"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 16
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "proto",
+                            "size": 4,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "socket$nl_route"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 16
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "proto",
+                            "size": 4,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "socket$nl_route"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 16
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "proto",
+                            "size": 4,
+                            "type": "const",
+                            "value": 4
+                        }
+                    ],
+                    "name": "socket$nl_sock_diag"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 16
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "proto",
+                            "size": 4,
+                            "type": "const",
+                            "value": 4
+                        }
+                    ],
+                    "name": "socket$nl_sock_diag"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 16
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "proto",
+                            "size": 4,
+                            "type": "const",
+                            "value": 6
+                        }
+                    ],
+                    "name": "socket$nl_xfrm"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 16
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "proto",
+                            "size": 4,
+                            "type": "const",
+                            "value": 6
+                        }
+                    ],
+                    "name": "socket$nl_xfrm"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 16
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 20
+                        }
+                    ],
+                    "name": "socket$nl_rdma"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 16
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 20
+                        }
+                    ],
+                    "name": "socket$nl_rdma"
+                }
+            ],
+            "resource_type_name": "sock_netlink",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "level",
+            "size": 4,
+            "type": "const",
+            "value": 270
+        },
+        {
+            "name": "opt",
+            "size": 4,
+            "type": "flags",
+            "values": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+            ]
+        },
+        {
+            "elem": {
+                "size": -1,
+                "type": "buffer"
+            },
+            "name": "arg",
+            "type": "ptr"
+        },
+        {
+            "elem": {
+                "offset": false,
+                "size": 4,
+                "sizeof": "arg",
+                "type": "len"
+            },
+            "name": "arglen",
+            "type": "ptr"
+        }
+    ],
+    "name": "getsockopt$netlink"
+}

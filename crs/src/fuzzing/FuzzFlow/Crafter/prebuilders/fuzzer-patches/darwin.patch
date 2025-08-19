@@ -1,0 +1,672 @@
+diff --git a/Makefile b/Makefile
+index 541746b..1c31c58 100644
+--- a/Makefile
++++ b/Makefile
+@@ -44,6 +44,8 @@ CFLAGS     += -D_FORTIFY_SOURCE=2 -g -Wno-pointer-sign \
+ 	      -DAFL_PATH=\"$(HELPER_PATH)\" -DDOC_PATH=\"$(DOC_PATH)\" \
+ 	      -DBIN_PATH=\"$(BIN_PATH)\" $(CFLAGSADD)
+ 
++PROTOBUFF_FLAGS = $(shell pkg-config --cflags libprotobuf-c) -l:libprotobuf-c.a
++
+ ifneq "$(filter Linux GNU%,$(shell uname))" ""
+   LDFLAGS  += -ldl -lm
+ endif
+@@ -84,9 +86,12 @@ afl-as: afl-as.c afl-as.h $(COMM_HDR) | test_x86
+ 	$(CC) $(CFLAGS) $@.c -o $@ $(LDFLAGS)
+ 	ln -sf afl-as as
+ 
++bandfuzz.pb-c.o: bandfuzz.pb-c.c bandfuzz.pb-c.h
++	$(CC) $(CFLAGS) -c bandfuzz.pb-c.c
++
+ # afl-fuzz: afl-fuzz.o MutationSamplerImpl.o | test_x86
+-afl-fuzz: afl-fuzz.o afl_darwin.o | test_x86
+-	$(CC) $(CFLAGS) $^ $(LDFLAGS) -o $@
++afl-fuzz: afl-fuzz.o afl_darwin.o bandfuzz.pb-c.o | test_x86
++	$(CC) $(CFLAGS) $^ $(LDFLAGS) -o $@ $(PROTOBUFF_FLAGS)
+ 
+ afl-fuzz.o: afl-fuzz.c $(COMM_HDR)
+ 	$(CC) $(CFLAGS) -c $<
+diff --git a/afl-fuzz.c b/afl-fuzz.c
+index 1341818..3fad4ad 100644
+--- a/afl-fuzz.c
++++ b/afl-fuzz.c
+@@ -67,6 +67,21 @@
+ #include <sys/ioctl.h>
+ #include <sys/file.h>
+ 
++#include <sys/un.h>
++#include <sys/socket.h>
++#include <arpa/inet.h>
++#include "bandfuzz.pb-c.h"
++
++// define functions
++void BANDFUZZ_INIT();
++void BANDFUZZ_WAIT(char **argv);
++void BANDFUZZ_SYNC(char **argv, const char *sync_dir);
++
++// define global variables
++int BANDFUZZ__iterations = -1;
++int BANDFUZZ__new_seeds = 0;
++int BANDFUZZ__socket = -1;
++
+ #define SKIP_SPLICING 0
+ 
+ #if defined(__APPLE__) || defined(__FreeBSD__) || defined (__OpenBSD__)
+@@ -3908,8 +3923,13 @@ static void maybe_delete_out_dir(void) {
+   ck_free(fn);
+ 
+   /* And now, for some finishing touches. */
++  u8* tmp_dir = getenv("AFL_TMPDIR");
+ 
+-  fn = alloc_printf("%s/.cur_input", out_dir);
++  if (tmp_dir) {
++    fn = alloc_printf("%s/.cur_input", tmp_dir);
++  } else {
++    fn = alloc_printf("%s/.cur_input", out_dir);
++  }
+   if (unlink(fn) && errno != ENOENT) goto dir_cleanup_failed;
+   ck_free(fn);
+ 
+@@ -4711,7 +4731,9 @@ EXP_ST u8 common_fuzz_stuff(char** argv, u8* out_buf, u32 len) {
+ 
+   /* This handles FAULT_ERROR for us: */
+ 
+-  queued_discovered += save_if_interesting(argv, out_buf, len, fault);
++  u8 interesting = save_if_interesting(argv, out_buf, len, fault);
++  queued_discovered += interesting;
++  BANDFUZZ__new_seeds += interesting;
+ 
+   if (!(stage_cur % stats_update_freq) || stage_cur + 1 == stage_max)
+     show_stats();
+@@ -6876,6 +6898,7 @@ static void handle_stop_sig(int sig) {
+ static void handle_skipreq(int sig) {
+ 
+   skip_requested = 1;
++  BANDFUZZ__iterations = -2;
+ 
+ }
+ 
+@@ -7310,8 +7333,14 @@ EXP_ST void setup_dirs_fds(void) {
+ /* Setup the output file for fuzzed data, if not using -f. */
+ 
+ EXP_ST void setup_stdio_file(void) {
++  u8* fn;
++  u8* tmp_dir = getenv("AFL_TMPDIR");
+ 
+-  u8* fn = alloc_printf("%s/.cur_input", out_dir);
++  if (tmp_dir) {
++    fn = alloc_printf("%s/.cur_input", tmp_dir);
++  } else {
++    fn = alloc_printf("%s/.cur_input", out_dir);
++  }
+ 
+   unlink(fn); /* Ignore errors */
+ 
+@@ -7637,8 +7666,16 @@ EXP_ST void detect_file_args(char** argv) {
+ 
+       /* If we don't have a file name chosen yet, use a safe default. */
+ 
+-      if (!out_file)
+-        out_file = alloc_printf("%s/.cur_input", out_dir);
++      if (!out_file) {
++        u8* tmp_dir = getenv("AFL_TMPDIR");
++        if (tmp_dir) {
++          out_file = alloc_printf("%s/.cur_input", tmp_dir);
++          ACTF("Using TMPDIR to store cur_input.");
++        } else {
++          out_file = alloc_printf("%s/.cur_input", out_dir);
++          ACTF("Using OUTDIR to store cur_input.");
++        }
++      }
+ 
+       /* Be sure that we're always using fully-qualified paths. */
+ 
+@@ -8167,9 +8204,14 @@ int main(int argc, char** argv) {
+     if (stop_soon) goto stop_fuzzing;
+   }
+ 
++  BANDFUZZ__new_seeds = 0;
++  BANDFUZZ_INIT();
++  setvbuf(stderr, NULL, _IONBF, 0);
++
+   while (1) {
+ 
+     u8 skipped_fuzz;
++    BANDFUZZ_WAIT(use_argv);
+ 
+     cull_queue();
+ 
+@@ -8217,6 +8259,8 @@ int main(int argc, char** argv) {
+ 
+     skipped_fuzz = fuzz_one(use_argv);
+ 
++    if (BANDFUZZ__iterations == -2) break;
++
+     if (!stop_soon && sync_id && !skipped_fuzz) {
+       
+       if (!(sync_interval_cnt++ % SYNC_INTERVAL))
+@@ -8288,3 +8332,166 @@ stop_fuzzing:
+ }
+ 
+ #endif /* !AFL_LIB */
++
++void BANDFUZZ_INIT() {
++  BANDFUZZ__iterations = -1;
++  BANDFUZZ__new_seeds = 0;
++
++  if ((BANDFUZZ__socket = socket(AF_UNIX, SOCK_STREAM, 0)) == -1) {
++    PFATAL("create socket failed");
++    exit(EXIT_FAILURE);
++  }
++
++  struct sockaddr_un addr;
++  const char        *socket_path = getenv("BF_IPC");
++  memset(&addr, 0, sizeof(addr));
++  addr.sun_family = AF_UNIX;
++  strncpy(addr.sun_path, socket_path, sizeof(addr.sun_path) - 1);
++
++  if (connect(BANDFUZZ__socket, (struct sockaddr *)&addr, sizeof(addr)) == -1) {
++    PFATAL("connect failed");
++    exit(EXIT_FAILURE);
++  }
++}
++
++static uint32_t read_message_length(int sock) {
++  uint32_t len;
++  char     length_bytes[4];
++
++  if (read(sock, length_bytes, 4) != 4) {
++    PFATAL("read message length failed");
++    exit(EXIT_FAILURE);
++  }
++  len = ntohl(*(uint32_t *)length_bytes);
++  return len;
++}
++
++static void *read_message(int sock, uint32_t len) {
++  char *buf = malloc(len);
++  if (read(sock, buf, len) != len) {
++    PFATAL("read message failed");
++    exit(EXIT_FAILURE);
++  }
++  return buf;
++}
++
++static void send_message(int sock, const void *message, uint32_t len) {
++  uint32_t net_len = htonl(len);
++  if (write(sock, &net_len, 4) != 4) {
++    PFATAL("write message length failed");
++    exit(EXIT_FAILURE);
++  }
++  if (write(sock, message, len) != len) {
++    PFATAL("write message failed");
++    exit(EXIT_FAILURE);
++  }
++}
++
++static void send_control_reply(BANDFUZZ__ControlReply *reply) {
++  uint32_t len = bandfuzz__control_reply__get_packed_size(reply);
++  uint8_t *buf = malloc(len);
++  bandfuzz__control_reply__pack(reply, buf);
++  send_message(BANDFUZZ__socket, buf, len);
++  free(buf);
++}
++
++static BANDFUZZ__ControlCommand *receive_control_command() {
++  uint32_t len = read_message_length(BANDFUZZ__socket);
++  uint8_t *buf = (uint8_t *)read_message(BANDFUZZ__socket, len);
++
++  BANDFUZZ__ControlCommand *command =
++      bandfuzz__control_command__unpack(NULL, len, buf);
++  if (command == NULL) {
++    PFATAL("parse message failed");
++    exit(EXIT_FAILURE);
++  }
++
++  free(buf);
++  return command;
++}
++
++void BANDFUZZ_SYNC(char **argv, const char *sync_dir) {
++  DIR           *td;
++  struct dirent *td_ent;
++
++  td = opendir(sync_dir);
++  if (td == NULL) {
++    PFATAL("Error opening %s", sync_dir);
++    exit(EXIT_FAILURE);
++  }
++
++  u32 saved_seeds = 0;
++
++  while ((td_ent = readdir(td))) {
++    u8          seed_path[PATH_MAX];
++    s32         fd;
++    struct stat st;
++
++    if (td_ent->d_name[0] == '.') continue;  // skip dot files
++    sprintf(seed_path, "%s/%s", sync_dir, td_ent->d_name);
++    fd = open(seed_path, O_RDONLY);
++    if (fd < 0) {
++      PFATAL("Error opening seed file %s", seed_path);
++      exit(EXIT_FAILURE);
++    }
++    if (fstat(fd, &st)) PFATAL("fstat() failed");
++    u8 *mem = mmap(0, st.st_size, PROT_READ, MAP_PRIVATE, fd, 0);
++    if (mem == MAP_FAILED) PFATAL("mmap(%s) failed", seed_path);
++
++    u8 fault;
++    write_to_testcase(mem, st.st_size);
++    fault = run_target(argv, exec_tmout);
++
++    if (stop_soon) continue;
++    saved_seeds += save_if_interesting(argv, mem, st.st_size, fault);
++    munmap(mem, st.st_size);
++    close(fd);
++  }
++  closedir(td);
++
++  // Send reply
++
++  BANDFUZZ__ControlReply reply = BANDFUZZ__CONTROL_REPLY__INIT;
++  reply.seed_count = saved_seeds;
++  send_control_reply(&reply);
++}
++
++void BANDFUZZ_WAIT(char **argv) {
++  if (BANDFUZZ__iterations > 0) {
++    BANDFUZZ__iterations--;
++    return;
++  }
++
++  if (BANDFUZZ__iterations == 0 || BANDFUZZ__iterations == -2) {
++    BANDFUZZ__ControlReply reply = BANDFUZZ__CONTROL_REPLY__INIT;
++    reply.seed_count = BANDFUZZ__new_seeds;
++    send_control_reply(&reply);
++  }
++
++  bool continue_fuzzing = false;
++
++  do {
++    BANDFUZZ__ControlCommand *command = receive_control_command();
++
++    // do the work
++    switch (command->type) {
++      case BANDFUZZ__COMMAND_TYPE__RESUME:
++        BANDFUZZ__iterations = command->iterations;
++        BANDFUZZ__iterations--;
++        continue_fuzzing = true;
++        break;
++      case BANDFUZZ__COMMAND_TYPE__SYNC:
++        BANDFUZZ_SYNC(argv, command->sync_folder);
++        break;
++      case BANDFUZZ__COMMAND_TYPE__STOP:
++        close(BANDFUZZ__socket);
++        exit(EXIT_SUCCESS);
++        break;
++      default:
++        PFATAL("unknown command type");
++        exit(EXIT_FAILURE);
++    }
++
++    bandfuzz__control_command__free_unpacked(command, NULL);
++  } while (!continue_fuzzing);
++}
+\ No newline at end of file
+diff --git a/bandfuzz.pb-c.c b/bandfuzz.pb-c.c
+new file mode 100644
+index 0000000..e76b45a
+--- /dev/null
++++ b/bandfuzz.pb-c.c
+@@ -0,0 +1,231 @@
++/* Generated by the protocol buffer compiler.  DO NOT EDIT! */
++/* Generated from: bandfuzz.proto */
++
++/* Do not generate deprecated warnings for self */
++#ifndef PROTOBUF_C__NO_DEPRECATED
++#define PROTOBUF_C__NO_DEPRECATED
++#endif
++
++#include "bandfuzz.pb-c.h"
++void   bandfuzz__control_command__init
++                     (BANDFUZZ__ControlCommand         *message)
++{
++  static const BANDFUZZ__ControlCommand init_value = BANDFUZZ__CONTROL_COMMAND__INIT;
++  *message = init_value;
++}
++size_t bandfuzz__control_command__get_packed_size
++                     (const BANDFUZZ__ControlCommand *message)
++{
++  assert(message->base.descriptor == &bandfuzz__control_command__descriptor);
++  return protobuf_c_message_get_packed_size ((const ProtobufCMessage*)(message));
++}
++size_t bandfuzz__control_command__pack
++                     (const BANDFUZZ__ControlCommand *message,
++                      uint8_t       *out)
++{
++  assert(message->base.descriptor == &bandfuzz__control_command__descriptor);
++  return protobuf_c_message_pack ((const ProtobufCMessage*)message, out);
++}
++size_t bandfuzz__control_command__pack_to_buffer
++                     (const BANDFUZZ__ControlCommand *message,
++                      ProtobufCBuffer *buffer)
++{
++  assert(message->base.descriptor == &bandfuzz__control_command__descriptor);
++  return protobuf_c_message_pack_to_buffer ((const ProtobufCMessage*)message, buffer);
++}
++BANDFUZZ__ControlCommand *
++       bandfuzz__control_command__unpack
++                     (ProtobufCAllocator  *allocator,
++                      size_t               len,
++                      const uint8_t       *data)
++{
++  return (BANDFUZZ__ControlCommand *)
++     protobuf_c_message_unpack (&bandfuzz__control_command__descriptor,
++                                allocator, len, data);
++}
++void   bandfuzz__control_command__free_unpacked
++                     (BANDFUZZ__ControlCommand *message,
++                      ProtobufCAllocator *allocator)
++{
++  if(!message)
++    return;
++  assert(message->base.descriptor == &bandfuzz__control_command__descriptor);
++  protobuf_c_message_free_unpacked ((ProtobufCMessage*)message, allocator);
++}
++void   bandfuzz__control_reply__init
++                     (BANDFUZZ__ControlReply         *message)
++{
++  static const BANDFUZZ__ControlReply init_value = BANDFUZZ__CONTROL_REPLY__INIT;
++  *message = init_value;
++}
++size_t bandfuzz__control_reply__get_packed_size
++                     (const BANDFUZZ__ControlReply *message)
++{
++  assert(message->base.descriptor == &bandfuzz__control_reply__descriptor);
++  return protobuf_c_message_get_packed_size ((const ProtobufCMessage*)(message));
++}
++size_t bandfuzz__control_reply__pack
++                     (const BANDFUZZ__ControlReply *message,
++                      uint8_t       *out)
++{
++  assert(message->base.descriptor == &bandfuzz__control_reply__descriptor);
++  return protobuf_c_message_pack ((const ProtobufCMessage*)message, out);
++}
++size_t bandfuzz__control_reply__pack_to_buffer
++                     (const BANDFUZZ__ControlReply *message,
++                      ProtobufCBuffer *buffer)
++{
++  assert(message->base.descriptor == &bandfuzz__control_reply__descriptor);
++  return protobuf_c_message_pack_to_buffer ((const ProtobufCMessage*)message, buffer);
++}
++BANDFUZZ__ControlReply *
++       bandfuzz__control_reply__unpack
++                     (ProtobufCAllocator  *allocator,
++                      size_t               len,
++                      const uint8_t       *data)
++{
++  return (BANDFUZZ__ControlReply *)
++     protobuf_c_message_unpack (&bandfuzz__control_reply__descriptor,
++                                allocator, len, data);
++}
++void   bandfuzz__control_reply__free_unpacked
++                     (BANDFUZZ__ControlReply *message,
++                      ProtobufCAllocator *allocator)
++{
++  if(!message)
++    return;
++  assert(message->base.descriptor == &bandfuzz__control_reply__descriptor);
++  protobuf_c_message_free_unpacked ((ProtobufCMessage*)message, allocator);
++}
++static const ProtobufCFieldDescriptor bandfuzz__control_command__field_descriptors[3] =
++{
++  {
++    "type",
++    1,
++    PROTOBUF_C_LABEL_NONE,
++    PROTOBUF_C_TYPE_ENUM,
++    0,   /* quantifier_offset */
++    offsetof(BANDFUZZ__ControlCommand, type),
++    &bandfuzz__command_type__descriptor,
++    NULL,
++    0,             /* flags */
++    0,NULL,NULL    /* reserved1,reserved2, etc */
++  },
++  {
++    "iterations",
++    2,
++    PROTOBUF_C_LABEL_NONE,
++    PROTOBUF_C_TYPE_INT32,
++    0,   /* quantifier_offset */
++    offsetof(BANDFUZZ__ControlCommand, iterations),
++    NULL,
++    NULL,
++    0,             /* flags */
++    0,NULL,NULL    /* reserved1,reserved2, etc */
++  },
++  {
++    "sync_folder",
++    3,
++    PROTOBUF_C_LABEL_NONE,
++    PROTOBUF_C_TYPE_STRING,
++    0,   /* quantifier_offset */
++    offsetof(BANDFUZZ__ControlCommand, sync_folder),
++    NULL,
++    &protobuf_c_empty_string,
++    0,             /* flags */
++    0,NULL,NULL    /* reserved1,reserved2, etc */
++  },
++};
++static const unsigned bandfuzz__control_command__field_indices_by_name[] = {
++  1,   /* field[1] = iterations */
++  2,   /* field[2] = sync_folder */
++  0,   /* field[0] = type */
++};
++static const ProtobufCIntRange bandfuzz__control_command__number_ranges[1 + 1] =
++{
++  { 1, 0 },
++  { 0, 3 }
++};
++const ProtobufCMessageDescriptor bandfuzz__control_command__descriptor =
++{
++  PROTOBUF_C__MESSAGE_DESCRIPTOR_MAGIC,
++  "BANDFUZZ.ControlCommand",
++  "ControlCommand",
++  "BANDFUZZ__ControlCommand",
++  "BANDFUZZ",
++  sizeof(BANDFUZZ__ControlCommand),
++  3,
++  bandfuzz__control_command__field_descriptors,
++  bandfuzz__control_command__field_indices_by_name,
++  1,  bandfuzz__control_command__number_ranges,
++  (ProtobufCMessageInit) bandfuzz__control_command__init,
++  NULL,NULL,NULL    /* reserved[123] */
++};
++static const ProtobufCFieldDescriptor bandfuzz__control_reply__field_descriptors[1] =
++{
++  {
++    "seed_count",
++    1,
++    PROTOBUF_C_LABEL_NONE,
++    PROTOBUF_C_TYPE_INT32,
++    0,   /* quantifier_offset */
++    offsetof(BANDFUZZ__ControlReply, seed_count),
++    NULL,
++    NULL,
++    0,             /* flags */
++    0,NULL,NULL    /* reserved1,reserved2, etc */
++  },
++};
++static const unsigned bandfuzz__control_reply__field_indices_by_name[] = {
++  0,   /* field[0] = seed_count */
++};
++static const ProtobufCIntRange bandfuzz__control_reply__number_ranges[1 + 1] =
++{
++  { 1, 0 },
++  { 0, 1 }
++};
++const ProtobufCMessageDescriptor bandfuzz__control_reply__descriptor =
++{
++  PROTOBUF_C__MESSAGE_DESCRIPTOR_MAGIC,
++  "BANDFUZZ.ControlReply",
++  "ControlReply",
++  "BANDFUZZ__ControlReply",
++  "BANDFUZZ",
++  sizeof(BANDFUZZ__ControlReply),
++  1,
++  bandfuzz__control_reply__field_descriptors,
++  bandfuzz__control_reply__field_indices_by_name,
++  1,  bandfuzz__control_reply__number_ranges,
++  (ProtobufCMessageInit) bandfuzz__control_reply__init,
++  NULL,NULL,NULL    /* reserved[123] */
++};
++static const ProtobufCEnumValue bandfuzz__command_type__enum_values_by_number[3] =
++{
++  { "RESUME", "BANDFUZZ__COMMAND_TYPE__RESUME", 0 },
++  { "SYNC", "BANDFUZZ__COMMAND_TYPE__SYNC", 1 },
++  { "STOP", "BANDFUZZ__COMMAND_TYPE__STOP", 2 },
++};
++static const ProtobufCIntRange bandfuzz__command_type__value_ranges[] = {
++{0, 0},{0, 3}
++};
++static const ProtobufCEnumValueIndex bandfuzz__command_type__enum_values_by_name[3] =
++{
++  { "RESUME", 0 },
++  { "STOP", 2 },
++  { "SYNC", 1 },
++};
++const ProtobufCEnumDescriptor bandfuzz__command_type__descriptor =
++{
++  PROTOBUF_C__ENUM_DESCRIPTOR_MAGIC,
++  "BANDFUZZ.CommandType",
++  "CommandType",
++  "BANDFUZZ__CommandType",
++  "BANDFUZZ",
++  3,
++  bandfuzz__command_type__enum_values_by_number,
++  3,
++  bandfuzz__command_type__enum_values_by_name,
++  1,
++  bandfuzz__command_type__value_ranges,
++  NULL,NULL,NULL,NULL   /* reserved[1234] */
++};
+diff --git a/bandfuzz.pb-c.h b/bandfuzz.pb-c.h
+new file mode 100644
+index 0000000..9f27f52
+--- /dev/null
++++ b/bandfuzz.pb-c.h
+@@ -0,0 +1,114 @@
++/* Generated by the protocol buffer compiler.  DO NOT EDIT! */
++/* Generated from: bandfuzz.proto */
++
++#ifndef PROTOBUF_C_bandfuzz_2eproto__INCLUDED
++#define PROTOBUF_C_bandfuzz_2eproto__INCLUDED
++
++#include <protobuf-c/protobuf-c.h>
++
++PROTOBUF_C__BEGIN_DECLS
++
++#if PROTOBUF_C_VERSION_NUMBER < 1003000
++# error This file was generated by a newer version of protoc-c which is incompatible with your libprotobuf-c headers. Please update your headers.
++#elif 1005000 < PROTOBUF_C_MIN_COMPILER_VERSION
++# error This file was generated by an older version of protoc-c which is incompatible with your libprotobuf-c headers. Please regenerate this file with a newer version of protoc-c.
++#endif
++
++
++typedef struct BANDFUZZ__ControlCommand BANDFUZZ__ControlCommand;
++typedef struct BANDFUZZ__ControlReply BANDFUZZ__ControlReply;
++
++
++/* --- enums --- */
++
++typedef enum _BANDFUZZ__CommandType {
++  BANDFUZZ__COMMAND_TYPE__RESUME = 0,
++  BANDFUZZ__COMMAND_TYPE__SYNC = 1,
++  BANDFUZZ__COMMAND_TYPE__STOP = 2
++    PROTOBUF_C__FORCE_ENUM_TO_BE_INT_SIZE(BANDFUZZ__COMMAND_TYPE)
++} BANDFUZZ__CommandType;
++
++/* --- messages --- */
++
++struct  BANDFUZZ__ControlCommand
++{
++  ProtobufCMessage base;
++  BANDFUZZ__CommandType type;
++  int32_t iterations;
++  char *sync_folder;
++};
++#define BANDFUZZ__CONTROL_COMMAND__INIT \
++ { PROTOBUF_C_MESSAGE_INIT (&bandfuzz__control_command__descriptor) \
++    , BANDFUZZ__COMMAND_TYPE__RESUME, 0, (char *)protobuf_c_empty_string }
++
++
++struct  BANDFUZZ__ControlReply
++{
++  ProtobufCMessage base;
++  int32_t seed_count;
++};
++#define BANDFUZZ__CONTROL_REPLY__INIT \
++ { PROTOBUF_C_MESSAGE_INIT (&bandfuzz__control_reply__descriptor) \
++    , 0 }
++
++
++/* BANDFUZZ__ControlCommand methods */
++void   bandfuzz__control_command__init
++                     (BANDFUZZ__ControlCommand         *message);
++size_t bandfuzz__control_command__get_packed_size
++                     (const BANDFUZZ__ControlCommand   *message);
++size_t bandfuzz__control_command__pack
++                     (const BANDFUZZ__ControlCommand   *message,
++                      uint8_t             *out);
++size_t bandfuzz__control_command__pack_to_buffer
++                     (const BANDFUZZ__ControlCommand   *message,
++                      ProtobufCBuffer     *buffer);
++BANDFUZZ__ControlCommand *
++       bandfuzz__control_command__unpack
++                     (ProtobufCAllocator  *allocator,
++                      size_t               len,
++                      const uint8_t       *data);
++void   bandfuzz__control_command__free_unpacked
++                     (BANDFUZZ__ControlCommand *message,
++                      ProtobufCAllocator *allocator);
++/* BANDFUZZ__ControlReply methods */
++void   bandfuzz__control_reply__init
++                     (BANDFUZZ__ControlReply         *message);
++size_t bandfuzz__control_reply__get_packed_size
++                     (const BANDFUZZ__ControlReply   *message);
++size_t bandfuzz__control_reply__pack
++                     (const BANDFUZZ__ControlReply   *message,
++                      uint8_t             *out);
++size_t bandfuzz__control_reply__pack_to_buffer
++                     (const BANDFUZZ__ControlReply   *message,
++                      ProtobufCBuffer     *buffer);
++BANDFUZZ__ControlReply *
++       bandfuzz__control_reply__unpack
++                     (ProtobufCAllocator  *allocator,
++                      size_t               len,
++                      const uint8_t       *data);
++void   bandfuzz__control_reply__free_unpacked
++                     (BANDFUZZ__ControlReply *message,
++                      ProtobufCAllocator *allocator);
++/* --- per-message closures --- */
++
++typedef void (*BANDFUZZ__ControlCommand_Closure)
++                 (const BANDFUZZ__ControlCommand *message,
++                  void *closure_data);
++typedef void (*BANDFUZZ__ControlReply_Closure)
++                 (const BANDFUZZ__ControlReply *message,
++                  void *closure_data);
++
++/* --- services --- */
++
++
++/* --- descriptors --- */
++
++extern const ProtobufCEnumDescriptor    bandfuzz__command_type__descriptor;
++extern const ProtobufCMessageDescriptor bandfuzz__control_command__descriptor;
++extern const ProtobufCMessageDescriptor bandfuzz__control_reply__descriptor;
++
++PROTOBUF_C__END_DECLS
++
++
++#endif  /* PROTOBUF_C_bandfuzz_2eproto__INCLUDED */

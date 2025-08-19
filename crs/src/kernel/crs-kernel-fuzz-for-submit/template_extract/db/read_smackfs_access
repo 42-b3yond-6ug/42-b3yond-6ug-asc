@@ -1,0 +1,98 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": -1,
+                "type": "buffer",
+                "values": [
+                  "/sys/fs/smackfs/access\u0000",
+                  "/sys/fs/smackfs/access2\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$smackfs_access"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": -1,
+                "type": "buffer",
+                "values": [
+                  "/sys/fs/smackfs/access\u0000",
+                  "/sys/fs/smackfs/access2\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$smackfs_access"
+        }
+      ],
+      "resource_type_name": "fd_smackfs_access",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "size": 20,
+        "type": "int"
+      },
+      "name": "buf",
+      "type": "ptr"
+    },
+    {
+      "name": "count",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    }
+  ],
+  "name": "read$smackfs_access"
+}

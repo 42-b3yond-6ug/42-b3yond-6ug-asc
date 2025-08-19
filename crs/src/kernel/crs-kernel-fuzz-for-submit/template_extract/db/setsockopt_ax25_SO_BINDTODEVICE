@@ -1,0 +1,199 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "flags",
+                            "values": [
+                                2,
+                                3,
+                                5
+                            ]
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "flags",
+                            "values": [
+                                1,
+                                6,
+                                7,
+                                8,
+                                195,
+                                196,
+                                202,
+                                203,
+                                204,
+                                205,
+                                206,
+                                207,
+                                240
+                            ]
+                        }
+                    ],
+                    "name": "socket$ax25"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "flags",
+                            "values": [
+                                2,
+                                3,
+                                5
+                            ]
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "flags",
+                            "values": [
+                                1,
+                                6,
+                                7,
+                                8,
+                                195,
+                                196,
+                                202,
+                                203,
+                                204,
+                                205,
+                                206,
+                                207,
+                                240
+                            ]
+                        }
+                    ],
+                    "name": "socket$ax25"
+                }
+            ],
+            "resource_type_name": "sock_ax25",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "level",
+            "size": 4,
+            "type": "const",
+            "value": 257
+        },
+        {
+            "name": "optname",
+            "size": 4,
+            "type": "const",
+            "value": 25
+        },
+        {
+            "elem": {
+                "candidates": [
+                    {
+                        "fields": [
+                            {
+                                "name": "name",
+                                "size": 4,
+                                "type": "buffer",
+                                "values": [
+                                    "rose"
+                                ]
+                            },
+                            {
+                                "name": "id",
+                                "size": 1,
+                                "type": "proc"
+                            },
+                            {
+                                "name": "z",
+                                "size": 1,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "name": "",
+                                "size": 10,
+                                "type": "const",
+                                "value": 0
+                            }
+                        ],
+                        "name": "rose",
+                        "size": 16,
+                        "type": "struct",
+                        "type_name": "ax25_devname_rose_AIXCC_FUZZ_ax25_devname_rose"
+                    },
+                    {
+                        "fields": [
+                            {
+                                "name": "name",
+                                "size": 2,
+                                "type": "buffer",
+                                "values": [
+                                    "nr"
+                                ]
+                            },
+                            {
+                                "name": "id",
+                                "size": 1,
+                                "type": "proc"
+                            },
+                            {
+                                "name": "z",
+                                "size": 1,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "name": "",
+                                "size": 12,
+                                "type": "const",
+                                "value": 0
+                            }
+                        ],
+                        "name": "netrom",
+                        "size": 16,
+                        "type": "struct",
+                        "type_name": "ax25_devname_netrom_AIXCC_FUZZ_ax25_devname_netrom"
+                    },
+                    {
+                        "name": "bpq0",
+                        "size": 16,
+                        "type": "buffer",
+                        "values": [
+                            "bpq0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                        ]
+                    }
+                ],
+                "size": 16,
+                "type": "union",
+                "type_name": "ax25_devname_AIXCC_FUZZ_ax25_devname"
+            },
+            "name": "optval",
+            "type": "ptr"
+        },
+        {
+            "name": "optlen",
+            "offset": false,
+            "size": 8,
+            "sizeof": "optval",
+            "type": "len"
+        }
+    ],
+    "name": "setsockopt$ax25_SO_BINDTODEVICE"
+}

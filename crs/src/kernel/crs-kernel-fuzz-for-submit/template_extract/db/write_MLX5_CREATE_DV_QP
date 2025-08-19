@@ -1,0 +1,315 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/uverbs0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uverbs0"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/uverbs0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uverbs0"
+        }
+      ],
+      "resource_type_name": "fd_rdma",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "command",
+            "size": 4,
+            "type": "const",
+            "value": 24
+          },
+          {
+            "name": "in_words",
+            "size": 2,
+            "type": "const",
+            "value": 28
+          },
+          {
+            "name": "out_words",
+            "size": 2,
+            "type": "const",
+            "value": 9
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "qp_handle",
+                  "resource_ctors": [],
+                  "resource_type_name": "qp_handle",
+                  "size": 4,
+                  "type": "resource"
+                },
+                {
+                  "name": "qpn",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_send_wr",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_recv_wr",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_send_sge",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_recv_sge",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_inline_data",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "reserved0",
+                  "size": 4,
+                  "type": "const",
+                  "value": 0
+                },
+                {
+                  "name": "uuar_index",
+                  "size": 4,
+                  "type": "int"
+                }
+              ],
+              "size": 36,
+              "type": "struct",
+              "type_name": "mlx5_create_qp_resp_AIXCC_FUZZ_mlx5_create_qp_resp"
+            },
+            "name": "response",
+            "type": "ptr"
+          },
+          {
+            "name": "user_handle",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "pd_handle",
+            "resource_ctors": [],
+            "resource_type_name": "pd_handle",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "send_cq_handle",
+            "resource_ctors": [],
+            "resource_type_name": "cq_handle",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "recv_cq_handle",
+            "resource_ctors": [],
+            "resource_type_name": "cq_handle",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "srq_handle",
+            "resource_ctors": [],
+            "resource_type_name": "srq_handle",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "max_send_wr",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "max_recv_wr",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "max_send_sge",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "max_recv_sge",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "max_inline_data",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "sq_sig_all",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "qp_type",
+            "size": 1,
+            "type": "const",
+            "value": 255
+          },
+          {
+            "name": "is_srq",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "reserved0",
+            "size": 1,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "size": 8,
+              "type": "int"
+            },
+            "name": "driver_data",
+            "type": "array"
+          },
+          {
+            "elem": {
+              "size": 4096,
+              "type": "buffer"
+            },
+            "name": "buf_addr",
+            "type": "ptr"
+          },
+          {
+            "elem": {
+              "size": 4096,
+              "type": "buffer"
+            },
+            "name": "db_addr",
+            "type": "ptr"
+          },
+          {
+            "name": "sq_wqe_count",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "rq_wqe_count",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "rq_wqe_shift",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "uidx",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "reserved1",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "access_key",
+            "size": 8,
+            "type": "int"
+          }
+        ],
+        "type": "struct",
+        "type_name": "mlx5_create_dv_qp_cmd_AIXCC_FUZZ_mlx5_create_dv_qp_cmd"
+      },
+      "name": "buf",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    }
+  ],
+  "name": "write$MLX5_CREATE_DV_QP"
+}

@@ -1,0 +1,518 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 11
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 5
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "socket$rose"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 11
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 5
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "socket$rose"
+                }
+            ],
+            "resource_type_name": "sock_rose",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "elem": {
+                "candidates": [
+                    {
+                        "fields": [
+                            {
+                                "name": "srose_family",
+                                "size": 2,
+                                "type": "const",
+                                "value": 11
+                            },
+                            {
+                                "candidates": [
+                                    {
+                                        "fields": [
+                                            {
+                                                "name": "b0",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 204
+                                            },
+                                            {
+                                                "name": "b1",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 204
+                                            },
+                                            {
+                                                "name": "b2",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 204
+                                            },
+                                            {
+                                                "name": "b3",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 204
+                                            },
+                                            {
+                                                "name": "b4",
+                                                "size": 1,
+                                                "type": "proc"
+                                            }
+                                        ],
+                                        "name": "remote",
+                                        "size": 5,
+                                        "type": "struct",
+                                        "type_name": "rose_address_remote_AIXCC_FUZZ_rose_address_remote"
+                                    },
+                                    {
+                                        "fields": [
+                                            {
+                                                "name": "b0",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 187
+                                            },
+                                            {
+                                                "name": "b1",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 187
+                                            },
+                                            {
+                                                "name": "b2",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 187
+                                            },
+                                            {
+                                                "name": "b3",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 1
+                                            },
+                                            {
+                                                "name": "b4",
+                                                "size": 1,
+                                                "type": "proc"
+                                            }
+                                        ],
+                                        "name": "dev",
+                                        "size": 5,
+                                        "type": "struct",
+                                        "type_name": "rose_address_dev_AIXCC_FUZZ_rose_address_dev"
+                                    }
+                                ],
+                                "name": "srose_addr",
+                                "size": 5,
+                                "type": "union",
+                                "type_name": "rose_address_AIXCC_FUZZ_rose_address"
+                            },
+                            {
+                                "candidates": [
+                                    {
+                                        "fields": [
+                                            {
+                                                "name": "b0",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 204
+                                            },
+                                            {
+                                                "name": "b1",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 204
+                                            },
+                                            {
+                                                "name": "b2",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 204
+                                            },
+                                            {
+                                                "name": "b3",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 204
+                                            },
+                                            {
+                                                "name": "b4",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 204
+                                            },
+                                            {
+                                                "name": "b5",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 204
+                                            },
+                                            {
+                                                "name": "b6",
+                                                "size": 1,
+                                                "type": "proc"
+                                            }
+                                        ],
+                                        "name": "remote",
+                                        "size": 7,
+                                        "type": "struct",
+                                        "type_name": "ax25_address_remote_AIXCC_FUZZ_ax25_address_remote"
+                                    },
+                                    {
+                                        "fields": [
+                                            {
+                                                "name": "b0",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 162
+                                            },
+                                            {
+                                                "name": "b1",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 166
+                                            },
+                                            {
+                                                "name": "b2",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 168
+                                            },
+                                            {
+                                                "name": "b3",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 64
+                                            },
+                                            {
+                                                "name": "b4",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 64
+                                            },
+                                            {
+                                                "name": "b5",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 64
+                                            },
+                                            {
+                                                "name": "b6",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 0
+                                            }
+                                        ],
+                                        "name": "bcast",
+                                        "size": 7,
+                                        "type": "struct",
+                                        "type_name": "ax25_address_bcast_AIXCC_FUZZ_ax25_address_bcast"
+                                    },
+                                    {
+                                        "fields": [
+                                            {
+                                                "name": "b0",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 152
+                                            },
+                                            {
+                                                "name": "b1",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 146
+                                            },
+                                            {
+                                                "name": "b2",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 156
+                                            },
+                                            {
+                                                "name": "b3",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 170
+                                            },
+                                            {
+                                                "name": "b4",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 176
+                                            },
+                                            {
+                                                "name": "b5",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 64
+                                            },
+                                            {
+                                                "name": "b6",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 2
+                                            }
+                                        ],
+                                        "name": "default",
+                                        "size": 7,
+                                        "type": "struct",
+                                        "type_name": "ax25_address_default_AIXCC_FUZZ_ax25_address_default"
+                                    },
+                                    {
+                                        "fields": [
+                                            {
+                                                "name": "b0",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 64
+                                            },
+                                            {
+                                                "name": "b1",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 64
+                                            },
+                                            {
+                                                "name": "b2",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 64
+                                            },
+                                            {
+                                                "name": "b3",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 64
+                                            },
+                                            {
+                                                "name": "b4",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 64
+                                            },
+                                            {
+                                                "name": "b5",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 64
+                                            },
+                                            {
+                                                "name": "b6",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 0
+                                            }
+                                        ],
+                                        "name": "null",
+                                        "size": 7,
+                                        "type": "struct",
+                                        "type_name": "ax25_address_null_AIXCC_FUZZ_ax25_address_null"
+                                    },
+                                    {
+                                        "fields": [
+                                            {
+                                                "name": "b0",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 187
+                                            },
+                                            {
+                                                "name": "b1",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 187
+                                            },
+                                            {
+                                                "name": "b2",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 187
+                                            },
+                                            {
+                                                "name": "b3",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 187
+                                            },
+                                            {
+                                                "name": "b4",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 187
+                                            },
+                                            {
+                                                "name": "b5",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 0
+                                            },
+                                            {
+                                                "name": "b6",
+                                                "size": 1,
+                                                "type": "proc"
+                                            }
+                                        ],
+                                        "name": "netrom",
+                                        "size": 7,
+                                        "type": "struct",
+                                        "type_name": "address_netrom_dev_AIXCC_FUZZ_address_netrom_dev"
+                                    },
+                                    {
+                                        "name": "rose",
+                                        "size": 5,
+                                        "type": "struct",
+                                        "type_name": "rose_address_dev_AIXCC_FUZZ_rose_address_dev"
+                                    }
+                                ],
+                                "name": "srose_call",
+                                "size": 7,
+                                "type": "union",
+                                "type_name": "ax25_address_AIXCC_FUZZ_ax25_address"
+                            },
+                            {
+                                "name": "",
+                                "size": 2,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "name": "srose_ndigis",
+                                "size": 4,
+                                "type": "const",
+                                "value": 1
+                            },
+                            {
+                                "name": "srose_digi",
+                                "size": 7,
+                                "type": "union",
+                                "type_name": "ax25_address_AIXCC_FUZZ_ax25_address"
+                            },
+                            {
+                                "name": "",
+                                "size": 1,
+                                "type": "const",
+                                "value": 0
+                            }
+                        ],
+                        "name": "short",
+                        "size": 28,
+                        "type": "struct",
+                        "type_name": "sockaddr_rose_AIXCC_FUZZ_sockaddr_rose"
+                    },
+                    {
+                        "fields": [
+                            {
+                                "name": "srose_family",
+                                "size": 2,
+                                "type": "const",
+                                "value": 11
+                            },
+                            {
+                                "name": "srose_addr",
+                                "size": 5,
+                                "type": "union",
+                                "type_name": "rose_address_AIXCC_FUZZ_rose_address"
+                            },
+                            {
+                                "name": "srose_call",
+                                "size": 7,
+                                "type": "union",
+                                "type_name": "ax25_address_AIXCC_FUZZ_ax25_address"
+                            },
+                            {
+                                "name": "",
+                                "size": 2,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "name": "srose_ndigis",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "elem": {
+                                    "size": 7,
+                                    "type": "union",
+                                    "type_name": "ax25_address_AIXCC_FUZZ_ax25_address"
+                                },
+                                "name": "srose_digis",
+                                "type": "array"
+                            },
+                            {
+                                "name": "",
+                                "size": 2,
+                                "type": "const",
+                                "value": 0
+                            }
+                        ],
+                        "name": "full",
+                        "size": 64,
+                        "type": "struct",
+                        "type_name": "full_sockaddr_rose_AIXCC_FUZZ_full_sockaddr_rose"
+                    }
+                ],
+                "type": "union",
+                "type_name": "sockaddr_rose_any_AIXCC_FUZZ_sockaddr_rose_any"
+            },
+            "name": "peer",
+            "type": "ptr"
+        },
+        {
+            "elem": {
+                "offset": false,
+                "size": 4,
+                "sizeof": "peer",
+                "type": "len"
+            },
+            "name": "peerlen",
+            "type": "ptr"
+        },
+        {
+            "name": "flags",
+            "size": 8,
+            "type": "flags"
+        }
+    ],
+    "name": "accept4$rose"
+}

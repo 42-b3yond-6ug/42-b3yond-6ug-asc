@@ -1,0 +1,725 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 16
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 16
+            }
+          ],
+          "name": "socket$nl_generic"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 16
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 16
+            }
+          ],
+          "name": "socket$nl_generic"
+        }
+      ],
+      "resource_type_name": "sock_nl_generic",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "len",
+            "offset": false,
+            "size": 4,
+            "sizeof": "parent",
+            "type": "len"
+          },
+          {
+            "name": "type",
+            "resource_ctors": [],
+            "resource_type_name": "nl80211_family_id",
+            "size": 2,
+            "type": "resource"
+          },
+          {
+            "name": "flags",
+            "size": 2,
+            "type": "flags",
+            "values": [
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              256,
+              256,
+              512,
+              512,
+              768,
+              1024,
+              1024,
+              2048
+            ]
+          },
+          {
+            "name": "seq",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "pid",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "fields": [
+              {
+                "fields": [
+                  {
+                    "name": "cmd",
+                    "size": 1,
+                    "type": "const",
+                    "value": 26
+                  },
+                  {
+                    "name": "version",
+                    "size": 1,
+                    "type": "const",
+                    "value": 0
+                  },
+                  {
+                    "name": "reserved",
+                    "size": 2,
+                    "type": "const",
+                    "value": 0
+                  }
+                ],
+                "name": "genl_hdr",
+                "size": 4,
+                "type": "struct",
+                "type_name": "genlmsghdr_t_AIXCC_FUZZ_genlmsghdr_t_NL80211_CMD_SET_REG_"
+              },
+              {
+                "name": "payload",
+                "size": 0,
+                "type": "buffer"
+              }
+            ],
+            "name": "payload",
+            "size": 4,
+            "type": "struct",
+            "type_name": "msg_nl80211_payload_AIXCC_FUZZ_msg_nl80211_payload_NL80211_CMD_SET_REG__void_"
+          },
+          {
+            "elem": {
+              "candidates": [
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 1
+                    },
+                    {
+                      "name": "payload",
+                      "size": 4,
+                      "type": "int"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "NL80211_ATTR_WIPHY",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NL80211_ATTR_WIPHY__int16___nl80211_wiphy_"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 154
+                    },
+                    {
+                      "name": "payload",
+                      "size": 4,
+                      "type": "flags",
+                      "values": [
+                        0,
+                        1,
+                        2
+                      ]
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "NL80211_ATTR_USER_REG_HINT_TYPE",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NL80211_ATTR_USER_REG_HINT_TYPE__int16___flags_nl80211_user_reg_hint_type__int32__"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 204
+                    },
+                    {
+                      "name": "payload",
+                      "size": 0,
+                      "type": "buffer"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "NL80211_ATTR_SOCKET_OWNER",
+                  "size": 4,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NL80211_ATTR_SOCKET_OWNER__int16___void_"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 33
+                    },
+                    {
+                      "name": "payload",
+                      "size": -1,
+                      "type": "buffer",
+                      "values": [
+                        "a\u0000",
+                        "b\u0000",
+                        "aa\u0000",
+                        "bb\u0000"
+                      ]
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "NL80211_ATTR_REG_ALPHA2",
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NL80211_ATTR_REG_ALPHA2__int16___string_nl80211_reg_alpha2__"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 1,
+                      "type": "const",
+                      "value": 34
+                    },
+                    {
+                      "name": "NLA_F_NET_BYTEORDER",
+                      "size": 0,
+                      "type": "const",
+                      "value": 0
+                    },
+                    {
+                      "name": "NLA_F_NESTED",
+                      "size": 1,
+                      "type": "const",
+                      "value": 1
+                    },
+                    {
+                      "elem": {
+                        "fields": [
+                          {
+                            "name": "nla_len",
+                            "offset": true,
+                            "size": 2,
+                            "sizeof": "size",
+                            "type": "len"
+                          },
+                          {
+                            "name": "nla_type",
+                            "size": 1,
+                            "type": "const",
+                            "value": 0
+                          },
+                          {
+                            "name": "NLA_F_NET_BYTEORDER",
+                            "size": 0,
+                            "type": "const",
+                            "value": 0
+                          },
+                          {
+                            "name": "NLA_F_NESTED",
+                            "size": 1,
+                            "type": "const",
+                            "value": 1
+                          },
+                          {
+                            "elem": {
+                              "candidates": [
+                                {
+                                  "fields": [
+                                    {
+                                      "name": "nla_len",
+                                      "offset": true,
+                                      "size": 2,
+                                      "sizeof": "size",
+                                      "type": "len"
+                                    },
+                                    {
+                                      "name": "nla_type",
+                                      "size": 2,
+                                      "type": "const",
+                                      "value": 1
+                                    },
+                                    {
+                                      "name": "payload",
+                                      "size": 4,
+                                      "type": "int"
+                                    },
+                                    {
+                                      "name": "size",
+                                      "size": 0,
+                                      "type": "buffer"
+                                    }
+                                  ],
+                                  "name": "NL80211_ATTR_REG_RULE_FLAGS",
+                                  "size": 8,
+                                  "type": "struct",
+                                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NL80211_ATTR_REG_RULE_FLAGS__int16___int32_"
+                                },
+                                {
+                                  "fields": [
+                                    {
+                                      "name": "nla_len",
+                                      "offset": true,
+                                      "size": 2,
+                                      "sizeof": "size",
+                                      "type": "len"
+                                    },
+                                    {
+                                      "name": "nla_type",
+                                      "size": 2,
+                                      "type": "const",
+                                      "value": 2
+                                    },
+                                    {
+                                      "name": "payload",
+                                      "size": 4,
+                                      "type": "int"
+                                    },
+                                    {
+                                      "name": "size",
+                                      "size": 0,
+                                      "type": "buffer"
+                                    }
+                                  ],
+                                  "name": "NL80211_ATTR_FREQ_RANGE_START",
+                                  "size": 8,
+                                  "type": "struct",
+                                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NL80211_ATTR_FREQ_RANGE_START__int16___int32_"
+                                },
+                                {
+                                  "fields": [
+                                    {
+                                      "name": "nla_len",
+                                      "offset": true,
+                                      "size": 2,
+                                      "sizeof": "size",
+                                      "type": "len"
+                                    },
+                                    {
+                                      "name": "nla_type",
+                                      "size": 2,
+                                      "type": "const",
+                                      "value": 3
+                                    },
+                                    {
+                                      "name": "payload",
+                                      "size": 4,
+                                      "type": "int"
+                                    },
+                                    {
+                                      "name": "size",
+                                      "size": 0,
+                                      "type": "buffer"
+                                    }
+                                  ],
+                                  "name": "NL80211_ATTR_FREQ_RANGE_END",
+                                  "size": 8,
+                                  "type": "struct",
+                                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NL80211_ATTR_FREQ_RANGE_END__int16___int32_"
+                                },
+                                {
+                                  "fields": [
+                                    {
+                                      "name": "nla_len",
+                                      "offset": true,
+                                      "size": 2,
+                                      "sizeof": "size",
+                                      "type": "len"
+                                    },
+                                    {
+                                      "name": "nla_type",
+                                      "size": 2,
+                                      "type": "const",
+                                      "value": 4
+                                    },
+                                    {
+                                      "name": "payload",
+                                      "size": 4,
+                                      "type": "int"
+                                    },
+                                    {
+                                      "name": "size",
+                                      "size": 0,
+                                      "type": "buffer"
+                                    }
+                                  ],
+                                  "name": "NL80211_ATTR_FREQ_RANGE_MAX_BW",
+                                  "size": 8,
+                                  "type": "struct",
+                                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NL80211_ATTR_FREQ_RANGE_MAX_BW__int16___int32_"
+                                },
+                                {
+                                  "fields": [
+                                    {
+                                      "name": "nla_len",
+                                      "offset": true,
+                                      "size": 2,
+                                      "sizeof": "size",
+                                      "type": "len"
+                                    },
+                                    {
+                                      "name": "nla_type",
+                                      "size": 2,
+                                      "type": "const",
+                                      "value": 5
+                                    },
+                                    {
+                                      "name": "payload",
+                                      "size": 4,
+                                      "type": "int"
+                                    },
+                                    {
+                                      "name": "size",
+                                      "size": 0,
+                                      "type": "buffer"
+                                    }
+                                  ],
+                                  "name": "NL80211_ATTR_POWER_RULE_MAX_ANT_GAIN",
+                                  "size": 8,
+                                  "type": "struct",
+                                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NL80211_ATTR_POWER_RULE_MAX_ANT_GAIN__int16___int32_"
+                                },
+                                {
+                                  "fields": [
+                                    {
+                                      "name": "nla_len",
+                                      "offset": true,
+                                      "size": 2,
+                                      "sizeof": "size",
+                                      "type": "len"
+                                    },
+                                    {
+                                      "name": "nla_type",
+                                      "size": 2,
+                                      "type": "const",
+                                      "value": 6
+                                    },
+                                    {
+                                      "name": "payload",
+                                      "size": 4,
+                                      "type": "int"
+                                    },
+                                    {
+                                      "name": "size",
+                                      "size": 0,
+                                      "type": "buffer"
+                                    }
+                                  ],
+                                  "name": "NL80211_ATTR_POWER_RULE_MAX_EIRP",
+                                  "size": 8,
+                                  "type": "struct",
+                                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NL80211_ATTR_POWER_RULE_MAX_EIRP__int16___int32_"
+                                },
+                                {
+                                  "fields": [
+                                    {
+                                      "name": "nla_len",
+                                      "offset": true,
+                                      "size": 2,
+                                      "sizeof": "size",
+                                      "type": "len"
+                                    },
+                                    {
+                                      "name": "nla_type",
+                                      "size": 2,
+                                      "type": "const",
+                                      "value": 7
+                                    },
+                                    {
+                                      "name": "payload",
+                                      "size": 4,
+                                      "type": "int"
+                                    },
+                                    {
+                                      "name": "size",
+                                      "size": 0,
+                                      "type": "buffer"
+                                    }
+                                  ],
+                                  "name": "NL80211_ATTR_DFS_CAC_TIME",
+                                  "size": 8,
+                                  "type": "struct",
+                                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NL80211_ATTR_DFS_CAC_TIME__int16___int32_"
+                                }
+                              ],
+                              "type": "union",
+                              "type_name": "reg_rule_policy_AIXCC_FUZZ_reg_rule_policy"
+                            },
+                            "name": "payload",
+                            "type": "array"
+                          },
+                          {
+                            "name": "size",
+                            "size": 0,
+                            "type": "buffer"
+                          }
+                        ],
+                        "type": "struct",
+                        "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_0__int16_14___0__1__array_reg_rule_policy__"
+                      },
+                      "name": "payload",
+                      "type": "array"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "NL80211_ATTR_REG_RULES",
+                  "type": "struct",
+                  "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_NL80211_ATTR_REG_RULES__int16_14___0__1__array_nlnest_0__array_reg_rule_policy____"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 146
+                    },
+                    {
+                      "name": "payload",
+                      "size": 1,
+                      "type": "int"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    },
+                    {
+                      "name": "",
+                      "size": 3,
+                      "type": "const",
+                      "value": 0
+                    }
+                  ],
+                  "name": "NL80211_ATTR_DFS_REGION",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NL80211_ATTR_DFS_REGION__int16___int8_"
+                }
+              ],
+              "type": "union",
+              "type_name": "nl80211_policy_reg_AIXCC_FUZZ_nl80211_policy_reg"
+            },
+            "name": "attrs",
+            "type": "array"
+          }
+        ],
+        "type": "struct",
+        "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_nl80211_family_id__msg_nl80211_payload_NL80211_CMD_SET_REG__void___nl80211_policy_reg_"
+      },
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    },
+    {
+      "name": "f",
+      "size": 8,
+      "type": "flags"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "nl_family",
+            "size": 2,
+            "type": "const",
+            "value": 16
+          },
+          {
+            "name": "nl_pad",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "nl_pid",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "nl_groups",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              64,
+              128,
+              256,
+              512,
+              1024,
+              2048,
+              4096,
+              8192,
+              16384,
+              32768,
+              65536,
+              131072,
+              262144,
+              524288,
+              1048576,
+              2097152,
+              4194304,
+              8388608,
+              16777216,
+              33554432,
+              67108864,
+              134217728,
+              268435456,
+              536870912,
+              1073741824,
+              2147483648
+            ]
+          }
+        ],
+        "size": 12,
+        "type": "struct",
+        "type_name": "sockaddr_nl_t_AIXCC_FUZZ_sockaddr_nl_t_AF_NETLINK__const_0__int32___flags_netlink_group_bitmap__int32__"
+      },
+      "name": "addr",
+      "type": "ptr"
+    },
+    {
+      "name": "addrlen",
+      "offset": false,
+      "size": 8,
+      "sizeof": "addr",
+      "type": "len"
+    }
+  ],
+  "name": "sendto$NL80211_CMD_SET_REG"
+}

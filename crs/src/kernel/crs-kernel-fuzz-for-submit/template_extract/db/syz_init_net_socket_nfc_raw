@@ -1,0 +1,26 @@
+{
+    "args": [
+        {
+            "name": "domain",
+            "size": 8,
+            "type": "const",
+            "value": 39
+        },
+        {
+            "name": "type",
+            "size": 8,
+            "type": "flags",
+            "values": [
+                3,
+                5
+            ]
+        },
+        {
+            "name": "proto",
+            "size": 8,
+            "type": "const",
+            "value": 0
+        }
+    ],
+    "name": "socket$nfc_raw"
+}

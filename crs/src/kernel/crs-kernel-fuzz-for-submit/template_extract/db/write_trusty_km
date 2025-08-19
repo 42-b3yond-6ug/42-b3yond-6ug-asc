@@ -1,0 +1,1108 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 21,
+                "type": "buffer",
+                "values": [
+                  "/dev/trusty-ipc-dev0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                2,
+                2050
+              ]
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$trusty_km"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 21,
+                "type": "buffer",
+                "values": [
+                  "/dev/trusty-ipc-dev0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                2,
+                2050
+              ]
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$trusty_km"
+        }
+      ],
+      "resource_type_name": "fd_trusty_km",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "candidates": [
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "fields": [
+                  {
+                    "fields": [
+                      {
+                        "name": "len",
+                        "offset": false,
+                        "size": 4,
+                        "sizeof": "data",
+                        "type": "len"
+                      },
+                      {
+                        "name": "data",
+                        "size": -1,
+                        "type": "buffer"
+                      }
+                    ],
+                    "name": "indirect_data",
+                    "type": "struct",
+                    "type_name": "trusty_blob_AIXCC_FUZZ_trusty_blob"
+                  },
+                  {
+                    "name": "elements_count",
+                    "offset": false,
+                    "size": 4,
+                    "sizeof": "elements",
+                    "type": "len"
+                  },
+                  {
+                    "name": "elements_size",
+                    "offset": false,
+                    "size": 4,
+                    "sizeof": "elements",
+                    "type": "len"
+                  },
+                  {
+                    "elem": {
+                      "candidates": [
+                        {
+                          "fields": [
+                            {
+                              "name": "tag",
+                              "size": 4,
+                              "type": "const",
+                              "value": 268435456
+                            },
+                            {
+                              "name": "data",
+                              "size": 4,
+                              "type": "int"
+                            }
+                          ],
+                          "name": "ENUM",
+                          "size": 8,
+                          "type": "struct",
+                          "type_name": "trusty_authorization_elem_t_AIXCC_FUZZ_trusty_authorization_elem_t_TRUSTY_KM_ENUM__int32_"
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "tag",
+                              "size": 4,
+                              "type": "const",
+                              "value": 536870912
+                            },
+                            {
+                              "name": "data",
+                              "size": 4,
+                              "type": "int"
+                            }
+                          ],
+                          "name": "ENUM_REP",
+                          "size": 8,
+                          "type": "struct",
+                          "type_name": "trusty_authorization_elem_t_AIXCC_FUZZ_trusty_authorization_elem_t_TRUSTY_KM_ENUM_REP__int32_"
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "tag",
+                              "size": 4,
+                              "type": "const",
+                              "value": 805306368
+                            },
+                            {
+                              "name": "data",
+                              "size": 4,
+                              "type": "int"
+                            }
+                          ],
+                          "name": "UINT",
+                          "size": 8,
+                          "type": "struct",
+                          "type_name": "trusty_authorization_elem_t_AIXCC_FUZZ_trusty_authorization_elem_t_TRUSTY_KM_UINT__int32_"
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "tag",
+                              "size": 4,
+                              "type": "const",
+                              "value": 1073741824
+                            },
+                            {
+                              "name": "data",
+                              "size": 4,
+                              "type": "int"
+                            }
+                          ],
+                          "name": "UINT_REP",
+                          "size": 8,
+                          "type": "struct",
+                          "type_name": "trusty_authorization_elem_t_AIXCC_FUZZ_trusty_authorization_elem_t_TRUSTY_KM_UINT_REP__int32_"
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "tag",
+                              "size": 4,
+                              "type": "const",
+                              "value": 1342177280
+                            },
+                            {
+                              "name": "data",
+                              "size": 8,
+                              "type": "int"
+                            }
+                          ],
+                          "name": "ULONG",
+                          "size": 12,
+                          "type": "struct",
+                          "type_name": "trusty_authorization_elem_t_AIXCC_FUZZ_trusty_authorization_elem_t_TRUSTY_KM_ULONG__int64_"
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "tag",
+                              "size": 4,
+                              "type": "const",
+                              "value": 2684354560
+                            },
+                            {
+                              "name": "data",
+                              "size": 8,
+                              "type": "int"
+                            }
+                          ],
+                          "name": "ULONG_REP",
+                          "size": 12,
+                          "type": "struct",
+                          "type_name": "trusty_authorization_elem_t_AIXCC_FUZZ_trusty_authorization_elem_t_TRUSTY_KM_ULONG_REP__int64_"
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "tag",
+                              "size": 4,
+                              "type": "const",
+                              "value": 1610612736
+                            },
+                            {
+                              "name": "data",
+                              "size": 8,
+                              "type": "int"
+                            }
+                          ],
+                          "name": "DATE",
+                          "size": 12,
+                          "type": "struct",
+                          "type_name": "trusty_authorization_elem_t_AIXCC_FUZZ_trusty_authorization_elem_t_TRUSTY_KM_DATE__int64_"
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "tag",
+                              "size": 4,
+                              "type": "const",
+                              "value": 1879048192
+                            },
+                            {
+                              "name": "data",
+                              "size": 1,
+                              "type": "int"
+                            }
+                          ],
+                          "name": "BOOL",
+                          "size": 5,
+                          "type": "struct",
+                          "type_name": "trusty_authorization_elem_t_AIXCC_FUZZ_trusty_authorization_elem_t_TRUSTY_KM_BOOL__bool8_"
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "tag",
+                              "size": 4,
+                              "type": "const",
+                              "value": 2147483648
+                            },
+                            {
+                              "fields": [
+                                {
+                                  "name": "data_length",
+                                  "size": 4,
+                                  "type": "int"
+                                },
+                                {
+                                  "name": "offset",
+                                  "size": 4,
+                                  "type": "int"
+                                }
+                              ],
+                              "name": "data",
+                              "size": 8,
+                              "type": "struct",
+                              "type_name": "trusty_authorization_bytes_AIXCC_FUZZ_trusty_authorization_bytes"
+                            }
+                          ],
+                          "name": "BIGNUM",
+                          "size": 12,
+                          "type": "struct",
+                          "type_name": "trusty_authorization_elem_t_AIXCC_FUZZ_trusty_authorization_elem_t_TRUSTY_KM_BIGNUM__trusty_authorization_bytes_"
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "tag",
+                              "size": 4,
+                              "type": "const",
+                              "value": 2415919104
+                            },
+                            {
+                              "name": "data",
+                              "size": 8,
+                              "type": "struct",
+                              "type_name": "trusty_authorization_bytes_AIXCC_FUZZ_trusty_authorization_bytes"
+                            }
+                          ],
+                          "name": "BYTES",
+                          "size": 12,
+                          "type": "struct",
+                          "type_name": "trusty_authorization_elem_t_AIXCC_FUZZ_trusty_authorization_elem_t_TRUSTY_KM_BYTES__trusty_authorization_bytes_"
+                        }
+                      ],
+                      "type": "union",
+                      "type_name": "trusty_authorization_elem_AIXCC_FUZZ_trusty_authorization_elem"
+                    },
+                    "name": "elements",
+                    "type": "array"
+                  }
+                ],
+                "name": "payload",
+                "type": "struct",
+                "type_name": "trusty_authorization_set_AIXCC_FUZZ_trusty_authorization_set"
+              }
+            ],
+            "name": "GENERATE_KEY",
+            "type": "struct",
+            "type_name": "trusty_km_msg_t_AIXCC_FUZZ_trusty_km_msg_t_TRUSTY_KM_GENERATE_KEY__trusty_authorization_set_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 4
+              },
+              {
+                "fields": [
+                  {
+                    "name": "purpose",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "key",
+                    "type": "struct",
+                    "type_name": "trusty_blob_AIXCC_FUZZ_trusty_blob"
+                  },
+                  {
+                    "name": "additional_params",
+                    "type": "struct",
+                    "type_name": "trusty_authorization_set_AIXCC_FUZZ_trusty_authorization_set"
+                  }
+                ],
+                "name": "payload",
+                "type": "struct",
+                "type_name": "trusty_km_begin_operation_AIXCC_FUZZ_trusty_km_begin_operation"
+              }
+            ],
+            "name": "BEGIN_OPERATION",
+            "type": "struct",
+            "type_name": "trusty_km_msg_t_AIXCC_FUZZ_trusty_km_msg_t_TRUSTY_KM_BEGIN_OPERATION__trusty_km_begin_operation_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 8
+              },
+              {
+                "fields": [
+                  {
+                    "name": "handle",
+                    "size": 8,
+                    "type": "int"
+                  },
+                  {
+                    "name": "input",
+                    "type": "struct",
+                    "type_name": "trusty_blob_AIXCC_FUZZ_trusty_blob"
+                  },
+                  {
+                    "name": "additional_params",
+                    "type": "struct",
+                    "type_name": "trusty_authorization_set_AIXCC_FUZZ_trusty_authorization_set"
+                  }
+                ],
+                "name": "payload",
+                "type": "struct",
+                "type_name": "trusty_km_update_operation_AIXCC_FUZZ_trusty_km_update_operation"
+              }
+            ],
+            "name": "UPDATE_OPERATION",
+            "type": "struct",
+            "type_name": "trusty_km_msg_t_AIXCC_FUZZ_trusty_km_msg_t_TRUSTY_KM_UPDATE_OPERATION__trusty_km_update_operation_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 12
+              },
+              {
+                "fields": [
+                  {
+                    "name": "handle",
+                    "size": 8,
+                    "type": "int"
+                  },
+                  {
+                    "name": "signature",
+                    "type": "struct",
+                    "type_name": "trusty_blob_AIXCC_FUZZ_trusty_blob"
+                  },
+                  {
+                    "name": "additional_params",
+                    "type": "struct",
+                    "type_name": "trusty_authorization_set_AIXCC_FUZZ_trusty_authorization_set"
+                  },
+                  {
+                    "name": "input",
+                    "type": "struct",
+                    "type_name": "trusty_blob_AIXCC_FUZZ_trusty_blob"
+                  }
+                ],
+                "name": "payload",
+                "type": "struct",
+                "type_name": "trusty_km_finish_operation_AIXCC_FUZZ_trusty_km_finish_operation"
+              }
+            ],
+            "name": "FINISH_OPERATION",
+            "type": "struct",
+            "type_name": "trusty_km_msg_t_AIXCC_FUZZ_trusty_km_msg_t_TRUSTY_KM_FINISH_OPERATION__trusty_km_finish_operation_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 16
+              },
+              {
+                "name": "payload",
+                "size": 8,
+                "type": "int"
+              }
+            ],
+            "name": "ABORT_OPERATION",
+            "size": 12,
+            "type": "struct",
+            "type_name": "trusty_km_msg_t_AIXCC_FUZZ_trusty_km_msg_t_TRUSTY_KM_ABORT_OPERATION__int64_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 20
+              },
+              {
+                "fields": [
+                  {
+                    "name": "key_description",
+                    "type": "struct",
+                    "type_name": "trusty_authorization_set_AIXCC_FUZZ_trusty_authorization_set"
+                  },
+                  {
+                    "name": "key_format",
+                    "size": 4,
+                    "type": "flags",
+                    "values": [
+                      0,
+                      1,
+                      3
+                    ]
+                  },
+                  {
+                    "name": "key_material",
+                    "type": "struct",
+                    "type_name": "trusty_blob_AIXCC_FUZZ_trusty_blob"
+                  }
+                ],
+                "name": "payload",
+                "type": "struct",
+                "type_name": "trusty_km_import_key_AIXCC_FUZZ_trusty_km_import_key"
+              }
+            ],
+            "name": "IMPORT_KEY",
+            "type": "struct",
+            "type_name": "trusty_km_msg_t_AIXCC_FUZZ_trusty_km_msg_t_TRUSTY_KM_IMPORT_KEY__trusty_km_import_key_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 24
+              },
+              {
+                "fields": [
+                  {
+                    "name": "key_description",
+                    "type": "struct",
+                    "type_name": "trusty_authorization_set_AIXCC_FUZZ_trusty_authorization_set"
+                  },
+                  {
+                    "name": "key_format",
+                    "size": 4,
+                    "type": "flags",
+                    "values": [
+                      0,
+                      1,
+                      3
+                    ]
+                  },
+                  {
+                    "name": "key_material",
+                    "type": "struct",
+                    "type_name": "trusty_blob_AIXCC_FUZZ_trusty_blob"
+                  }
+                ],
+                "name": "payload",
+                "type": "struct",
+                "type_name": "trusty_km_export_key_AIXCC_FUZZ_trusty_km_export_key"
+              }
+            ],
+            "name": "EXPORT_KEY",
+            "type": "struct",
+            "type_name": "trusty_km_msg_t_AIXCC_FUZZ_trusty_km_msg_t_TRUSTY_KM_EXPORT_KEY__trusty_km_export_key_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 28
+              },
+              {
+                "name": "payload",
+                "size": 0,
+                "type": "buffer"
+              }
+            ],
+            "name": "GET_VERSION",
+            "size": 4,
+            "type": "struct",
+            "type_name": "trusty_km_msg_t_AIXCC_FUZZ_trusty_km_msg_t_TRUSTY_KM_GET_VERSION__void_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 32
+              },
+              {
+                "name": "payload",
+                "type": "struct",
+                "type_name": "trusty_blob_AIXCC_FUZZ_trusty_blob"
+              }
+            ],
+            "name": "ADD_RNG_ENTROPY",
+            "type": "struct",
+            "type_name": "trusty_km_msg_t_AIXCC_FUZZ_trusty_km_msg_t_TRUSTY_KM_ADD_RNG_ENTROPY__trusty_blob_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 36
+              },
+              {
+                "name": "payload",
+                "size": 0,
+                "type": "buffer"
+              }
+            ],
+            "name": "GET_SUPPORTED_ALGORITHMS",
+            "size": 4,
+            "type": "struct",
+            "type_name": "trusty_km_msg_t_AIXCC_FUZZ_trusty_km_msg_t_TRUSTY_KM_GET_SUPPORTED_ALGORITHMS__void_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 40
+              },
+              {
+                "fields": [
+                  {
+                    "name": "algorithm",
+                    "size": 4,
+                    "type": "flags",
+                    "values": [
+                      1,
+                      2,
+                      3,
+                      32,
+                      33,
+                      128
+                    ]
+                  },
+                  {
+                    "name": "purpose",
+                    "size": 4,
+                    "type": "flags",
+                    "values": [
+                      0,
+                      1,
+                      2,
+                      3,
+                      4,
+                      5
+                    ]
+                  }
+                ],
+                "name": "payload",
+                "size": 8,
+                "type": "struct",
+                "type_name": "trusty_km_supported_digests_AIXCC_FUZZ_trusty_km_supported_digests"
+              }
+            ],
+            "name": "GET_SUPPORTED_BLOCK_MODES",
+            "size": 12,
+            "type": "struct",
+            "type_name": "trusty_km_msg_t_AIXCC_FUZZ_trusty_km_msg_t_TRUSTY_KM_GET_SUPPORTED_BLOCK_MODES__trusty_km_supported_digests_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 44
+              },
+              {
+                "name": "payload",
+                "size": 8,
+                "type": "struct",
+                "type_name": "trusty_km_supported_digests_AIXCC_FUZZ_trusty_km_supported_digests"
+              }
+            ],
+            "name": "GET_SUPPORTED_PADDING_MODES",
+            "size": 12,
+            "type": "struct",
+            "type_name": "trusty_km_msg_t_AIXCC_FUZZ_trusty_km_msg_t_TRUSTY_KM_GET_SUPPORTED_PADDING_MODES__trusty_km_supported_digests_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 48
+              },
+              {
+                "name": "payload",
+                "size": 8,
+                "type": "struct",
+                "type_name": "trusty_km_supported_digests_AIXCC_FUZZ_trusty_km_supported_digests"
+              }
+            ],
+            "name": "GET_SUPPORTED_DIGESTS",
+            "size": 12,
+            "type": "struct",
+            "type_name": "trusty_km_msg_t_AIXCC_FUZZ_trusty_km_msg_t_TRUSTY_KM_GET_SUPPORTED_DIGESTS__trusty_km_supported_digests_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 52
+              },
+              {
+                "name": "payload",
+                "size": 4,
+                "type": "flags",
+                "values": [
+                  1,
+                  2,
+                  3,
+                  32,
+                  33,
+                  128
+                ]
+              }
+            ],
+            "name": "GET_SUPPORTED_IMPORT_FORMATS",
+            "size": 8,
+            "type": "struct",
+            "type_name": "trusty_km_msg_t_AIXCC_FUZZ_trusty_km_msg_t_TRUSTY_KM_GET_SUPPORTED_IMPORT_FORMATS__flags_trusty_km_algorithms__int32__"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 56
+              },
+              {
+                "name": "payload",
+                "size": 4,
+                "type": "flags",
+                "values": [
+                  1,
+                  2,
+                  3,
+                  32,
+                  33,
+                  128
+                ]
+              }
+            ],
+            "name": "GET_SUPPORTED_EXPORT_FORMATS",
+            "size": 8,
+            "type": "struct",
+            "type_name": "trusty_km_msg_t_AIXCC_FUZZ_trusty_km_msg_t_TRUSTY_KM_GET_SUPPORTED_EXPORT_FORMATS__flags_trusty_km_algorithms__int32__"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 60
+              },
+              {
+                "fields": [
+                  {
+                    "name": "key_blob",
+                    "type": "struct",
+                    "type_name": "trusty_blob_AIXCC_FUZZ_trusty_blob"
+                  },
+                  {
+                    "name": "additional_params",
+                    "type": "struct",
+                    "type_name": "trusty_authorization_set_AIXCC_FUZZ_trusty_authorization_set"
+                  }
+                ],
+                "name": "payload",
+                "type": "struct",
+                "type_name": "trusty_km_get_key_characteristics_AIXCC_FUZZ_trusty_km_get_key_characteristics"
+              }
+            ],
+            "name": "GET_KEY_CHARACTERISTICS",
+            "type": "struct",
+            "type_name": "trusty_km_msg_t_AIXCC_FUZZ_trusty_km_msg_t_TRUSTY_KM_GET_KEY_CHARACTERISTICS__trusty_km_get_key_characteristics_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 64
+              },
+              {
+                "fields": [
+                  {
+                    "name": "key_blob",
+                    "type": "struct",
+                    "type_name": "trusty_blob_AIXCC_FUZZ_trusty_blob"
+                  },
+                  {
+                    "name": "attest_params",
+                    "type": "struct",
+                    "type_name": "trusty_authorization_set_AIXCC_FUZZ_trusty_authorization_set"
+                  }
+                ],
+                "name": "payload",
+                "type": "struct",
+                "type_name": "trusty_km_attest_key_AIXCC_FUZZ_trusty_km_attest_key"
+              }
+            ],
+            "name": "ATTEST_KEY",
+            "type": "struct",
+            "type_name": "trusty_km_msg_t_AIXCC_FUZZ_trusty_km_msg_t_TRUSTY_KM_ATTEST_KEY__trusty_km_attest_key_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 68
+              },
+              {
+                "name": "payload",
+                "type": "struct",
+                "type_name": "trusty_km_attest_key_AIXCC_FUZZ_trusty_km_attest_key"
+              }
+            ],
+            "name": "UPGRADE_KEY",
+            "type": "struct",
+            "type_name": "trusty_km_msg_t_AIXCC_FUZZ_trusty_km_msg_t_TRUSTY_KM_UPGRADE_KEY__trusty_km_attest_key_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 72
+              },
+              {
+                "fields": [
+                  {
+                    "name": "os_version",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "os_patchlevel",
+                    "size": 4,
+                    "type": "int"
+                  }
+                ],
+                "name": "payload",
+                "size": 8,
+                "type": "struct",
+                "type_name": "trusty_km_configure_AIXCC_FUZZ_trusty_km_configure"
+              }
+            ],
+            "name": "CONFIGURE",
+            "size": 12,
+            "type": "struct",
+            "type_name": "trusty_km_msg_t_AIXCC_FUZZ_trusty_km_msg_t_TRUSTY_KM_CONFIGURE__trusty_km_configure_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 76
+              },
+              {
+                "name": "payload",
+                "size": 0,
+                "type": "buffer"
+              }
+            ],
+            "name": "GET_HMAC_SHARING_PARAMETERS",
+            "size": 4,
+            "type": "struct",
+            "type_name": "trusty_km_msg_t_AIXCC_FUZZ_trusty_km_msg_t_TRUSTY_KM_GET_HMAC_SHARING_PARAMETERS__void_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 80
+              },
+              {
+                "fields": [
+                  {
+                    "name": "num_params",
+                    "offset": false,
+                    "size": 4,
+                    "sizeof": "params",
+                    "type": "len"
+                  },
+                  {
+                    "elem": {
+                      "fields": [
+                        {
+                          "name": "seed",
+                          "type": "struct",
+                          "type_name": "trusty_blob_AIXCC_FUZZ_trusty_blob"
+                        },
+                        {
+                          "name": "none",
+                          "size": 32,
+                          "type": "buffer"
+                        }
+                      ],
+                      "type": "struct",
+                      "type_name": "trusty_km_hmac_sharing_parameter_AIXCC_FUZZ_trusty_km_hmac_sharing_parameter"
+                    },
+                    "name": "params",
+                    "type": "array"
+                  }
+                ],
+                "name": "payload",
+                "type": "struct",
+                "type_name": "trusty_km_hmac_sharing_parameters_array_AIXCC_FUZZ_trusty_km_hmac_sharing_parameters_array"
+              }
+            ],
+            "name": "COMPUTE_SHARED_HMAC",
+            "type": "struct",
+            "type_name": "trusty_km_msg_t_AIXCC_FUZZ_trusty_km_msg_t_TRUSTY_KM_COMPUTE_SHARED_HMAC__trusty_km_hmac_sharing_parameters_array_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 84
+              },
+              {
+                "fields": [
+                  {
+                    "name": "challenge",
+                    "size": 8,
+                    "type": "int"
+                  },
+                  {
+                    "name": "parameters_to_verify",
+                    "type": "struct",
+                    "type_name": "trusty_authorization_set_AIXCC_FUZZ_trusty_authorization_set"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "challenge",
+                        "size": 8,
+                        "type": "int"
+                      },
+                      {
+                        "name": "user_id",
+                        "size": 8,
+                        "type": "int"
+                      },
+                      {
+                        "name": "authenticator_id",
+                        "size": 8,
+                        "type": "int"
+                      },
+                      {
+                        "name": "authenticator_type",
+                        "size": 4,
+                        "type": "int"
+                      },
+                      {
+                        "name": "timestamp",
+                        "size": 8,
+                        "type": "int"
+                      },
+                      {
+                        "name": "mac",
+                        "type": "struct",
+                        "type_name": "trusty_blob_AIXCC_FUZZ_trusty_blob"
+                      }
+                    ],
+                    "name": "auth_token",
+                    "type": "struct",
+                    "type_name": "trusty_km_hardware_auth_token_AIXCC_FUZZ_trusty_km_hardware_auth_token"
+                  }
+                ],
+                "name": "payload",
+                "type": "struct",
+                "type_name": "trusty_km_verify_authorization_AIXCC_FUZZ_trusty_km_verify_authorization"
+              }
+            ],
+            "name": "VERIFY_AUTHORIZATION",
+            "type": "struct",
+            "type_name": "trusty_km_msg_t_AIXCC_FUZZ_trusty_km_msg_t_TRUSTY_KM_VERIFY_AUTHORIZATION__trusty_km_verify_authorization_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 88
+              },
+              {
+                "name": "payload",
+                "type": "struct",
+                "type_name": "trusty_blob_AIXCC_FUZZ_trusty_blob"
+              }
+            ],
+            "name": "DELETE_KEY",
+            "type": "struct",
+            "type_name": "trusty_km_msg_t_AIXCC_FUZZ_trusty_km_msg_t_TRUSTY_KM_DELETE_KEY__trusty_blob_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 92
+              },
+              {
+                "name": "payload",
+                "size": 0,
+                "type": "buffer"
+              }
+            ],
+            "name": "DELETE_ALL_KEYS",
+            "size": 4,
+            "type": "struct",
+            "type_name": "trusty_km_msg_t_AIXCC_FUZZ_trusty_km_msg_t_TRUSTY_KM_DELETE_ALL_KEYS__void_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 100
+              },
+              {
+                "fields": [
+                  {
+                    "name": "wrapped_key",
+                    "type": "struct",
+                    "type_name": "trusty_blob_AIXCC_FUZZ_trusty_blob"
+                  },
+                  {
+                    "name": "wrapping_key",
+                    "type": "struct",
+                    "type_name": "trusty_blob_AIXCC_FUZZ_trusty_blob"
+                  },
+                  {
+                    "name": "masking_key",
+                    "type": "struct",
+                    "type_name": "trusty_blob_AIXCC_FUZZ_trusty_blob"
+                  },
+                  {
+                    "name": "additional_params",
+                    "type": "struct",
+                    "type_name": "trusty_authorization_set_AIXCC_FUZZ_trusty_authorization_set"
+                  },
+                  {
+                    "name": "password_sid",
+                    "size": 8,
+                    "type": "int"
+                  },
+                  {
+                    "name": "biometric_sid",
+                    "size": 8,
+                    "type": "int"
+                  }
+                ],
+                "name": "payload",
+                "type": "struct",
+                "type_name": "trusty_km_import_wrapped_key_AIXCC_FUZZ_trusty_km_import_wrapped_key"
+              }
+            ],
+            "name": "IMPORT_WRAPPED_KEY",
+            "type": "struct",
+            "type_name": "trusty_km_msg_t_AIXCC_FUZZ_trusty_km_msg_t_TRUSTY_KM_IMPORT_WRAPPED_KEY__trusty_km_import_wrapped_key_"
+          }
+        ],
+        "type": "union",
+        "type_name": "trusty_km_msg_AIXCC_FUZZ_trusty_km_msg"
+      },
+      "name": "msg",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "msg",
+      "type": "len"
+    }
+  ],
+  "name": "write$trusty_km"
+}

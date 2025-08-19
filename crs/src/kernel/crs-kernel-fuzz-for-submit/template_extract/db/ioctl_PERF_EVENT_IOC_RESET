@@ -1,0 +1,23 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_perf",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 9219
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "int"
+    }
+  ],
+  "name": "ioctl$PERF_EVENT_IOC_RESET"
+}

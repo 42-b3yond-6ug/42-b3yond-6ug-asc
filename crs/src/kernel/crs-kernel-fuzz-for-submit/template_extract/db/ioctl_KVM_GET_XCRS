@@ -1,0 +1,67 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmcpu",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 2173218470
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "nr",
+            "offset": false,
+            "size": 4,
+            "sizeof": "xcrs",
+            "type": "len"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "xcr",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "reserv",
+                  "size": 4,
+                  "type": "const",
+                  "value": 0
+                },
+                {
+                  "name": "val",
+                  "size": 8,
+                  "type": "int"
+                }
+              ],
+              "size": 16,
+              "type": "struct",
+              "type_name": "kvm_xcr_AIXCC_FUZZ_kvm_xcr"
+            },
+            "name": "xcrs",
+            "type": "array"
+          }
+        ],
+        "type": "struct",
+        "type_name": "kvm_xcrs_AIXCC_FUZZ_kvm_xcrs"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_GET_XCRS"
+}

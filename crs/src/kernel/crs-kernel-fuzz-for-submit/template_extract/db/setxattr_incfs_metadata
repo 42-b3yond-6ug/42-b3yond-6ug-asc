@@ -1,0 +1,44 @@
+{
+  "args": [
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer"
+      },
+      "name": "path",
+      "type": "ptr"
+    },
+    {
+      "elem": {
+        "size": 20,
+        "type": "buffer",
+        "values": [
+          "user.incfs.metadata\u0000"
+        ]
+      },
+      "name": "name",
+      "type": "ptr"
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer"
+      },
+      "name": "val",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "val",
+      "type": "len"
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "flags"
+    }
+  ],
+  "name": "setxattr$incfs_metadata"
+}

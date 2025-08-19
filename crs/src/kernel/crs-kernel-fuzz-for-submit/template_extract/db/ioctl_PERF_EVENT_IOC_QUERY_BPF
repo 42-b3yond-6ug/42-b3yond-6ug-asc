@@ -1,0 +1,50 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_perf",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3221758986
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "ids_len",
+            "offset": false,
+            "size": 4,
+            "sizeof": "ids",
+            "type": "len"
+          },
+          {
+            "name": "prog_cnt",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "size": 4,
+              "type": "const",
+              "value": 0
+            },
+            "name": "ids",
+            "type": "array"
+          }
+        ],
+        "type": "struct",
+        "type_name": "perf_event_query_bpf_AIXCC_FUZZ_perf_event_query_bpf"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$PERF_EVENT_IOC_QUERY_BPF"
+}

@@ -1,0 +1,38 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "size": 8,
+      "type": "const",
+      "value": 18446744073709551516
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer",
+        "values": [
+          "/sys/kernel/debug/binder/failed_transaction_log\u0000",
+          "/sys/kernel/debug/binder/state\u0000",
+          "/sys/kernel/debug/binder/stats\u0000",
+          "/sys/kernel/debug/binder/transaction_log\u0000",
+          "/sys/kernel/debug/binder/transactions\u0000"
+        ]
+      },
+      "name": "file",
+      "type": "ptr"
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "name": "mode",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    }
+  ],
+  "name": "openat$binder_debug"
+}

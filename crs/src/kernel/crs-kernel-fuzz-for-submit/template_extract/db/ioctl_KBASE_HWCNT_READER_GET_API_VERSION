@@ -1,0 +1,24 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_hwcnt",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074052863
+    },
+    {
+      "name": "arg",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    }
+  ],
+  "name": "ioctl$KBASE_HWCNT_READER_GET_API_VERSION"
+}

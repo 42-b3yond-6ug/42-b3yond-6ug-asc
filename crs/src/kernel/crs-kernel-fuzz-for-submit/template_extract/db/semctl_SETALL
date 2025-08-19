@@ -1,0 +1,35 @@
+{
+  "args": [
+    {
+      "name": "semid",
+      "resource_ctors": [],
+      "resource_type_name": "ipc_sem",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "semnum",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 17
+    },
+    {
+      "elem": {
+        "elem": {
+          "size": 2,
+          "type": "int"
+        },
+        "type": "array"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "semctl$SETALL"
+}

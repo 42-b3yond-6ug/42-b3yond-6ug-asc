@@ -1,0 +1,80 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 11,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/loop#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$loop"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 11,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/loop#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$loop"
+                }
+            ],
+            "resource_type_name": "fd_loop",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 19464
+        },
+        {
+            "name": "arg",
+            "size": 8,
+            "type": "int"
+        }
+    ],
+    "name": "ioctl$LOOP_SET_DIRECT_IO"
+}

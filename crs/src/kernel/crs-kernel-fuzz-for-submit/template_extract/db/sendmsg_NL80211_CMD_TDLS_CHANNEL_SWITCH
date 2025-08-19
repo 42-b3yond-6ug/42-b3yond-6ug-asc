@@ -1,0 +1,939 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 16
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 16
+            }
+          ],
+          "name": "socket$nl_generic"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 16
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 16
+            }
+          ],
+          "name": "socket$nl_generic"
+        }
+      ],
+      "resource_type_name": "sock_nl_generic",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "nl_family",
+                  "size": 2,
+                  "type": "const",
+                  "value": 16
+                },
+                {
+                  "name": "nl_pad",
+                  "size": 2,
+                  "type": "const",
+                  "value": 0
+                },
+                {
+                  "name": "nl_pid",
+                  "size": 4,
+                  "type": "const",
+                  "value": 0
+                },
+                {
+                  "name": "nl_groups",
+                  "size": 4,
+                  "type": "flags",
+                  "values": [
+                    0,
+                    1,
+                    2,
+                    4,
+                    8,
+                    16,
+                    32,
+                    64,
+                    128,
+                    256,
+                    512,
+                    1024,
+                    2048,
+                    4096,
+                    8192,
+                    16384,
+                    32768,
+                    65536,
+                    131072,
+                    262144,
+                    524288,
+                    1048576,
+                    2097152,
+                    4194304,
+                    8388608,
+                    16777216,
+                    33554432,
+                    67108864,
+                    134217728,
+                    268435456,
+                    536870912,
+                    1073741824,
+                    2147483648
+                  ]
+                }
+              ],
+              "size": 12,
+              "type": "struct",
+              "type_name": "sockaddr_nl_t_AIXCC_FUZZ_sockaddr_nl_t_AF_NETLINK__const_0__int32___flags_netlink_group_bitmap__int32__"
+            },
+            "name": "addr",
+            "type": "ptr"
+          },
+          {
+            "name": "addrlen",
+            "offset": false,
+            "size": 4,
+            "sizeof": "addr",
+            "type": "len"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "elem": {
+                    "fields": [
+                      {
+                        "name": "len",
+                        "offset": false,
+                        "size": 4,
+                        "sizeof": "parent",
+                        "type": "len"
+                      },
+                      {
+                        "name": "type",
+                        "resource_ctors": [],
+                        "resource_type_name": "nl80211_family_id",
+                        "size": 2,
+                        "type": "resource"
+                      },
+                      {
+                        "name": "flags",
+                        "size": 2,
+                        "type": "flags",
+                        "values": [
+                          1,
+                          2,
+                          4,
+                          8,
+                          16,
+                          32,
+                          256,
+                          256,
+                          512,
+                          512,
+                          768,
+                          1024,
+                          1024,
+                          2048
+                        ]
+                      },
+                      {
+                        "name": "seq",
+                        "size": 4,
+                        "type": "int"
+                      },
+                      {
+                        "name": "pid",
+                        "size": 4,
+                        "type": "int"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "fields": [
+                              {
+                                "name": "cmd",
+                                "size": 1,
+                                "type": "const",
+                                "value": 111
+                              },
+                              {
+                                "name": "version",
+                                "size": 1,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "reserved",
+                                "size": 2,
+                                "type": "const",
+                                "value": 0
+                              }
+                            ],
+                            "name": "genl_hdr",
+                            "size": 4,
+                            "type": "struct",
+                            "type_name": "genlmsghdr_t_AIXCC_FUZZ_genlmsghdr_t_NL80211_CMD_TDLS_CHANNEL_SWITCH_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "candidates": [
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "nla_len",
+                                        "offset": true,
+                                        "size": 2,
+                                        "sizeof": "size",
+                                        "type": "len"
+                                      },
+                                      {
+                                        "name": "nla_type",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 3
+                                      },
+                                      {
+                                        "name": "payload",
+                                        "resource_ctors": [],
+                                        "resource_type_name": "nl80211_ifindex",
+                                        "size": 4,
+                                        "type": "resource"
+                                      },
+                                      {
+                                        "name": "size",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "val",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NL80211_ATTR_IFINDEX__int16___nl80211_ifindex_"
+                                  },
+                                  {
+                                    "name": "void",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "NL80211_ATTR_IFINDEX",
+                                "type": "union",
+                                "type_name": "optional_AIXCC_FUZZ_optional_nlattr_NL80211_ATTR_IFINDEX__nl80211_ifindex__"
+                              },
+                              {
+                                "candidates": [
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "nla_len",
+                                        "offset": true,
+                                        "size": 2,
+                                        "sizeof": "size",
+                                        "type": "len"
+                                      },
+                                      {
+                                        "name": "nla_type",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 153
+                                      },
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "wdev_id",
+                                            "size": 4,
+                                            "type": "int"
+                                          },
+                                          {
+                                            "name": "wiphy",
+                                            "size": 4,
+                                            "type": "int"
+                                          }
+                                        ],
+                                        "name": "payload",
+                                        "size": 8,
+                                        "type": "struct",
+                                        "type_name": "nl80211_wdev_AIXCC_FUZZ_nl80211_wdev"
+                                      },
+                                      {
+                                        "name": "size",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "val",
+                                    "size": 12,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NL80211_ATTR_WDEV__int16___nl80211_wdev_"
+                                  },
+                                  {
+                                    "name": "void",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "NL80211_ATTR_WDEV",
+                                "type": "union",
+                                "type_name": "optional_AIXCC_FUZZ_optional_nlattr_NL80211_ATTR_WDEV__nl80211_wdev__"
+                              }
+                            ],
+                            "name": "payload",
+                            "type": "struct",
+                            "type_name": "nl80211_wdev_payload_AIXCC_FUZZ_nl80211_wdev_payload"
+                          }
+                        ],
+                        "name": "payload",
+                        "type": "struct",
+                        "type_name": "msg_nl80211_payload_AIXCC_FUZZ_msg_nl80211_payload_NL80211_CMD_TDLS_CHANNEL_SWITCH__nl80211_wdev_payload_"
+                      },
+                      {
+                        "elem": {
+                          "candidates": [
+                            {
+                              "elem": {
+                                "candidates": [
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "nla_len",
+                                        "offset": true,
+                                        "size": 2,
+                                        "sizeof": "size",
+                                        "type": "len"
+                                      },
+                                      {
+                                        "name": "nla_type",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 38
+                                      },
+                                      {
+                                        "candidates": [
+                                          {
+                                            "name": "default",
+                                            "size": 4,
+                                            "type": "const",
+                                            "value": 2412
+                                          },
+                                          {
+                                            "name": "random",
+                                            "size": 4,
+                                            "type": "flags",
+                                            "values": [
+                                              2412,
+                                              2417,
+                                              2422,
+                                              2427,
+                                              2432,
+                                              2437,
+                                              2442,
+                                              2447,
+                                              2452,
+                                              2457,
+                                              2462,
+                                              2467,
+                                              2472,
+                                              2484,
+                                              5180,
+                                              5200,
+                                              5220,
+                                              5240,
+                                              5260,
+                                              5280,
+                                              5300,
+                                              5320,
+                                              5500,
+                                              5520,
+                                              5540,
+                                              5560,
+                                              5580,
+                                              5600,
+                                              5620,
+                                              5640,
+                                              5660,
+                                              5680,
+                                              5700,
+                                              5745,
+                                              5765,
+                                              5785,
+                                              5805,
+                                              5825,
+                                              5845,
+                                              5855,
+                                              5860,
+                                              5865,
+                                              5870,
+                                              5875,
+                                              5880,
+                                              5885,
+                                              5890,
+                                              5895,
+                                              5900,
+                                              5905,
+                                              5910,
+                                              5915,
+                                              5920,
+                                              5925
+                                            ]
+                                          }
+                                        ],
+                                        "name": "payload",
+                                        "size": 4,
+                                        "type": "union",
+                                        "type_name": "ieee80211_frequency_mhz_AIXCC_FUZZ_ieee80211_frequency_mhz_int32_"
+                                      },
+                                      {
+                                        "name": "size",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "NL80211_ATTR_WIPHY_FREQ",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NL80211_ATTR_WIPHY_FREQ__int16___ieee80211_frequency_mhz_int32__"
+                                  },
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "nla_len",
+                                        "offset": true,
+                                        "size": 2,
+                                        "sizeof": "size",
+                                        "type": "len"
+                                      },
+                                      {
+                                        "name": "nla_type",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 290
+                                      },
+                                      {
+                                        "name": "payload",
+                                        "size": 4,
+                                        "type": "int"
+                                      },
+                                      {
+                                        "name": "size",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "NL80211_ATTR_WIPHY_FREQ_OFFSET",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NL80211_ATTR_WIPHY_FREQ_OFFSET__int16___int32_0_999__"
+                                  },
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "nla_len",
+                                        "offset": true,
+                                        "size": 2,
+                                        "sizeof": "size",
+                                        "type": "len"
+                                      },
+                                      {
+                                        "name": "nla_type",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 39
+                                      },
+                                      {
+                                        "name": "payload",
+                                        "size": 4,
+                                        "type": "flags",
+                                        "values": [
+                                          0,
+                                          1,
+                                          2,
+                                          3
+                                        ]
+                                      },
+                                      {
+                                        "name": "size",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "NL80211_ATTR_WIPHY_CHANNEL_TYPE",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NL80211_ATTR_WIPHY_CHANNEL_TYPE__int16___flags_nl80211_channel_types__int32__"
+                                  },
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "nla_len",
+                                        "offset": true,
+                                        "size": 2,
+                                        "sizeof": "size",
+                                        "type": "len"
+                                      },
+                                      {
+                                        "name": "nla_type",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 160
+                                      },
+                                      {
+                                        "name": "payload",
+                                        "size": 4,
+                                        "type": "int"
+                                      },
+                                      {
+                                        "name": "size",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "NL80211_ATTR_CENTER_FREQ1",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NL80211_ATTR_CENTER_FREQ1__int16___int32_"
+                                  },
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "nla_len",
+                                        "offset": true,
+                                        "size": 2,
+                                        "sizeof": "size",
+                                        "type": "len"
+                                      },
+                                      {
+                                        "name": "nla_type",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 161
+                                      },
+                                      {
+                                        "name": "payload",
+                                        "size": 4,
+                                        "type": "int"
+                                      },
+                                      {
+                                        "name": "size",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "NL80211_ATTR_CENTER_FREQ2",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NL80211_ATTR_CENTER_FREQ2__int16___int32_"
+                                  },
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "nla_len",
+                                        "offset": true,
+                                        "size": 2,
+                                        "sizeof": "size",
+                                        "type": "len"
+                                      },
+                                      {
+                                        "name": "nla_type",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 159
+                                      },
+                                      {
+                                        "name": "payload",
+                                        "size": 4,
+                                        "type": "flags",
+                                        "values": [
+                                          0,
+                                          1,
+                                          2,
+                                          3,
+                                          4,
+                                          5,
+                                          6,
+                                          7
+                                        ]
+                                      },
+                                      {
+                                        "name": "size",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "NL80211_ATTR_CHANNEL_WIDTH",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NL80211_ATTR_CHANNEL_WIDTH__int16___flags_nl80211_channel_widths__int32__"
+                                  },
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "nla_len",
+                                        "offset": true,
+                                        "size": 2,
+                                        "sizeof": "size",
+                                        "type": "len"
+                                      },
+                                      {
+                                        "name": "nla_type",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 280
+                                      },
+                                      {
+                                        "name": "payload",
+                                        "size": 1,
+                                        "type": "int"
+                                      },
+                                      {
+                                        "name": "size",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      },
+                                      {
+                                        "name": "",
+                                        "size": 3,
+                                        "type": "const",
+                                        "value": 0
+                                      }
+                                    ],
+                                    "name": "NL80211_ATTR_WIPHY_EDMG_CHANNELS",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NL80211_ATTR_WIPHY_EDMG_CHANNELS__int16___int8_NL80211_EDMG_CHANNELS_MIN_NL80211_EDMG_CHANNELS_MAX__"
+                                  },
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "nla_len",
+                                        "offset": true,
+                                        "size": 2,
+                                        "sizeof": "size",
+                                        "type": "len"
+                                      },
+                                      {
+                                        "name": "nla_type",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 281
+                                      },
+                                      {
+                                        "name": "payload",
+                                        "size": 1,
+                                        "type": "int"
+                                      },
+                                      {
+                                        "name": "size",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      },
+                                      {
+                                        "name": "",
+                                        "size": 3,
+                                        "type": "const",
+                                        "value": 0
+                                      }
+                                    ],
+                                    "name": "NL80211_ATTR_WIPHY_EDMG_BW_CONFIG",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NL80211_ATTR_WIPHY_EDMG_BW_CONFIG__int16___int8_NL80211_EDMG_BW_CONFIG_MIN_NL80211_EDMG_BW_CONFIG_MAX__"
+                                  }
+                                ],
+                                "type": "union",
+                                "type_name": "nl80211_policy_chandef_params_AIXCC_FUZZ_nl80211_policy_chandef_params"
+                              },
+                              "name": "chandef_params",
+                              "type": "array"
+                            },
+                            {
+                              "fields": [
+                                {
+                                  "name": "nla_len",
+                                  "offset": true,
+                                  "size": 2,
+                                  "sizeof": "size",
+                                  "type": "len"
+                                },
+                                {
+                                  "name": "nla_type",
+                                  "size": 2,
+                                  "type": "const",
+                                  "value": 6
+                                },
+                                {
+                                  "candidates": [
+                                    {
+                                      "fields": [
+                                        {
+                                          "name": "byte0",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 8
+                                        },
+                                        {
+                                          "name": "byte1",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 2
+                                        },
+                                        {
+                                          "name": "byte2",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 17
+                                        },
+                                        {
+                                          "name": "byte3",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 0
+                                        },
+                                        {
+                                          "name": "byte4",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 0
+                                        },
+                                        {
+                                          "name": "byte5",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 0
+                                        }
+                                      ],
+                                      "name": "device_a",
+                                      "size": 6,
+                                      "type": "struct",
+                                      "type_name": "ieee80211_fixed_mac_addr_AIXCC_FUZZ_ieee80211_fixed_mac_addr_const_0x0__int8__"
+                                    },
+                                    {
+                                      "fields": [
+                                        {
+                                          "name": "byte0",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 8
+                                        },
+                                        {
+                                          "name": "byte1",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 2
+                                        },
+                                        {
+                                          "name": "byte2",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 17
+                                        },
+                                        {
+                                          "name": "byte3",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 0
+                                        },
+                                        {
+                                          "name": "byte4",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 0
+                                        },
+                                        {
+                                          "name": "byte5",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 1
+                                        }
+                                      ],
+                                      "name": "device_b",
+                                      "size": 6,
+                                      "type": "struct",
+                                      "type_name": "ieee80211_fixed_mac_addr_AIXCC_FUZZ_ieee80211_fixed_mac_addr_const_0x1__int8__"
+                                    },
+                                    {
+                                      "name": "broadcast",
+                                      "size": 6,
+                                      "type": "buffer",
+                                      "values": [
+                                        "\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd"
+                                      ]
+                                    }
+                                  ],
+                                  "name": "payload",
+                                  "size": 6,
+                                  "type": "union",
+                                  "type_name": "ieee80211_mac_addr_AIXCC_FUZZ_ieee80211_mac_addr"
+                                },
+                                {
+                                  "name": "size",
+                                  "size": 0,
+                                  "type": "buffer"
+                                },
+                                {
+                                  "name": "",
+                                  "size": 2,
+                                  "type": "const",
+                                  "value": 0
+                                }
+                              ],
+                              "name": "NL80211_ATTR_MAC",
+                              "size": 12,
+                              "type": "struct",
+                              "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NL80211_ATTR_MAC__int16___ieee80211_mac_addr_"
+                            },
+                            {
+                              "fields": [
+                                {
+                                  "name": "nla_len",
+                                  "offset": true,
+                                  "size": 2,
+                                  "sizeof": "size",
+                                  "type": "len"
+                                },
+                                {
+                                  "name": "nla_type",
+                                  "size": 2,
+                                  "type": "const",
+                                  "value": 214
+                                },
+                                {
+                                  "name": "payload",
+                                  "size": 1,
+                                  "type": "int"
+                                },
+                                {
+                                  "name": "size",
+                                  "size": 0,
+                                  "type": "buffer"
+                                },
+                                {
+                                  "name": "",
+                                  "size": 3,
+                                  "type": "const",
+                                  "value": 0
+                                }
+                              ],
+                              "name": "NL80211_ATTR_OPER_CLASS",
+                              "size": 8,
+                              "type": "struct",
+                              "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NL80211_ATTR_OPER_CLASS__int16___int8_"
+                            }
+                          ],
+                          "type": "union",
+                          "type_name": "nl80211_policy_tdls_chsw_AIXCC_FUZZ_nl80211_policy_tdls_chsw"
+                        },
+                        "name": "attrs",
+                        "type": "array"
+                      }
+                    ],
+                    "type": "struct",
+                    "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_nl80211_family_id__msg_nl80211_payload_NL80211_CMD_TDLS_CHANNEL_SWITCH__nl80211_wdev_payload___nl80211_policy_tdls_chsw_"
+                  },
+                  "name": "addr",
+                  "type": "ptr"
+                },
+                {
+                  "name": "len",
+                  "offset": false,
+                  "size": 8,
+                  "sizeof": "addr",
+                  "type": "len"
+                }
+              ],
+              "size": 16,
+              "type": "struct",
+              "type_name": "iovec_AIXCC_FUZZ_iovec_in__netlink_msg_t_nl80211_family_id__msg_nl80211_payload_NL80211_CMD_TDLS_CHANNEL_SWITCH__nl80211_wdev_payload___nl80211_policy_tdls_chsw__"
+            },
+            "name": "vec",
+            "type": "ptr"
+          },
+          {
+            "name": "vlen",
+            "size": 8,
+            "type": "const",
+            "value": 1
+          },
+          {
+            "name": "ctrl",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "ctrllen",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "f",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 56,
+        "type": "struct",
+        "type_name": "msghdr_netlink_AIXCC_FUZZ_msghdr_netlink_netlink_msg_t_nl80211_family_id__msg_nl80211_payload_NL80211_CMD_TDLS_CHANNEL_SWITCH__nl80211_wdev_payload___nl80211_policy_tdls_chsw__"
+      },
+      "name": "msg",
+      "type": "ptr"
+    },
+    {
+      "name": "f",
+      "size": 8,
+      "type": "flags"
+    }
+  ],
+  "name": "sendmsg$NL80211_CMD_TDLS_CHANNEL_SWITCH"
+}

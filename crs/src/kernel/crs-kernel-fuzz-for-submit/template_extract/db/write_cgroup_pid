@@ -1,0 +1,104 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "resource_ctors": [],
+              "resource_type_name": "fd_cgroup",
+              "size": 4,
+              "type": "resource"
+            },
+            {
+              "elem": {
+                "size": -1,
+                "type": "buffer",
+                "values": [
+                  "cgroup.procs\u0000",
+                  "cgroup.threads\u0000",
+                  "tasks\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$cgroup_procs"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "resource_ctors": [],
+              "resource_type_name": "fd_cgroup",
+              "size": 4,
+              "type": "resource"
+            },
+            {
+              "elem": {
+                "size": -1,
+                "type": "buffer",
+                "values": [
+                  "cgroup.procs\u0000",
+                  "cgroup.threads\u0000",
+                  "tasks\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$cgroup_procs"
+        }
+      ],
+      "resource_type_name": "fd_cgroup_pid",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "resource_ctors": [],
+        "resource_type_name": "pid",
+        "size": 18,
+        "type": "resource"
+      },
+      "name": "buf",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    }
+  ],
+  "name": "write$cgroup_pid"
+}

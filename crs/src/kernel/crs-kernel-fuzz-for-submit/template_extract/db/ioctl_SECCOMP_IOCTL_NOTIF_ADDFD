@@ -1,0 +1,58 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_seccomp",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1075323139
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "id",
+            "resource_ctors": [],
+            "resource_type_name": "seccomp_id",
+            "size": 8,
+            "type": "resource"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "srcfd",
+            "resource_ctors": [],
+            "resource_type_name": "fd",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "newfd",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "newfd_flags",
+            "size": 4,
+            "type": "flags"
+          }
+        ],
+        "size": 24,
+        "type": "struct",
+        "type_name": "seccomp_notif_addfd_AIXCC_FUZZ_seccomp_notif_addfd"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$SECCOMP_IOCTL_NOTIF_ADDFD"
+}

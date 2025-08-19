@@ -1,0 +1,24 @@
+{
+  "args": [
+    {
+      "name": "option",
+      "size": 8,
+      "type": "const",
+      "value": 2
+    },
+    {
+      "name": "fsindex",
+      "size": 8,
+      "type": "int"
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer"
+      },
+      "name": "fsname",
+      "type": "ptr"
+    }
+  ],
+  "name": "sysfs$2"
+}

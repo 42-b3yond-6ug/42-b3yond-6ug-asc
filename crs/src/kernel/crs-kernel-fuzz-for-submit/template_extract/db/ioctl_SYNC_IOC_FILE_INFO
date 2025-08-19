@@ -1,0 +1,96 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_sync_file",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3224911364
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "name",
+            "size": 32,
+            "type": "buffer"
+          },
+          {
+            "name": "status",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "num_fences",
+            "offset": false,
+            "size": 4,
+            "sizeof": "sync_fence_info",
+            "type": "len"
+          },
+          {
+            "name": "pad",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "elem": {
+                "fields": [
+                  {
+                    "name": "name",
+                    "size": 32,
+                    "type": "buffer"
+                  },
+                  {
+                    "name": "driver_name",
+                    "size": 32,
+                    "type": "buffer"
+                  },
+                  {
+                    "name": "status",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "flags",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "timestamp_ns",
+                    "size": 8,
+                    "type": "int"
+                  }
+                ],
+                "size": 80,
+                "type": "struct",
+                "type_name": "sync_fence_info_AIXCC_FUZZ_sync_fence_info"
+              },
+              "type": "array"
+            },
+            "name": "sync_fence_info",
+            "type": "ptr"
+          }
+        ],
+        "size": 56,
+        "type": "struct",
+        "type_name": "sync_file_info_AIXCC_FUZZ_sync_file_info"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$SYNC_IOC_FILE_INFO"
+}

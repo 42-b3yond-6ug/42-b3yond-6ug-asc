@@ -1,0 +1,75 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_watch_queue",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 22369
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "nr_filters",
+            "offset": false,
+            "size": 4,
+            "sizeof": "filters",
+            "type": "len"
+          },
+          {
+            "name": "__reserved",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "type",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "info_filter",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "info_mask",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "elem": {
+                    "size": 4,
+                    "type": "int"
+                  },
+                  "name": "subtype_filter",
+                  "type": "array"
+                }
+              ],
+              "size": 44,
+              "type": "struct",
+              "type_name": "watch_notification_type_filter_AIXCC_FUZZ_watch_notification_type_filter"
+            },
+            "name": "filters",
+            "type": "array"
+          }
+        ],
+        "type": "struct",
+        "type_name": "watch_notification_filter_AIXCC_FUZZ_watch_notification_filter"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$IOC_WATCH_QUEUE_SET_FILTER"
+}

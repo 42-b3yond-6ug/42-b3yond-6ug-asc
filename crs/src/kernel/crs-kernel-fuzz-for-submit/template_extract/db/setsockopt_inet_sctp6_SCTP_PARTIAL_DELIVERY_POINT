@@ -1,0 +1,92 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 10
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 132
+            }
+          ],
+          "name": "socket$inet6_sctp"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 10
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 132
+            }
+          ],
+          "name": "socket$inet6_sctp"
+        }
+      ],
+      "resource_type_name": "sock_sctp6",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "level",
+      "size": 4,
+      "type": "const",
+      "value": 132
+    },
+    {
+      "name": "opt",
+      "size": 4,
+      "type": "const",
+      "value": 19
+    },
+    {
+      "elem": {
+        "size": 4,
+        "type": "int"
+      },
+      "name": "val",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "val",
+      "type": "len"
+    }
+  ],
+  "name": "setsockopt$inet_sctp6_SCTP_PARTIAL_DELIVERY_POINT"
+}

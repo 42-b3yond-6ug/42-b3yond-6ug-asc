@@ -1,0 +1,17 @@
+{
+  "args": [
+    {
+      "name": "option",
+      "size": 8,
+      "type": "const",
+      "value": 38
+    },
+    {
+      "name": "arg",
+      "size": 8,
+      "type": "const",
+      "value": 1
+    }
+  ],
+  "name": "prctl$PR_SET_NO_NEW_PRIVS"
+}

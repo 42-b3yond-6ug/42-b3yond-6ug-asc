@@ -1,0 +1,35 @@
+{
+  "args": [
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 32
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "type",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 4,
+        "type": "struct",
+        "type_name": "bpf_enable_stats_arg_AIXCC_FUZZ_bpf_enable_stats_arg"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "arg",
+      "type": "len"
+    }
+  ],
+  "name": "bpf$ENABLE_STATS"
+}

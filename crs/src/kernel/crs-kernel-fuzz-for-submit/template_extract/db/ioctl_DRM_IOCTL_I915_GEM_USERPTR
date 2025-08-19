@@ -1,0 +1,121 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 10,
+                "type": "buffer",
+                "values": [
+                  "/dev/i915\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$i915"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 10,
+                "type": "buffer",
+                "values": [
+                  "/dev/i915\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$i915"
+        }
+      ],
+      "resource_type_name": "fd_i915",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3222824051
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "elem": {
+              "size": -1,
+              "type": "buffer"
+            },
+            "name": "user_ptr",
+            "type": "ptr"
+          },
+          {
+            "name": "user_size",
+            "offset": false,
+            "size": 8,
+            "sizeof": "user_ptr",
+            "type": "len"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "handle",
+            "size": 4,
+            "type": "int"
+          }
+        ],
+        "size": 24,
+        "type": "struct",
+        "type_name": "drm_i915_gem_userptr_AIXCC_FUZZ_drm_i915_gem_userptr"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$DRM_IOCTL_I915_GEM_USERPTR"
+}

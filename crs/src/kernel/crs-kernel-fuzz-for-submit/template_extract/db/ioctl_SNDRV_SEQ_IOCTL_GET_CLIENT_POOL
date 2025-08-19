@@ -1,0 +1,130 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 13,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/snd/seq\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "flags"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$sndseq"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 13,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/snd/seq\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "flags"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$sndseq"
+                }
+            ],
+            "resource_type_name": "fd_sndseq",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 3227013963
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "client",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "opool",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "ipool",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "oroom",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "ofree",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "ifree",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "pad",
+                        "size": 64,
+                        "type": "buffer",
+                        "values": [
+                            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                        ]
+                    }
+                ],
+                "size": 88,
+                "type": "struct",
+                "type_name": "snd_seq_client_pool_AIXCC_FUZZ_snd_seq_client_pool"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$SNDRV_SEQ_IOCTL_GET_CLIENT_POOL"
+}

@@ -1,0 +1,111 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 10,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/cec#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$cec"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 10,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/cec#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$cec"
+                }
+            ],
+            "resource_type_name": "fd_cec",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 3226231040
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "driver",
+                        "size": 32,
+                        "type": "buffer"
+                    },
+                    {
+                        "name": "name",
+                        "size": 32,
+                        "type": "buffer"
+                    },
+                    {
+                        "name": "available_log_addrs",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "capabilities",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "version",
+                        "size": 4,
+                        "type": "int"
+                    }
+                ],
+                "size": 76,
+                "type": "struct",
+                "type_name": "cec_caps_AIXCC_FUZZ_cec_caps"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$CEC_ADAP_G_CAPS"
+}

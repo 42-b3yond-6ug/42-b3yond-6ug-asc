@@ -1,0 +1,164 @@
+{
+  "args": [
+    {
+      "name": "msqid",
+      "resource_ctors": [],
+      "resource_type_name": "ipc_msq",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 1
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "fields": [
+              {
+                "name": "key",
+                "size": 4,
+                "type": "proc"
+              },
+              {
+                "name": "uid",
+                "resource_ctors": [],
+                "resource_type_name": "uid",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "gid",
+                "resource_ctors": [],
+                "resource_type_name": "gid",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "cuid",
+                "resource_ctors": [],
+                "resource_type_name": "uid",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "cgid",
+                "resource_ctors": [],
+                "resource_type_name": "gid",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "mode",
+                "size": 4,
+                "type": "flags"
+              },
+              {
+                "name": "seq",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "name": "",
+                "size": 2,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "msg_perm",
+            "size": 28,
+            "type": "struct",
+            "type_name": "ipc_perm_AIXCC_FUZZ_ipc_perm"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "msg_first",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "msg_last",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "msg_stime",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "msg_rtime",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "msg_ctime",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "msg_lcbytes",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "msg_lqbytes",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "msg_cbytes",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "msg_qnum",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "msg_qbytes",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "msg_lspid",
+            "resource_ctors": [],
+            "resource_type_name": "pid",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "msg_lrpid",
+            "resource_ctors": [],
+            "resource_type_name": "pid",
+            "size": 4,
+            "type": "resource"
+          }
+        ],
+        "size": 104,
+        "type": "struct",
+        "type_name": "msqid_ds_AIXCC_FUZZ_msqid_ds"
+      },
+      "name": "buf",
+      "type": "ptr"
+    }
+  ],
+  "name": "msgctl$IPC_SET"
+}

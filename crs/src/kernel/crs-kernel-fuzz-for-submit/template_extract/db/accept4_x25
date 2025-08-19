@@ -1,0 +1,134 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 9
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 5
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "socket$x25"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 9
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 5
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "socket$x25"
+                }
+            ],
+            "resource_type_name": "sock_x25",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "sx25_family",
+                        "size": 2,
+                        "type": "const",
+                        "value": 9
+                    },
+                    {
+                        "candidates": [
+                            {
+                                "name": "null",
+                                "size": 16,
+                                "type": "buffer",
+                                "values": [
+                                    "               \u0000"
+                                ]
+                            },
+                            {
+                                "fields": [
+                                    {
+                                        "name": "prefix",
+                                        "size": 14,
+                                        "type": "buffer",
+                                        "values": [
+                                            "\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd"
+                                        ]
+                                    },
+                                    {
+                                        "name": "id",
+                                        "size": 1,
+                                        "type": "proc"
+                                    },
+                                    {
+                                        "name": "z",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 0
+                                    }
+                                ],
+                                "name": "remote",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "x25_address_remote_AIXCC_FUZZ_x25_address_remote"
+                            }
+                        ],
+                        "name": "sx25_addr",
+                        "size": 16,
+                        "type": "union",
+                        "type_name": "x25_address_AIXCC_FUZZ_x25_address"
+                    }
+                ],
+                "size": 18,
+                "type": "struct",
+                "type_name": "sockaddr_x25_AIXCC_FUZZ_sockaddr_x25"
+            },
+            "name": "peer",
+            "type": "ptr"
+        },
+        {
+            "elem": {
+                "offset": false,
+                "size": 4,
+                "sizeof": "peer",
+                "type": "len"
+            },
+            "name": "peerlen",
+            "type": "ptr"
+        },
+        {
+            "name": "flags",
+            "size": 8,
+            "type": "flags"
+        }
+    ],
+    "name": "accept4$x25"
+}

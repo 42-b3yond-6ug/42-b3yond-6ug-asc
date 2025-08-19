@@ -1,0 +1,214 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_dir",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3229640218
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "candidates": [
+              {
+                "fields": [
+                  {
+                    "name": "type",
+                    "size": 4,
+                    "type": "const",
+                    "value": 1
+                  },
+                  {
+                    "name": "reserved",
+                    "size": 4,
+                    "type": "const",
+                    "value": 0
+                  },
+                  {
+                    "candidates": [
+                      {
+                        "name": "auto",
+                        "size": 8,
+                        "type": "buffer"
+                      },
+                      {
+                        "name": "desc1",
+                        "size": 8,
+                        "type": "buffer",
+                        "values": [
+                          "\u0000\u0000\u0011\u0011\"\"33"
+                        ]
+                      },
+                      {
+                        "name": "desc2",
+                        "size": 8,
+                        "type": "buffer",
+                        "values": [
+                          "\ufffdU\ufffdj\u0011\ufffd\ufffd\u0018"
+                        ]
+                      },
+                      {
+                        "name": "desc3",
+                        "size": 8,
+                        "type": "buffer",
+                        "values": [
+                          "\ufffdڹ\ufffd4\ufffd1."
+                        ]
+                      },
+                      {
+                        "name": "desc4",
+                        "size": 8,
+                        "type": "buffer",
+                        "values": [
+                          "\ufffd\ufffd\ufffdt\ufffd\ufffd\u0011B"
+                        ]
+                      }
+                    ],
+                    "name": "descriptor",
+                    "size": 8,
+                    "type": "union",
+                    "type_name": "fscrypt_key_descriptor_AIXCC_FUZZ_fscrypt_key_descriptor"
+                  },
+                  {
+                    "name": "reserved2",
+                    "size": 24,
+                    "type": "buffer",
+                    "values": [
+                      "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                    ]
+                  }
+                ],
+                "name": "desc",
+                "size": 40,
+                "type": "struct",
+                "type_name": "fscrypt_key_specifier__by_descriptor_AIXCC_FUZZ_fscrypt_key_specifier__by_descriptor"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "type",
+                    "size": 4,
+                    "type": "const",
+                    "value": 2
+                  },
+                  {
+                    "name": "reserved",
+                    "size": 4,
+                    "type": "const",
+                    "value": 0
+                  },
+                  {
+                    "candidates": [
+                      {
+                        "name": "auto",
+                        "size": 16,
+                        "type": "buffer"
+                      },
+                      {
+                        "name": "a",
+                        "size": 16,
+                        "type": "buffer",
+                        "values": [
+                          "i\ufffd\ufffd\ufffd\ufffd\ufffd \ufffd\ufffdWy7\ufffd\ufffdgQ"
+                        ]
+                      },
+                      {
+                        "name": "b",
+                        "size": 16,
+                        "type": "buffer",
+                        "values": [
+                          "\ufffd*\ufffd\u0010\ufffdXr:\ufffd\ufffd\ufffd\ufffdp\u00158\ufffd"
+                        ]
+                      },
+                      {
+                        "name": "c",
+                        "size": 16,
+                        "type": "buffer",
+                        "values": [
+                          "\u001c-gT\ufffd\ufffd}\ufffd\ufffdY\ufffdu\ufffd\ufffd\ufffd\ufffd"
+                        ]
+                      },
+                      {
+                        "name": "d",
+                        "size": 16,
+                        "type": "buffer",
+                        "values": [
+                          "~\ufffd\n\ufffd\ufffdN\ufffd\ufffdrjL\ufffd:\u0015L\ufffd"
+                        ]
+                      }
+                    ],
+                    "name": "identifier",
+                    "size": 16,
+                    "type": "union",
+                    "type_name": "fscrypt_key_identifier_AIXCC_FUZZ_fscrypt_key_identifier"
+                  },
+                  {
+                    "name": "reserved2",
+                    "size": 16,
+                    "type": "buffer",
+                    "values": [
+                      "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                    ]
+                  }
+                ],
+                "name": "id",
+                "size": 40,
+                "type": "struct",
+                "type_name": "fscrypt_key_specifier__by_identifier_AIXCC_FUZZ_fscrypt_key_specifier__by_identifier"
+              }
+            ],
+            "name": "key_spec",
+            "size": 40,
+            "type": "union",
+            "type_name": "fscrypt_key_specifier_AIXCC_FUZZ_fscrypt_key_specifier"
+          },
+          {
+            "name": "reserved",
+            "size": 24,
+            "type": "buffer",
+            "values": [
+              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+            ]
+          },
+          {
+            "name": "status",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "status_flags",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "user_count",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "out_reserved",
+            "size": 52,
+            "type": "buffer",
+            "values": [
+              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+            ]
+          }
+        ],
+        "size": 128,
+        "type": "struct",
+        "type_name": "fscrypt_get_key_status_arg_AIXCC_FUZZ_fscrypt_get_key_status_arg"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$FS_IOC_GET_ENCRYPTION_KEY_STATUS"
+}

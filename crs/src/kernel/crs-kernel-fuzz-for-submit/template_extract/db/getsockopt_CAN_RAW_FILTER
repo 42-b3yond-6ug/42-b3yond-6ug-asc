@@ -1,0 +1,129 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 29
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 1
+            }
+          ],
+          "name": "socket$can_raw"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 29
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 1
+            }
+          ],
+          "name": "socket$can_raw"
+        }
+      ],
+      "resource_type_name": "sock_can_raw",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "level",
+      "size": 4,
+      "type": "const",
+      "value": 101
+    },
+    {
+      "name": "opt",
+      "size": 4,
+      "type": "const",
+      "value": 1
+    },
+    {
+      "elem": {
+        "elem": {
+          "fields": [
+            {
+              "fields": [
+                {
+                  "name": "id",
+                  "size": 0,
+                  "type": "int"
+                },
+                {
+                  "name": "err",
+                  "size": 0,
+                  "type": "int"
+                },
+                {
+                  "name": "rtr",
+                  "size": 0,
+                  "type": "int"
+                },
+                {
+                  "name": "eff",
+                  "size": 4,
+                  "type": "int"
+                }
+              ],
+              "name": "can_id",
+              "size": 4,
+              "type": "struct",
+              "type_name": "canid_t_AIXCC_FUZZ_canid_t"
+            },
+            {
+              "name": "can_mask",
+              "size": 4,
+              "type": "struct",
+              "type_name": "canid_t_AIXCC_FUZZ_canid_t"
+            }
+          ],
+          "size": 8,
+          "type": "struct",
+          "type_name": "can_filter_AIXCC_FUZZ_can_filter"
+        },
+        "type": "array"
+      },
+      "name": "val",
+      "type": "ptr"
+    },
+    {
+      "elem": {
+        "offset": false,
+        "size": 4,
+        "sizeof": "val",
+        "type": "len"
+      },
+      "name": "len",
+      "type": "ptr"
+    }
+  ],
+  "name": "getsockopt$CAN_RAW_FILTER"
+}

@@ -1,0 +1,86 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_cgroup",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer",
+        "values": [
+          "cgroup.max.depth\u0000",
+          "cgroup.max.descendants\u0000",
+          "cpu.weight\u0000",
+          "cpu.weight.nice\u0000",
+          "io.bfq.weight\u0000",
+          "io.latency\u0000",
+          "io.max\u0000",
+          "io.weight\u0000",
+          "memory.high\u0000",
+          "memory.low\u0000",
+          "memory.max\u0000",
+          "memory.min\u0000",
+          "memory.swap.max\u0000",
+          "memory.swap.high\u0000",
+          "memory.swap.max\u0000",
+          "memory.oom.group\u0000",
+          "pids.max\u0000",
+          "rdma.max\u0000",
+          "cgroup.clone_children\u0000",
+          "cpuacct.usage\u0000",
+          "cpuset.cpu_exclusive\u0000",
+          "cpuset.cpus\u0000",
+          "cpuset.mem_exclusive\u0000",
+          "cpuset.mem_hardwall\u0000",
+          "cpuset.memory_migrate\u0000",
+          "cpuset.memory_spread_page\u0000",
+          "cpuset.memory_spread_slab\u0000",
+          "cpuset.mems\u0000",
+          "cpuset.sched_load_balance\u0000",
+          "cpuset.sched_relax_domain_level\u0000",
+          "hugetlb.2MB.failcnt\u0000",
+          "hugetlb.2MB.limit_in_bytes\u0000",
+          "hugetlb.2MB.max_usage_in_bytes\u0000",
+          "hugetlb.2MB.rsvd.failcnt\u0000",
+          "hugetlb.2MB.rsvd.limit_in_bytes\u0000",
+          "hugetlb.2MB.rsvd.max_usage_in_bytes\u0000",
+          "hugetlb.1GB.failcnt\u0000",
+          "hugetlb.1GB.limit_in_bytes\u0000",
+          "hugetlb.1GB.max_usage_in_bytes\u0000",
+          "hugetlb.1GB.rsvd.failcnt\u0000",
+          "hugetlb.1GB.rsvd.limit_in_bytes\u0000",
+          "hugetlb.1GB.rsvd.max_usage_in_bytes\u0000",
+          "net_cls.classid\u0000",
+          "notify_on_release\u0000",
+          "cpu.idle\u0000",
+          "cpu.max\u0000",
+          "cpu.max.burst\u0000",
+          "blkio.reset_stats\u0000",
+          "blkio.throttle.read_bps_device\u0000",
+          "blkio.throttle.read_iops_device\u0000",
+          "blkio.throttle.write_bps_device\u0000",
+          "blkio.throttle.write_iops_device\u0000"
+        ]
+      },
+      "name": "file",
+      "type": "ptr"
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "const",
+      "value": 2
+    },
+    {
+      "name": "mode",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    }
+  ],
+  "name": "openat$cgroup_int"
+}

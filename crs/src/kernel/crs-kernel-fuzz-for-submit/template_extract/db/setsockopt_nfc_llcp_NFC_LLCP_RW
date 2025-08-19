@@ -1,0 +1,94 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 39
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "flags",
+                            "values": [
+                                1,
+                                2,
+                                3
+                            ]
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 1
+                        }
+                    ],
+                    "name": "socket$nfc_llcp"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 39
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "flags",
+                            "values": [
+                                1,
+                                2,
+                                3
+                            ]
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 1
+                        }
+                    ],
+                    "name": "socket$nfc_llcp"
+                }
+            ],
+            "resource_type_name": "sock_nfc_llcp",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "level",
+            "size": 4,
+            "type": "const",
+            "value": 280
+        },
+        {
+            "name": "opt",
+            "size": 4,
+            "type": "const",
+            "value": 0
+        },
+        {
+            "elem": {
+                "size": 4,
+                "type": "int"
+            },
+            "name": "arg",
+            "type": "ptr"
+        },
+        {
+            "name": "arglen",
+            "offset": false,
+            "size": 8,
+            "sizeof": "arg",
+            "type": "len"
+        }
+    ],
+    "name": "setsockopt$nfc_llcp_NFC_LLCP_RW"
+}

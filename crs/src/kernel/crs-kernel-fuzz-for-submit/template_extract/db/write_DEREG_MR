@@ -1,0 +1,124 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/uverbs0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uverbs0"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/uverbs0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uverbs0"
+        }
+      ],
+      "resource_type_name": "fd_rdma",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "command",
+            "size": 4,
+            "type": "const",
+            "value": 13
+          },
+          {
+            "name": "in_words",
+            "size": 2,
+            "type": "const",
+            "value": 3
+          },
+          {
+            "name": "out_words",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "mr_handle",
+            "resource_ctors": [],
+            "resource_type_name": "mr_handle",
+            "size": 4,
+            "type": "resource"
+          }
+        ],
+        "size": 12,
+        "type": "struct",
+        "type_name": "dereg_mr_cmd_AIXCC_FUZZ_dereg_mr_cmd"
+      },
+      "name": "buf",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    }
+  ],
+  "name": "write$DEREG_MR"
+}

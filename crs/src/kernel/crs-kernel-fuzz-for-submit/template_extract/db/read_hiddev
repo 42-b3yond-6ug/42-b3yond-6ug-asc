@@ -1,0 +1,84 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 17,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/usb/hiddev#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$hiddev"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 17,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/usb/hiddev#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$hiddev"
+                }
+            ],
+            "resource_type_name": "fd_hiddev",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "elem": {
+                "size": -1,
+                "type": "buffer"
+            },
+            "name": "data",
+            "type": "ptr"
+        },
+        {
+            "name": "len",
+            "offset": false,
+            "size": 8,
+            "sizeof": "data",
+            "type": "len"
+        }
+    ],
+    "name": "read$hiddev"
+}

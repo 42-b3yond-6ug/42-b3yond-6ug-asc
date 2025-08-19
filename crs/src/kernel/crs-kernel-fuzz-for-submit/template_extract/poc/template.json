@@ -1,0 +1,177 @@
+{
+	"syscall_info": [
+		{
+			"syscall": {
+				"name": "socket",
+				"args": [
+					{
+						"name": "domain",
+						"type": "flags[socket_domain]",
+						"value": "2"
+					},
+					{
+						"name": "type",
+						"type": "flags[socket_type]",
+						"value": "2"
+					},
+					{
+						"name": "protocol",
+						"type": "uint32_t",
+						"value": "17"
+					}
+				],
+				"return": {
+					"type": "sock_unix",
+					"value": "g_sockfd"
+				}
+			}
+		},
+		{
+			"loop_item": [
+				{
+					"one_of_item": [
+						{
+							"syscall": {
+								"name": "sendto",
+								"args": [
+									{
+										"name": "fd",
+										"type": "sock_unix",
+										"value": "g_sockfd"
+									},
+									{
+										"name": "buf",
+										"type": "ptr[uint8_t]",
+										"value": "None"
+									},
+									{
+										"name": "len",
+										"type": "uint32_t",
+										"value": "None"
+									},
+									{
+										"name": "f",
+										"type": "flags[send_flags]",
+										"value": "0"
+									},
+									{
+										"name": "addr",
+										"type": "ptr[sockaddr_in]",
+										"value": "None"
+									},
+									{
+										"name": "addrlen",
+										"type": "uint32_t",
+										"value": "None"
+									}
+								],
+								"return": {
+									"type": "",
+									"value": "None"
+								}
+							}
+						}, 
+						{
+							"list_item": [
+								{
+									"syscall": {
+										"name": "socket",
+										"args": [
+											{
+												"name": "domain",
+												"type": "flags[socket_domain]",
+												"value": "2"
+											},
+											{
+												"name": "type",
+												"type": "flags[socket_type]",
+												"value": "2"
+											},
+											{
+												"name": "protocol",
+												"type": "uint32_t",
+												"value": "17"
+											}
+										],
+										"return": {
+											"type": "sock_unix",
+											"value": "sock_fd"
+										}
+									}
+								},
+								{
+									"syscall": {
+										"name": "bind",
+										"args": [
+											{
+												"name": "fd",
+												"type": "sock_unix",
+												"value": "sock_fd"
+											},
+											{
+												"name": "addr",
+												"type": "ptr[sockaddr_in]",
+												"value": "None"
+											},
+											{
+												"name": "addrlen",
+												"type": "uint32_t",
+												"value": "None"
+											}
+										],
+										"return": {
+											"type": "",
+											"value": "None"
+										}
+									}
+								},
+								{
+									"syscall": {
+										"name": "sendto",
+										"args": [
+											{
+												"name": "fd",
+												"type": "sock_unix",
+												"value": "sock_fd"
+											},
+											{
+												"name": "buf",
+												"type": "ptr[uint8_t]",
+												"value": "None"
+											},
+											{
+												"name": "len",
+												"type": "uint32_t",
+												"value": "None"
+											},
+											{
+												"name": "f",
+												"type": "flags[send_flags]",
+												"value": "0"
+											},
+											{
+												"name": "addr",
+												"type": "ptr[sockaddr_in]",
+												"value": "None"
+											},
+											{
+												"name": "addrlen",
+												"type": "uint32_t",
+												"value": "None"
+											}
+										],
+										"return": {
+											"type": "",
+											"value": "None"
+										}
+									}
+								}
+							]
+						}
+					]
+				}
+			], 
+			"loop_max_count": -1
+		}
+	]
+}

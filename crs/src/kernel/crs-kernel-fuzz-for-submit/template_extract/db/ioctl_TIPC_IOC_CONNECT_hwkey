@@ -1,0 +1,104 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 21,
+                "type": "buffer",
+                "values": [
+                  "/dev/trusty-ipc-dev0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                2,
+                2050
+              ]
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$trusty_hwkey"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 21,
+                "type": "buffer",
+                "values": [
+                  "/dev/trusty-ipc-dev0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                2,
+                2050
+              ]
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$trusty_hwkey"
+        }
+      ],
+      "resource_type_name": "fd_trusty_hwkey",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074295424
+    },
+    {
+      "elem": {
+        "size": 25,
+        "type": "buffer",
+        "values": [
+          "com.android.trusty.hwkey\u0000"
+        ]
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$TIPC_IOC_CONNECT_hwkey"
+}

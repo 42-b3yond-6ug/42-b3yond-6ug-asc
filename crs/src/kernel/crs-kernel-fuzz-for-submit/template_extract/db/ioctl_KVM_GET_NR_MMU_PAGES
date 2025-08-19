@@ -1,0 +1,23 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmvm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 44613
+    },
+    {
+      "name": "arg",
+      "size": 8,
+      "type": "int"
+    }
+  ],
+  "name": "ioctl$KVM_GET_NR_MMU_PAGES"
+}

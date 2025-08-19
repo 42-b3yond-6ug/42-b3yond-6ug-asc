@@ -1,0 +1,146 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 12,
+                "type": "buffer",
+                "values": [
+                  "/dev/uinput\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                2,
+                2050
+              ]
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uinput"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 12,
+                "type": "buffer",
+                "values": [
+                  "/dev/uinput\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                2,
+                2050
+              ]
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uinput"
+        }
+      ],
+      "resource_type_name": "fd_uinput",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1079792899
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "fields": [
+              {
+                "name": "bustype",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "name": "vendor",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "name": "product",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "name": "version",
+                "size": 2,
+                "type": "int"
+              }
+            ],
+            "name": "id",
+            "size": 8,
+            "type": "struct",
+            "type_name": "input_id_AIXCC_FUZZ_input_id"
+          },
+          {
+            "name": "name",
+            "size": 80,
+            "type": "buffer",
+            "values": [
+              "syz0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+              "syz1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+            ]
+          },
+          {
+            "name": "ff_effects_max",
+            "size": 4,
+            "type": "int"
+          }
+        ],
+        "size": 92,
+        "type": "struct",
+        "type_name": "uinput_setup_AIXCC_FUZZ_uinput_setup"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$UI_DEV_SETUP"
+}

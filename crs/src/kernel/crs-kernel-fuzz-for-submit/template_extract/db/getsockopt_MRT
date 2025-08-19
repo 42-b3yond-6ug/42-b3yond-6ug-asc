@@ -1,0 +1,93 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 2
+            }
+          ],
+          "name": "socket$igmp"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 2
+            }
+          ],
+          "name": "socket$igmp"
+        }
+      ],
+      "resource_type_name": "sock_igmp",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "level",
+      "size": 4,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "name": "opt",
+      "size": 4,
+      "type": "flags",
+      "values": [
+        206,
+        207,
+        208
+      ]
+    },
+    {
+      "elem": {
+        "size": 4,
+        "type": "int"
+      },
+      "name": "val",
+      "type": "ptr"
+    },
+    {
+      "elem": {
+        "offset": false,
+        "size": 4,
+        "sizeof": "val",
+        "type": "len"
+      },
+      "name": "len",
+      "type": "ptr"
+    }
+  ],
+  "name": "getsockopt$MRT"
+}

@@ -1,0 +1,354 @@
+{
+    "<START>": [
+        [
+            "<xml_document>"
+        ]
+    ],
+    "<xml_document>": [
+        [
+            "<xml_declaration>",
+            "?",
+            "<project_element>"
+        ]
+    ],
+    "<xml_declaration>": [
+        [
+            "<?xml version=\"",
+            "<version_number>",
+            "\" encoding=\"",
+            "<encoding_value>",
+            "\"?>"
+        ]
+    ],
+    "<version_number>": [
+        [
+            "1.0"
+        ],
+        [
+            "1.1"
+        ]
+    ],
+    "<encoding_value>": [
+        [
+            "UTF-8"
+        ],
+        [
+            "ISO-8859-1"
+        ],
+        [
+            "UTF-16"
+        ]
+    ],
+    "<project_element>": [
+        [
+            "<open_project>",
+            "<project_body>",
+            "<close_project>"
+        ]
+    ],
+    "<open_project>": [
+        [
+            "<element_start>",
+            "project",
+            "<element_end>"
+        ]
+    ],
+    "<close_project>": [
+        [
+            "<element_start>",
+            "/project",
+            "<element_end>"
+        ]
+    ],
+    "<project_body>": [
+        [
+            "<modelVersion_element>",
+            "?",
+            "<groupId_element>",
+            "?",
+            "<artifactId_element>",
+            "?",
+            "<version_element>",
+            "?",
+            "<properties_element>",
+            "?",
+            "<dependencies_element>",
+            "?"
+        ]
+    ],
+    "<modelVersion_element>": [
+        [
+            "<open_modelVersion>",
+            "<version_value>",
+            "<close_modelModelVersion>"
+        ]
+    ],
+    "<open_modelVersion>": [
+        [
+            "<element_start>",
+            "modelVersion",
+            "<element_end>"
+        ]
+    ],
+    "<close_modelModelVersion>": [
+        [
+            "<element_start>",
+            "/modelVersion",
+            "<element_step>"
+        ]
+    ],
+    "<groupId_element>": [
+        [
+            "<open_groupId>",
+            "<group_id_value>",
+            "<close_groupId>"
+        ]
+    ],
+    "<open_groupId>": [
+        [
+            "<element_start>",
+            "groupId",
+            "<element_end>"
+        ]
+    ],
+    "<close_groupId>": [
+        [
+            "<element_start>",
+            "/groupId",
+            "<element_end>"
+        ]
+    ],
+    "<group_id_value>": [
+        [
+            "com.example"
+        ],
+        [
+            "org.sample"
+        ],
+        [
+            "net.test"
+        ]
+    ],
+    "<artifactId_element>": [
+        [
+            "<open_artifactId>",
+            "<artifact_id_value>",
+            "<close_artifactId>"
+        ]
+    ],
+    "<open_artifactId>": [
+        [
+            "<element_start>",
+            "artifactId",
+            "<element_end>"
+        ]
+    ],
+    "<close_artifactId>": [
+        [
+            "<element_start>",
+            "/artifactId",
+            "<element_end>"
+        ]
+    ],
+    "<artifact_id_value>": [
+        [
+            "project-name"
+        ],
+        [
+            "sample-app"
+        ],
+        [
+            "test-lib"
+        ]
+    ],
+    "<version_element>": [
+        [
+            "<open_version>",
+            "<version_value>",
+            "<close_version>"
+        ]
+    ],
+    "<open_version>": [
+        [
+            "<element_start>",
+            "version",
+            "<element_end>"
+        ]
+    ],
+    "<close_version>": [
+        [
+            "<element_start>",
+            "/version",
+            "<element_end>"
+        ]
+    ],
+    "<version_value>": [
+        [
+            "1.0.0"
+        ],
+        [
+            "2.0.0-SNAPSHOT"
+        ],
+        [
+            "3.1.1"
+        ]
+    ],
+    "<properties_element>": [
+        [
+            "<open_properties>",
+            "<properties_body>",
+            "<close_properties>"
+        ]
+    ],
+    "<open_properties>": [
+        [
+            "<element_start>",
+            "properties",
+            "<element_end>"
+        ]
+    ],
+    "<close_properties>": [
+        [
+            "<element_start>",
+            "/properties",
+            "<element_end>"
+        ]
+    ],
+    "<properties_body>": [
+        [
+            "<property_element>",
+            "*"
+        ]
+    ],
+    "<property_element>": [
+        [
+            "<element_start>",
+            "<property_name>",
+            "<element_end>",
+            "<property_value>",
+            "<element_start>",
+            "/",
+            "<property_name>",
+            "<element_end>"
+        ]
+    ],
+    "<property_name>": [
+        [
+            "java.version"
+        ],
+        [
+            "project.build.sourceEncoding"
+        ],
+        [
+            "maven.compiler.target"
+        ]
+    ],
+    "<property_value>": [
+        [
+            "1.8"
+        ],
+        [
+            "UTF-8"
+        ],
+        [
+            "1.8"
+        ]
+    ],
+    "<dependencies_element>": [
+        [
+            "<open_dependencies>",
+            "<dependency_element>",
+            "*",
+            "<close_dependencies>"
+        ]
+    ],
+    "<open_dependencies>": [
+        [
+            "<element_start>",
+            "dependencies",
+            "<element_end>"
+        ]
+    ],
+    "<close_dependencies>": [
+        [
+            "<element_start>",
+            "/dependencies",
+            "<element_end>"
+        ]
+    ],
+    "<dependency_element>": [
+        [
+            "<open_dependency>",
+            "<groupId_element>",
+            "<artifactId_element>",
+            "<version_element>",
+            "<scope_element>",
+            "?",
+            "<close_dependency>"
+        ]
+    ],
+    "<open_dependency>": [
+        [
+            "<element_start>",
+            "dependency",
+            "<element_end>"
+        ]
+    ],
+    "<close_dependency>": [
+        [
+            "<element_start>",
+            "/dependency",
+            "<element_end>"
+        ]
+    ],
+    "<scope_element>": [
+        [
+            "<open_scope>",
+            "<scope_value>",
+            "<close_scope>"
+        ]
+    ],
+    "<open_scope>": [
+        [
+            "<element_start>",
+            "scope",
+            "<element_end>"
+        ]
+    ],
+    "<close_scope>": [
+        [
+            "<element_start>",
+            "/scope",
+            "<element_end>"
+        ]
+    ],
+    "<scope_value>": [
+        [
+            "compile"
+        ],
+        [
+            "provided"
+        ],
+        [
+            "runtime"
+        ],
+        [
+            "test"
+        ]
+    ],
+    "<element_start>": [
+        [
+            "<"
+        ]
+    ],
+    "<element_end>": [
+        [
+            "\\u003e"
+        ]
+    ],
+    "<element_step>": [
+        [
+            "/>"
+        ]
+    ]
+}

@@ -1,0 +1,127 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 10,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/cec#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$cec"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 10,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/cec#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$cec"
+                }
+            ],
+            "resource_type_name": "fd_cec",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 2151964938
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "type",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "candidates": [
+                            {
+                                "fields": [
+                                    {
+                                        "name": "card_no",
+                                        "size": 4,
+                                        "type": "int"
+                                    },
+                                    {
+                                        "name": "connector_id",
+                                        "resource_ctors": [],
+                                        "resource_type_name": "drm_connector_id",
+                                        "size": 4,
+                                        "type": "resource"
+                                    }
+                                ],
+                                "name": "drm",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "cec_drm_connector_info_AIXCC_FUZZ_cec_drm_connector_info"
+                            },
+                            {
+                                "elem": {
+                                    "size": 4,
+                                    "type": "int"
+                                },
+                                "name": "raw",
+                                "type": "array"
+                            }
+                        ],
+                        "name": "u",
+                        "size": 64,
+                        "type": "union",
+                        "type_name": "cec_connector_info_union_AIXCC_FUZZ_cec_connector_info_union"
+                    }
+                ],
+                "size": 68,
+                "type": "struct",
+                "type_name": "cec_connector_info_AIXCC_FUZZ_cec_connector_info"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$CEC_ADAP_G_CONNECTOR_INFO"
+}

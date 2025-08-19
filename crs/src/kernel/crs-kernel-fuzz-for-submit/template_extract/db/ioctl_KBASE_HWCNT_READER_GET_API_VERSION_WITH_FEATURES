@@ -1,0 +1,39 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_hwcnt",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074052863
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "version",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "features",
+            "size": 4,
+            "type": "int"
+          }
+        ],
+        "size": 8,
+        "type": "struct",
+        "type_name": "kbase_hwcnt_reader_api_version_AIXCC_FUZZ_kbase_hwcnt_reader_api_version"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KBASE_HWCNT_READER_GET_API_VERSION_WITH_FEATURES"
+}

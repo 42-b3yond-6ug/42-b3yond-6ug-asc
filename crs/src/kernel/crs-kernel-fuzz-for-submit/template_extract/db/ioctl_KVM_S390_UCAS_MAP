@@ -1,0 +1,44 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmcpu",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1075359312
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "uaddr",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "vaddr",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "len",
+            "size": 8,
+            "type": "int"
+          }
+        ],
+        "size": 24,
+        "type": "struct",
+        "type_name": "kvm_s390_ucas_mapping_AIXCC_FUZZ_kvm_s390_ucas_mapping"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_S390_UCAS_MAP"
+}

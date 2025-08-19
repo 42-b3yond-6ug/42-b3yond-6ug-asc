@@ -1,0 +1,16 @@
+{
+  "args": [
+    {
+      "name": "option",
+      "size": 8,
+      "type": "const",
+      "value": 57
+    },
+    {
+      "name": "arg2",
+      "size": 8,
+      "type": "int"
+    }
+  ],
+  "name": "prctl$PR_SET_IO_FLUSHER"
+}

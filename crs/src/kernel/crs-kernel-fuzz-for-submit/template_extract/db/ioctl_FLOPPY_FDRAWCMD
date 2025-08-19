@@ -1,0 +1,213 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 9,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/fd#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$floppy"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 9,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/fd#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$floppy"
+                }
+            ],
+            "resource_type_name": "fd_floppy",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 600
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "flags",
+                        "size": 4,
+                        "type": "flags",
+                        "values": [
+                            1,
+                            2,
+                            4,
+                            4,
+                            8,
+                            16,
+                            32,
+                            64,
+                            128,
+                            256,
+                            512,
+                            1024,
+                            2048,
+                            65536,
+                            131072
+                        ]
+                    },
+                    {
+                        "name": "",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "elem": {
+                            "size": -1,
+                            "type": "buffer"
+                        },
+                        "name": "data",
+                        "type": "ptr"
+                    },
+                    {
+                        "elem": {
+                            "size": 1,
+                            "type": "int"
+                        },
+                        "name": "kernel_data",
+                        "type": "ptr"
+                    },
+                    {
+                        "name": "next",
+                        "size": 8,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "length",
+                        "offset": false,
+                        "size": 8,
+                        "sizeof": "data",
+                        "type": "len"
+                    },
+                    {
+                        "name": "phys_length",
+                        "size": 8,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "buffer_length",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "rate",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "cmd_count",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "cmd",
+                        "size": 16,
+                        "type": "buffer"
+                    },
+                    {
+                        "name": "reply_count",
+                        "size": 1,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "reply",
+                        "size": 16,
+                        "type": "buffer",
+                        "values": [
+                            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                        ]
+                    },
+                    {
+                        "name": "",
+                        "size": 1,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "track",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "resultcode",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "reserved1",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "reserved2",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    }
+                ],
+                "size": 104,
+                "type": "struct",
+                "type_name": "floppy_raw_cmd_AIXCC_FUZZ_floppy_raw_cmd"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$FLOPPY_FDRAWCMD"
+}

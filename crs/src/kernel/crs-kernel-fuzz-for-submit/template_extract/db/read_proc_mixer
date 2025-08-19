@@ -1,0 +1,100 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 29,
+                "type": "buffer",
+                "values": [
+                  "/proc/asound/card0/oss_mixer\u0000",
+                  "/proc/asound/card1/oss_mixer\u0000",
+                  "/proc/asound/card2/oss_mixer\u0000",
+                  "/proc/asound/card3/oss_mixer\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$proc_mixer"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 29,
+                "type": "buffer",
+                "values": [
+                  "/proc/asound/card0/oss_mixer\u0000",
+                  "/proc/asound/card1/oss_mixer\u0000",
+                  "/proc/asound/card2/oss_mixer\u0000",
+                  "/proc/asound/card3/oss_mixer\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$proc_mixer"
+        }
+      ],
+      "resource_type_name": "fd_proc_mixer",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer"
+      },
+      "name": "data",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "data",
+      "type": "len"
+    }
+  ],
+  "name": "read$proc_mixer"
+}

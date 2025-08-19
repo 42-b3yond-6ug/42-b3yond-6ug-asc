@@ -1,0 +1,128 @@
+{
+  "args": [
+    {
+      "elem": {
+        "size": 21,
+        "type": "buffer",
+        "values": [
+          "fscrypt-provisioning\u0000"
+        ]
+      },
+      "name": "type",
+      "type": "ptr"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "prefix",
+            "size": 3,
+            "type": "buffer",
+            "values": [
+              "syz"
+            ]
+          },
+          {
+            "name": "id",
+            "size": 1,
+            "type": "proc"
+          },
+          {
+            "name": "z",
+            "size": 1,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 5,
+        "type": "struct",
+        "type_name": "key_desc_AIXCC_FUZZ_key_desc"
+      },
+      "name": "desc",
+      "type": "ptr"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "type",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "reserved",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "candidates": [
+              {
+                "elem": {
+                  "size": 1,
+                  "type": "int"
+                },
+                "name": "auto",
+                "type": "array"
+              },
+              {
+                "name": "a",
+                "size": 64,
+                "type": "buffer",
+                "values": [
+                  "\u0001\u0002\u0003\u0004\u0005\u0006\u0007\u0008\t\n\u000b\u000c\r\u000e\u000f\u0010\u0011\u0012\u0013\u0014\u0015\u0016\u0017\u0018\u0019\u001a\u001b\u001c\u001d\u001e\u001f !\"#$%\u0026'()*+,-./0123456789:;\u003c=\u003e?@"
+                ]
+              },
+              {
+                "name": "b",
+                "size": 64,
+                "type": "buffer",
+                "values": [
+                  "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa11111111111111111111111111111111"
+                ]
+              },
+              {
+                "name": "c",
+                "size": 33,
+                "type": "buffer",
+                "values": [
+                  "abcdefghijklmnopqrstuvwxyz0123456"
+                ]
+              },
+              {
+                "name": "d",
+                "size": 16,
+                "type": "buffer",
+                "values": [
+                  "abcdefghijklmnop"
+                ]
+              }
+            ],
+            "name": "raw",
+            "type": "union",
+            "type_name": "fscrypt_raw_key_AIXCC_FUZZ_fscrypt_raw_key"
+          }
+        ],
+        "type": "struct",
+        "type_name": "fscrypt_provisioning_key_payload_AIXCC_FUZZ_fscrypt_provisioning_key_payload"
+      },
+      "name": "payload",
+      "type": "ptr"
+    },
+    {
+      "name": "paylen",
+      "offset": false,
+      "size": 8,
+      "sizeof": "payload",
+      "type": "len"
+    },
+    {
+      "name": "keyring",
+      "resource_ctors": [],
+      "resource_type_name": "keyring",
+      "size": 4,
+      "type": "resource"
+    }
+  ],
+  "name": "add_key$fscrypt_provisioning"
+}

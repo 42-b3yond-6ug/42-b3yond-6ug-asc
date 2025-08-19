@@ -1,0 +1,16 @@
+kint/** filter=lfs diff=lfs merge=lfs -text
+klaus--/** filter=lfs diff=lfs merge=lfs -text
+llvm/** filter=lfs diff=lfs merge=lfs -text
+kint/analyzer filter=lfs diff=lfs merge=lfs -text
+kint/funcWriter filter=lfs diff=lfs merge=lfs -text
+klaus--/llvm_bitcode_writer filter=lfs diff=lfs merge=lfs -text
+klaus--/llvm_diff filter=lfs diff=lfs merge=lfs -text
+klaus--/patch_analyzer filter=lfs diff=lfs merge=lfs -text
+klaus--/codeql_extractor_filter filter=lfs diff=lfs merge=lfs -text
+klaus--/compiler_wrapper filter=lfs diff=lfs merge=lfs -text
+klaus--/gcc_find_inst filter=lfs diff=lfs merge=lfs -text
+llvm/libexec filter=lfs diff=lfs merge=lfs -text
+llvm/share filter=lfs diff=lfs merge=lfs -text
+llvm/bin filter=lfs diff=lfs merge=lfs -text
+llvm/include filter=lfs diff=lfs merge=lfs -text
+llvm/lib filter=lfs diff=lfs merge=lfs -text

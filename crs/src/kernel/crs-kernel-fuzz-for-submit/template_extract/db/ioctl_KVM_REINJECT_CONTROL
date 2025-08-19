@@ -1,0 +1,42 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmvm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 44657
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "reinjec",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "reserv",
+            "size": 31,
+            "type": "buffer",
+            "values": [
+              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+            ]
+          }
+        ],
+        "size": 32,
+        "type": "struct",
+        "type_name": "kvm_reinject_control_AIXCC_FUZZ_kvm_reinject_control"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_REINJECT_CONTROL"
+}

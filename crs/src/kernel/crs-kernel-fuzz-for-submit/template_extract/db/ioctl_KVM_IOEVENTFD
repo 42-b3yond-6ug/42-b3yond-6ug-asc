@@ -1,0 +1,90 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmvm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1077980793
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "datam",
+            "size": 8,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              4,
+              4096,
+              8192,
+              12288,
+              16384,
+              20480,
+              24576,
+              53248,
+              61440,
+              65536,
+              1048576
+            ]
+          },
+          {
+            "elem": {
+              "size": 8,
+              "type": "int"
+            },
+            "name": "addr",
+            "type": "ptr"
+          },
+          {
+            "name": "len",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              4,
+              8
+            ]
+          },
+          {
+            "name": "fd",
+            "resource_ctors": [],
+            "resource_type_name": "fd_event",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "pad",
+            "size": 36,
+            "type": "buffer",
+            "values": [
+              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+            ]
+          }
+        ],
+        "size": 64,
+        "type": "struct",
+        "type_name": "kvm_ioeventfd_AIXCC_FUZZ_kvm_ioeventfd"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_IOEVENTFD"
+}

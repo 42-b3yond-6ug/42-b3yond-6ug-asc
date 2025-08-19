@@ -1,0 +1,343 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 24
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$pppoe"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 24
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$pppoe"
+        }
+      ],
+      "resource_type_name": "sock_pppoe",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "sa_family",
+            "size": 2,
+            "type": "const",
+            "value": 24
+          },
+          {
+            "name": "sa_protocol",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "fields": [
+              {
+                "name": "sid",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "candidates": [
+                  {
+                    "name": "empty",
+                    "size": 6,
+                    "type": "buffer",
+                    "values": [
+                      "\u0000\u0000\u0000\u0000\u0000\u0000"
+                    ]
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "a0",
+                        "size": 5,
+                        "type": "buffer",
+                        "values": [
+                          "\ufffd\ufffd\ufffd\ufffd\ufffd"
+                        ]
+                      },
+                      {
+                        "name": "a1",
+                        "size": 1,
+                        "type": "const",
+                        "value": 170
+                      }
+                    ],
+                    "name": "local",
+                    "size": 6,
+                    "type": "struct",
+                    "type_name": "mac_addr_t_AIXCC_FUZZ_mac_addr_t_const_0xaa__int8__"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "a0",
+                        "size": 5,
+                        "type": "buffer",
+                        "values": [
+                          "\ufffd\ufffd\ufffd\ufffd\ufffd"
+                        ]
+                      },
+                      {
+                        "name": "a1",
+                        "size": 1,
+                        "type": "const",
+                        "value": 187
+                      }
+                    ],
+                    "name": "remote",
+                    "size": 6,
+                    "type": "struct",
+                    "type_name": "mac_addr_t_AIXCC_FUZZ_mac_addr_t_const_0xbb__int8__"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "a0",
+                        "size": 5,
+                        "type": "buffer",
+                        "values": [
+                          "\ufffd\ufffd\ufffd\ufffd\ufffd"
+                        ]
+                      },
+                      {
+                        "name": "a1",
+                        "size": 1,
+                        "type": "int"
+                      }
+                    ],
+                    "name": "dev",
+                    "size": 6,
+                    "type": "struct",
+                    "type_name": "mac_addr_t_AIXCC_FUZZ_mac_addr_t_netdev_addr_id_"
+                  },
+                  {
+                    "name": "broadcast",
+                    "size": 6,
+                    "type": "buffer",
+                    "values": [
+                      "\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd"
+                    ]
+                  },
+                  {
+                    "name": "multicast",
+                    "size": 6,
+                    "type": "buffer",
+                    "values": [
+                      "\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd"
+                    ]
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "a0",
+                        "size": 1,
+                        "type": "const",
+                        "value": 1
+                      },
+                      {
+                        "name": "a1",
+                        "size": 1,
+                        "type": "const",
+                        "value": 128
+                      },
+                      {
+                        "name": "a2",
+                        "size": 1,
+                        "type": "const",
+                        "value": 194
+                      },
+                      {
+                        "name": "a3",
+                        "size": 1,
+                        "type": "const",
+                        "value": 0
+                      },
+                      {
+                        "name": "a4",
+                        "size": 1,
+                        "type": "const",
+                        "value": 0
+                      },
+                      {
+                        "name": "a5",
+                        "size": 1,
+                        "type": "flags",
+                        "values": [
+                          0,
+                          1,
+                          2,
+                          3,
+                          14
+                        ]
+                      }
+                    ],
+                    "name": "link_local",
+                    "size": 6,
+                    "type": "struct",
+                    "type_name": "mac_addr_link_local_AIXCC_FUZZ_mac_addr_link_local"
+                  },
+                  {
+                    "name": "random",
+                    "size": 6,
+                    "type": "buffer"
+                  }
+                ],
+                "name": "remote",
+                "size": 6,
+                "type": "union",
+                "type_name": "mac_addr_AIXCC_FUZZ_mac_addr"
+              },
+              {
+                "name": "dev",
+                "size": 16,
+                "type": "buffer",
+                "values": [
+                  "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "lo\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "tunl0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "gre0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "gretap0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "ip_vti0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "ip6_vti0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "sit0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "ip6tnl0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "ip6gre0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "ip6gretap0\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "bond0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "dummy0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "nr0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "rose0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "erspan0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "vlan0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "bridge0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "vcan0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "team0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "syz_tun\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "veth0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "veth1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "veth0_to_bridge\u0000",
+                  "veth1_to_bridge\u0000",
+                  "veth0_to_bond\u0000\u0000\u0000",
+                  "veth1_to_bond\u0000\u0000\u0000",
+                  "veth0_to_team\u0000\u0000\u0000",
+                  "veth1_to_team\u0000\u0000\u0000",
+                  "bridge_slave_0\u0000\u0000",
+                  "bridge_slave_1\u0000\u0000",
+                  "bond_slave_0\u0000\u0000\u0000\u0000",
+                  "bond_slave_1\u0000\u0000\u0000\u0000",
+                  "team_slave_0\u0000\u0000\u0000\u0000",
+                  "team_slave_1\u0000\u0000\u0000\u0000",
+                  "syzkaller0\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "syzkaller1\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "veth0_to_hsr\u0000\u0000\u0000\u0000",
+                  "veth1_to_hsr\u0000\u0000\u0000\u0000",
+                  "hsr0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "ip6erspan0\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "vxcan1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "caif0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "batadv0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "veth0_to_batadv\u0000",
+                  "veth1_to_batadv\u0000",
+                  "batadv_slave_0\u0000\u0000",
+                  "batadv_slave_1\u0000\u0000",
+                  "netdevsim0\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "netpci0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "nicvf0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "xfrm0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "veth0_virt_wifi\u0000",
+                  "veth1_virt_wifi\u0000",
+                  "virt_wifi0\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "veth0_vlan\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "veth1_vlan\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "vlan0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "vlan1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "macvlan0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "macvlan1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "ipvlan0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "ipvlan1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "veth0_macvtap\u0000\u0000\u0000",
+                  "veth1_macvtap\u0000\u0000\u0000",
+                  "macvtap0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "macsec0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "geneve0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "geneve1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "wg0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "wg1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "wg2\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "wlan0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "wlan1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "dvmrp0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "dvmrp1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "pimreg\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "pimreg0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "pimreg1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "pim6reg\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "pim6reg0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                  "pim6reg1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                ]
+              }
+            ],
+            "name": "pppoe",
+            "size": 24,
+            "type": "struct",
+            "type_name": "pppoe_addr_AIXCC_FUZZ_pppoe_addr"
+          }
+        ],
+        "size": 30,
+        "type": "struct",
+        "type_name": "sockaddr_pppoe_AIXCC_FUZZ_sockaddr_pppoe"
+      },
+      "name": "addr",
+      "type": "ptr"
+    },
+    {
+      "name": "addrlen",
+      "offset": false,
+      "size": 8,
+      "sizeof": "addr",
+      "type": "len"
+    }
+  ],
+  "name": "connect$pppoe"
+}

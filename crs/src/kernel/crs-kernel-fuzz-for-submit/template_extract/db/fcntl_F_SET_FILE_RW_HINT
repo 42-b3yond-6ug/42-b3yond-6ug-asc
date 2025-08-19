@@ -1,0 +1,34 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 1038
+    },
+    {
+      "elem": {
+        "size": 8,
+        "type": "flags",
+        "values": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "name": "hint",
+      "type": "ptr"
+    }
+  ],
+  "name": "fcntl$F_SET_FILE_RW_HINT"
+}

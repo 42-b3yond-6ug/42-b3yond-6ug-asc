@@ -1,0 +1,65 @@
+syntax = "proto2";
+
+import "syzkaller.proto";
+
+enum PACKET_CMD {
+    VAL_PACKET_CMD = 1 [(const_int) = 0];
+}
+
+enum NETLINK_CMD {
+    VAL_NETLINK_CMD = 1 [(const_int) = 1];
+}
+
+message Packet {
+    required PACKET_CMD cmd = 1[(data_size) = 4];
+    required uint32 size = 2 [(size_of) = "data"];
+    required uint32 flags = 3;
+    required TIPCUDPPacket data = 4; // You may want to control the size via the fuzzing harness
+}
+
+message TIPCUDPPacket {
+    oneof packet {
+        tipc_msg_AIXCC_FUZZ_tipc_msg_tipc_link_config_hdr_state__tipc_link_config_state_msg_ packet1 = 1;
+        tipc_msg_AIXCC_FUZZ_tipc_msg_tipc_msg_crypto_hdr__tipc_aead_key_udp_ packet2 = 2;
+        tipc_msg_AIXCC_FUZZ_tipc_msg_tipc_link_config_hdr_reset__tipc_link_config_reset_msg_ packet3 = 3;
+        tipc_msg_config_AIXCC_FUZZ_tipc_msg_config packet4 = 4;
+    }
+}
+
+message TIPCNetlinkPacket {
+    required genlmsghdr_t_AIXCC_FUZZ_genlmsghdr_t_TIPC_NL_BEARER_ENABLE_ payload = 1;
+	repeated tipc_nl_policy_AIXCC_FUZZ_tipc_nl_policy attrs = 2;
+}
+
+enum CONST_MSG_TYPE {
+    VAL_MSG_TYPE = 1 [(const_int) = 0x1d];
+}
+
+enum CONST_MSG_FLAGS {
+    VAL_MSG_FLAGS = 1 [(const_int) = 5];
+}
+
+enum CONST_PROTOCOL {
+    VAL_PROTOCOL = 1 [(const_int) = 0x10];
+}
+
+message NetlinkPacket {
+    required NETLINK_CMD cmd = 1[(data_size) = 4];
+    required CONST_MSG_TYPE msg_type = 2 [(data_size) = 4];
+    required CONST_MSG_FLAGS msg_flags = 3 [(data_size) = 4];
+    required CONST_PROTOCOL protocol = 4 [(data_size) = 4];
+    required uint32 size = 5 [(size_of) = "data"];
+    required TIPCNetlinkPacket data = 6;
+}
+
+message Command {
+    oneof cmd {
+        Packet packet = 1;
+        NetlinkPacket netlink_packet = 2;
+    }
+}
+
+message FuzzInput {
+    required uint32 command_count = 1 [(count_of) = "commands"];
+    repeated Command commands = 2;
+}

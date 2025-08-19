@@ -1,0 +1,113 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 10,
+                "type": "buffer",
+                "values": [
+                  "/dev/vmci\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$vmci"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 10,
+                "type": "buffer",
+                "values": [
+                  "/dev/vmci\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$vmci"
+        }
+      ],
+      "resource_type_name": "fd_vmci",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1995
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "notify_uva",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "result",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "_pad",
+            "size": 4,
+            "type": "int"
+          }
+        ],
+        "size": 16,
+        "type": "struct",
+        "type_name": "vmci_set_notify_info_AIXCC_FUZZ_vmci_set_notify_info"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$IOCTL_VMCI_SET_NOTIFY"
+}

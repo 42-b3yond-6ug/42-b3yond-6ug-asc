@@ -1,0 +1,271 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 30
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                2,
+                2,
+                5
+              ]
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$tipc"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 30
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                2,
+                2,
+                5
+              ]
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$tipc"
+        }
+      ],
+      "resource_type_name": "sock_tipc",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "candidates": [
+          {
+            "fields": [
+              {
+                "name": "family",
+                "size": 2,
+                "type": "const",
+                "value": 30
+              },
+              {
+                "name": "addrtype",
+                "size": 1,
+                "type": "const",
+                "value": 1
+              },
+              {
+                "name": "scope",
+                "size": 1,
+                "type": "flags",
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "fields": [
+                  {
+                    "name": "type",
+                    "size": 4,
+                    "type": "flags",
+                    "values": [
+                      0,
+                      1,
+                      2,
+                      64,
+                      65,
+                      66,
+                      67
+                    ]
+                  },
+                  {
+                    "name": "lower",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "upper",
+                    "size": 4,
+                    "type": "int"
+                  }
+                ],
+                "name": "addr",
+                "size": 12,
+                "type": "struct",
+                "type_name": "tipc_service_range_AIXCC_FUZZ_tipc_service_range"
+              }
+            ],
+            "name": "nameseq",
+            "size": 16,
+            "type": "struct",
+            "type_name": "sockaddr_tipc_t_AIXCC_FUZZ_sockaddr_tipc_t_TIPC_ADDR_NAMESEQ__tipc_service_range_"
+          },
+          {
+            "fields": [
+              {
+                "name": "family",
+                "size": 2,
+                "type": "const",
+                "value": 30
+              },
+              {
+                "name": "addrtype",
+                "size": 1,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "scope",
+                "size": 1,
+                "type": "flags",
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "fields": [
+                  {
+                    "fields": [
+                      {
+                        "name": "type",
+                        "size": 4,
+                        "type": "flags",
+                        "values": [
+                          0,
+                          1,
+                          2,
+                          64,
+                          65,
+                          66,
+                          67
+                        ]
+                      },
+                      {
+                        "name": "instance",
+                        "size": 4,
+                        "type": "int"
+                      }
+                    ],
+                    "name": "name",
+                    "size": 8,
+                    "type": "struct",
+                    "type_name": "tipc_service_addr_AIXCC_FUZZ_tipc_service_addr"
+                  },
+                  {
+                    "name": "domain",
+                    "size": 4,
+                    "type": "int"
+                  }
+                ],
+                "name": "addr",
+                "size": 12,
+                "type": "struct",
+                "type_name": "tipc_address_name_AIXCC_FUZZ_tipc_address_name"
+              }
+            ],
+            "name": "name",
+            "size": 16,
+            "type": "struct",
+            "type_name": "sockaddr_tipc_t_AIXCC_FUZZ_sockaddr_tipc_t_TIPC_ADDR_NAME__tipc_address_name_"
+          },
+          {
+            "fields": [
+              {
+                "name": "family",
+                "size": 2,
+                "type": "const",
+                "value": 30
+              },
+              {
+                "name": "addrtype",
+                "size": 1,
+                "type": "const",
+                "value": 3
+              },
+              {
+                "name": "scope",
+                "size": 1,
+                "type": "flags",
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "fields": [
+                  {
+                    "name": "ref",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "node",
+                    "size": 4,
+                    "type": "int"
+                  }
+                ],
+                "name": "addr",
+                "size": 8,
+                "type": "struct",
+                "type_name": "tipc_socket_addr_AIXCC_FUZZ_tipc_socket_addr"
+              }
+            ],
+            "name": "id",
+            "size": 12,
+            "type": "struct",
+            "type_name": "sockaddr_tipc_t_AIXCC_FUZZ_sockaddr_tipc_t_TIPC_ADDR_ID__tipc_socket_addr_"
+          }
+        ],
+        "size": 16,
+        "type": "union",
+        "type_name": "sockaddr_tipc_AIXCC_FUZZ_sockaddr_tipc"
+      },
+      "name": "peer",
+      "type": "ptr"
+    },
+    {
+      "elem": {
+        "offset": false,
+        "size": 4,
+        "sizeof": "peer",
+        "type": "len"
+      },
+      "name": "peerlen",
+      "type": "ptr"
+    }
+  ],
+  "name": "getpeername$tipc"
+}

@@ -1,0 +1,3 @@
+[submodule "syz-variant-path"]
+	path = syz-variant-path
+	url = git@github.com:TBD-AIxCC/syz-variant-path.git

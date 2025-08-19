@@ -1,0 +1,105 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 19,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/snd/controlC#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$sndctrl"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 19,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/snd/controlC#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$sndctrl"
+                }
+            ],
+            "resource_type_name": "fd_sndctrl",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 3221771547
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "numid",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "len",
+                        "offset": false,
+                        "size": 4,
+                        "sizeof": "tlv",
+                        "type": "len"
+                    },
+                    {
+                        "elem": {
+                            "size": 4,
+                            "type": "int"
+                        },
+                        "name": "tlv",
+                        "type": "array"
+                    }
+                ],
+                "type": "struct",
+                "type_name": "snd_ctl_tlv_AIXCC_FUZZ_snd_ctl_tlv"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$SNDRV_CTL_IOCTL_TLV_WRITE"
+}

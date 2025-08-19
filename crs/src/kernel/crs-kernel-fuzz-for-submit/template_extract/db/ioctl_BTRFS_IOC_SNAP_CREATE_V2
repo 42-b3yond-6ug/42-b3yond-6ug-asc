@@ -1,0 +1,191 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1342215191
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "fields": [
+              {
+                "name": "v",
+                "resource_ctors": [],
+                "resource_type_name": "fd",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "fd",
+            "size": 8,
+            "type": "struct",
+            "type_name": "align64_AIXCC_FUZZ_align64_fd_"
+          },
+          {
+            "name": "transid",
+            "resource_ctors": [],
+            "resource_type_name": "transid",
+            "size": 8,
+            "type": "resource"
+          },
+          {
+            "name": "flags",
+            "size": 8,
+            "type": "flags"
+          },
+          {
+            "candidates": [
+              {
+                "fields": [
+                  {
+                    "name": "size",
+                    "offset": false,
+                    "size": 8,
+                    "sizeof": "qgroup_inherit",
+                    "type": "len"
+                  },
+                  {
+                    "elem": {
+                      "fields": [
+                        {
+                          "name": "flags",
+                          "size": 8,
+                          "type": "flags"
+                        },
+                        {
+                          "name": "num_qgroups",
+                          "offset": false,
+                          "size": 8,
+                          "sizeof": "qgroups",
+                          "type": "len"
+                        },
+                        {
+                          "name": "num_ref_copies",
+                          "size": 8,
+                          "type": "int"
+                        },
+                        {
+                          "name": "num_excl_copies",
+                          "size": 8,
+                          "type": "int"
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "flags",
+                              "size": 8,
+                              "type": "flags"
+                            },
+                            {
+                              "name": "max_rfer",
+                              "size": 8,
+                              "type": "int"
+                            },
+                            {
+                              "name": "max_excl",
+                              "size": 8,
+                              "type": "int"
+                            },
+                            {
+                              "name": "rsv_rfer",
+                              "size": 8,
+                              "type": "int"
+                            },
+                            {
+                              "name": "rsv_excl",
+                              "size": 8,
+                              "type": "int"
+                            }
+                          ],
+                          "name": "lim",
+                          "size": 40,
+                          "type": "struct",
+                          "type_name": "btrfs_qgroup_limit_AIXCC_FUZZ_btrfs_qgroup_limit"
+                        },
+                        {
+                          "elem": {
+                            "size": 8,
+                            "type": "int"
+                          },
+                          "name": "qgroups",
+                          "type": "array"
+                        }
+                      ],
+                      "type": "struct",
+                      "type_name": "btrfs_qgroup_inherit_AIXCC_FUZZ_btrfs_qgroup_inherit"
+                    },
+                    "name": "qgroup_inherit",
+                    "type": "ptr"
+                  }
+                ],
+                "name": "inherit",
+                "size": 16,
+                "type": "struct",
+                "type_name": "btrfs_vol_args_v2_u1_s1_AIXCC_FUZZ_btrfs_vol_args_v2_u1_s1"
+              },
+              {
+                "elem": {
+                  "size": 8,
+                  "type": "int"
+                },
+                "name": "unused",
+                "type": "array"
+              }
+            ],
+            "name": "u1",
+            "size": 32,
+            "type": "union",
+            "type_name": "btrfs_vol_args_v2_u1_AIXCC_FUZZ_btrfs_vol_args_v2_u1"
+          },
+          {
+            "candidates": [
+              {
+                "name": "name",
+                "size": 4040,
+                "type": "buffer"
+              },
+              {
+                "name": "devid",
+                "resource_ctors": [],
+                "resource_type_name": "devid",
+                "size": 8,
+                "type": "resource"
+              },
+              {
+                "name": "subvolid",
+                "size": 8,
+                "type": "int"
+              }
+            ],
+            "name": "u2",
+            "size": 4040,
+            "type": "union",
+            "type_name": "btrfs_vol_args_v2_u2_AIXCC_FUZZ_btrfs_vol_args_v2_u2"
+          }
+        ],
+        "size": 4096,
+        "type": "struct",
+        "type_name": "btrfs_ioctl_vol_args_v2_AIXCC_FUZZ_btrfs_ioctl_vol_args_v2"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$BTRFS_IOC_SNAP_CREATE_V2"
+}

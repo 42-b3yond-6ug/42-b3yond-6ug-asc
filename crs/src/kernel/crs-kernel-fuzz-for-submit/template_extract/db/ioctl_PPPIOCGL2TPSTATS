@@ -1,0 +1,73 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 24
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 1
+            }
+          ],
+          "name": "socket$pppl2tp"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 24
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 1
+            }
+          ],
+          "name": "socket$pppl2tp"
+        }
+      ],
+      "resource_type_name": "sock_pppl2tp",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 2152231990
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$PPPIOCGL2TPSTATS"
+}

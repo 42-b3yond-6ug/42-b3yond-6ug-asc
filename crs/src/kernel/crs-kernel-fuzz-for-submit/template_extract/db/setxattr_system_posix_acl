@@ -1,0 +1,219 @@
+{
+  "args": [
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer"
+      },
+      "name": "path",
+      "type": "ptr"
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer",
+        "values": [
+          "system.posix_acl_access\u0000",
+          "system.posix_acl_default\u0000"
+        ]
+      },
+      "name": "name",
+      "type": "ptr"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "fields": [
+              {
+                "name": "a_version",
+                "size": 4,
+                "type": "const",
+                "value": 2
+              }
+            ],
+            "name": "header",
+            "size": 4,
+            "type": "struct",
+            "type_name": "posix_acl_xattr_header_AIXCC_FUZZ_posix_acl_xattr_header"
+          },
+          {
+            "fields": [
+              {
+                "name": "e_tag",
+                "size": 2,
+                "type": "const",
+                "value": 1
+              },
+              {
+                "name": "e_perm",
+                "size": 2,
+                "type": "flags"
+              },
+              {
+                "name": "e_id",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "user_obj",
+            "size": 8,
+            "type": "struct",
+            "type_name": "posix_acl_xattr_entry_AIXCC_FUZZ_posix_acl_xattr_entry_ACL_USER_OBJ__const_0__int32__"
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "e_tag",
+                  "size": 2,
+                  "type": "const",
+                  "value": 2
+                },
+                {
+                  "name": "e_perm",
+                  "size": 2,
+                  "type": "flags"
+                },
+                {
+                  "name": "e_id",
+                  "resource_ctors": [],
+                  "resource_type_name": "uid",
+                  "size": 4,
+                  "type": "resource"
+                }
+              ],
+              "size": 8,
+              "type": "struct",
+              "type_name": "posix_acl_xattr_entry_AIXCC_FUZZ_posix_acl_xattr_entry_ACL_USER__uid_"
+            },
+            "name": "users",
+            "type": "array"
+          },
+          {
+            "fields": [
+              {
+                "name": "e_tag",
+                "size": 2,
+                "type": "const",
+                "value": 4
+              },
+              {
+                "name": "e_perm",
+                "size": 2,
+                "type": "flags"
+              },
+              {
+                "name": "e_id",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "group_obj",
+            "size": 8,
+            "type": "struct",
+            "type_name": "posix_acl_xattr_entry_AIXCC_FUZZ_posix_acl_xattr_entry_ACL_GROUP_OBJ__const_0__int32__"
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "e_tag",
+                  "size": 2,
+                  "type": "const",
+                  "value": 8
+                },
+                {
+                  "name": "e_perm",
+                  "size": 2,
+                  "type": "flags"
+                },
+                {
+                  "name": "e_id",
+                  "resource_ctors": [],
+                  "resource_type_name": "gid",
+                  "size": 4,
+                  "type": "resource"
+                }
+              ],
+              "size": 8,
+              "type": "struct",
+              "type_name": "posix_acl_xattr_entry_AIXCC_FUZZ_posix_acl_xattr_entry_ACL_GROUP__gid_"
+            },
+            "name": "groups",
+            "type": "array"
+          },
+          {
+            "fields": [
+              {
+                "name": "e_tag",
+                "size": 2,
+                "type": "const",
+                "value": 16
+              },
+              {
+                "name": "e_perm",
+                "size": 2,
+                "type": "flags"
+              },
+              {
+                "name": "e_id",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "mask",
+            "size": 8,
+            "type": "struct",
+            "type_name": "posix_acl_xattr_entry_AIXCC_FUZZ_posix_acl_xattr_entry_ACL_MASK__const_0__int32__"
+          },
+          {
+            "fields": [
+              {
+                "name": "e_tag",
+                "size": 2,
+                "type": "const",
+                "value": 32
+              },
+              {
+                "name": "e_perm",
+                "size": 2,
+                "type": "flags"
+              },
+              {
+                "name": "e_id",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "other",
+            "size": 8,
+            "type": "struct",
+            "type_name": "posix_acl_xattr_entry_AIXCC_FUZZ_posix_acl_xattr_entry_ACL_OTHER__const_0__int32__"
+          }
+        ],
+        "type": "struct",
+        "type_name": "xattr_system_posix_acl_access_AIXCC_FUZZ_xattr_system_posix_acl_access"
+      },
+      "name": "val",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "val",
+      "type": "len"
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "flags"
+    }
+  ],
+  "name": "setxattr$system_posix_acl"
+}

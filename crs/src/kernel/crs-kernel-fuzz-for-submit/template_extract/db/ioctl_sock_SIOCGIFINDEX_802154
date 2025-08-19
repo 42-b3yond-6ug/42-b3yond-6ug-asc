@@ -1,0 +1,100 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 16
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 16
+                        }
+                    ],
+                    "name": "socket$nl_generic"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 16
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 16
+                        }
+                    ],
+                    "name": "socket$nl_generic"
+                }
+            ],
+            "resource_type_name": "sock_nl_generic_init",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 35123
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "ifr_ifrn",
+                        "size": 16,
+                        "type": "buffer",
+                        "values": [
+                            "wpan0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                            "wpan1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                            "wpan3\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                            "wpan4\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                        ]
+                    },
+                    {
+                        "name": "elem",
+                        "resource_ctors": [],
+                        "resource_type_name": "ieee802154_ifindex",
+                        "size": 4,
+                        "type": "resource"
+                    },
+                    {
+                        "name": "",
+                        "size": 20,
+                        "type": "const",
+                        "value": 0
+                    }
+                ],
+                "size": 40,
+                "type": "struct",
+                "type_name": "ifreq_dev_t_AIXCC_FUZZ_ifreq_dev_t_ieee802154_dev_names__ieee802154_ifindex_"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$sock_SIOCGIFINDEX_802154"
+}

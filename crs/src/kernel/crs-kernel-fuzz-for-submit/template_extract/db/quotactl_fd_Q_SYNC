@@ -1,0 +1,34 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "flags",
+      "values": [
+        18446744071562068224,
+        18446744071562068225,
+        18446744071562068226
+      ]
+    },
+    {
+      "name": "id",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "name": "addr",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    }
+  ],
+  "name": "quotactl_fd$Q_SYNC"
+}

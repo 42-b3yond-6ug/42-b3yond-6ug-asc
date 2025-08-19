@@ -1,0 +1,165 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 11,
+                "type": "buffer",
+                "values": [
+                  "/dev/iommu\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$iommufd"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 11,
+                "type": "buffer",
+                "values": [
+                  "/dev/iommu\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$iommufd"
+        }
+      ],
+      "resource_type_name": "fd_iommufd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 15241
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "size",
+            "offset": false,
+            "size": 4,
+            "sizeof": "parent",
+            "type": "len"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "dev_id",
+            "resource_ctors": [],
+            "resource_type_name": "device_handle",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "pt_id",
+            "resource_ctors": [],
+            "resource_type_name": "ioas_handle",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "out_hwpt_id",
+            "resource_ctors": [],
+            "resource_type_name": "hwpt_handle",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "__reserved",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "data_type",
+            "size": 4,
+            "type": "const",
+            "value": 57005
+          },
+          {
+            "name": "data_len",
+            "offset": false,
+            "size": 4,
+            "sizeof": "uptr",
+            "type": "len"
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "iotlb",
+                  "size": 4,
+                  "type": "const",
+                  "value": 195935983
+                }
+              ],
+              "size": 4,
+              "type": "struct",
+              "type_name": "iommu_hwpt_selftest_AIXCC_FUZZ_iommu_hwpt_selftest"
+            },
+            "name": "uptr",
+            "type": "ptr"
+          }
+        ],
+        "size": 40,
+        "type": "struct",
+        "type_name": "iommu_hwpt_alloc_AIXCC_FUZZ_iommu_hwpt_alloc_IOMMU_HWPT_DATA_SELFTEST__iommu_hwpt_selftest_"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$IOMMU_HWPT_ALLOC$TEST"
+}

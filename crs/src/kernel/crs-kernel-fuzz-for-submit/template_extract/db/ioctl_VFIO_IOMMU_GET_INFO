@@ -1,0 +1,210 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 15,
+                "type": "buffer",
+                "values": [
+                  "/dev/vfio/vfio\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$vfio"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 15,
+                "type": "buffer",
+                "values": [
+                  "/dev/vfio/vfio\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$vfio"
+        }
+      ],
+      "resource_type_name": "fd_vfio",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 15216
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "argsz",
+            "offset": false,
+            "size": 4,
+            "sizeof": "parent",
+            "type": "len"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "iova_pgsizes",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "cap_offset",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "fields": [
+              {
+                "fields": [
+                  {
+                    "name": "id",
+                    "size": 2,
+                    "type": "int"
+                  },
+                  {
+                    "name": "version",
+                    "size": 2,
+                    "type": "int"
+                  },
+                  {
+                    "name": "next",
+                    "size": 2,
+                    "type": "int"
+                  }
+                ],
+                "name": "header",
+                "size": 6,
+                "type": "struct",
+                "type_name": "vfio_info_cap_header_AIXCC_FUZZ_vfio_info_cap_header"
+              },
+              {
+                "name": "",
+                "size": 2,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "avail",
+                "size": 4,
+                "type": "int"
+              }
+            ],
+            "name": "cap1",
+            "size": 12,
+            "type": "struct",
+            "type_name": "vfio_iommu_type1_info_dma_avail_AIXCC_FUZZ_vfio_iommu_type1_info_dma_avail"
+          },
+          {
+            "fields": [
+              {
+                "name": "header",
+                "size": 6,
+                "type": "struct",
+                "type_name": "vfio_info_cap_header_AIXCC_FUZZ_vfio_info_cap_header"
+              },
+              {
+                "name": "",
+                "size": 2,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "nr_iovs",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "reserved",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "elem": {
+                  "fields": [
+                    {
+                      "name": "start",
+                      "size": 8,
+                      "type": "int"
+                    },
+                    {
+                      "name": "end",
+                      "size": 8,
+                      "type": "int"
+                    }
+                  ],
+                  "size": 16,
+                  "type": "struct",
+                  "type_name": "vfio_iova_range_AIXCC_FUZZ_vfio_iova_range"
+                },
+                "name": "iova_ranges",
+                "type": "array"
+              }
+            ],
+            "name": "cap2",
+            "type": "struct",
+            "type_name": "vfio_iommu_type1_info_cap_iova_range_AIXCC_FUZZ_vfio_iommu_type1_info_cap_iova_range"
+          }
+        ],
+        "type": "struct",
+        "type_name": "vfio_iommu_type1_info_AIXCC_FUZZ_vfio_iommu_type1_info"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$VFIO_IOMMU_GET_INFO"
+}

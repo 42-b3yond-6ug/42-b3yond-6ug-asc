@@ -1,0 +1,152 @@
+{
+    "<START>": [
+        [
+            "<XML_FILES>"
+        ]
+    ],
+    "<XML_FILES>": [
+        [
+            "<XML_FILE>"
+        ],
+        [
+            "<XML_FILE>",
+            "<XML_FILES>"
+        ]
+    ],
+    "<XML_FILE>": [
+        [
+            "<XML_DECLARATION>",
+            "<XML_ELEMENTS>"
+        ]
+    ],
+    "<XML_DECLARATION>": [
+        [
+            "<?xml version=\"1.0\" encoding=\"UTF-8\"?>",
+            "<XML_CONTENT>"
+        ]
+    ],
+    "<XML_ELEMENTS>": [
+        [
+            "<XML_ELEMENT>"
+        ],
+        [
+            "<XML_ELEMENT>",
+            "<XML_ELEMENTS>"
+        ]
+    ],
+    "<XML_ELEMENT>": [
+        [
+            "<START_TAG>",
+            "<XML_CONTENT>",
+            "<END_TAG>"
+        ],
+        [
+            "<SELF_CLOSING_TAG>"
+        ]
+    ],
+    "<START_TAG>": [
+        [
+            "<OPEN_TAG>",
+            "<ELEMENT_NAME>",
+            "<ATTRIBUTES>",
+            "<CLOSE_TAG>"
+        ]
+    ],
+    "<END_TAG>": [
+        [
+            "<OPEN_END_TAG>",
+            "<ELEMENT_NAME>",
+            "<CLOSE_TAG>"
+        ]
+    ],
+    "<SELF_CLOSING_TAG>": [
+        [
+            "<OPEN_TAG>",
+            "<ELEMENT_NAME>",
+            "<ATTRIBUTES>",
+            "<CLOSE_SELF_CLOSING_TAG>"
+        ]
+    ],
+    "<OPEN_TAG>": [
+        [
+            "<"
+        ],
+        [
+            "<"
+        ]
+    ],
+    "<CLOSE_TAG>": [
+        [
+            ">"
+        ],
+        [
+            ">"
+        ]
+    ],
+    "<OPEN_END_TAG>": [
+        [
+            "</"
+        ],
+        [
+            "</"
+        ]
+    ],
+    "<CLOSE_SELF_CLOSING_TAG>": [
+        [
+            "/>"
+        ],
+        [
+            "/>"
+        ]
+    ],
+    "<ELEMENT_NAME>": [
+        [
+            "elementName"
+        ],
+        [
+            "anotherElement"
+        ]
+    ],
+    "<ATTRIBUTES>": [
+        [
+            "<ATTRIBUTE>"
+        ],
+        [
+            "<ATTRIBUTE>",
+            "<ATTRIBUTES>"
+        ]
+    ],
+    "<ATTRIBUTE>": [
+        [
+            " attributeName=\"attributeValue\""
+        ]
+    ],
+    "<XML_CONTENT>": [
+        [
+            "<XML_TEXT>"
+        ],
+        [
+            "<XML_CDATA>"
+        ],
+        [
+            "<XML_ELEMENT>",
+            "<XML_CONTENT>"
+        ]
+    ],
+    "<XML_TEXT>": [
+        [
+            "Some plain text."
+        ],
+        [
+            " Another text."
+        ],
+        [
+            " "
+        ]
+    ],
+    "<XML_CDATA>": [
+        [
+            "<![CDATA[Some unparsed data]]>"
+        ]
+    ]
+}

@@ -1,0 +1,28 @@
+{
+    "args": [
+        {
+            "type": "int",
+            "size": 8
+        },
+        {
+            "elem": {
+                "size": 12,
+                "type": "buffer",
+                "values": [
+                    "/dev/media#\u0000"
+                ]
+            },
+            "name": "dev",
+            "type": "ptr"
+        },
+        {
+            "type": "int",
+            "size": 8
+        },
+        {
+            "type": "int",
+            "size": 8
+        }
+    ],
+    "name": "openat$media"
+}

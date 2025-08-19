@@ -1,0 +1,23 @@
+{
+  "args": [
+    {
+      "name": "domain",
+      "size": 8,
+      "type": "const",
+      "value": 16
+    },
+    {
+      "name": "type",
+      "size": 8,
+      "type": "const",
+      "value": 3
+    },
+    {
+      "name": "proto",
+      "size": 4,
+      "type": "const",
+      "value": 16
+    }
+  ],
+  "name": "socket$nl_generic"
+}

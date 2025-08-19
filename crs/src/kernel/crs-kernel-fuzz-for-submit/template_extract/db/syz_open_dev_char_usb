@@ -1,0 +1,22 @@
+{
+  "args": [
+    {
+      "name": "dev",
+      "size": 8,
+      "type": "const",
+      "value": 12
+    },
+    {
+      "name": "major",
+      "size": 8,
+      "type": "const",
+      "value": 180
+    },
+    {
+      "name": "minor",
+      "size": 8,
+      "type": "int"
+    }
+  ],
+  "name": "syz_open_dev$char_usb"
+}

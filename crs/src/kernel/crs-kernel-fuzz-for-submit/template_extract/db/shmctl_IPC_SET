@@ -1,0 +1,149 @@
+{
+  "args": [
+    {
+      "name": "shmid",
+      "resource_ctors": [],
+      "resource_type_name": "ipc_shm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 1
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "fields": [
+              {
+                "name": "key",
+                "size": 4,
+                "type": "proc"
+              },
+              {
+                "name": "uid",
+                "resource_ctors": [],
+                "resource_type_name": "uid",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "gid",
+                "resource_ctors": [],
+                "resource_type_name": "gid",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "cuid",
+                "resource_ctors": [],
+                "resource_type_name": "uid",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "cgid",
+                "resource_ctors": [],
+                "resource_type_name": "gid",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "mode",
+                "size": 4,
+                "type": "flags"
+              },
+              {
+                "name": "seq",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "name": "",
+                "size": 2,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "shm_perm",
+            "size": 28,
+            "type": "struct",
+            "type_name": "ipc_perm_AIXCC_FUZZ_ipc_perm"
+          },
+          {
+            "name": "shm_segsz",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "shm_atime",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "shm_dtime",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "shm_ctime",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "shm_cpid",
+            "resource_ctors": [],
+            "resource_type_name": "pid",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "shm_lpid",
+            "resource_ctors": [],
+            "resource_type_name": "pid",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "shm_nattch",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "shm_unused",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "shm_unused2",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "shm_unused3",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 88,
+        "type": "struct",
+        "type_name": "shmid_ds_AIXCC_FUZZ_shmid_ds"
+      },
+      "name": "buf",
+      "type": "ptr"
+    }
+  ],
+  "name": "shmctl$IPC_SET"
+}

@@ -1,0 +1,148 @@
+{
+  "args": [
+    {
+      "elem": {
+        "size": 6,
+        "type": "buffer",
+        "values": [
+          "logon\u0000"
+        ]
+      },
+      "name": "type",
+      "type": "ptr"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "prefix",
+            "size": 8,
+            "type": "buffer",
+            "values": [
+              "fscrypt:"
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "elem": {
+                  "size": 1,
+                  "type": "flags",
+                  "values": [
+                    48,
+                    49,
+                    50,
+                    51,
+                    52,
+                    53,
+                    54,
+                    55,
+                    56,
+                    57,
+                    97,
+                    98,
+                    99,
+                    100,
+                    101,
+                    102
+                  ]
+                },
+                "name": "auto",
+                "type": "array"
+              },
+              {
+                "name": "desc1",
+                "size": 16,
+                "type": "buffer",
+                "values": [
+                  "0000111122223333"
+                ]
+              },
+              {
+                "name": "desc2",
+                "size": 16,
+                "type": "buffer",
+                "values": [
+                  "e355a76a11a1be18"
+                ]
+              },
+              {
+                "name": "desc3",
+                "size": 16,
+                "type": "buffer",
+                "values": [
+                  "e8dab99234bb312e"
+                ]
+              },
+              {
+                "name": "desc4",
+                "size": 16,
+                "type": "buffer",
+                "values": [
+                  "85baa174f0cb1142"
+                ]
+              }
+            ],
+            "name": "descriptor",
+            "size": 16,
+            "type": "union",
+            "type_name": "fscrypt_key_descriptor_hex_AIXCC_FUZZ_fscrypt_key_descriptor_hex"
+          },
+          {
+            "name": "nil",
+            "size": 1,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 25,
+        "type": "struct",
+        "type_name": "fscrypt_v1_key_description_AIXCC_FUZZ_fscrypt_v1_key_description"
+      },
+      "name": "desc",
+      "type": "ptr"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "mode",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "raw",
+            "size": 64,
+            "type": "buffer"
+          },
+          {
+            "name": "size",
+            "size": 4,
+            "type": "int"
+          }
+        ],
+        "size": 72,
+        "type": "struct",
+        "type_name": "fscrypt_v1_key_payload_AIXCC_FUZZ_fscrypt_v1_key_payload"
+      },
+      "name": "payload",
+      "type": "ptr"
+    },
+    {
+      "name": "paylen",
+      "offset": false,
+      "size": 8,
+      "sizeof": "payload",
+      "type": "len"
+    },
+    {
+      "name": "keyring",
+      "resource_ctors": [],
+      "resource_type_name": "keyring",
+      "size": 4,
+      "type": "resource"
+    }
+  ],
+  "name": "add_key$fscrypt_v1"
+}

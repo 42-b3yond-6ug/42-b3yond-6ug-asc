@@ -1,0 +1,63 @@
+{
+  "args": [
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer"
+      },
+      "name": "path",
+      "type": "ptr"
+    },
+    {
+      "elem": {
+        "size": 22,
+        "type": "buffer",
+        "values": [
+          "trusted.overlay.nlink\u0000"
+        ]
+      },
+      "name": "name",
+      "type": "ptr"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "prefix",
+            "size": 2,
+            "type": "buffer",
+            "values": [
+              "U+",
+              "U-",
+              "L+",
+              "L-"
+            ]
+          },
+          {
+            "name": "num",
+            "size": 20,
+            "type": "int"
+          }
+        ],
+        "size": 22,
+        "type": "struct",
+        "type_name": "xattr_overlay_nlink_AIXCC_FUZZ_xattr_overlay_nlink"
+      },
+      "name": "val",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "val",
+      "type": "len"
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "flags"
+    }
+  ],
+  "name": "setxattr$trusted_overlay_nlink"
+}

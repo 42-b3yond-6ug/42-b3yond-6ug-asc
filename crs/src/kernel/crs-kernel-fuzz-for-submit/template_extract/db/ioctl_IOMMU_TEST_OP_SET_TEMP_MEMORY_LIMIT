@@ -1,0 +1,132 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 11,
+                "type": "buffer",
+                "values": [
+                  "/dev/iommu\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$iommufd"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 11,
+                "type": "buffer",
+                "values": [
+                  "/dev/iommu\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$iommufd"
+        }
+      ],
+      "resource_type_name": "fd_iommufd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 15264
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "size",
+            "offset": false,
+            "size": 4,
+            "sizeof": "parent",
+            "type": "len"
+          },
+          {
+            "name": "op",
+            "size": 4,
+            "type": "const",
+            "value": 9
+          },
+          {
+            "name": "id",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "__reserved",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "limit",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "",
+            "size": 52,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 72,
+        "type": "struct",
+        "type_name": "iommu_test_cmd_memory_limit_AIXCC_FUZZ_iommu_test_cmd_memory_limit"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$IOMMU_TEST_OP_SET_TEMP_MEMORY_LIMIT"
+}

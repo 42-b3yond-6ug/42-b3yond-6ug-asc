@@ -1,0 +1,257 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 262
+            }
+          ],
+          "name": "socket$inet_mptcp"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 262
+            }
+          ],
+          "name": "socket$inet_mptcp"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 43
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$inet_smc"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 43
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$inet_smc"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$inet_tcp"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$inet_tcp"
+        }
+      ],
+      "resource_type_name": "sock_tcp",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "level",
+      "size": 4,
+      "type": "const",
+      "value": 6
+    },
+    {
+      "name": "optname",
+      "size": 4,
+      "type": "const",
+      "value": 35
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "address",
+            "size": 8,
+            "type": "vma"
+          },
+          {
+            "name": "length",
+            "offset": false,
+            "size": 4,
+            "sizeof": "address",
+            "type": "len"
+          },
+          {
+            "name": "recv_skip_hint",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "inq",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "err",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "elem": {
+              "size": -1,
+              "type": "buffer"
+            },
+            "name": "copybuf_address",
+            "type": "ptr"
+          },
+          {
+            "name": "copybuf_len",
+            "offset": false,
+            "size": 4,
+            "sizeof": "copybuf_address",
+            "type": "len"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "elem": {
+              "size": -1,
+              "type": "buffer"
+            },
+            "name": "msg_control",
+            "type": "ptr"
+          },
+          {
+            "name": "msg_controllen",
+            "offset": false,
+            "size": 8,
+            "sizeof": "msg_control",
+            "type": "len"
+          },
+          {
+            "name": "msg_flags",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "reserved",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 64,
+        "type": "struct",
+        "type_name": "tcp_zerocopy_receive_AIXCC_FUZZ_tcp_zerocopy_receive"
+      },
+      "name": "optval",
+      "type": "ptr"
+    },
+    {
+      "elem": {
+        "offset": false,
+        "size": 4,
+        "sizeof": "optval",
+        "type": "len"
+      },
+      "name": "optlen",
+      "type": "ptr"
+    }
+  ],
+  "name": "getsockopt$inet_tcp_TCP_ZEROCOPY_RECEIVE"
+}

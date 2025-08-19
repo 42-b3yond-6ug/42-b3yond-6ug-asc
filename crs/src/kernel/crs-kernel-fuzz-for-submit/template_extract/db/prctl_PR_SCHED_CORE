@@ -1,0 +1,42 @@
+{
+  "args": [
+    {
+      "name": "option",
+      "size": 8,
+      "type": "const",
+      "value": 62
+    },
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "int"
+    },
+    {
+      "name": "pid",
+      "resource_ctors": [],
+      "resource_type_name": "pid",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "type",
+      "size": 8,
+      "type": "flags",
+      "values": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "elem": {
+        "size": 8,
+        "type": "int"
+      },
+      "name": "uaddr",
+      "type": "ptr"
+    }
+  ],
+  "name": "prctl$PR_SCHED_CORE"
+}

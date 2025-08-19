@@ -1,0 +1,162 @@
+{
+  "args": [
+    {
+      "name": "domain",
+      "size": 8,
+      "type": "const",
+      "value": 30
+    },
+    {
+      "name": "type",
+      "size": 8,
+      "type": "flags",
+      "values": [
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "name": "proto",
+      "size": 4,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "fd0",
+            "resource_ctors": [
+              {
+                "args": [
+                  {
+                    "name": "domain",
+                    "size": 8,
+                    "type": "const",
+                    "value": 30
+                  },
+                  {
+                    "name": "type",
+                    "size": 8,
+                    "type": "flags",
+                    "values": [
+                      2,
+                      2,
+                      5
+                    ]
+                  },
+                  {
+                    "name": "proto",
+                    "size": 4,
+                    "type": "const",
+                    "value": 0
+                  }
+                ],
+                "name": "socket$tipc"
+              },
+              {
+                "args": [
+                  {
+                    "name": "domain",
+                    "size": 8,
+                    "type": "const",
+                    "value": 30
+                  },
+                  {
+                    "name": "type",
+                    "size": 8,
+                    "type": "flags",
+                    "values": [
+                      2,
+                      2,
+                      5
+                    ]
+                  },
+                  {
+                    "name": "proto",
+                    "size": 4,
+                    "type": "const",
+                    "value": 0
+                  }
+                ],
+                "name": "socket$tipc"
+              }
+            ],
+            "resource_type_name": "sock_tipc",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "fd1",
+            "resource_ctors": [
+              {
+                "args": [
+                  {
+                    "name": "domain",
+                    "size": 8,
+                    "type": "const",
+                    "value": 30
+                  },
+                  {
+                    "name": "type",
+                    "size": 8,
+                    "type": "flags",
+                    "values": [
+                      2,
+                      2,
+                      5
+                    ]
+                  },
+                  {
+                    "name": "proto",
+                    "size": 4,
+                    "type": "const",
+                    "value": 0
+                  }
+                ],
+                "name": "socket$tipc"
+              },
+              {
+                "args": [
+                  {
+                    "name": "domain",
+                    "size": 8,
+                    "type": "const",
+                    "value": 30
+                  },
+                  {
+                    "name": "type",
+                    "size": 8,
+                    "type": "flags",
+                    "values": [
+                      2,
+                      2,
+                      5
+                    ]
+                  },
+                  {
+                    "name": "proto",
+                    "size": 4,
+                    "type": "const",
+                    "value": 0
+                  }
+                ],
+                "name": "socket$tipc"
+              }
+            ],
+            "resource_type_name": "sock_tipc",
+            "size": 4,
+            "type": "resource"
+          }
+        ],
+        "size": 8,
+        "type": "struct",
+        "type_name": "tipc_pair_AIXCC_FUZZ_tipc_pair"
+      },
+      "name": "fds",
+      "type": "ptr"
+    }
+  ],
+  "name": "socketpair$tipc"
+}

@@ -1,0 +1,99 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 68,
+                "type": "buffer",
+                "values": [
+                  "/sys/kernel/mm/transparent_hugepage/khugepaged/scan_sleep_millisecs\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$khugepaged_scan"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 68,
+                "type": "buffer",
+                "values": [
+                  "/sys/kernel/mm/transparent_hugepage/khugepaged/scan_sleep_millisecs\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$khugepaged_scan"
+        }
+      ],
+      "resource_type_name": "fd_khugepaged_scan",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "size": 8,
+        "type": "buffer",
+        "values": [
+          "1000000\u0000"
+        ]
+      },
+      "name": "val",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "val",
+      "type": "len"
+    }
+  ],
+  "name": "write$khugepaged_scan"
+}

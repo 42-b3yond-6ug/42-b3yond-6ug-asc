@@ -1,0 +1,226 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 36
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 2
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "socket$802154_dgram"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 36
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 2
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "socket$802154_dgram"
+                }
+            ],
+            "resource_type_name": "sock_802154_dgram",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "family",
+                        "size": 2,
+                        "type": "const",
+                        "value": 36
+                    },
+                    {
+                        "name": "",
+                        "size": 2,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "candidates": [
+                            {
+                                "fields": [
+                                    {
+                                        "name": "addr_type",
+                                        "size": 4,
+                                        "type": "const",
+                                        "value": 0
+                                    },
+                                    {
+                                        "name": "pan_id",
+                                        "size": 2,
+                                        "type": "flags",
+                                        "values": [
+                                            0,
+                                            1,
+                                            2,
+                                            3,
+                                            65535
+                                        ]
+                                    },
+                                    {
+                                        "name": "addr",
+                                        "size": 0,
+                                        "type": "buffer"
+                                    },
+                                    {
+                                        "name": "",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 0
+                                    }
+                                ],
+                                "name": "none",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "ieee802154_addr_sa_t_AIXCC_FUZZ_ieee802154_addr_sa_t_IEEE802154_ADDR_NONE__void_"
+                            },
+                            {
+                                "fields": [
+                                    {
+                                        "name": "addr_type",
+                                        "size": 4,
+                                        "type": "const",
+                                        "value": 2
+                                    },
+                                    {
+                                        "name": "pan_id",
+                                        "size": 2,
+                                        "type": "flags",
+                                        "values": [
+                                            0,
+                                            1,
+                                            2,
+                                            3,
+                                            65535
+                                        ]
+                                    },
+                                    {
+                                        "name": "addr",
+                                        "size": 2,
+                                        "type": "flags",
+                                        "values": [
+                                            0,
+                                            43680,
+                                            43681,
+                                            43682,
+                                            43683,
+                                            65534,
+                                            65535
+                                        ]
+                                    }
+                                ],
+                                "name": "short",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "ieee802154_addr_sa_t_AIXCC_FUZZ_ieee802154_addr_sa_t_IEEE802154_ADDR_SHORT__flags_ieee802154_short_addr__int16__"
+                            },
+                            {
+                                "fields": [
+                                    {
+                                        "name": "addr_type",
+                                        "size": 4,
+                                        "type": "const",
+                                        "value": 3
+                                    },
+                                    {
+                                        "name": "pan_id",
+                                        "size": 2,
+                                        "type": "flags",
+                                        "values": [
+                                            0,
+                                            1,
+                                            2,
+                                            3,
+                                            65535
+                                        ]
+                                    },
+                                    {
+                                        "fields": [
+                                            {
+                                                "name": "val",
+                                                "size": 8,
+                                                "type": "flags",
+                                                "values": [
+                                                    0,
+                                                    12297829382472990722,
+                                                    12297829382472990978,
+                                                    12297829382472991234,
+                                                    12297829382472991490
+                                                ]
+                                            }
+                                        ],
+                                        "name": "addr",
+                                        "size": 8,
+                                        "type": "struct",
+                                        "type_name": "ieee802154_hwaddr_AIXCC_FUZZ_ieee802154_hwaddr"
+                                    },
+                                    {
+                                        "name": "",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 0
+                                    }
+                                ],
+                                "name": "long",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "ieee802154_addr_sa_t_AIXCC_FUZZ_ieee802154_addr_sa_t_IEEE802154_ADDR_LONG__ieee802154_hwaddr_"
+                            }
+                        ],
+                        "name": "addr",
+                        "size": 16,
+                        "type": "union",
+                        "type_name": "ieee802154_addr_sa_AIXCC_FUZZ_ieee802154_addr_sa"
+                    }
+                ],
+                "size": 20,
+                "type": "struct",
+                "type_name": "sockaddr_ieee802154_AIXCC_FUZZ_sockaddr_ieee802154"
+            },
+            "name": "addr",
+            "type": "ptr"
+        },
+        {
+            "name": "len",
+            "offset": false,
+            "size": 8,
+            "sizeof": "addr",
+            "type": "len"
+        }
+    ],
+    "name": "bind$802154_dgram"
+}

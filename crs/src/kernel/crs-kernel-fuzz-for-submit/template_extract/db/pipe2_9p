@@ -1,0 +1,35 @@
+{
+  "args": [
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "rfd",
+            "resource_ctors": [],
+            "resource_type_name": "rfd9p",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "wfd",
+            "resource_ctors": [],
+            "resource_type_name": "wfd9p",
+            "size": 4,
+            "type": "resource"
+          }
+        ],
+        "size": 8,
+        "type": "struct",
+        "type_name": "pipe_9p_AIXCC_FUZZ_pipe_9p"
+      },
+      "name": "pipefd",
+      "type": "ptr"
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "flags"
+    }
+  ],
+  "name": "pipe2$9p"
+}

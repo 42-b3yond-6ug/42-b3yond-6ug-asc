@@ -1,0 +1,889 @@
+{
+  "args": [
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 18
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "elem": {
+              "fields": [
+                {
+                  "fields": [
+                    {
+                      "name": "magic",
+                      "size": 2,
+                      "type": "const",
+                      "value": 60319
+                    },
+                    {
+                      "name": "version",
+                      "size": 1,
+                      "type": "const",
+                      "value": 1
+                    },
+                    {
+                      "name": "flags",
+                      "size": 1,
+                      "type": "const",
+                      "value": 0
+                    },
+                    {
+                      "name": "hdr_len",
+                      "size": 4,
+                      "type": "const",
+                      "value": 24
+                    },
+                    {
+                      "name": "type_off",
+                      "size": 4,
+                      "type": "const",
+                      "value": 0
+                    },
+                    {
+                      "name": "type_len",
+                      "offset": false,
+                      "size": 4,
+                      "sizeof": "types",
+                      "type": "len"
+                    },
+                    {
+                      "name": "str_off",
+                      "offset": false,
+                      "size": 4,
+                      "sizeof": "types",
+                      "type": "len"
+                    },
+                    {
+                      "name": "str_len",
+                      "offset": false,
+                      "size": 4,
+                      "sizeof": "bpf_btf_program",
+                      "type": "len"
+                    },
+                    {
+                      "elem": {
+                        "candidates": [
+                          {
+                            "fields": [
+                              {
+                                "name": "name_off",
+                                "size": 4,
+                                "type": "int"
+                              },
+                              {
+                                "name": "info_vlen",
+                                "size": 2,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "info_pad",
+                                "size": 1,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "info_typ",
+                                "size": 1,
+                                "type": "const",
+                                "value": 1
+                              },
+                              {
+                                "name": "size",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "bits",
+                                "size": 1,
+                                "type": "int"
+                              },
+                              {
+                                "name": "pad",
+                                "size": 1,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "offset",
+                                "size": 1,
+                                "type": "int"
+                              },
+                              {
+                                "name": "encoding",
+                                "size": 1,
+                                "type": "flags"
+                              }
+                            ],
+                            "name": "int",
+                            "size": 16,
+                            "type": "struct",
+                            "type_name": "btf_type_int_AIXCC_FUZZ_btf_type_int"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "name_off",
+                                "size": 4,
+                                "type": "int"
+                              },
+                              {
+                                "name": "info_vlen",
+                                "size": 2,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "info_pad",
+                                "size": 1,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "info_typ",
+                                "size": 1,
+                                "type": "const",
+                                "value": 2
+                              },
+                              {
+                                "name": "type",
+                                "size": 4,
+                                "type": "int"
+                              }
+                            ],
+                            "name": "ptr",
+                            "size": 12,
+                            "type": "struct",
+                            "type_name": "btf_type_ref_t_AIXCC_FUZZ_btf_type_ref_t_BTF_KIND_PTR_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "name_off",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "info_vlen",
+                                "size": 2,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "info_pad",
+                                "size": 1,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "info_typ",
+                                "size": 1,
+                                "type": "const",
+                                "value": 3
+                              },
+                              {
+                                "name": "size",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "type",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "index_type",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "nelems",
+                                    "size": 4,
+                                    "type": "int"
+                                  }
+                                ],
+                                "name": "data",
+                                "size": 12,
+                                "type": "struct",
+                                "type_name": "btf_array_AIXCC_FUZZ_btf_array"
+                              }
+                            ],
+                            "name": "array",
+                            "size": 24,
+                            "type": "struct",
+                            "type_name": "btf_type_array_AIXCC_FUZZ_btf_type_array"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "name_off",
+                                "size": 4,
+                                "type": "int"
+                              },
+                              {
+                                "name": "info_vlen",
+                                "offset": false,
+                                "size": 2,
+                                "sizeof": "fields",
+                                "type": "len"
+                              },
+                              {
+                                "name": "info_pad",
+                                "size": 1,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "info_typ",
+                                "size": 0,
+                                "type": "const",
+                                "value": 4
+                              },
+                              {
+                                "name": "info_kflag",
+                                "size": 1,
+                                "type": "int"
+                              },
+                              {
+                                "name": "size",
+                                "size": 4,
+                                "type": "int"
+                              },
+                              {
+                                "elem": {
+                                  "fields": [
+                                    {
+                                      "name": "name_off",
+                                      "size": 4,
+                                      "type": "int"
+                                    },
+                                    {
+                                      "name": "type",
+                                      "size": 4,
+                                      "type": "int"
+                                    },
+                                    {
+                                      "name": "offset",
+                                      "size": 4,
+                                      "type": "int"
+                                    }
+                                  ],
+                                  "size": 12,
+                                  "type": "struct",
+                                  "type_name": "btf_member_AIXCC_FUZZ_btf_member"
+                                },
+                                "name": "fields",
+                                "type": "array"
+                              }
+                            ],
+                            "name": "struct",
+                            "type": "struct",
+                            "type_name": "btf_type_struct_t_AIXCC_FUZZ_btf_type_struct_t_BTF_KIND_STRUCT_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "name_off",
+                                "size": 4,
+                                "type": "int"
+                              },
+                              {
+                                "name": "info_vlen",
+                                "offset": false,
+                                "size": 2,
+                                "sizeof": "fields",
+                                "type": "len"
+                              },
+                              {
+                                "name": "info_pad",
+                                "size": 1,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "info_typ",
+                                "size": 0,
+                                "type": "const",
+                                "value": 5
+                              },
+                              {
+                                "name": "info_kflag",
+                                "size": 1,
+                                "type": "int"
+                              },
+                              {
+                                "name": "size",
+                                "size": 4,
+                                "type": "int"
+                              },
+                              {
+                                "elem": {
+                                  "size": 12,
+                                  "type": "struct",
+                                  "type_name": "btf_member_AIXCC_FUZZ_btf_member"
+                                },
+                                "name": "fields",
+                                "type": "array"
+                              }
+                            ],
+                            "name": "union",
+                            "type": "struct",
+                            "type_name": "btf_type_struct_t_AIXCC_FUZZ_btf_type_struct_t_BTF_KIND_UNION_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "name_off",
+                                "size": 4,
+                                "type": "int"
+                              },
+                              {
+                                "name": "info_vlen",
+                                "offset": false,
+                                "size": 2,
+                                "sizeof": "values",
+                                "type": "len"
+                              },
+                              {
+                                "name": "info_pad",
+                                "size": 1,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "info_typ",
+                                "size": 1,
+                                "type": "const",
+                                "value": 6
+                              },
+                              {
+                                "name": "size",
+                                "size": 4,
+                                "type": "const",
+                                "value": 4
+                              },
+                              {
+                                "elem": {
+                                  "fields": [
+                                    {
+                                      "name": "name_off",
+                                      "size": 4,
+                                      "type": "int"
+                                    },
+                                    {
+                                      "name": "val",
+                                      "size": 4,
+                                      "type": "int"
+                                    }
+                                  ],
+                                  "size": 8,
+                                  "type": "struct",
+                                  "type_name": "btf_enum_AIXCC_FUZZ_btf_enum"
+                                },
+                                "name": "values",
+                                "type": "array"
+                              }
+                            ],
+                            "name": "enum",
+                            "type": "struct",
+                            "type_name": "btf_type_enum_AIXCC_FUZZ_btf_type_enum"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "name_off",
+                                "size": 4,
+                                "type": "int"
+                              },
+                              {
+                                "name": "info_vlen",
+                                "size": 2,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "info_pad",
+                                "size": 1,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "info_typ",
+                                "size": 1,
+                                "type": "const",
+                                "value": 7
+                              },
+                              {
+                                "name": "size",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                              }
+                            ],
+                            "name": "fwd",
+                            "size": 12,
+                            "type": "struct",
+                            "type_name": "btf_type_fwd_AIXCC_FUZZ_btf_type_fwd"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "name_off",
+                                "size": 4,
+                                "type": "int"
+                              },
+                              {
+                                "name": "info_vlen",
+                                "size": 2,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "info_pad",
+                                "size": 1,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "info_typ",
+                                "size": 1,
+                                "type": "const",
+                                "value": 8
+                              },
+                              {
+                                "name": "type",
+                                "size": 4,
+                                "type": "int"
+                              }
+                            ],
+                            "name": "typedef",
+                            "size": 12,
+                            "type": "struct",
+                            "type_name": "btf_type_ref_t_AIXCC_FUZZ_btf_type_ref_t_BTF_KIND_TYPEDEF_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "name_off",
+                                "size": 4,
+                                "type": "int"
+                              },
+                              {
+                                "name": "info_vlen",
+                                "size": 2,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "info_pad",
+                                "size": 1,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "info_typ",
+                                "size": 1,
+                                "type": "const",
+                                "value": 9
+                              },
+                              {
+                                "name": "type",
+                                "size": 4,
+                                "type": "int"
+                              }
+                            ],
+                            "name": "volatile",
+                            "size": 12,
+                            "type": "struct",
+                            "type_name": "btf_type_ref_t_AIXCC_FUZZ_btf_type_ref_t_BTF_KIND_VOLATILE_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "name_off",
+                                "size": 4,
+                                "type": "int"
+                              },
+                              {
+                                "name": "info_vlen",
+                                "size": 2,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "info_pad",
+                                "size": 1,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "info_typ",
+                                "size": 1,
+                                "type": "const",
+                                "value": 10
+                              },
+                              {
+                                "name": "type",
+                                "size": 4,
+                                "type": "int"
+                              }
+                            ],
+                            "name": "const",
+                            "size": 12,
+                            "type": "struct",
+                            "type_name": "btf_type_ref_t_AIXCC_FUZZ_btf_type_ref_t_BTF_KIND_CONST_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "name_off",
+                                "size": 4,
+                                "type": "int"
+                              },
+                              {
+                                "name": "info_vlen",
+                                "size": 2,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "info_pad",
+                                "size": 1,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "info_typ",
+                                "size": 1,
+                                "type": "const",
+                                "value": 11
+                              },
+                              {
+                                "name": "type",
+                                "size": 4,
+                                "type": "int"
+                              }
+                            ],
+                            "name": "restrict",
+                            "size": 12,
+                            "type": "struct",
+                            "type_name": "btf_type_ref_t_AIXCC_FUZZ_btf_type_ref_t_BTF_KIND_RESTRICT_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "name_off",
+                                "size": 4,
+                                "type": "int"
+                              },
+                              {
+                                "name": "info_vlen",
+                                "size": 2,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "info_pad",
+                                "size": 1,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "info_typ",
+                                "size": 1,
+                                "type": "const",
+                                "value": 12
+                              },
+                              {
+                                "name": "type",
+                                "size": 4,
+                                "type": "int"
+                              }
+                            ],
+                            "name": "func",
+                            "size": 12,
+                            "type": "struct",
+                            "type_name": "btf_type_func_AIXCC_FUZZ_btf_type_func"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "name_off",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "info_vlen",
+                                "offset": false,
+                                "size": 2,
+                                "sizeof": "params",
+                                "type": "len"
+                              },
+                              {
+                                "name": "info_pad",
+                                "size": 1,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "info_typ",
+                                "size": 1,
+                                "type": "const",
+                                "value": 13
+                              },
+                              {
+                                "name": "size",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "elem": {
+                                  "fields": [
+                                    {
+                                      "name": "name_off",
+                                      "size": 4,
+                                      "type": "int"
+                                    },
+                                    {
+                                      "name": "type",
+                                      "size": 4,
+                                      "type": "int"
+                                    }
+                                  ],
+                                  "size": 8,
+                                  "type": "struct",
+                                  "type_name": "btf_param_AIXCC_FUZZ_btf_param"
+                                },
+                                "name": "params",
+                                "type": "array"
+                              }
+                            ],
+                            "name": "func_proto",
+                            "type": "struct",
+                            "type_name": "btf_type_func_proto_AIXCC_FUZZ_btf_type_func_proto"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "name_off",
+                                "size": 4,
+                                "type": "int"
+                              },
+                              {
+                                "name": "info_vlen",
+                                "size": 2,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "info_pad",
+                                "size": 1,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "info_typ",
+                                "size": 1,
+                                "type": "const",
+                                "value": 14
+                              },
+                              {
+                                "name": "type",
+                                "size": 4,
+                                "type": "int"
+                              },
+                              {
+                                "name": "linkage",
+                                "size": 4,
+                                "type": "int"
+                              }
+                            ],
+                            "name": "var",
+                            "size": 16,
+                            "type": "struct",
+                            "type_name": "btf_type_var_AIXCC_FUZZ_btf_type_var"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "name_off",
+                                "size": 4,
+                                "type": "int"
+                              },
+                              {
+                                "name": "info_vlen",
+                                "offset": false,
+                                "size": 2,
+                                "sizeof": "secinfo",
+                                "type": "len"
+                              },
+                              {
+                                "name": "info_pad",
+                                "size": 1,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "info_typ",
+                                "size": 1,
+                                "type": "const",
+                                "value": 15
+                              },
+                              {
+                                "name": "size",
+                                "offset": false,
+                                "size": 4,
+                                "sizeof": "data",
+                                "type": "len"
+                              },
+                              {
+                                "elem": {
+                                  "fields": [
+                                    {
+                                      "name": "type",
+                                      "size": 4,
+                                      "type": "int"
+                                    },
+                                    {
+                                      "name": "offset",
+                                      "size": 4,
+                                      "type": "int"
+                                    },
+                                    {
+                                      "name": "size",
+                                      "size": 4,
+                                      "type": "int"
+                                    }
+                                  ],
+                                  "size": 12,
+                                  "type": "struct",
+                                  "type_name": "btf_var_secinfo_AIXCC_FUZZ_btf_var_secinfo"
+                                },
+                                "name": "secinfo",
+                                "type": "array"
+                              },
+                              {
+                                "name": "data",
+                                "size": -1,
+                                "type": "buffer"
+                              }
+                            ],
+                            "name": "datasec",
+                            "type": "struct",
+                            "type_name": "btf_type_datasec_AIXCC_FUZZ_btf_type_datasec"
+                          }
+                        ],
+                        "type": "union",
+                        "type_name": "btf_type_AIXCC_FUZZ_btf_type"
+                      },
+                      "name": "types",
+                      "type": "array"
+                    }
+                  ],
+                  "name": "header",
+                  "type": "struct",
+                  "type_name": "btf_header_AIXCC_FUZZ_btf_header"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "z0",
+                      "size": 1,
+                      "type": "const",
+                      "value": 0
+                    },
+                    {
+                      "elem": {
+                        "size": 1,
+                        "type": "flags",
+                        "values": [
+                          0,
+                          46,
+                          48,
+                          95,
+                          97
+                        ]
+                      },
+                      "name": "data",
+                      "type": "array"
+                    },
+                    {
+                      "name": "z1",
+                      "size": 1,
+                      "type": "const",
+                      "value": 0
+                    }
+                  ],
+                  "name": "strings",
+                  "type": "struct",
+                  "type_name": "bpf_btf_strings_AIXCC_FUZZ_bpf_btf_strings"
+                }
+              ],
+              "type": "struct",
+              "type_name": "bpf_btf_program_AIXCC_FUZZ_bpf_btf_program"
+            },
+            "name": "btf",
+            "type": "ptr"
+          },
+          {
+            "elem": {
+              "size": -1,
+              "type": "buffer"
+            },
+            "name": "btf_log_buf",
+            "type": "ptr"
+          },
+          {
+            "name": "btf_size",
+            "offset": false,
+            "size": 4,
+            "sizeof": "btf",
+            "type": "len"
+          },
+          {
+            "name": "btf_log_size",
+            "offset": false,
+            "size": 4,
+            "sizeof": "btf_log_buf",
+            "type": "len"
+          },
+          {
+            "name": "btf_log_level",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "btf_log_true_size",
+            "size": 4,
+            "type": "int"
+          }
+        ],
+        "size": 32,
+        "type": "struct",
+        "type_name": "bpf_btf_load_AIXCC_FUZZ_bpf_btf_load"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "arg",
+      "type": "len"
+    }
+  ],
+  "name": "bpf$BPF_BTF_LOAD"
+}

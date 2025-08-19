@@ -1,0 +1,44 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3221841430
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "policy_size",
+            "offset": false,
+            "size": 8,
+            "sizeof": "policy",
+            "type": "len"
+          },
+          {
+            "elem": {
+              "size": 1,
+              "type": "const",
+              "value": 0
+            },
+            "name": "policy",
+            "type": "array"
+          }
+        ],
+        "type": "struct",
+        "type_name": "fscrypt_get_policy_ex_arg_AIXCC_FUZZ_fscrypt_get_policy_ex_arg"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$FS_IOC_GET_ENCRYPTION_POLICY_EX"
+}

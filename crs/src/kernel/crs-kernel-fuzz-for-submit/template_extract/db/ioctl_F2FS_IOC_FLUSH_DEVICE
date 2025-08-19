@@ -1,0 +1,39 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074328842
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "dev_num",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "segments",
+            "size": 4,
+            "type": "int"
+          }
+        ],
+        "size": 8,
+        "type": "struct",
+        "type_name": "f2fs_flush_device_AIXCC_FUZZ_f2fs_flush_device"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$F2FS_IOC_FLUSH_DEVICE"
+}

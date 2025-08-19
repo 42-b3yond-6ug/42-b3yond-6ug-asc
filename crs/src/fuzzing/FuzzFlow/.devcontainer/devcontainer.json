@@ -1,0 +1,35 @@
+{
+    "name": "FuzzFlow",
+    "build": {
+        "dockerfile": "Dockerfile"
+    },
+    "workspaceFolder": "/workspaces/FuzzFlow",
+    "workspaceMount": "source=${localWorkspaceFolder},target=/workspaces/FuzzFlow,type=bind,consistency=cached,bind-propagation=rshared",
+    "features": {
+        "ghcr.io/devcontainers/features/docker-in-docker:2": {},
+        "ghcr.io/mikaello/devcontainer-features/modern-shell-utils:1.0.0": {},
+        "ghcr.io/devcontainers/features/common-utils:2": {
+            "installZsh": true,
+            "configureZshAsDefaultShell": true,
+            "installOhMyZsh": true,
+            "installOhMyZshConfig": true
+        },
+        "ghcr.io/devcontainers-contrib/features/zsh-plugins:0": {
+            "plugins": "zsh-autosuggestions zsh-completions zsh-syntax-highlighting",
+            "omzPlugins": "https://github.com/zsh-users/zsh-autosuggestions https://github.com/zsh-users/zsh-completions https://github.com/zsh-users/zsh-syntax-highlighting https://github.com/romkatv/powerlevel10k"
+        }
+    },
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "golang.go",
+                "ms-python.python",
+                "yzhang.markdown-all-in-one",
+                "llvm-vs-code-extensions.vscode-clangd",
+                "peterj.proto",
+                "rust-lang.rust-analyzer",
+                "ms-python.black-formatter"
+            ]
+        }
+    }
+}

@@ -1,0 +1,119 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$inet_udp"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$inet_udp"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 136
+            }
+          ],
+          "name": "socket$inet_udplite"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 136
+            }
+          ],
+          "name": "socket$inet_udplite"
+        }
+      ],
+      "resource_type_name": "sock_udp",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 21521
+    },
+    {
+      "elem": {
+        "size": 4,
+        "type": "int"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$sock_inet_udp_SIOCOUTQ"
+}

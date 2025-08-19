@@ -1,0 +1,103 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 9,
+                "type": "buffer",
+                "values": [
+                  "/dev/msm\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$msm"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 9,
+                "type": "buffer",
+                "values": [
+                  "/dev/msm\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$msm"
+        }
+      ],
+      "resource_type_name": "fd_msm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074029637
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "handle",
+            "resource_ctors": [],
+            "resource_type_name": "drm_gem_handle",
+            "size": 4,
+            "type": "resource"
+          }
+        ],
+        "size": 4,
+        "type": "struct",
+        "type_name": "drm_msm_gem_cpu_fini_AIXCC_FUZZ_drm_msm_gem_cpu_fini"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$DRM_IOCTL_MSM_GEM_CPU_FINI"
+}

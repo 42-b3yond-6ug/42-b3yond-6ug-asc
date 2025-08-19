@@ -1,0 +1,23 @@
+{
+  "args": [
+    {
+      "name": "fam",
+      "size": 8,
+      "type": "const",
+      "value": 31
+    },
+    {
+      "name": "type",
+      "size": 8,
+      "type": "const",
+      "value": 3
+    },
+    {
+      "name": "proto",
+      "size": 4,
+      "type": "const",
+      "value": 4
+    }
+  ],
+  "name": "socket$bt_bnep"
+}

@@ -1,0 +1,16 @@
+{
+  "args": [
+    {
+      "name": "key",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "flags"
+    }
+  ],
+  "name": "msgget$private"
+}

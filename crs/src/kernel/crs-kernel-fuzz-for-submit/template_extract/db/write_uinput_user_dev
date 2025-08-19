@@ -1,0 +1,179 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 12,
+                "type": "buffer",
+                "values": [
+                  "/dev/uinput\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                2,
+                2050
+              ]
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uinput"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 12,
+                "type": "buffer",
+                "values": [
+                  "/dev/uinput\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                2,
+                2050
+              ]
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uinput"
+        }
+      ],
+      "resource_type_name": "fd_uinput",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "name",
+            "size": 80,
+            "type": "buffer",
+            "values": [
+              "syz0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+              "syz1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+            ]
+          },
+          {
+            "fields": [
+              {
+                "name": "bustype",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "name": "vendor",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "name": "product",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "name": "version",
+                "size": 2,
+                "type": "int"
+              }
+            ],
+            "name": "id",
+            "size": 8,
+            "type": "struct",
+            "type_name": "input_id_AIXCC_FUZZ_input_id"
+          },
+          {
+            "name": "ff_effects_max",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "elem": {
+              "size": 4,
+              "type": "int"
+            },
+            "name": "absmax",
+            "type": "array"
+          },
+          {
+            "elem": {
+              "size": 4,
+              "type": "int"
+            },
+            "name": "absmin",
+            "type": "array"
+          },
+          {
+            "elem": {
+              "size": 4,
+              "type": "int"
+            },
+            "name": "absfuzz",
+            "type": "array"
+          },
+          {
+            "elem": {
+              "size": 4,
+              "type": "int"
+            },
+            "name": "absflat",
+            "type": "array"
+          }
+        ],
+        "size": 1116,
+        "type": "struct",
+        "type_name": "uinput_user_dev_AIXCC_FUZZ_uinput_user_dev"
+      },
+      "name": "data",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "data",
+      "type": "len"
+    }
+  ],
+  "name": "write$uinput_user_dev"
+}

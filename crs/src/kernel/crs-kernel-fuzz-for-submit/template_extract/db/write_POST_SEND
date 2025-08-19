@@ -1,0 +1,308 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/uverbs0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uverbs0"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/uverbs0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uverbs0"
+        }
+      ],
+      "resource_type_name": "fd_rdma",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "command",
+            "size": 4,
+            "type": "const",
+            "value": 28
+          },
+          {
+            "name": "in_words",
+            "size": 2,
+            "type": "const",
+            "value": 8
+          },
+          {
+            "name": "out_words",
+            "size": 2,
+            "type": "const",
+            "value": 1
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "bad_wr",
+                  "size": 4,
+                  "type": "int"
+                }
+              ],
+              "size": 4,
+              "type": "struct",
+              "type_name": "post_send_resp_AIXCC_FUZZ_post_send_resp"
+            },
+            "name": "response",
+            "type": "ptr"
+          },
+          {
+            "name": "qp_handle",
+            "resource_ctors": [],
+            "resource_type_name": "qp_handle",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "wr_count",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "sge_count",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "wqe_size",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "wr_id",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "num_sge",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "opcode",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "send_flags",
+                  "size": 4,
+                  "type": "flags"
+                },
+                {
+                  "name": "imm_data",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "candidates": [
+                    {
+                      "fields": [
+                        {
+                          "name": "remote_addr",
+                          "size": 8,
+                          "type": "int"
+                        },
+                        {
+                          "name": "rkey",
+                          "resource_ctors": [],
+                          "resource_type_name": "mr_rkey",
+                          "size": 4,
+                          "type": "resource"
+                        },
+                        {
+                          "name": "reserved",
+                          "size": 4,
+                          "type": "const",
+                          "value": 0
+                        }
+                      ],
+                      "name": "rdma",
+                      "size": 16,
+                      "type": "struct",
+                      "type_name": "rdma_AIXCC_FUZZ_rdma"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "remote_addr",
+                          "size": 8,
+                          "type": "int"
+                        },
+                        {
+                          "name": "compare_add",
+                          "size": 8,
+                          "type": "int"
+                        },
+                        {
+                          "name": "swap",
+                          "size": 8,
+                          "type": "int"
+                        },
+                        {
+                          "name": "rkey",
+                          "resource_ctors": [],
+                          "resource_type_name": "mr_rkey",
+                          "size": 4,
+                          "type": "resource"
+                        },
+                        {
+                          "name": "reserved",
+                          "size": 4,
+                          "type": "const",
+                          "value": 0
+                        }
+                      ],
+                      "name": "atomic",
+                      "size": 32,
+                      "type": "struct",
+                      "type_name": "atomic_AIXCC_FUZZ_atomic"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "ah",
+                          "size": 4,
+                          "type": "int"
+                        },
+                        {
+                          "name": "remote_qpn",
+                          "size": 4,
+                          "type": "int"
+                        },
+                        {
+                          "name": "remote_qkey",
+                          "size": 4,
+                          "type": "int"
+                        },
+                        {
+                          "name": "reserved",
+                          "size": 4,
+                          "type": "const",
+                          "value": 0
+                        }
+                      ],
+                      "name": "ud",
+                      "size": 16,
+                      "type": "struct",
+                      "type_name": "ud_AIXCC_FUZZ_ud"
+                    }
+                  ],
+                  "name": "wr",
+                  "size": 32,
+                  "type": "union",
+                  "type_name": "wr_AIXCC_FUZZ_wr"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "remote_srqn",
+                      "size": 4,
+                      "type": "int"
+                    }
+                  ],
+                  "name": "qp_type",
+                  "size": 4,
+                  "type": "struct",
+                  "type_name": "xrc_AIXCC_FUZZ_xrc"
+                },
+                {
+                  "name": "",
+                  "size": 4,
+                  "type": "const",
+                  "value": 0
+                }
+              ],
+              "size": 64,
+              "type": "struct",
+              "type_name": "kern_send_wr_AIXCC_FUZZ_kern_send_wr"
+            },
+            "name": "send_wr",
+            "type": "array"
+          }
+        ],
+        "type": "struct",
+        "type_name": "post_send_cmd_AIXCC_FUZZ_post_send_cmd"
+      },
+      "name": "buf",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    }
+  ],
+  "name": "write$POST_SEND"
+}

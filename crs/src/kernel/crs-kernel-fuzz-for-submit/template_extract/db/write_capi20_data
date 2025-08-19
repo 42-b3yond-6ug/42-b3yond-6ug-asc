@@ -1,0 +1,177 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 12,
+                "type": "buffer",
+                "values": [
+                  "/dev/capi20\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$capi20"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 12,
+                "type": "buffer",
+                "values": [
+                  "/dev/capi20\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$capi20"
+        }
+      ],
+      "resource_type_name": "fd_capi20",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "fields": [
+              {
+                "name": "len",
+                "offset": false,
+                "size": 2,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "appid",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "name": "command",
+                "size": 1,
+                "type": "flags",
+                "values": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  8,
+                  65,
+                  128,
+                  130,
+                  131,
+                  132,
+                  134,
+                  135,
+                  136,
+                  255
+                ]
+              },
+              {
+                "name": "subcommand",
+                "size": 1,
+                "type": "flags",
+                "values": [
+                  128,
+                  129,
+                  130,
+                  131
+                ]
+              },
+              {
+                "name": "msgid",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "name": "control",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "pad",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "header",
+            "size": 16,
+            "type": "struct",
+            "type_name": "capi20_command_AIXCC_FUZZ_capi20_command"
+          },
+          {
+            "name": "datasize",
+            "offset": false,
+            "size": 2,
+            "sizeof": "data",
+            "type": "len"
+          },
+          {
+            "name": "data",
+            "size": -1,
+            "type": "buffer"
+          }
+        ],
+        "type": "struct",
+        "type_name": "capi20_command_data_AIXCC_FUZZ_capi20_command_data"
+      },
+      "name": "data",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "data",
+      "type": "len"
+    }
+  ],
+  "name": "write$capi20_data"
+}

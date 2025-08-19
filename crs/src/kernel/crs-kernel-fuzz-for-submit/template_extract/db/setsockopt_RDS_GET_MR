@@ -1,0 +1,125 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 21
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 5
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$rds"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 21
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 5
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$rds"
+        }
+      ],
+      "resource_type_name": "sock_rds",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "level",
+      "size": 4,
+      "type": "const",
+      "value": 276
+    },
+    {
+      "name": "opt",
+      "size": 4,
+      "type": "const",
+      "value": 2
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "fields": [
+              {
+                "elem": {
+                  "size": -1,
+                  "type": "buffer"
+                },
+                "name": "addr",
+                "type": "ptr"
+              },
+              {
+                "name": "bytes",
+                "offset": false,
+                "size": 8,
+                "sizeof": "addr",
+                "type": "len"
+              }
+            ],
+            "name": "vec",
+            "size": 16,
+            "type": "struct",
+            "type_name": "rds_iovec_AIXCC_FUZZ_rds_iovec"
+          },
+          {
+            "elem": {
+              "size": 1,
+              "type": "int"
+            },
+            "name": "cookie_addr",
+            "type": "ptr"
+          },
+          {
+            "name": "flags",
+            "size": 8,
+            "type": "flags"
+          }
+        ],
+        "size": 32,
+        "type": "struct",
+        "type_name": "rds_get_mr_args_AIXCC_FUZZ_rds_get_mr_args"
+      },
+      "name": "val",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "val",
+      "type": "len"
+    }
+  ],
+  "name": "setsockopt$RDS_GET_MR"
+}

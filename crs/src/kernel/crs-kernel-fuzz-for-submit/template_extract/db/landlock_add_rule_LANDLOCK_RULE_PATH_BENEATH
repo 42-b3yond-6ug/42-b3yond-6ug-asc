@@ -1,0 +1,47 @@
+{
+  "args": [
+    {
+      "name": "ruleset_fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_ruleset",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "rule_type",
+      "size": 8,
+      "type": "const",
+      "value": 1
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "allowed_access",
+            "size": 8,
+            "type": "flags"
+          },
+          {
+            "name": "parent_fd",
+            "resource_ctors": [],
+            "resource_type_name": "fd",
+            "size": 4,
+            "type": "resource"
+          }
+        ],
+        "size": 12,
+        "type": "struct",
+        "type_name": "landlock_path_beneath_attr_AIXCC_FUZZ_landlock_path_beneath_attr"
+      },
+      "name": "rule_attr",
+      "type": "ptr"
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    }
+  ],
+  "name": "landlock_add_rule$LANDLOCK_RULE_PATH_BENEATH"
+}

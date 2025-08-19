@@ -1,0 +1,325 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 11,
+                "type": "buffer",
+                "values": [
+                  "/dev/cdrom\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$cdrom"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 11,
+                "type": "buffer",
+                "values": [
+                  "/dev/cdrom\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$cdrom"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 12,
+                "type": "buffer",
+                "values": [
+                  "/dev/cdrom1\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$cdrom1"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 12,
+                "type": "buffer",
+                "values": [
+                  "/dev/cdrom1\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$cdrom1"
+        }
+      ],
+      "resource_type_name": "fd_cdrom",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 21395
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "cmd",
+            "size": 12,
+            "type": "buffer"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "size": -1,
+              "type": "buffer"
+            },
+            "name": "buffer",
+            "type": "ptr"
+          },
+          {
+            "name": "buflen",
+            "offset": false,
+            "size": 4,
+            "sizeof": "buffer",
+            "type": "len"
+          },
+          {
+            "name": "stat",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "error_code",
+                  "size": 0,
+                  "type": "int"
+                },
+                {
+                  "name": "valid",
+                  "size": 1,
+                  "type": "int"
+                },
+                {
+                  "name": "segment_number",
+                  "size": 1,
+                  "type": "int"
+                },
+                {
+                  "name": "sense_key",
+                  "size": 0,
+                  "type": "int"
+                },
+                {
+                  "name": "reserved2",
+                  "size": 0,
+                  "type": "const",
+                  "value": 0
+                },
+                {
+                  "name": "ili",
+                  "size": 0,
+                  "type": "int"
+                },
+                {
+                  "name": "reserved1",
+                  "size": 1,
+                  "type": "const",
+                  "value": 0
+                },
+                {
+                  "name": "information",
+                  "size": 4,
+                  "type": "buffer"
+                },
+                {
+                  "name": "add_sense_len",
+                  "size": 1,
+                  "type": "int"
+                },
+                {
+                  "name": "command_info",
+                  "size": 4,
+                  "type": "buffer"
+                },
+                {
+                  "name": "asc",
+                  "size": 1,
+                  "type": "int"
+                },
+                {
+                  "name": "ascq",
+                  "size": 1,
+                  "type": "int"
+                },
+                {
+                  "name": "fruc",
+                  "size": 1,
+                  "type": "int"
+                },
+                {
+                  "name": "sks",
+                  "size": 3,
+                  "type": "buffer"
+                },
+                {
+                  "name": "asb",
+                  "size": 46,
+                  "type": "buffer"
+                }
+              ],
+              "size": 64,
+              "type": "struct",
+              "type_name": "request_sense_AIXCC_FUZZ_request_sense"
+            },
+            "name": "sense",
+            "type": "ptr"
+          },
+          {
+            "name": "data_direction",
+            "size": 1,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "name": "",
+            "size": 3,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "quiet",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "timeout",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "elem": {
+                "size": 8,
+                "type": "int"
+              },
+              "type": "array"
+            },
+            "name": "reserved",
+            "type": "ptr"
+          }
+        ],
+        "size": 64,
+        "type": "struct",
+        "type_name": "cdrom_generic_command_AIXCC_FUZZ_cdrom_generic_command"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$CDROM_SEND_PACKET"
+}

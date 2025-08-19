@@ -1,0 +1,38 @@
+{
+  "args": [
+    {
+      "name": "semid",
+      "resource_ctors": [],
+      "resource_type_name": "ipc_sem",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "semnum",
+      "size": 8,
+      "type": "flags",
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 11
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "semctl$GETPID"
+}

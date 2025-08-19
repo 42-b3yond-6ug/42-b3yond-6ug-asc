@@ -1,0 +1,6 @@
+#!/bin/bash
+
+# add an additional arg -Dmaven.compiler.fork=true to mvn_real command
+# to enable fork mode for maven compiler plugin
+
+mvn_real "$@" -Dmaven.compiler.fork=true

@@ -1,0 +1,384 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 16
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 12
+            }
+          ],
+          "name": "socket$nl_netfilter"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 16
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 12
+            }
+          ],
+          "name": "socket$nl_netfilter"
+        }
+      ],
+      "resource_type_name": "sock_nl_netfilter",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "nl_family",
+                  "size": 2,
+                  "type": "const",
+                  "value": 16
+                },
+                {
+                  "name": "nl_pad",
+                  "size": 2,
+                  "type": "const",
+                  "value": 0
+                },
+                {
+                  "name": "nl_pid",
+                  "size": 4,
+                  "type": "const",
+                  "value": 0
+                },
+                {
+                  "name": "nl_groups",
+                  "size": 4,
+                  "type": "flags",
+                  "values": [
+                    0,
+                    1,
+                    2,
+                    4,
+                    8,
+                    16,
+                    32,
+                    64,
+                    128,
+                    256,
+                    512,
+                    1024,
+                    2048,
+                    4096,
+                    8192,
+                    16384,
+                    32768,
+                    65536,
+                    131072,
+                    262144,
+                    524288,
+                    1048576,
+                    2097152,
+                    4194304,
+                    8388608,
+                    16777216,
+                    33554432,
+                    67108864,
+                    134217728,
+                    268435456,
+                    536870912,
+                    1073741824,
+                    2147483648
+                  ]
+                }
+              ],
+              "size": 12,
+              "type": "struct",
+              "type_name": "sockaddr_nl_t_AIXCC_FUZZ_sockaddr_nl_t_AF_NETLINK__const_0__int32___flags_netlink_group_bitmap__int32__"
+            },
+            "name": "addr",
+            "type": "ptr"
+          },
+          {
+            "name": "addrlen",
+            "offset": false,
+            "size": 4,
+            "sizeof": "addr",
+            "type": "len"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "elem": {
+                    "fields": [
+                      {
+                        "name": "len",
+                        "offset": false,
+                        "size": 4,
+                        "sizeof": "parent",
+                        "type": "len"
+                      },
+                      {
+                        "name": "type",
+                        "size": 1,
+                        "type": "const",
+                        "value": 4
+                      },
+                      {
+                        "name": "subsys",
+                        "size": 1,
+                        "type": "const",
+                        "value": 6
+                      },
+                      {
+                        "name": "flags",
+                        "size": 2,
+                        "type": "flags",
+                        "values": [
+                          3,
+                          5,
+                          257,
+                          257,
+                          513,
+                          513,
+                          769,
+                          1025,
+                          2049
+                        ]
+                      },
+                      {
+                        "name": "seq",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                      },
+                      {
+                        "name": "pid",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "nfgen_family",
+                            "size": 1,
+                            "type": "flags",
+                            "values": [
+                              0,
+                              1,
+                              2,
+                              3,
+                              5,
+                              7,
+                              10
+                            ]
+                          },
+                          {
+                            "name": "version",
+                            "size": 1,
+                            "type": "const",
+                            "value": 0
+                          },
+                          {
+                            "name": "res_id",
+                            "size": 2,
+                            "type": "int"
+                          }
+                        ],
+                        "name": "hdr",
+                        "size": 4,
+                        "type": "struct",
+                        "type_name": "nfgenmsg_AIXCC_FUZZ_nfgenmsg"
+                      },
+                      {
+                        "elem": {
+                          "candidates": [
+                            {
+                              "fields": [
+                                {
+                                  "name": "nla_len",
+                                  "offset": true,
+                                  "size": 2,
+                                  "sizeof": "size",
+                                  "type": "len"
+                                },
+                                {
+                                  "name": "nla_type",
+                                  "size": 2,
+                                  "type": "const",
+                                  "value": 1
+                                },
+                                {
+                                  "name": "payload",
+                                  "size": 1,
+                                  "type": "const",
+                                  "value": 7
+                                },
+                                {
+                                  "name": "size",
+                                  "size": 0,
+                                  "type": "buffer"
+                                },
+                                {
+                                  "name": "",
+                                  "size": 3,
+                                  "type": "const",
+                                  "value": 0
+                                }
+                              ],
+                              "name": "IPSET_ATTR_PROTOCOL",
+                              "size": 8,
+                              "type": "struct",
+                              "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_IPSET_ATTR_PROTOCOL__int16___const_IPSET_PROTOCOL__int8__"
+                            },
+                            {
+                              "fields": [
+                                {
+                                  "name": "nla_len",
+                                  "offset": true,
+                                  "size": 2,
+                                  "sizeof": "size",
+                                  "type": "len"
+                                },
+                                {
+                                  "name": "nla_type",
+                                  "size": 2,
+                                  "type": "const",
+                                  "value": 2
+                                },
+                                {
+                                  "name": "payload",
+                                  "size": 5,
+                                  "type": "buffer",
+                                  "values": [
+                                    "syz0\u0000",
+                                    "syz1\u0000",
+                                    "syz2\u0000"
+                                  ]
+                                },
+                                {
+                                  "name": "size",
+                                  "size": 0,
+                                  "type": "buffer"
+                                },
+                                {
+                                  "name": "",
+                                  "size": 3,
+                                  "type": "const",
+                                  "value": 0
+                                }
+                              ],
+                              "name": "IPSET_ATTR_SETNAME",
+                              "size": 12,
+                              "type": "struct",
+                              "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_IPSET_ATTR_SETNAME__int16___string_ipset_name__"
+                            }
+                          ],
+                          "type": "union",
+                          "type_name": "ip_set_setname_policy_AIXCC_FUZZ_ip_set_setname_policy"
+                        },
+                        "name": "attrs",
+                        "type": "array"
+                      }
+                    ],
+                    "type": "struct",
+                    "type_name": "netlink_msg_netfilter_tt_AIXCC_FUZZ_netlink_msg_netfilter_tt_NFNL_SUBSYS_IPSET__IPSET_CMD_FLUSH__array_ip_set_setname_policy__"
+                  },
+                  "name": "addr",
+                  "type": "ptr"
+                },
+                {
+                  "name": "len",
+                  "offset": false,
+                  "size": 8,
+                  "sizeof": "addr",
+                  "type": "len"
+                }
+              ],
+              "size": 16,
+              "type": "struct",
+              "type_name": "iovec_AIXCC_FUZZ_iovec_in__netlink_msg_netfilter_t_NFNL_SUBSYS_IPSET__IPSET_CMD_FLUSH__ip_set_setname_policy__"
+            },
+            "name": "vec",
+            "type": "ptr"
+          },
+          {
+            "name": "vlen",
+            "size": 8,
+            "type": "const",
+            "value": 1
+          },
+          {
+            "name": "ctrl",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "ctrllen",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "f",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 56,
+        "type": "struct",
+        "type_name": "msghdr_netlink_AIXCC_FUZZ_msghdr_netlink_netlink_msg_netfilter_t_NFNL_SUBSYS_IPSET__IPSET_CMD_FLUSH__ip_set_setname_policy__"
+      },
+      "name": "msg",
+      "type": "ptr"
+    },
+    {
+      "name": "f",
+      "size": 8,
+      "type": "flags"
+    }
+  ],
+  "name": "sendmsg$IPSET_CMD_FLUSH"
+}

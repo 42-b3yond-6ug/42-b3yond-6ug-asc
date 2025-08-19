@@ -1,0 +1,32 @@
+{
+  "args": [
+    {
+      "name": "which",
+      "size": 8,
+      "type": "flags"
+    },
+    {
+      "name": "who",
+      "resource_ctors": [],
+      "resource_type_name": "pid",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "ioprio",
+      "size": 8,
+      "type": "flags",
+      "values": [
+        0,
+        8192,
+        8196,
+        8199,
+        16384,
+        16388,
+        16391,
+        24576
+      ]
+    }
+  ],
+  "name": "ioprio_set$pid"
+}

@@ -1,0 +1,26 @@
+{
+  "args": [
+    {
+      "name": "domain",
+      "size": 8,
+      "type": "const",
+      "value": 17
+    },
+    {
+      "name": "type",
+      "size": 8,
+      "type": "flags",
+      "values": [
+        2,
+        3
+      ]
+    },
+    {
+      "name": "proto",
+      "size": 4,
+      "type": "const",
+      "value": 768
+    }
+  ],
+  "name": "socket$packet"
+}

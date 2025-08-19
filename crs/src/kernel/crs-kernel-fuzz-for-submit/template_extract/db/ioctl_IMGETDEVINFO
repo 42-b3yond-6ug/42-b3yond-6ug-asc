@@ -1,0 +1,121 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 34
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$isdn_base"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 34
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$isdn_base"
+        }
+      ],
+      "resource_type_name": "sock_isdn_base",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 2147764548
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "id",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "Dprotocols",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "Bprotocols",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "protocol",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "channelmap",
+            "size": 16,
+            "type": "buffer",
+            "values": [
+              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+            ]
+          },
+          {
+            "name": "nrbchan",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "name",
+            "size": 20,
+            "type": "buffer",
+            "values": [
+              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+            ]
+          }
+        ],
+        "size": 56,
+        "type": "struct",
+        "type_name": "mISDN_devinfo_AIXCC_FUZZ_mISDN_devinfo"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$IMGETDEVINFO"
+}

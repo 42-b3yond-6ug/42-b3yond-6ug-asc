@@ -1,0 +1,144 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/uverbs0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uverbs0"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/uverbs0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uverbs0"
+        }
+      ],
+      "resource_type_name": "fd_rdma",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "command",
+            "size": 4,
+            "type": "const",
+            "value": 3
+          },
+          {
+            "name": "in_words",
+            "offset": false,
+            "size": 2,
+            "sizeof": "parent",
+            "type": "len"
+          },
+          {
+            "name": "out_words",
+            "offset": false,
+            "size": 2,
+            "sizeof": "response",
+            "type": "len"
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "pd_handle",
+                  "resource_ctors": [],
+                  "resource_type_name": "pd_handle",
+                  "size": 4,
+                  "type": "resource"
+                }
+              ],
+              "size": 4,
+              "type": "struct",
+              "type_name": "alloc_pd_cmd_resp_AIXCC_FUZZ_alloc_pd_cmd_resp"
+            },
+            "name": "response",
+            "type": "ptr"
+          },
+          {
+            "elem": {
+              "size": 8,
+              "type": "int"
+            },
+            "name": "driver_data",
+            "type": "array"
+          }
+        ],
+        "type": "struct",
+        "type_name": "alloc_pd_cmd_AIXCC_FUZZ_alloc_pd_cmd"
+      },
+      "name": "buf",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    }
+  ],
+  "name": "write$ALLOC_PD"
+}

@@ -1,0 +1,344 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 15,
+                "type": "buffer",
+                "values": [
+                  "/dev/img-rogue\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$img_rogue"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 15,
+                "type": "buffer",
+                "values": [
+                  "/dev/img-rogue\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$img_rogue"
+        }
+      ],
+      "resource_type_name": "fd_rogue",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3223348288
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "bridge_id",
+            "size": 4,
+            "type": "const",
+            "value": 128
+          },
+          {
+            "name": "bridge_func_id",
+            "size": 4,
+            "type": "const",
+            "value": 3
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "hTransferContext",
+                  "resource_ctors": [],
+                  "resource_type_name": "IMG_HANDLE",
+                  "size": 8,
+                  "type": "resource"
+                },
+                {
+                  "name": "ui32ClientCacheOpSeqNum",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "ui32PrepareCount",
+                  "offset": false,
+                  "size": 4,
+                  "sizeof": "pui32ClientUpdateCount",
+                  "type": "len"
+                },
+                {
+                  "elem": {
+                    "elem": {
+                      "size": 4,
+                      "type": "int"
+                    },
+                    "type": "array"
+                  },
+                  "name": "pui32ClientUpdateCount",
+                  "type": "ptr"
+                },
+                {
+                  "elem": {
+                    "elem": {
+                      "elem": {
+                        "elem": {
+                          "resource_ctors": [],
+                          "resource_type_name": "IMG_HANDLE",
+                          "size": 8,
+                          "type": "resource"
+                        },
+                        "type": "array"
+                      },
+                      "type": "ptr"
+                    },
+                    "type": "array"
+                  },
+                  "name": "phUpdateUFOSyncPrimBlock",
+                  "type": "ptr"
+                },
+                {
+                  "elem": {
+                    "elem": {
+                      "elem": {
+                        "elem": {
+                          "size": 4,
+                          "type": "int"
+                        },
+                        "type": "array"
+                      },
+                      "type": "ptr"
+                    },
+                    "type": "array"
+                  },
+                  "name": "pui32UpdateSyncOffset",
+                  "type": "ptr"
+                },
+                {
+                  "elem": {
+                    "elem": {
+                      "elem": {
+                        "elem": {
+                          "size": 4,
+                          "type": "int"
+                        },
+                        "type": "array"
+                      },
+                      "type": "ptr"
+                    },
+                    "type": "array"
+                  },
+                  "name": "pui32UpdateValue",
+                  "type": "ptr"
+                },
+                {
+                  "name": "hCheckFenceFD",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "h2DUpdateTimeline",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "h3DUpdateTimeline",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "elem": {
+                    "size": -1,
+                    "type": "buffer"
+                  },
+                  "name": "puiUpdateFenceName",
+                  "type": "ptr"
+                },
+                {
+                  "elem": {
+                    "elem": {
+                      "size": 4,
+                      "type": "int"
+                    },
+                    "type": "array"
+                  },
+                  "name": "pui32CommandSize",
+                  "type": "ptr"
+                },
+                {
+                  "elem": {
+                    "elem": {
+                      "elem": {
+                        "size": -1,
+                        "type": "buffer"
+                      },
+                      "type": "ptr"
+                    },
+                    "type": "array"
+                  },
+                  "name": "pui8FWCommand",
+                  "type": "ptr"
+                },
+                {
+                  "elem": {
+                    "elem": {
+                      "size": 4,
+                      "type": "flags",
+                      "values": [
+                        0,
+                        1,
+                        16,
+                        32,
+                        64
+                      ]
+                    },
+                    "type": "array"
+                  },
+                  "name": "pui32TQPrepareFlags",
+                  "type": "ptr"
+                },
+                {
+                  "name": "ui32ExtJobRef",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "ui32SyncPMRCount",
+                  "offset": false,
+                  "size": 4,
+                  "sizeof": "pui32SyncPMRFlags",
+                  "type": "len"
+                },
+                {
+                  "elem": {
+                    "elem": {
+                      "size": 4,
+                      "type": "int"
+                    },
+                    "type": "array"
+                  },
+                  "name": "pui32SyncPMRFlags",
+                  "type": "ptr"
+                },
+                {
+                  "elem": {
+                    "elem": {
+                      "resource_ctors": [],
+                      "resource_type_name": "IMG_HANDLE",
+                      "size": 8,
+                      "type": "resource"
+                    },
+                    "type": "array"
+                  },
+                  "name": "phSyncPMRs",
+                  "type": "ptr"
+                }
+              ],
+              "size": 116,
+              "type": "struct",
+              "type_name": "PVRSRV_BRIDGE_IN_RGXSUBMITTRANSFER2_AIXCC_FUZZ_PVRSRV_BRIDGE_IN_RGXSUBMITTRANSFER2"
+            },
+            "name": "in_data_ptr",
+            "type": "ptr"
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "h2DUpdateFence",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "h3DUpdateFence",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "eError",
+                  "size": 4,
+                  "type": "int"
+                }
+              ],
+              "size": 12,
+              "type": "struct",
+              "type_name": "PVRSRV_BRIDGE_OUT_RGXSUBMITTRANSFER2_AIXCC_FUZZ_PVRSRV_BRIDGE_OUT_RGXSUBMITTRANSFER2"
+            },
+            "name": "out_data_ptr",
+            "type": "ptr"
+          },
+          {
+            "name": "in_data_size",
+            "offset": false,
+            "size": 4,
+            "sizeof": "in_data_ptr",
+            "type": "len"
+          },
+          {
+            "name": "out_data_size",
+            "offset": false,
+            "size": 4,
+            "sizeof": "out_data_ptr",
+            "type": "len"
+          }
+        ],
+        "size": 32,
+        "type": "struct",
+        "type_name": "drm_pvr_srvkm_cmd_AIXCC_FUZZ_drm_pvr_srvkm_cmd_PVRSRV_BRIDGE_RGXTQ__PVRSRV_BRIDGE_RGXTQ_RGXSUBMITTRANSFER2__PVRSRV_BRIDGE_IN_RGXSUBMITTRANSFER2__PVRSRV_BRIDGE_OUT_RGXSUBMITTRANSFER2_"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$DRM_IOCTL_PVR_SRVKM_CMD_PVRSRV_BRIDGE_RGXTQ_RGXSUBMITTRANSFER2"
+}

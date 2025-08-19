@@ -1,0 +1,23 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_watch_queue",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 22368
+    },
+    {
+      "name": "arg",
+      "size": 8,
+      "type": "flags"
+    }
+  ],
+  "name": "ioctl$IOC_WATCH_QUEUE_SET_SIZE"
+}

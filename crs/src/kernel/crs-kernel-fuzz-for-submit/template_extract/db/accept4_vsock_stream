@@ -1,0 +1,148 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 40
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$vsock_stream"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 40
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$vsock_stream"
+        }
+      ],
+      "resource_type_name": "sock_vsock_stream",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "svm_family",
+            "size": 2,
+            "type": "const",
+            "value": 40
+          },
+          {
+            "name": "svm_reserved1",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "svm_port",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              10000,
+              10001,
+              4294967295
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "name": "any",
+                "size": 4,
+                "type": "const",
+                "value": 4294967295
+              },
+              {
+                "name": "hyper",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "local",
+                "size": 4,
+                "type": "const",
+                "value": 1
+              },
+              {
+                "name": "host",
+                "size": 4,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "my",
+                "size": 4,
+                "type": "proc"
+              }
+            ],
+            "name": "svm_cid",
+            "size": 4,
+            "type": "union",
+            "type_name": "vmaddr_cid_AIXCC_FUZZ_vmaddr_cid"
+          },
+          {
+            "name": "svm_zero",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 16,
+        "type": "struct",
+        "type_name": "sockaddr_vm_AIXCC_FUZZ_sockaddr_vm"
+      },
+      "name": "addr",
+      "type": "ptr"
+    },
+    {
+      "name": "addrlen",
+      "offset": false,
+      "size": 8,
+      "sizeof": "addr",
+      "type": "len"
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "flags"
+    }
+  ],
+  "name": "accept4$vsock_stream"
+}

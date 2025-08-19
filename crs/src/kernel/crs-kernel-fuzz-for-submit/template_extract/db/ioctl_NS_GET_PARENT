@@ -1,0 +1,24 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_namespace",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 46850
+    },
+    {
+      "name": "arg",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    }
+  ],
+  "name": "ioctl$NS_GET_PARENT"
+}

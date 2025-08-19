@@ -1,0 +1,29 @@
+{
+  "args": [
+    {
+      "name": "req",
+      "size": 8,
+      "type": "const",
+      "value": 30
+    },
+    {
+      "name": "pid",
+      "resource_ctors": [],
+      "resource_type_name": "pid",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "arg",
+      "size": 8,
+      "type": "int"
+    },
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 16386
+    }
+  ],
+  "name": "ptrace$ARCH_ENABLE_TAGGED_ADDR"
+}

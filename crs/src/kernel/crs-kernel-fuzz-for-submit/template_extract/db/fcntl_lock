@@ -1,0 +1,87 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "flags",
+      "values": [
+        5,
+        6,
+        7,
+        36,
+        37,
+        38
+      ]
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "type",
+            "size": 2,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "name": "whence",
+            "size": 2,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "start",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "len",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "pid",
+            "resource_ctors": [],
+            "resource_type_name": "pid",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 32,
+        "type": "struct",
+        "type_name": "flock_AIXCC_FUZZ_flock"
+      },
+      "name": "lock",
+      "type": "ptr"
+    }
+  ],
+  "name": "fcntl$lock"
+}

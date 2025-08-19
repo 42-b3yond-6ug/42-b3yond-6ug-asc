@@ -1,0 +1,247 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 13,
+                "type": "buffer",
+                "values": [
+                  "/dev/bifrost\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$bifrost"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 13,
+                "type": "buffer",
+                "values": [
+                  "/dev/bifrost\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$bifrost"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 11,
+                "type": "buffer",
+                "values": [
+                  "/dev/mali0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$mali"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 11,
+                "type": "buffer",
+                "values": [
+                  "/dev/mali0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$mali"
+        }
+      ],
+      "resource_type_name": "fd_bifrost",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3223879738
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "tiler_mask",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "fragment_mask",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "compute_mask",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "cs_min",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "priority",
+            "size": 1,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "name": "tiler_max",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "fragment_max",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "compute_max",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "csi_handlers",
+            "size": 1,
+            "type": "flags"
+          },
+          {
+            "name": "padding",
+            "size": 2,
+            "type": "buffer",
+            "values": [
+              "\u0000\u0000"
+            ]
+          },
+          {
+            "name": "reserved",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "group_handle",
+            "resource_ctors": [],
+            "resource_type_name": "cs_queue_group_handle",
+            "size": 1,
+            "type": "resource"
+          },
+          {
+            "name": "padding_out",
+            "size": 3,
+            "type": "buffer",
+            "values": [
+              "\u0000\u0000\u0000"
+            ]
+          },
+          {
+            "name": "group_uid",
+            "size": 4,
+            "type": "int"
+          }
+        ],
+        "size": 40,
+        "type": "struct",
+        "type_name": "kbase_ioctl_cs_queue_group_create_AIXCC_FUZZ_kbase_ioctl_cs_queue_group_create"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KBASE_IOCTL_CS_QUEUE_GROUP_CREATE"
+}

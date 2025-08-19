@@ -1,0 +1,123 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 11,
+                "type": "buffer",
+                "values": [
+                  "/dev/vtpmx\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$vtpm"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 11,
+                "type": "buffer",
+                "values": [
+                  "/dev/vtpmx\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$vtpm"
+        }
+      ],
+      "resource_type_name": "fd_vtpm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3222577408
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "tpm_num",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "fd",
+            "resource_ctors": [],
+            "resource_type_name": "fd",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "major",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "minor",
+            "size": 4,
+            "type": "int"
+          }
+        ],
+        "size": 20,
+        "type": "struct",
+        "type_name": "vtpm_proxy_new_dev_AIXCC_FUZZ_vtpm_proxy_new_dev"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$VTPM_PROXY_IOC_NEW_DEV"
+}

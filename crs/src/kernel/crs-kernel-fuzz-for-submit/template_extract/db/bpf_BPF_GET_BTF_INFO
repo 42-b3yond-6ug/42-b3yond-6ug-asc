@@ -1,0 +1,96 @@
+{
+  "args": [
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 15
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "btf",
+            "resource_ctors": [],
+            "resource_type_name": "fd_btf",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "len",
+            "offset": false,
+            "size": 4,
+            "sizeof": "info",
+            "type": "len"
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "elem": {
+                    "size": -1,
+                    "type": "buffer"
+                  },
+                  "name": "btf",
+                  "type": "ptr"
+                },
+                {
+                  "name": "btf_size",
+                  "offset": false,
+                  "size": 4,
+                  "sizeof": "btf",
+                  "type": "len"
+                },
+                {
+                  "name": "id",
+                  "resource_ctors": [],
+                  "resource_type_name": "bpf_btf_id",
+                  "size": 4,
+                  "type": "resource"
+                },
+                {
+                  "elem": {
+                    "size": -1,
+                    "type": "buffer"
+                  },
+                  "name": "name",
+                  "type": "ptr"
+                },
+                {
+                  "name": "name_len",
+                  "offset": false,
+                  "size": 4,
+                  "sizeof": "name",
+                  "type": "len"
+                },
+                {
+                  "name": "kernel_btf",
+                  "size": 4,
+                  "type": "int"
+                }
+              ],
+              "size": 32,
+              "type": "struct",
+              "type_name": "bpf_btf_info_AIXCC_FUZZ_bpf_btf_info"
+            },
+            "name": "info",
+            "type": "ptr"
+          }
+        ],
+        "size": 16,
+        "type": "struct",
+        "type_name": "bpf_get_btf_info_arg_AIXCC_FUZZ_bpf_get_btf_info_arg"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "arg",
+      "type": "len"
+    }
+  ],
+  "name": "bpf$BPF_GET_BTF_INFO"
+}

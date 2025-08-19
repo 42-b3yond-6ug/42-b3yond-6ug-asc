@@ -1,0 +1,16 @@
+{
+  "args": [
+    {
+      "name": "option",
+      "size": 8,
+      "type": "const",
+      "value": 24
+    },
+    {
+      "name": "arg",
+      "size": 8,
+      "type": "int"
+    }
+  ],
+  "name": "prctl$PR_CAPBSET_DROP"
+}

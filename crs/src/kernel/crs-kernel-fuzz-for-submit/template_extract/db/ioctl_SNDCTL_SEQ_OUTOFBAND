@@ -1,0 +1,583 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 15,
+                "type": "buffer",
+                "values": [
+                  "/dev/sequencer\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$sequencer"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 15,
+                "type": "buffer",
+                "values": [
+                  "/dev/sequencer\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$sequencer"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 16,
+                "type": "buffer",
+                "values": [
+                  "/dev/sequencer2\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$sequencer2"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 16,
+                "type": "buffer",
+                "values": [
+                  "/dev/sequencer2\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$sequencer2"
+        }
+      ],
+      "resource_type_name": "fd_seq",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074286866
+    },
+    {
+      "elem": {
+        "candidates": [
+          {
+            "fields": [
+              {
+                "name": "code",
+                "size": 1,
+                "type": "const",
+                "value": 5
+              },
+              {
+                "candidates": [
+                  {
+                    "name": "SEQ_MIDIPUTC",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "generic",
+                    "size": 1,
+                    "type": "int"
+                  }
+                ],
+                "name": "parm1",
+                "size": 1,
+                "type": "union",
+                "type_name": "evrec_short_parm1_AIXCC_FUZZ_evrec_short_parm1"
+              },
+              {
+                "name": "dev",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "parm2",
+                "size": 1,
+                "type": "int"
+              }
+            ],
+            "name": "s",
+            "size": 4,
+            "type": "struct",
+            "type_name": "evrec_short_AIXCC_FUZZ_evrec_short"
+          },
+          {
+            "fields": [
+              {
+                "name": "code",
+                "size": 1,
+                "type": "flags",
+                "values": [
+                  0,
+                  1,
+                  3
+                ]
+              },
+              {
+                "name": "chn",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "candidates": [
+                  {
+                    "candidates": [
+                      {
+                        "name": "note",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "special",
+                        "size": 1,
+                        "type": "const",
+                        "value": 255
+                      }
+                    ],
+                    "name": "SEQ_NOTEON",
+                    "size": 1,
+                    "type": "union",
+                    "type_name": "midi_note_AIXCC_FUZZ_midi_note"
+                  },
+                  {
+                    "name": "generic",
+                    "size": 1,
+                    "type": "int"
+                  }
+                ],
+                "name": "note",
+                "size": 1,
+                "type": "union",
+                "type_name": "evrec_note_note_AIXCC_FUZZ_evrec_note_note"
+              },
+              {
+                "name": "vel",
+                "size": 1,
+                "type": "int"
+              }
+            ],
+            "name": "n",
+            "size": 4,
+            "type": "struct",
+            "type_name": "evrec_note_AIXCC_FUZZ_evrec_note"
+          },
+          {
+            "fields": [
+              {
+                "name": "code",
+                "size": 1,
+                "type": "const",
+                "value": 146
+              },
+              {
+                "name": "dev",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "cmd",
+                "size": 1,
+                "type": "flags",
+                "values": [
+                  176,
+                  192,
+                  208,
+                  224
+                ]
+              },
+              {
+                "name": "chn",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "p1",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "p2",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "val",
+                "size": 2,
+                "type": "int"
+              }
+            ],
+            "name": "l",
+            "size": 8,
+            "type": "struct",
+            "type_name": "evrec_long_AIXCC_FUZZ_evrec_long"
+          },
+          {
+            "fields": [
+              {
+                "name": "code",
+                "size": 1,
+                "type": "const",
+                "value": 147
+              },
+              {
+                "name": "dev",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "cmd",
+                "size": 1,
+                "type": "flags",
+                "values": [
+                  128,
+                  144,
+                  160
+                ]
+              },
+              {
+                "name": "chn",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "candidates": [
+                  {
+                    "name": "MIDI_NOTEON",
+                    "size": 1,
+                    "type": "union",
+                    "type_name": "midi_note_AIXCC_FUZZ_midi_note"
+                  },
+                  {
+                    "name": "generic",
+                    "size": 1,
+                    "type": "int"
+                  }
+                ],
+                "name": "note",
+                "size": 1,
+                "type": "union",
+                "type_name": "evrec_voice_note_AIXCC_FUZZ_evrec_voice_note"
+              },
+              {
+                "name": "parm",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "dummy",
+                "size": 2,
+                "type": "int"
+              }
+            ],
+            "name": "v",
+            "size": 8,
+            "type": "struct",
+            "type_name": "evrec_voice_AIXCC_FUZZ_evrec_voice"
+          },
+          {
+            "fields": [
+              {
+                "name": "code",
+                "size": 1,
+                "type": "flags"
+              },
+              {
+                "name": "cmd",
+                "size": 1,
+                "type": "flags",
+                "values": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  8
+                ]
+              },
+              {
+                "name": "dummy1",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "dummy2",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "candidates": [
+                  {
+                    "name": "TMR_WAIT_ABS",
+                    "size": 4,
+                    "type": "const",
+                    "value": 0
+                  },
+                  {
+                    "name": "generic",
+                    "size": 4,
+                    "type": "int"
+                  }
+                ],
+                "name": "time",
+                "size": 4,
+                "type": "union",
+                "type_name": "evrec_timer_time_AIXCC_FUZZ_evrec_timer_time"
+              }
+            ],
+            "name": "t",
+            "size": 8,
+            "type": "struct",
+            "type_name": "evrec_timer_AIXCC_FUZZ_evrec_timer"
+          },
+          {
+            "fields": [
+              {
+                "name": "code",
+                "size": 1,
+                "type": "const",
+                "value": 255
+              },
+              {
+                "name": "cmd",
+                "size": 1,
+                "type": "flags",
+                "values": [
+                  0,
+                  1,
+                  3,
+                  9,
+                  10,
+                  11,
+                  12
+                ]
+              },
+              {
+                "name": "dev",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "chn",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "candidates": [
+                  {
+                    "name": "SEQ_CONTROLLER",
+                    "size": 1,
+                    "type": "flags",
+                    "values": [
+                      254,
+                      255
+                    ]
+                  },
+                  {
+                    "name": "SEQ_NOTEON",
+                    "size": 1,
+                    "type": "union",
+                    "type_name": "midi_note_AIXCC_FUZZ_midi_note"
+                  },
+                  {
+                    "name": "generic",
+                    "size": 1,
+                    "type": "int"
+                  }
+                ],
+                "name": "p1",
+                "size": 1,
+                "type": "union",
+                "type_name": "evrec_extended_p1_AIXCC_FUZZ_evrec_extended_p1"
+              },
+              {
+                "name": "p2",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "p3",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "p4",
+                "size": 1,
+                "type": "int"
+              }
+            ],
+            "name": "e",
+            "size": 8,
+            "type": "struct",
+            "type_name": "evrec_extended_AIXCC_FUZZ_evrec_extended"
+          },
+          {
+            "fields": [
+              {
+                "name": "code",
+                "size": 1,
+                "type": "const",
+                "value": 148
+              },
+              {
+                "name": "dev",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "buf",
+                "size": 6,
+                "type": "buffer"
+              }
+            ],
+            "name": "x",
+            "size": 8,
+            "type": "struct",
+            "type_name": "evrec_sysex_AIXCC_FUZZ_evrec_sysex"
+          },
+          {
+            "name": "echo",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "fields": [
+              {
+                "name": "code",
+                "size": 1,
+                "type": "flags",
+                "values": [
+                  12,
+                  254
+                ]
+              },
+              {
+                "name": "dev",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "arr",
+                "size": 6,
+                "type": "buffer"
+              }
+            ],
+            "name": "raw",
+            "size": 8,
+            "type": "struct",
+            "type_name": "evrec_raw_AIXCC_FUZZ_evrec_raw"
+          },
+          {
+            "fields": [
+              {
+                "name": "code",
+                "size": 1,
+                "type": "flags"
+              }
+            ],
+            "name": "generic",
+            "size": 1,
+            "type": "struct",
+            "type_name": "evrec_generic_AIXCC_FUZZ_evrec_generic"
+          }
+        ],
+        "size": 8,
+        "type": "union",
+        "type_name": "evrec_AIXCC_FUZZ_evrec"
+      },
+      "name": "carg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$SNDCTL_SEQ_OUTOFBAND"
+}

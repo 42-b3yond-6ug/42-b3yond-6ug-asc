@@ -1,0 +1,79 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_seccomp",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3226476800
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "id",
+            "resource_ctors": [],
+            "resource_type_name": "seccomp_id",
+            "size": 8,
+            "type": "resource"
+          },
+          {
+            "name": "pid",
+            "resource_ctors": [],
+            "resource_type_name": "pid",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "fields": [
+              {
+                "name": "nr",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "arch",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "instruction_pointer",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "elem": {
+                  "size": 8,
+                  "type": "int"
+                },
+                "name": "args",
+                "type": "array"
+              }
+            ],
+            "name": "data",
+            "size": 64,
+            "type": "struct",
+            "type_name": "seccomp_data_AIXCC_FUZZ_seccomp_data"
+          }
+        ],
+        "size": 80,
+        "type": "struct",
+        "type_name": "seccomp_notif_AIXCC_FUZZ_seccomp_notif"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$SECCOMP_IOCTL_NOTIF_RECV"
+}

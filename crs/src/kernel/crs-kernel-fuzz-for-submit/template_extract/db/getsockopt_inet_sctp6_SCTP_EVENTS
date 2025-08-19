@@ -1,0 +1,168 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 10
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 132
+            }
+          ],
+          "name": "socket$inet6_sctp"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 10
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 132
+            }
+          ],
+          "name": "socket$inet6_sctp"
+        }
+      ],
+      "resource_type_name": "sock_sctp6",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "level",
+      "size": 4,
+      "type": "const",
+      "value": 132
+    },
+    {
+      "name": "opt",
+      "size": 4,
+      "type": "const",
+      "value": 11
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "sctp_data_io_event",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "sctp_association_event",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "sctp_address_event",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "sctp_send_failure_event",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "sctp_peer_error_event",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "sctp_shutdown_event",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "sctp_partial_delivery_e",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "sctp_adaptation_layer_e",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "sctp_authentication_e",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "sctp_sender_dry_event",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "sctp_stream_reset_event",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "sctp_assoc_reset_event",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "sctp_stream_change_event",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "sctp_send_failure_event_event",
+            "size": 1,
+            "type": "int"
+          }
+        ],
+        "size": 14,
+        "type": "struct",
+        "type_name": "sctp_event_subscribe_AIXCC_FUZZ_sctp_event_subscribe"
+      },
+      "name": "val",
+      "type": "ptr"
+    },
+    {
+      "elem": {
+        "offset": false,
+        "size": 4,
+        "sizeof": "val",
+        "type": "len"
+      },
+      "name": "len",
+      "type": "ptr"
+    }
+  ],
+  "name": "getsockopt$inet_sctp6_SCTP_EVENTS"
+}

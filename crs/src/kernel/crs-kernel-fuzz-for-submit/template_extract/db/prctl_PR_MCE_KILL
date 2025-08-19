@@ -1,0 +1,30 @@
+{
+  "args": [
+    {
+      "name": "option",
+      "size": 8,
+      "type": "const",
+      "value": 33
+    },
+    {
+      "name": "arg2",
+      "size": 8,
+      "type": "flags",
+      "values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "arg3",
+      "size": 8,
+      "type": "flags",
+      "values": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "name": "prctl$PR_MCE_KILL"
+}

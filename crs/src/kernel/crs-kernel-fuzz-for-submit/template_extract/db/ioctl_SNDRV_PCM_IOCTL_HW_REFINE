@@ -1,0 +1,270 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 18,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/snd/pcmC#D#c\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$sndpcmc"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 18,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/snd/pcmC#D#c\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$sndpcmc"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 18,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/snd/pcmC#D#p\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$sndpcmp"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 18,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/snd/pcmC#D#p\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$sndpcmp"
+                }
+            ],
+            "resource_type_name": "fd_snd_dsp",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 3261088016
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "flags",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "elem": {
+                            "elem": {
+                                "size": 4,
+                                "type": "int"
+                            },
+                            "type": "array"
+                        },
+                        "name": "masks",
+                        "type": "array"
+                    },
+                    {
+                        "name": "mres",
+                        "size": 160,
+                        "type": "buffer",
+                        "values": [
+                            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                        ]
+                    },
+                    {
+                        "elem": {
+                            "fields": [
+                                {
+                                    "name": "min",
+                                    "size": 4,
+                                    "type": "int"
+                                },
+                                {
+                                    "name": "max",
+                                    "size": 4,
+                                    "type": "int"
+                                },
+                                {
+                                    "name": "openmin",
+                                    "size": 0,
+                                    "type": "int"
+                                },
+                                {
+                                    "name": "openmax",
+                                    "size": 0,
+                                    "type": "int"
+                                },
+                                {
+                                    "name": "integer",
+                                    "size": 0,
+                                    "type": "int"
+                                },
+                                {
+                                    "name": "empty",
+                                    "size": 1,
+                                    "type": "int"
+                                },
+                                {
+                                    "name": "",
+                                    "size": 3,
+                                    "type": "const",
+                                    "value": 0
+                                }
+                            ],
+                            "size": 12,
+                            "type": "struct",
+                            "type_name": "snd_interval_AIXCC_FUZZ_snd_interval"
+                        },
+                        "name": "intervals",
+                        "type": "array"
+                    },
+                    {
+                        "name": "ires",
+                        "size": 108,
+                        "type": "buffer",
+                        "values": [
+                            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                        ]
+                    },
+                    {
+                        "name": "rmask",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "cmask",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "info",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "msbits",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "rate_num",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "rate_den",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "fifo_size",
+                        "size": 8,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "reserved",
+                        "size": 64,
+                        "type": "buffer",
+                        "values": [
+                            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                        ]
+                    }
+                ],
+                "size": 608,
+                "type": "struct",
+                "type_name": "snd_pcm_hw_params_AIXCC_FUZZ_snd_pcm_hw_params"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$SNDRV_PCM_IOCTL_HW_REFINE"
+}

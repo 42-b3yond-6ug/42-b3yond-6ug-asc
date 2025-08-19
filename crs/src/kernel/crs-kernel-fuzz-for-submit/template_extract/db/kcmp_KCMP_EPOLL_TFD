@@ -1,0 +1,62 @@
+{
+  "args": [
+    {
+      "name": "pid1",
+      "resource_ctors": [],
+      "resource_type_name": "pid",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "pid2",
+      "resource_ctors": [],
+      "resource_type_name": "pid",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "type",
+      "size": 8,
+      "type": "const",
+      "value": 7
+    },
+    {
+      "name": "fd1",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "efd",
+            "resource_ctors": [],
+            "resource_type_name": "fd_epoll",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "tfd",
+            "resource_ctors": [],
+            "resource_type_name": "fd",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "toff",
+            "size": 4,
+            "type": "int"
+          }
+        ],
+        "size": 12,
+        "type": "struct",
+        "type_name": "kcmp_epoll_slot_AIXCC_FUZZ_kcmp_epoll_slot"
+      },
+      "name": "idx2",
+      "type": "ptr"
+    }
+  ],
+  "name": "kcmp$KCMP_EPOLL_TFD"
+}

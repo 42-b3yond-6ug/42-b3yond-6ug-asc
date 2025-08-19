@@ -1,0 +1,91 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3234370597
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "uuid",
+            "size": 16,
+            "type": "buffer"
+          },
+          {
+            "name": "stransid",
+            "resource_ctors": [],
+            "resource_type_name": "transid",
+            "size": 8,
+            "type": "resource"
+          },
+          {
+            "name": "rtransid",
+            "resource_ctors": [],
+            "resource_type_name": "transid",
+            "size": 8,
+            "type": "resource"
+          },
+          {
+            "fields": [
+              {
+                "name": "sec",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "msec",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "stime",
+            "size": 16,
+            "type": "struct",
+            "type_name": "btrfs_ioctl_timespec_AIXCC_FUZZ_btrfs_ioctl_timespec"
+          },
+          {
+            "name": "rtime",
+            "size": 16,
+            "type": "struct",
+            "type_name": "btrfs_ioctl_timespec_AIXCC_FUZZ_btrfs_ioctl_timespec"
+          },
+          {
+            "name": "flags",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "elem": {
+              "size": 8,
+              "type": "int"
+            },
+            "name": "reserved",
+            "type": "array"
+          }
+        ],
+        "size": 200,
+        "type": "struct",
+        "type_name": "btrfs_ioctl_received_subvol_args_AIXCC_FUZZ_btrfs_ioctl_received_subvol_args"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$BTRFS_IOC_SET_RECEIVED_SUBVOL"
+}

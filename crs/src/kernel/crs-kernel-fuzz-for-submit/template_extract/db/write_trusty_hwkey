@@ -1,0 +1,186 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 21,
+                "type": "buffer",
+                "values": [
+                  "/dev/trusty-ipc-dev0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                2,
+                2050
+              ]
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$trusty_hwkey"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 21,
+                "type": "buffer",
+                "values": [
+                  "/dev/trusty-ipc-dev0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                2,
+                2050
+              ]
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$trusty_hwkey"
+        }
+      ],
+      "resource_type_name": "fd_trusty_hwkey",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "candidates": [
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "op_id",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "status",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "arg1",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "arg2",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "payload",
+                "size": -1,
+                "type": "buffer"
+              }
+            ],
+            "name": "get",
+            "type": "struct",
+            "type_name": "trusty_hwkey_msg_AIXCC_FUZZ_trusty_hwkey_msg_TRUSTY_HWKEY_GET_KEYSLOT__stringnoz_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "op_id",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "status",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "arg1",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "arg2",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "payload",
+                "size": -1,
+                "type": "buffer"
+              }
+            ],
+            "name": "derive",
+            "type": "struct",
+            "type_name": "trusty_hwkey_msg_AIXCC_FUZZ_trusty_hwkey_msg_TRUSTY_HWKEY_DERIVE__stringnoz_"
+          }
+        ],
+        "type": "union",
+        "type_name": "trusty_hwkey_AIXCC_FUZZ_trusty_hwkey"
+      },
+      "name": "msg",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "msg",
+      "type": "len"
+    }
+  ],
+  "name": "write$trusty_hwkey"
+}

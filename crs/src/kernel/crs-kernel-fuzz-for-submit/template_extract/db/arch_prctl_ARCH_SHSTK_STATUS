@@ -1,0 +1,19 @@
+{
+  "args": [
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 20485
+    },
+    {
+      "elem": {
+        "size": 8,
+        "type": "int"
+      },
+      "name": "res",
+      "type": "ptr"
+    }
+  ],
+  "name": "arch_prctl$ARCH_SHSTK_STATUS"
+}

@@ -1,0 +1,563 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 21,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/bus/usb/00#/00#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$usbfs"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 21,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/bus/usb/00#/00#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$usbfs"
+                }
+            ],
+            "resource_type_name": "fd_usbfs",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 2151175434
+        },
+        {
+            "elem": {
+                "candidates": [
+                    {
+                        "fields": [
+                            {
+                                "name": "type",
+                                "size": 1,
+                                "type": "const",
+                                "value": 2
+                            },
+                            {
+                                "fields": [
+                                    {
+                                        "name": "num",
+                                        "size": 0,
+                                        "type": "int"
+                                    },
+                                    {
+                                        "name": "dir",
+                                        "size": 1,
+                                        "type": "int"
+                                    }
+                                ],
+                                "name": "endpoint",
+                                "size": 1,
+                                "type": "struct",
+                                "type_name": "usbdevfs_ep_AIXCC_FUZZ_usbdevfs_ep"
+                            },
+                            {
+                                "name": "",
+                                "size": 2,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "name": "status",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "flags",
+                                "size": 4,
+                                "type": "flags"
+                            },
+                            {
+                                "name": "",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "elem": {
+                                    "fields": [
+                                        {
+                                            "name": "bRequestType",
+                                            "size": 1,
+                                            "type": "flags",
+                                            "values": [
+                                                0,
+                                                0,
+                                                0,
+                                                1,
+                                                2,
+                                                3,
+                                                4,
+                                                5,
+                                                31,
+                                                32,
+                                                64,
+                                                96,
+                                                96,
+                                                128
+                                            ]
+                                        },
+                                        {
+                                            "name": "bRequest",
+                                            "size": 1,
+                                            "type": "flags",
+                                            "values": [
+                                                0,
+                                                1,
+                                                3,
+                                                5,
+                                                6,
+                                                7,
+                                                8,
+                                                9,
+                                                10,
+                                                11,
+                                                12,
+                                                13,
+                                                14,
+                                                14,
+                                                15,
+                                                15,
+                                                16,
+                                                17,
+                                                18,
+                                                19,
+                                                20,
+                                                20,
+                                                21,
+                                                21,
+                                                22,
+                                                22,
+                                                23,
+                                                23,
+                                                24,
+                                                48,
+                                                49
+                                            ]
+                                        },
+                                        {
+                                            "name": "wValue",
+                                            "size": 2,
+                                            "type": "int"
+                                        },
+                                        {
+                                            "name": "wIndex",
+                                            "size": 2,
+                                            "type": "int"
+                                        },
+                                        {
+                                            "name": "wLength",
+                                            "size": 2,
+                                            "type": "int"
+                                        }
+                                    ],
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "usb_ctrlrequest_AIXCC_FUZZ_usb_ctrlrequest"
+                                },
+                                "name": "buffer",
+                                "type": "ptr"
+                            },
+                            {
+                                "name": "buffer_length",
+                                "offset": false,
+                                "size": 4,
+                                "sizeof": "buffer",
+                                "type": "len"
+                            },
+                            {
+                                "name": "actual_length",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "start_frame",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "u",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "name": "error_count",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "signr",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "elem": {
+                                    "size": -1,
+                                    "type": "buffer"
+                                },
+                                "name": "usercontext",
+                                "type": "ptr"
+                            }
+                        ],
+                        "name": "urb_type_control",
+                        "size": 56,
+                        "type": "struct",
+                        "type_name": "usbdevfs_urb_control_AIXCC_FUZZ_usbdevfs_urb_control"
+                    },
+                    {
+                        "fields": [
+                            {
+                                "name": "type",
+                                "size": 1,
+                                "type": "const",
+                                "value": 3
+                            },
+                            {
+                                "name": "endpoint",
+                                "size": 1,
+                                "type": "struct",
+                                "type_name": "usbdevfs_ep_AIXCC_FUZZ_usbdevfs_ep"
+                            },
+                            {
+                                "name": "",
+                                "size": 2,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "name": "status",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "flags",
+                                "size": 4,
+                                "type": "flags"
+                            },
+                            {
+                                "name": "",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "elem": {
+                                    "size": -1,
+                                    "type": "buffer"
+                                },
+                                "name": "buffer",
+                                "type": "ptr"
+                            },
+                            {
+                                "name": "buffer_length",
+                                "offset": false,
+                                "size": 4,
+                                "sizeof": "buffer",
+                                "type": "len"
+                            },
+                            {
+                                "name": "actual_length",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "start_frame",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "stream_id",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "error_count",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "signr",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "elem": {
+                                    "size": -1,
+                                    "type": "buffer"
+                                },
+                                "name": "usercontext",
+                                "type": "ptr"
+                            }
+                        ],
+                        "name": "urb_type_bulk",
+                        "size": 56,
+                        "type": "struct",
+                        "type_name": "usbdevfs_urb_bulk_AIXCC_FUZZ_usbdevfs_urb_bulk"
+                    },
+                    {
+                        "fields": [
+                            {
+                                "name": "type",
+                                "size": 1,
+                                "type": "const",
+                                "value": 1
+                            },
+                            {
+                                "name": "endpoint",
+                                "size": 1,
+                                "type": "struct",
+                                "type_name": "usbdevfs_ep_AIXCC_FUZZ_usbdevfs_ep"
+                            },
+                            {
+                                "name": "",
+                                "size": 2,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "name": "status",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "flags",
+                                "size": 4,
+                                "type": "flags"
+                            },
+                            {
+                                "name": "",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "elem": {
+                                    "size": -1,
+                                    "type": "buffer"
+                                },
+                                "name": "buffer",
+                                "type": "ptr"
+                            },
+                            {
+                                "name": "buffer_length",
+                                "offset": false,
+                                "size": 4,
+                                "sizeof": "buffer",
+                                "type": "len"
+                            },
+                            {
+                                "name": "actual_length",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "start_frame",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "u",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "name": "error_count",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "signr",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "elem": {
+                                    "size": -1,
+                                    "type": "buffer"
+                                },
+                                "name": "usercontext",
+                                "type": "ptr"
+                            }
+                        ],
+                        "name": "urb_type_interrupt",
+                        "size": 56,
+                        "type": "struct",
+                        "type_name": "usbdevfs_urb_interrupt_AIXCC_FUZZ_usbdevfs_urb_interrupt"
+                    },
+                    {
+                        "fields": [
+                            {
+                                "name": "type",
+                                "size": 1,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "name": "endpoint",
+                                "size": 1,
+                                "type": "struct",
+                                "type_name": "usbdevfs_ep_AIXCC_FUZZ_usbdevfs_ep"
+                            },
+                            {
+                                "name": "",
+                                "size": 2,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "name": "status",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "flags",
+                                "size": 4,
+                                "type": "flags"
+                            },
+                            {
+                                "name": "",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "elem": {
+                                    "size": -1,
+                                    "type": "buffer"
+                                },
+                                "name": "buffer",
+                                "type": "ptr"
+                            },
+                            {
+                                "name": "buffer_length",
+                                "offset": false,
+                                "size": 4,
+                                "sizeof": "buffer",
+                                "type": "len"
+                            },
+                            {
+                                "name": "actual_length",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "start_frame",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "number_of_packets",
+                                "offset": false,
+                                "size": 4,
+                                "sizeof": "iso_frame_desc",
+                                "type": "len"
+                            },
+                            {
+                                "name": "error_count",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "signr",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "elem": {
+                                    "size": -1,
+                                    "type": "buffer"
+                                },
+                                "name": "usercontext",
+                                "type": "ptr"
+                            },
+                            {
+                                "elem": {
+                                    "fields": [
+                                        {
+                                            "name": "length",
+                                            "size": 4,
+                                            "type": "int"
+                                        },
+                                        {
+                                            "name": "actual_length",
+                                            "size": 4,
+                                            "type": "int"
+                                        },
+                                        {
+                                            "name": "status",
+                                            "size": 4,
+                                            "type": "int"
+                                        }
+                                    ],
+                                    "size": 12,
+                                    "type": "struct",
+                                    "type_name": "usbdevfs_iso_packet_desc_AIXCC_FUZZ_usbdevfs_iso_packet_desc"
+                                },
+                                "name": "iso_frame_desc",
+                                "type": "array"
+                            }
+                        ],
+                        "name": "urb_type_iso",
+                        "type": "struct",
+                        "type_name": "usbdevfs_urb_iso_AIXCC_FUZZ_usbdevfs_urb_iso"
+                    }
+                ],
+                "type": "union",
+                "type_name": "usbdevfs_urb_AIXCC_FUZZ_usbdevfs_urb"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$USBDEVFS_SUBMITURB"
+}

@@ -1,0 +1,19 @@
+{
+  "args": [
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 16385
+    },
+    {
+      "elem": {
+        "size": 8,
+        "type": "int"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "arch_prctl$ARCH_GET_UNTAG_MASK"
+}

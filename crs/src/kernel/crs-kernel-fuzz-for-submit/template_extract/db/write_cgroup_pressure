@@ -1,0 +1,142 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "resource_ctors": [],
+              "resource_type_name": "fd_cgroup",
+              "size": 4,
+              "type": "resource"
+            },
+            {
+              "elem": {
+                "size": -1,
+                "type": "buffer",
+                "values": [
+                  "cpu.pressure\u0000",
+                  "io.pressure\u0000",
+                  "memory.pressure\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$cgroup_pressure"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "resource_ctors": [],
+              "resource_type_name": "fd_cgroup",
+              "size": 4,
+              "type": "resource"
+            },
+            {
+              "elem": {
+                "size": -1,
+                "type": "buffer",
+                "values": [
+                  "cpu.pressure\u0000",
+                  "io.pressure\u0000",
+                  "memory.pressure\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$cgroup_pressure"
+        }
+      ],
+      "resource_type_name": "fd_cgroup_pressure",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "type",
+            "size": 4,
+            "type": "buffer",
+            "values": [
+              "full",
+              "some"
+            ]
+          },
+          {
+            "name": "sp0",
+            "size": 1,
+            "type": "const",
+            "value": 32
+          },
+          {
+            "name": "threshold_us",
+            "size": 20,
+            "type": "int"
+          },
+          {
+            "name": "sp1",
+            "size": 1,
+            "type": "const",
+            "value": 32
+          },
+          {
+            "name": "window_us",
+            "size": 20,
+            "type": "int"
+          },
+          {
+            "name": "z",
+            "size": 1,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 47,
+        "type": "struct",
+        "type_name": "cgroup_pressure_AIXCC_FUZZ_cgroup_pressure"
+      },
+      "name": "buf",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    }
+  ],
+  "name": "write$cgroup_pressure"
+}

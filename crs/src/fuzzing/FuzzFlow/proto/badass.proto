@@ -1,0 +1,31 @@
+syntax = "proto3";
+
+package badass;
+
+service Badass {
+    rpc Fuzz(FuzzRequest) returns (FuzzResponse) {}
+    rpc Stop(StopRequest) returns (StopResponse) {}
+}
+
+message FuzzRequest {
+    string cp = 1;                     // the folder name for the current CP
+    string harness_binary = 2;         // the harness binary to fuzz
+    string seed_path = 3;
+    map<string, string> fuzzing_artifact_root = 4; // fuzzer name -> fuzzing artifact root (path to the CP_root)
+    int32 cores = 5;                     // number of cores to use for fuzzing
+}
+
+// A FuzzResponse indicates that BandFuzz has successfully initiated the fuzzing process.
+// Note that this does NOT signify the completion of fuzzing.
+message FuzzResponse {
+    bool fuzzing_success = 1; // if BandFuzz successfully started fuzzing
+    string bandfuzz_output = 2; // path to the BandFuzz output folder
+}
+
+// Stop currently running fuzzing process
+message StopRequest {
+}
+
+message StopResponse {
+    bool stop_success = 1; // if BandFuzz successfully stopped fuzzing
+}

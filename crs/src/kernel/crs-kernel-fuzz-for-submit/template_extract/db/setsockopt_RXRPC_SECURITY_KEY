@@ -1,0 +1,92 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fam",
+              "size": 8,
+              "type": "const",
+              "value": 33
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "flags",
+              "values": [
+                2,
+                10
+              ]
+            }
+          ],
+          "name": "socket$rxrpc"
+        },
+        {
+          "args": [
+            {
+              "name": "fam",
+              "size": 8,
+              "type": "const",
+              "value": 33
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "flags",
+              "values": [
+                2,
+                10
+              ]
+            }
+          ],
+          "name": "socket$rxrpc"
+        }
+      ],
+      "resource_type_name": "sock_rxrpc",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "level",
+      "size": 4,
+      "type": "const",
+      "value": 272
+    },
+    {
+      "name": "opt",
+      "size": 4,
+      "type": "const",
+      "value": 1
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "arglen",
+      "offset": false,
+      "size": 8,
+      "sizeof": "arg",
+      "type": "len"
+    }
+  ],
+  "name": "setsockopt$RXRPC_SECURITY_KEY"
+}

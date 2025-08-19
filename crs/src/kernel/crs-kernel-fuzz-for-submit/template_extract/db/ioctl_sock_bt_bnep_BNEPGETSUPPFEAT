@@ -1,0 +1,73 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fam",
+              "size": 8,
+              "type": "const",
+              "value": 31
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 4
+            }
+          ],
+          "name": "socket$bt_bnep"
+        },
+        {
+          "args": [
+            {
+              "name": "fam",
+              "size": 8,
+              "type": "const",
+              "value": 31
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 4
+            }
+          ],
+          "name": "socket$bt_bnep"
+        }
+      ],
+      "resource_type_name": "sock_bt_bnep",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 2147762900
+    },
+    {
+      "elem": {
+        "size": 4,
+        "type": "int"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$sock_bt_bnep_BNEPGETSUPPFEAT"
+}

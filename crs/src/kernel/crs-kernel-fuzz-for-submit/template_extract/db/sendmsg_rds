@@ -1,0 +1,772 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 21
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 5
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$rds"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 21
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 5
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$rds"
+        }
+      ],
+      "resource_type_name": "sock_rds",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "family",
+                  "size": 2,
+                  "type": "const",
+                  "value": 2
+                },
+                {
+                  "name": "port",
+                  "size": 2,
+                  "type": "int"
+                },
+                {
+                  "candidates": [
+                    {
+                      "name": "rand_addr",
+                      "size": 4,
+                      "type": "int"
+                    },
+                    {
+                      "name": "empty",
+                      "size": 4,
+                      "type": "const",
+                      "value": 0
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "a0",
+                          "size": 1,
+                          "type": "const",
+                          "value": 172
+                        },
+                        {
+                          "name": "a1",
+                          "size": 1,
+                          "type": "const",
+                          "value": 20
+                        },
+                        {
+                          "name": "a2",
+                          "size": 1,
+                          "type": "const",
+                          "value": 20
+                        },
+                        {
+                          "name": "a3",
+                          "size": 1,
+                          "type": "const",
+                          "value": 170
+                        }
+                      ],
+                      "name": "local",
+                      "size": 4,
+                      "type": "struct",
+                      "type_name": "ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_170__int8__"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "a0",
+                          "size": 1,
+                          "type": "const",
+                          "value": 172
+                        },
+                        {
+                          "name": "a1",
+                          "size": 1,
+                          "type": "const",
+                          "value": 20
+                        },
+                        {
+                          "name": "a2",
+                          "size": 1,
+                          "type": "const",
+                          "value": 20
+                        },
+                        {
+                          "name": "a3",
+                          "size": 1,
+                          "type": "const",
+                          "value": 187
+                        }
+                      ],
+                      "name": "remote",
+                      "size": 4,
+                      "type": "struct",
+                      "type_name": "ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_187__int8__"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "a0",
+                          "size": 1,
+                          "type": "const",
+                          "value": 172
+                        },
+                        {
+                          "name": "a1",
+                          "size": 1,
+                          "type": "const",
+                          "value": 20
+                        },
+                        {
+                          "name": "a2",
+                          "size": 1,
+                          "type": "const",
+                          "value": 20
+                        },
+                        {
+                          "name": "a3",
+                          "size": 1,
+                          "type": "int"
+                        }
+                      ],
+                      "name": "dev",
+                      "size": 4,
+                      "type": "struct",
+                      "type_name": "ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_netdev_addr_id_"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "a0",
+                          "size": 1,
+                          "type": "const",
+                          "value": 172
+                        },
+                        {
+                          "name": "a1",
+                          "size": 1,
+                          "type": "const",
+                          "value": 30
+                        },
+                        {
+                          "name": "a2",
+                          "size": 1,
+                          "type": "int"
+                        },
+                        {
+                          "name": "a3",
+                          "size": 1,
+                          "type": "proc"
+                        }
+                      ],
+                      "name": "initdev",
+                      "size": 4,
+                      "type": "struct",
+                      "type_name": "ipv4_addr_initdev_AIXCC_FUZZ_ipv4_addr_initdev"
+                    },
+                    {
+                      "name": "loopback",
+                      "size": 4,
+                      "type": "const",
+                      "value": 2130706433
+                    },
+                    {
+                      "name": "multicast1",
+                      "size": 4,
+                      "type": "const",
+                      "value": 3758096385
+                    },
+                    {
+                      "name": "multicast2",
+                      "size": 4,
+                      "type": "const",
+                      "value": 3758096386
+                    },
+                    {
+                      "name": "broadcast",
+                      "size": 4,
+                      "type": "const",
+                      "value": 4294967295
+                    },
+                    {
+                      "name": "private",
+                      "size": 4,
+                      "type": "int"
+                    }
+                  ],
+                  "name": "addr",
+                  "size": 4,
+                  "type": "union",
+                  "type_name": "ipv4_addr_AIXCC_FUZZ_ipv4_addr"
+                },
+                {
+                  "name": "",
+                  "size": 8,
+                  "type": "const",
+                  "value": 0
+                }
+              ],
+              "size": 16,
+              "type": "struct",
+              "type_name": "sockaddr_in_AIXCC_FUZZ_sockaddr_in"
+            },
+            "name": "addr",
+            "type": "ptr"
+          },
+          {
+            "name": "addrlen",
+            "offset": false,
+            "size": 4,
+            "sizeof": "addr",
+            "type": "len"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "elem": {
+                "fields": [
+                  {
+                    "elem": {
+                      "size": -1,
+                      "type": "buffer"
+                    },
+                    "name": "addr",
+                    "type": "ptr"
+                  },
+                  {
+                    "name": "len",
+                    "offset": false,
+                    "size": 8,
+                    "sizeof": "addr",
+                    "type": "len"
+                  }
+                ],
+                "size": 16,
+                "type": "struct",
+                "type_name": "iovec_AIXCC_FUZZ_iovec_out__array_int8__"
+              },
+              "type": "array"
+            },
+            "name": "vec",
+            "type": "ptr"
+          },
+          {
+            "name": "vlen",
+            "offset": false,
+            "size": 8,
+            "sizeof": "vec",
+            "type": "len"
+          },
+          {
+            "elem": {
+              "elem": {
+                "candidates": [
+                  {
+                    "fields": [
+                      {
+                        "name": "cmsg_len",
+                        "offset": false,
+                        "size": 8,
+                        "sizeof": "parent",
+                        "type": "len"
+                      },
+                      {
+                        "name": "cmsg_level",
+                        "size": 4,
+                        "type": "const",
+                        "value": 276
+                      },
+                      {
+                        "name": "cmsg_type",
+                        "size": 4,
+                        "type": "const",
+                        "value": 1
+                      },
+                      {
+                        "fields": [
+                          {
+                            "fields": [
+                              {
+                                "name": "key",
+                                "size": 4,
+                                "type": "int"
+                              },
+                              {
+                                "name": "off",
+                                "size": 4,
+                                "type": "int"
+                              }
+                            ],
+                            "name": "cookie",
+                            "size": 8,
+                            "type": "struct",
+                            "type_name": "rds_rdma_cookie_t_AIXCC_FUZZ_rds_rdma_cookie_t"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "elem": {
+                                  "size": -1,
+                                  "type": "buffer"
+                                },
+                                "name": "addr",
+                                "type": "ptr"
+                              },
+                              {
+                                "name": "bytes",
+                                "offset": false,
+                                "size": 8,
+                                "sizeof": "addr",
+                                "type": "len"
+                              }
+                            ],
+                            "name": "remote_vec",
+                            "size": 16,
+                            "type": "struct",
+                            "type_name": "rds_iovec_AIXCC_FUZZ_rds_iovec"
+                          },
+                          {
+                            "elem": {
+                              "elem": {
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "rds_iovec_AIXCC_FUZZ_rds_iovec"
+                              },
+                              "type": "array"
+                            },
+                            "name": "local_vec",
+                            "type": "ptr"
+                          },
+                          {
+                            "name": "nr_local",
+                            "offset": false,
+                            "size": 8,
+                            "sizeof": "local_vec",
+                            "type": "len"
+                          },
+                          {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "flags"
+                          },
+                          {
+                            "name": "user_token",
+                            "size": 8,
+                            "type": "int"
+                          }
+                        ],
+                        "name": "data",
+                        "size": 56,
+                        "type": "struct",
+                        "type_name": "rds_rdma_args_AIXCC_FUZZ_rds_rdma_args"
+                      }
+                    ],
+                    "name": "rdma_args",
+                    "size": 72,
+                    "type": "struct",
+                    "type_name": "cmsghdr_rds_t_AIXCC_FUZZ_cmsghdr_rds_t_RDS_CMSG_RDMA_ARGS__rds_rdma_args_"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "cmsg_len",
+                        "offset": false,
+                        "size": 8,
+                        "sizeof": "parent",
+                        "type": "len"
+                      },
+                      {
+                        "name": "cmsg_level",
+                        "size": 4,
+                        "type": "const",
+                        "value": 276
+                      },
+                      {
+                        "name": "cmsg_type",
+                        "size": 4,
+                        "type": "const",
+                        "value": 2
+                      },
+                      {
+                        "name": "data",
+                        "size": 8,
+                        "type": "struct",
+                        "type_name": "rds_rdma_cookie_t_AIXCC_FUZZ_rds_rdma_cookie_t"
+                      }
+                    ],
+                    "name": "rdma_dest",
+                    "size": 24,
+                    "type": "struct",
+                    "type_name": "cmsghdr_rds_t_AIXCC_FUZZ_cmsghdr_rds_t_RDS_CMSG_RDMA_DEST__rds_rdma_cookie_t_"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "cmsg_len",
+                        "offset": false,
+                        "size": 8,
+                        "sizeof": "parent",
+                        "type": "len"
+                      },
+                      {
+                        "name": "cmsg_level",
+                        "size": 4,
+                        "type": "const",
+                        "value": 276
+                      },
+                      {
+                        "name": "cmsg_type",
+                        "size": 4,
+                        "type": "const",
+                        "value": 3
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "vec",
+                            "size": 16,
+                            "type": "struct",
+                            "type_name": "rds_iovec_AIXCC_FUZZ_rds_iovec"
+                          },
+                          {
+                            "elem": {
+                              "size": 1,
+                              "type": "int"
+                            },
+                            "name": "cookie_addr",
+                            "type": "ptr"
+                          },
+                          {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "flags"
+                          }
+                        ],
+                        "name": "data",
+                        "size": 32,
+                        "type": "struct",
+                        "type_name": "rds_get_mr_args_AIXCC_FUZZ_rds_get_mr_args"
+                      }
+                    ],
+                    "name": "rdma_map",
+                    "size": 48,
+                    "type": "struct",
+                    "type_name": "cmsghdr_rds_t_AIXCC_FUZZ_cmsghdr_rds_t_RDS_CMSG_RDMA_MAP__rds_get_mr_args_"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "cmsg_len",
+                        "offset": false,
+                        "size": 8,
+                        "sizeof": "parent",
+                        "type": "len"
+                      },
+                      {
+                        "name": "cmsg_level",
+                        "size": 4,
+                        "type": "const",
+                        "value": 276
+                      },
+                      {
+                        "name": "cmsg_type",
+                        "size": 4,
+                        "type": "const",
+                        "value": 6
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "cookie",
+                            "size": 8,
+                            "type": "struct",
+                            "type_name": "rds_rdma_cookie_t_AIXCC_FUZZ_rds_rdma_cookie_t"
+                          },
+                          {
+                            "elem": {
+                              "size": 8,
+                              "type": "int"
+                            },
+                            "name": "local_addr",
+                            "type": "ptr"
+                          },
+                          {
+                            "elem": {
+                              "size": 8,
+                              "type": "int"
+                            },
+                            "name": "remote_addr",
+                            "type": "ptr"
+                          },
+                          {
+                            "name": "arg1",
+                            "size": 8,
+                            "type": "int"
+                          },
+                          {
+                            "name": "arg2",
+                            "size": 8,
+                            "type": "int"
+                          },
+                          {
+                            "name": "mask1",
+                            "size": 8,
+                            "type": "int"
+                          },
+                          {
+                            "name": "mask2",
+                            "size": 8,
+                            "type": "int"
+                          },
+                          {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "flags"
+                          },
+                          {
+                            "name": "user_token",
+                            "size": 8,
+                            "type": "int"
+                          }
+                        ],
+                        "name": "data",
+                        "size": 72,
+                        "type": "struct",
+                        "type_name": "rds_atomic_args_AIXCC_FUZZ_rds_atomic_args"
+                      }
+                    ],
+                    "name": "fadd",
+                    "size": 88,
+                    "type": "struct",
+                    "type_name": "cmsghdr_rds_t_AIXCC_FUZZ_cmsghdr_rds_t_RDS_CMSG_ATOMIC_FADD__rds_atomic_args_"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "cmsg_len",
+                        "offset": false,
+                        "size": 8,
+                        "sizeof": "parent",
+                        "type": "len"
+                      },
+                      {
+                        "name": "cmsg_level",
+                        "size": 4,
+                        "type": "const",
+                        "value": 276
+                      },
+                      {
+                        "name": "cmsg_type",
+                        "size": 4,
+                        "type": "const",
+                        "value": 7
+                      },
+                      {
+                        "name": "data",
+                        "size": 72,
+                        "type": "struct",
+                        "type_name": "rds_atomic_args_AIXCC_FUZZ_rds_atomic_args"
+                      }
+                    ],
+                    "name": "cswp",
+                    "size": 88,
+                    "type": "struct",
+                    "type_name": "cmsghdr_rds_t_AIXCC_FUZZ_cmsghdr_rds_t_RDS_CMSG_ATOMIC_CSWP__rds_atomic_args_"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "cmsg_len",
+                        "offset": false,
+                        "size": 8,
+                        "sizeof": "parent",
+                        "type": "len"
+                      },
+                      {
+                        "name": "cmsg_level",
+                        "size": 4,
+                        "type": "const",
+                        "value": 276
+                      },
+                      {
+                        "name": "cmsg_type",
+                        "size": 4,
+                        "type": "const",
+                        "value": 8
+                      },
+                      {
+                        "name": "data",
+                        "size": 72,
+                        "type": "struct",
+                        "type_name": "rds_atomic_args_AIXCC_FUZZ_rds_atomic_args"
+                      }
+                    ],
+                    "name": "mask_fadd",
+                    "size": 88,
+                    "type": "struct",
+                    "type_name": "cmsghdr_rds_t_AIXCC_FUZZ_cmsghdr_rds_t_RDS_CMSG_MASKED_ATOMIC_FADD__rds_atomic_args_"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "cmsg_len",
+                        "offset": false,
+                        "size": 8,
+                        "sizeof": "parent",
+                        "type": "len"
+                      },
+                      {
+                        "name": "cmsg_level",
+                        "size": 4,
+                        "type": "const",
+                        "value": 276
+                      },
+                      {
+                        "name": "cmsg_type",
+                        "size": 4,
+                        "type": "const",
+                        "value": 9
+                      },
+                      {
+                        "name": "data",
+                        "size": 72,
+                        "type": "struct",
+                        "type_name": "rds_atomic_args_AIXCC_FUZZ_rds_atomic_args"
+                      }
+                    ],
+                    "name": "mask_cswp",
+                    "size": 88,
+                    "type": "struct",
+                    "type_name": "cmsghdr_rds_t_AIXCC_FUZZ_cmsghdr_rds_t_RDS_CMSG_MASKED_ATOMIC_CSWP__rds_atomic_args_"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "cmsg_len",
+                        "offset": false,
+                        "size": 8,
+                        "sizeof": "parent",
+                        "type": "len"
+                      },
+                      {
+                        "name": "cmsg_level",
+                        "size": 4,
+                        "type": "const",
+                        "value": 276
+                      },
+                      {
+                        "name": "cmsg_type",
+                        "size": 4,
+                        "type": "const",
+                        "value": 12
+                      },
+                      {
+                        "name": "data",
+                        "size": 4,
+                        "type": "int"
+                      },
+                      {
+                        "name": "",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                      }
+                    ],
+                    "name": "zcopy_cookie",
+                    "size": 24,
+                    "type": "struct",
+                    "type_name": "cmsghdr_rds_t_AIXCC_FUZZ_cmsghdr_rds_t_RDS_CMSG_ZCOPY_COOKIE__int32_"
+                  }
+                ],
+                "type": "union",
+                "type_name": "cmsghdr_rds_AIXCC_FUZZ_cmsghdr_rds"
+              },
+              "type": "array"
+            },
+            "name": "ctrl",
+            "type": "ptr"
+          },
+          {
+            "name": "ctrllen",
+            "offset": false,
+            "size": 8,
+            "sizeof": "ctrl",
+            "type": "len"
+          },
+          {
+            "name": "f",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 56,
+        "type": "struct",
+        "type_name": "msghdr_rds_AIXCC_FUZZ_msghdr_rds"
+      },
+      "name": "msg",
+      "type": "ptr"
+    },
+    {
+      "name": "f",
+      "size": 8,
+      "type": "flags"
+    }
+  ],
+  "name": "sendmsg$rds"
+}

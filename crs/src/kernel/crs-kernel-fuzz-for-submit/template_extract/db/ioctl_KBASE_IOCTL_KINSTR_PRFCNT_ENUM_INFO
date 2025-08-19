@@ -1,0 +1,332 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 13,
+                "type": "buffer",
+                "values": [
+                  "/dev/bifrost\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$bifrost"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 13,
+                "type": "buffer",
+                "values": [
+                  "/dev/bifrost\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$bifrost"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 11,
+                "type": "buffer",
+                "values": [
+                  "/dev/mali0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$mali"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 11,
+                "type": "buffer",
+                "values": [
+                  "/dev/mali0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$mali"
+        }
+      ],
+      "resource_type_name": "fd_bifrost",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3222306872
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "info_item_size",
+            "offset": false,
+            "size": 4,
+            "sizeof": "info_list_ptr",
+            "type": "len"
+          },
+          {
+            "name": "info_item_count",
+            "offset": false,
+            "size": 4,
+            "sizeof": "info_list_ptr",
+            "type": "len"
+          },
+          {
+            "elem": {
+              "elem": {
+                "fields": [
+                  {
+                    "fields": [
+                      {
+                        "name": "item_type",
+                        "size": 2,
+                        "type": "flags",
+                        "values": [
+                          4096,
+                          4097,
+                          4098
+                        ]
+                      },
+                      {
+                        "name": "item_version",
+                        "size": 2,
+                        "type": "const",
+                        "value": 0
+                      }
+                    ],
+                    "name": "hdr",
+                    "size": 4,
+                    "type": "struct",
+                    "type_name": "prfcnt_enum_item_header_AIXCC_FUZZ_prfcnt_enum_item_header"
+                  },
+                  {
+                    "name": "",
+                    "size": 4,
+                    "type": "const",
+                    "value": 0
+                  },
+                  {
+                    "candidates": [
+                      {
+                        "fields": [
+                          {
+                            "name": "block_type",
+                            "size": 1,
+                            "type": "flags",
+                            "values": [
+                              0,
+                              1,
+                              2,
+                              3,
+                              255
+                            ]
+                          },
+                          {
+                            "name": "set",
+                            "size": 1,
+                            "type": "flags",
+                            "values": [
+                              0,
+                              1,
+                              2,
+                              255
+                            ]
+                          },
+                          {
+                            "name": "pad",
+                            "size": 2,
+                            "type": "buffer",
+                            "values": [
+                              "\u0000\u0000"
+                            ]
+                          },
+                          {
+                            "name": "num_instances",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "num_values",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "elem": {
+                              "size": 8,
+                              "type": "int"
+                            },
+                            "name": "counter_mask",
+                            "type": "array"
+                          }
+                        ],
+                        "name": "block_counter",
+                        "size": 24,
+                        "type": "struct",
+                        "type_name": "prfcnt_enum_block_counter_AIXCC_FUZZ_prfcnt_enum_block_counter"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "request_item_type",
+                            "size": 2,
+                            "type": "flags",
+                            "values": [
+                              0,
+                              1,
+                              2
+                            ]
+                          },
+                          {
+                            "name": "pad",
+                            "size": 2,
+                            "type": "const",
+                            "value": 0
+                          },
+                          {
+                            "name": "versions_mask",
+                            "size": 4,
+                            "type": "const",
+                            "value": 0
+                          }
+                        ],
+                        "name": "request",
+                        "size": 8,
+                        "type": "struct",
+                        "type_name": "prfcnt_enum_request_AIXCC_FUZZ_prfcnt_enum_request"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "num_clock_domains",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "pad",
+                            "size": 4,
+                            "type": "const",
+                            "value": 0
+                          }
+                        ],
+                        "name": "sample_info",
+                        "size": 8,
+                        "type": "struct",
+                        "type_name": "prfcnt_enum_sample_info_AIXCC_FUZZ_prfcnt_enum_sample_info"
+                      }
+                    ],
+                    "name": "u",
+                    "type": "union",
+                    "type_name": "prfcnt_enum_union_AIXCC_FUZZ_prfcnt_enum_union"
+                  }
+                ],
+                "type": "struct",
+                "type_name": "prfcnt_enum_item_AIXCC_FUZZ_prfcnt_enum_item"
+              },
+              "type": "array"
+            },
+            "name": "info_list_ptr",
+            "type": "ptr"
+          }
+        ],
+        "size": 16,
+        "type": "struct",
+        "type_name": "kbase_ioctl_kinstr_prfcnt_enum_info_AIXCC_FUZZ_kbase_ioctl_kinstr_prfcnt_enum_info"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KBASE_IOCTL_KINSTR_PRFCNT_ENUM_INFO"
+}

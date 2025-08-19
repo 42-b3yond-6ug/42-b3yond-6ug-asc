@@ -1,0 +1,2584 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 16
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 16
+            }
+          ],
+          "name": "socket$nl_generic"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 16
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 16
+            }
+          ],
+          "name": "socket$nl_generic"
+        }
+      ],
+      "resource_type_name": "sock_nl_generic",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "nl_family",
+                  "size": 2,
+                  "type": "const",
+                  "value": 16
+                },
+                {
+                  "name": "nl_pad",
+                  "size": 2,
+                  "type": "const",
+                  "value": 0
+                },
+                {
+                  "name": "nl_pid",
+                  "size": 4,
+                  "type": "const",
+                  "value": 0
+                },
+                {
+                  "name": "nl_groups",
+                  "size": 4,
+                  "type": "flags",
+                  "values": [
+                    0,
+                    1,
+                    2,
+                    4,
+                    8,
+                    16,
+                    32,
+                    64,
+                    128,
+                    256,
+                    512,
+                    1024,
+                    2048,
+                    4096,
+                    8192,
+                    16384,
+                    32768,
+                    65536,
+                    131072,
+                    262144,
+                    524288,
+                    1048576,
+                    2097152,
+                    4194304,
+                    8388608,
+                    16777216,
+                    33554432,
+                    67108864,
+                    134217728,
+                    268435456,
+                    536870912,
+                    1073741824,
+                    2147483648
+                  ]
+                }
+              ],
+              "size": 12,
+              "type": "struct",
+              "type_name": "sockaddr_nl_t_AIXCC_FUZZ_sockaddr_nl_t_AF_NETLINK__const_0__int32___flags_netlink_group_bitmap__int32__"
+            },
+            "name": "addr",
+            "type": "ptr"
+          },
+          {
+            "name": "addrlen",
+            "offset": false,
+            "size": 4,
+            "sizeof": "addr",
+            "type": "len"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "elem": {
+                    "fields": [
+                      {
+                        "name": "len",
+                        "offset": false,
+                        "size": 4,
+                        "sizeof": "parent",
+                        "type": "len"
+                      },
+                      {
+                        "name": "type",
+                        "resource_ctors": [],
+                        "resource_type_name": "genl_tipc2_family_id",
+                        "size": 2,
+                        "type": "resource"
+                      },
+                      {
+                        "name": "flags",
+                        "size": 2,
+                        "type": "flags",
+                        "values": [
+                          1,
+                          2,
+                          4,
+                          8,
+                          16,
+                          32,
+                          256,
+                          256,
+                          512,
+                          512,
+                          768,
+                          1024,
+                          1024,
+                          2048
+                        ]
+                      },
+                      {
+                        "name": "seq",
+                        "size": 4,
+                        "type": "int"
+                      },
+                      {
+                        "name": "pid",
+                        "size": 4,
+                        "type": "int"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "cmd",
+                            "size": 1,
+                            "type": "const",
+                            "value": 18
+                          },
+                          {
+                            "name": "version",
+                            "size": 1,
+                            "type": "const",
+                            "value": 0
+                          },
+                          {
+                            "name": "reserved",
+                            "size": 2,
+                            "type": "const",
+                            "value": 0
+                          }
+                        ],
+                        "name": "payload",
+                        "size": 4,
+                        "type": "struct",
+                        "type_name": "genlmsghdr_t_AIXCC_FUZZ_genlmsghdr_t_TIPC_NL_MON_GET_"
+                      },
+                      {
+                        "elem": {
+                          "candidates": [
+                            {
+                              "fields": [
+                                {
+                                  "name": "nla_len",
+                                  "offset": true,
+                                  "size": 2,
+                                  "sizeof": "size",
+                                  "type": "len"
+                                },
+                                {
+                                  "name": "nla_type",
+                                  "size": 1,
+                                  "type": "const",
+                                  "value": 1
+                                },
+                                {
+                                  "name": "NLA_F_NET_BYTEORDER",
+                                  "size": 0,
+                                  "type": "const",
+                                  "value": 0
+                                },
+                                {
+                                  "name": "NLA_F_NESTED",
+                                  "size": 1,
+                                  "type": "const",
+                                  "value": 1
+                                },
+                                {
+                                  "elem": {
+                                    "candidates": [
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 1
+                                          },
+                                          {
+                                            "candidates": [
+                                              {
+                                                "fields": [
+                                                  {
+                                                    "name": "media",
+                                                    "size": -1,
+                                                    "type": "buffer",
+                                                    "values": [
+                                                      "eth",
+                                                      "ib"
+                                                    ]
+                                                  },
+                                                  {
+                                                    "name": "colon",
+                                                    "size": 1,
+                                                    "type": "const",
+                                                    "value": 58
+                                                  },
+                                                  {
+                                                    "name": "dev",
+                                                    "size": -1,
+                                                    "type": "buffer",
+                                                    "values": [
+                                                      "\u0000",
+                                                      "lo\u0000",
+                                                      "tunl0\u0000",
+                                                      "gre0\u0000",
+                                                      "gretap0\u0000",
+                                                      "ip_vti0\u0000",
+                                                      "ip6_vti0\u0000",
+                                                      "sit0\u0000",
+                                                      "ip6tnl0\u0000",
+                                                      "ip6gre0\u0000",
+                                                      "ip6gretap0\u0000",
+                                                      "bond0\u0000",
+                                                      "dummy0\u0000",
+                                                      "nr0\u0000",
+                                                      "rose0\u0000",
+                                                      "erspan0\u0000",
+                                                      "vlan0\u0000",
+                                                      "bridge0\u0000",
+                                                      "vcan0\u0000",
+                                                      "team0\u0000",
+                                                      "syz_tun\u0000",
+                                                      "veth0\u0000",
+                                                      "veth1\u0000",
+                                                      "veth0_to_bridge\u0000",
+                                                      "veth1_to_bridge\u0000",
+                                                      "veth0_to_bond\u0000",
+                                                      "veth1_to_bond\u0000",
+                                                      "veth0_to_team\u0000",
+                                                      "veth1_to_team\u0000",
+                                                      "bridge_slave_0\u0000",
+                                                      "bridge_slave_1\u0000",
+                                                      "bond_slave_0\u0000",
+                                                      "bond_slave_1\u0000",
+                                                      "team_slave_0\u0000",
+                                                      "team_slave_1\u0000",
+                                                      "syzkaller0\u0000",
+                                                      "syzkaller1\u0000",
+                                                      "veth0_to_hsr\u0000",
+                                                      "veth1_to_hsr\u0000",
+                                                      "hsr0\u0000",
+                                                      "ip6erspan0\u0000",
+                                                      "vxcan1\u0000",
+                                                      "caif0\u0000",
+                                                      "batadv0\u0000",
+                                                      "veth0_to_batadv\u0000",
+                                                      "veth1_to_batadv\u0000",
+                                                      "batadv_slave_0\u0000",
+                                                      "batadv_slave_1\u0000",
+                                                      "netdevsim0\u0000",
+                                                      "netpci0\u0000",
+                                                      "nicvf0\u0000",
+                                                      "xfrm0\u0000",
+                                                      "veth0_virt_wifi\u0000",
+                                                      "veth1_virt_wifi\u0000",
+                                                      "virt_wifi0\u0000",
+                                                      "veth0_vlan\u0000",
+                                                      "veth1_vlan\u0000",
+                                                      "vlan0\u0000",
+                                                      "vlan1\u0000",
+                                                      "macvlan0\u0000",
+                                                      "macvlan1\u0000",
+                                                      "ipvlan0\u0000",
+                                                      "ipvlan1\u0000",
+                                                      "veth0_macvtap\u0000",
+                                                      "veth1_macvtap\u0000",
+                                                      "macvtap0\u0000",
+                                                      "macsec0\u0000",
+                                                      "geneve0\u0000",
+                                                      "geneve1\u0000",
+                                                      "wg0\u0000",
+                                                      "wg1\u0000",
+                                                      "wg2\u0000",
+                                                      "wlan0\u0000",
+                                                      "wlan1\u0000",
+                                                      "dvmrp0\u0000",
+                                                      "dvmrp1\u0000",
+                                                      "pimreg\u0000",
+                                                      "pimreg0\u0000",
+                                                      "pimreg1\u0000",
+                                                      "pim6reg\u0000",
+                                                      "pim6reg0\u0000",
+                                                      "pim6reg1\u0000"
+                                                    ]
+                                                  }
+                                                ],
+                                                "name": "l2",
+                                                "type": "struct",
+                                                "type_name": "tipc_bearer_name_l2_AIXCC_FUZZ_tipc_bearer_name_l2"
+                                              },
+                                              {
+                                                "name": "udp",
+                                                "size": 9,
+                                                "type": "buffer",
+                                                "values": [
+                                                  "udp:syz0\u0000",
+                                                  "udp:syz1\u0000",
+                                                  "udp:syz2\u0000"
+                                                ]
+                                              }
+                                            ],
+                                            "name": "payload",
+                                            "type": "union",
+                                            "type_name": "tipc_bearer_name_AIXCC_FUZZ_tipc_bearer_name"
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TIPC_NLA_BEARER_NAME",
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_BEARER_NAME__int16___tipc_bearer_name_"
+                                      },
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 1,
+                                            "type": "const",
+                                            "value": 2
+                                          },
+                                          {
+                                            "name": "NLA_F_NET_BYTEORDER",
+                                            "size": 0,
+                                            "type": "const",
+                                            "value": 0
+                                          },
+                                          {
+                                            "name": "NLA_F_NESTED",
+                                            "size": 1,
+                                            "type": "const",
+                                            "value": 1
+                                          },
+                                          {
+                                            "elem": {
+                                              "candidates": [
+                                                {
+                                                  "fields": [
+                                                    {
+                                                      "name": "nla_len",
+                                                      "offset": true,
+                                                      "size": 2,
+                                                      "sizeof": "size",
+                                                      "type": "len"
+                                                    },
+                                                    {
+                                                      "name": "nla_type",
+                                                      "size": 2,
+                                                      "type": "const",
+                                                      "value": 1
+                                                    },
+                                                    {
+                                                      "name": "payload",
+                                                      "size": 4,
+                                                      "type": "int"
+                                                    },
+                                                    {
+                                                      "name": "size",
+                                                      "size": 0,
+                                                      "type": "buffer"
+                                                    }
+                                                  ],
+                                                  "name": "TIPC_NLA_PROP_PRIO",
+                                                  "size": 8,
+                                                  "type": "struct",
+                                                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PROP_PRIO__int16___int32_0_TIPC_MEDIA_LINK_PRI__"
+                                                },
+                                                {
+                                                  "fields": [
+                                                    {
+                                                      "name": "nla_len",
+                                                      "offset": true,
+                                                      "size": 2,
+                                                      "sizeof": "size",
+                                                      "type": "len"
+                                                    },
+                                                    {
+                                                      "name": "nla_type",
+                                                      "size": 2,
+                                                      "type": "const",
+                                                      "value": 2
+                                                    },
+                                                    {
+                                                      "name": "payload",
+                                                      "size": 4,
+                                                      "type": "int"
+                                                    },
+                                                    {
+                                                      "name": "size",
+                                                      "size": 0,
+                                                      "type": "buffer"
+                                                    }
+                                                  ],
+                                                  "name": "TIPC_NLA_PROP_TOL",
+                                                  "size": 8,
+                                                  "type": "struct",
+                                                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PROP_TOL__int16___int32_"
+                                                },
+                                                {
+                                                  "fields": [
+                                                    {
+                                                      "name": "nla_len",
+                                                      "offset": true,
+                                                      "size": 2,
+                                                      "sizeof": "size",
+                                                      "type": "len"
+                                                    },
+                                                    {
+                                                      "name": "nla_type",
+                                                      "size": 2,
+                                                      "type": "const",
+                                                      "value": 3
+                                                    },
+                                                    {
+                                                      "name": "payload",
+                                                      "size": 4,
+                                                      "type": "int"
+                                                    },
+                                                    {
+                                                      "name": "size",
+                                                      "size": 0,
+                                                      "type": "buffer"
+                                                    }
+                                                  ],
+                                                  "name": "TIPC_NLA_PROP_WIN",
+                                                  "size": 8,
+                                                  "type": "struct",
+                                                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PROP_WIN__int16___int32_"
+                                                },
+                                                {
+                                                  "fields": [
+                                                    {
+                                                      "name": "nla_len",
+                                                      "offset": true,
+                                                      "size": 2,
+                                                      "sizeof": "size",
+                                                      "type": "len"
+                                                    },
+                                                    {
+                                                      "name": "nla_type",
+                                                      "size": 2,
+                                                      "type": "const",
+                                                      "value": 4
+                                                    },
+                                                    {
+                                                      "name": "payload",
+                                                      "size": 4,
+                                                      "type": "int"
+                                                    },
+                                                    {
+                                                      "name": "size",
+                                                      "size": 0,
+                                                      "type": "buffer"
+                                                    }
+                                                  ],
+                                                  "name": "TIPC_NLA_PROP_MTU",
+                                                  "size": 8,
+                                                  "type": "struct",
+                                                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PROP_MTU__int16___int32_"
+                                                }
+                                              ],
+                                              "type": "union",
+                                              "type_name": "tipc_nl_prop_policy_AIXCC_FUZZ_tipc_nl_prop_policy"
+                                            },
+                                            "name": "payload",
+                                            "type": "array"
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TIPC_NLA_BEARER_PROP",
+                                        "type": "struct",
+                                        "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_BEARER_PROP__int16_14___0__1__array_tipc_nl_prop_policy__"
+                                      },
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 3
+                                          },
+                                          {
+                                            "name": "payload",
+                                            "size": 4,
+                                            "type": "int"
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TIPC_NLA_BEARER_DOMAIN",
+                                        "size": 8,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_BEARER_DOMAIN__int16___int32_"
+                                      },
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 4
+                                          },
+                                          {
+                                            "fields": [
+                                              {
+                                                "fields": [
+                                                  {
+                                                    "name": "nla_len",
+                                                    "offset": true,
+                                                    "size": 2,
+                                                    "sizeof": "size",
+                                                    "type": "len"
+                                                  },
+                                                  {
+                                                    "name": "nla_type",
+                                                    "size": 2,
+                                                    "type": "const",
+                                                    "value": 1
+                                                  },
+                                                  {
+                                                    "candidates": [
+                                                      {
+                                                        "fields": [
+                                                          {
+                                                            "name": "family",
+                                                            "size": 2,
+                                                            "type": "const",
+                                                            "value": 2
+                                                          },
+                                                          {
+                                                            "name": "port",
+                                                            "size": 2,
+                                                            "type": "int"
+                                                          },
+                                                          {
+                                                            "candidates": [
+                                                              {
+                                                                "name": "rand_addr",
+                                                                "size": 4,
+                                                                "type": "int"
+                                                              },
+                                                              {
+                                                                "name": "empty",
+                                                                "size": 4,
+                                                                "type": "const",
+                                                                "value": 0
+                                                              },
+                                                              {
+                                                                "fields": [
+                                                                  {
+                                                                    "name": "a0",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 172
+                                                                  },
+                                                                  {
+                                                                    "name": "a1",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 20
+                                                                  },
+                                                                  {
+                                                                    "name": "a2",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 20
+                                                                  },
+                                                                  {
+                                                                    "name": "a3",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 170
+                                                                  }
+                                                                ],
+                                                                "name": "local",
+                                                                "size": 4,
+                                                                "type": "struct",
+                                                                "type_name": "ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_170__int8__"
+                                                              },
+                                                              {
+                                                                "fields": [
+                                                                  {
+                                                                    "name": "a0",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 172
+                                                                  },
+                                                                  {
+                                                                    "name": "a1",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 20
+                                                                  },
+                                                                  {
+                                                                    "name": "a2",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 20
+                                                                  },
+                                                                  {
+                                                                    "name": "a3",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 187
+                                                                  }
+                                                                ],
+                                                                "name": "remote",
+                                                                "size": 4,
+                                                                "type": "struct",
+                                                                "type_name": "ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_187__int8__"
+                                                              },
+                                                              {
+                                                                "fields": [
+                                                                  {
+                                                                    "name": "a0",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 172
+                                                                  },
+                                                                  {
+                                                                    "name": "a1",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 20
+                                                                  },
+                                                                  {
+                                                                    "name": "a2",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 20
+                                                                  },
+                                                                  {
+                                                                    "name": "a3",
+                                                                    "size": 1,
+                                                                    "type": "int"
+                                                                  }
+                                                                ],
+                                                                "name": "dev",
+                                                                "size": 4,
+                                                                "type": "struct",
+                                                                "type_name": "ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_netdev_addr_id_"
+                                                              },
+                                                              {
+                                                                "fields": [
+                                                                  {
+                                                                    "name": "a0",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 172
+                                                                  },
+                                                                  {
+                                                                    "name": "a1",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 30
+                                                                  },
+                                                                  {
+                                                                    "name": "a2",
+                                                                    "size": 1,
+                                                                    "type": "int"
+                                                                  },
+                                                                  {
+                                                                    "name": "a3",
+                                                                    "size": 1,
+                                                                    "type": "proc"
+                                                                  }
+                                                                ],
+                                                                "name": "initdev",
+                                                                "size": 4,
+                                                                "type": "struct",
+                                                                "type_name": "ipv4_addr_initdev_AIXCC_FUZZ_ipv4_addr_initdev"
+                                                              },
+                                                              {
+                                                                "name": "loopback",
+                                                                "size": 4,
+                                                                "type": "const",
+                                                                "value": 2130706433
+                                                              },
+                                                              {
+                                                                "name": "multicast1",
+                                                                "size": 4,
+                                                                "type": "const",
+                                                                "value": 3758096385
+                                                              },
+                                                              {
+                                                                "name": "multicast2",
+                                                                "size": 4,
+                                                                "type": "const",
+                                                                "value": 3758096386
+                                                              },
+                                                              {
+                                                                "name": "broadcast",
+                                                                "size": 4,
+                                                                "type": "const",
+                                                                "value": 4294967295
+                                                              },
+                                                              {
+                                                                "name": "private",
+                                                                "size": 4,
+                                                                "type": "int"
+                                                              }
+                                                            ],
+                                                            "name": "addr",
+                                                            "size": 4,
+                                                            "type": "union",
+                                                            "type_name": "ipv4_addr_AIXCC_FUZZ_ipv4_addr"
+                                                          },
+                                                          {
+                                                            "name": "",
+                                                            "size": 8,
+                                                            "type": "const",
+                                                            "value": 0
+                                                          }
+                                                        ],
+                                                        "name": "in",
+                                                        "size": 16,
+                                                        "type": "struct",
+                                                        "type_name": "sockaddr_in_AIXCC_FUZZ_sockaddr_in"
+                                                      },
+                                                      {
+                                                        "fields": [
+                                                          {
+                                                            "name": "family",
+                                                            "size": 2,
+                                                            "type": "const",
+                                                            "value": 10
+                                                          },
+                                                          {
+                                                            "name": "port",
+                                                            "size": 2,
+                                                            "type": "int"
+                                                          },
+                                                          {
+                                                            "name": "flow",
+                                                            "size": 4,
+                                                            "type": "int"
+                                                          },
+                                                          {
+                                                            "candidates": [
+                                                              {
+                                                                "name": "rand_addr",
+                                                                "size": 16,
+                                                                "type": "buffer",
+                                                                "values": [
+                                                                  " \u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                                                  " \u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001",
+                                                                  " \u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0002"
+                                                                ]
+                                                              },
+                                                              {
+                                                                "fields": [
+                                                                  {
+                                                                    "name": "a0",
+                                                                    "size": 16,
+                                                                    "type": "buffer",
+                                                                    "values": [
+                                                                      "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                                                    ]
+                                                                  }
+                                                                ],
+                                                                "name": "empty",
+                                                                "size": 16,
+                                                                "type": "struct",
+                                                                "type_name": "ipv6_addr_empty_AIXCC_FUZZ_ipv6_addr_empty"
+                                                              },
+                                                              {
+                                                                "fields": [
+                                                                  {
+                                                                    "name": "a0",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 254
+                                                                  },
+                                                                  {
+                                                                    "name": "a1",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 128
+                                                                  },
+                                                                  {
+                                                                    "name": "a2",
+                                                                    "size": 13,
+                                                                    "type": "buffer",
+                                                                    "values": [
+                                                                      "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "name": "a3",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 170
+                                                                  }
+                                                                ],
+                                                                "name": "local",
+                                                                "size": 16,
+                                                                "type": "struct",
+                                                                "type_name": "ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_const_0xaa__int8__"
+                                                              },
+                                                              {
+                                                                "fields": [
+                                                                  {
+                                                                    "name": "a0",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 254
+                                                                  },
+                                                                  {
+                                                                    "name": "a1",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 128
+                                                                  },
+                                                                  {
+                                                                    "name": "a2",
+                                                                    "size": 13,
+                                                                    "type": "buffer",
+                                                                    "values": [
+                                                                      "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "name": "a3",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 187
+                                                                  }
+                                                                ],
+                                                                "name": "remote",
+                                                                "size": 16,
+                                                                "type": "struct",
+                                                                "type_name": "ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_const_0xbb__int8__"
+                                                              },
+                                                              {
+                                                                "fields": [
+                                                                  {
+                                                                    "name": "a0",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 254
+                                                                  },
+                                                                  {
+                                                                    "name": "a1",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 128
+                                                                  },
+                                                                  {
+                                                                    "name": "a2",
+                                                                    "size": 13,
+                                                                    "type": "buffer",
+                                                                    "values": [
+                                                                      "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "name": "a3",
+                                                                    "size": 1,
+                                                                    "type": "int"
+                                                                  }
+                                                                ],
+                                                                "name": "dev",
+                                                                "size": 16,
+                                                                "type": "struct",
+                                                                "type_name": "ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_netdev_addr_id_"
+                                                              },
+                                                              {
+                                                                "fields": [
+                                                                  {
+                                                                    "name": "a0",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 254
+                                                                  },
+                                                                  {
+                                                                    "name": "a1",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 136
+                                                                  },
+                                                                  {
+                                                                    "name": "a2",
+                                                                    "size": 12,
+                                                                    "type": "buffer",
+                                                                    "values": [
+                                                                      "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "name": "a3",
+                                                                    "size": 1,
+                                                                    "type": "int"
+                                                                  },
+                                                                  {
+                                                                    "name": "a4",
+                                                                    "size": 1,
+                                                                    "type": "proc"
+                                                                  }
+                                                                ],
+                                                                "name": "initdev",
+                                                                "size": 16,
+                                                                "type": "struct",
+                                                                "type_name": "ipv6_addr_initdev_AIXCC_FUZZ_ipv6_addr_initdev"
+                                                              },
+                                                              {
+                                                                "fields": [
+                                                                  {
+                                                                    "name": "a0",
+                                                                    "size": 8,
+                                                                    "type": "const",
+                                                                    "value": 0
+                                                                  },
+                                                                  {
+                                                                    "name": "a1",
+                                                                    "size": 8,
+                                                                    "type": "const",
+                                                                    "value": 1
+                                                                  }
+                                                                ],
+                                                                "name": "loopback",
+                                                                "size": 16,
+                                                                "type": "struct",
+                                                                "type_name": "ipv6_addr_loopback_AIXCC_FUZZ_ipv6_addr_loopback"
+                                                              },
+                                                              {
+                                                                "fields": [
+                                                                  {
+                                                                    "name": "a0",
+                                                                    "size": 10,
+                                                                    "type": "buffer",
+                                                                    "values": [
+                                                                      "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "name": "a1",
+                                                                    "size": 2,
+                                                                    "type": "buffer",
+                                                                    "values": [
+                                                                      "\ufffd\ufffd"
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "name": "a3",
+                                                                    "size": 4,
+                                                                    "type": "union",
+                                                                    "type_name": "ipv4_addr_AIXCC_FUZZ_ipv4_addr"
+                                                                  }
+                                                                ],
+                                                                "name": "ipv4",
+                                                                "size": 16,
+                                                                "type": "struct",
+                                                                "type_name": "ipv6_addr_ipv4_AIXCC_FUZZ_ipv6_addr_ipv4"
+                                                              },
+                                                              {
+                                                                "fields": [
+                                                                  {
+                                                                    "name": "a0",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 255
+                                                                  },
+                                                                  {
+                                                                    "name": "a1",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 1
+                                                                  },
+                                                                  {
+                                                                    "name": "a2",
+                                                                    "size": 13,
+                                                                    "type": "buffer",
+                                                                    "values": [
+                                                                      "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "name": "a3",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 1
+                                                                  }
+                                                                ],
+                                                                "name": "mcast1",
+                                                                "size": 16,
+                                                                "type": "struct",
+                                                                "type_name": "ipv6_addr_multicast1_AIXCC_FUZZ_ipv6_addr_multicast1"
+                                                              },
+                                                              {
+                                                                "fields": [
+                                                                  {
+                                                                    "name": "a0",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 255
+                                                                  },
+                                                                  {
+                                                                    "name": "a1",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 2
+                                                                  },
+                                                                  {
+                                                                    "name": "a2",
+                                                                    "size": 13,
+                                                                    "type": "buffer",
+                                                                    "values": [
+                                                                      "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "name": "a3",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 1
+                                                                  }
+                                                                ],
+                                                                "name": "mcast2",
+                                                                "size": 16,
+                                                                "type": "struct",
+                                                                "type_name": "ipv6_addr_multicast2_AIXCC_FUZZ_ipv6_addr_multicast2"
+                                                              },
+                                                              {
+                                                                "fields": [
+                                                                  {
+                                                                    "name": "a0",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 252
+                                                                  },
+                                                                  {
+                                                                    "name": "a1",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 0
+                                                                  },
+                                                                  {
+                                                                    "name": "a2",
+                                                                    "size": 13,
+                                                                    "type": "buffer",
+                                                                    "values": [
+                                                                      "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "name": "a3",
+                                                                    "size": 1,
+                                                                    "type": "int"
+                                                                  }
+                                                                ],
+                                                                "name": "private0",
+                                                                "size": 16,
+                                                                "type": "struct",
+                                                                "type_name": "ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_0_"
+                                                              },
+                                                              {
+                                                                "fields": [
+                                                                  {
+                                                                    "name": "a0",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 252
+                                                                  },
+                                                                  {
+                                                                    "name": "a1",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 1
+                                                                  },
+                                                                  {
+                                                                    "name": "a2",
+                                                                    "size": 13,
+                                                                    "type": "buffer",
+                                                                    "values": [
+                                                                      "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "name": "a3",
+                                                                    "size": 1,
+                                                                    "type": "int"
+                                                                  }
+                                                                ],
+                                                                "name": "private1",
+                                                                "size": 16,
+                                                                "type": "struct",
+                                                                "type_name": "ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_1_"
+                                                              },
+                                                              {
+                                                                "fields": [
+                                                                  {
+                                                                    "name": "a0",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 252
+                                                                  },
+                                                                  {
+                                                                    "name": "a1",
+                                                                    "size": 1,
+                                                                    "type": "const",
+                                                                    "value": 2
+                                                                  },
+                                                                  {
+                                                                    "name": "a2",
+                                                                    "size": 13,
+                                                                    "type": "buffer",
+                                                                    "values": [
+                                                                      "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "name": "a3",
+                                                                    "size": 1,
+                                                                    "type": "int"
+                                                                  }
+                                                                ],
+                                                                "name": "private2",
+                                                                "size": 16,
+                                                                "type": "struct",
+                                                                "type_name": "ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_2_"
+                                                              }
+                                                            ],
+                                                            "name": "addr",
+                                                            "size": 16,
+                                                            "type": "union",
+                                                            "type_name": "ipv6_addr_AIXCC_FUZZ_ipv6_addr"
+                                                          },
+                                                          {
+                                                            "name": "scope",
+                                                            "size": 4,
+                                                            "type": "int"
+                                                          }
+                                                        ],
+                                                        "name": "in6",
+                                                        "size": 28,
+                                                        "type": "struct",
+                                                        "type_name": "sockaddr_in6_AIXCC_FUZZ_sockaddr_in6"
+                                                      }
+                                                    ],
+                                                    "name": "payload",
+                                                    "type": "union",
+                                                    "type_name": "sockaddr_tipc_udp_AIXCC_FUZZ_sockaddr_tipc_udp"
+                                                  },
+                                                  {
+                                                    "name": "size",
+                                                    "size": 0,
+                                                    "type": "buffer"
+                                                  }
+                                                ],
+                                                "name": "TIPC_NLA_UDP_LOCAL",
+                                                "type": "struct",
+                                                "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_UDP_LOCAL__int16___sockaddr_tipc_udp_"
+                                              },
+                                              {
+                                                "fields": [
+                                                  {
+                                                    "name": "nla_len",
+                                                    "offset": true,
+                                                    "size": 2,
+                                                    "sizeof": "size",
+                                                    "type": "len"
+                                                  },
+                                                  {
+                                                    "name": "nla_type",
+                                                    "size": 2,
+                                                    "type": "const",
+                                                    "value": 2
+                                                  },
+                                                  {
+                                                    "name": "payload",
+                                                    "type": "union",
+                                                    "type_name": "sockaddr_tipc_udp_AIXCC_FUZZ_sockaddr_tipc_udp"
+                                                  },
+                                                  {
+                                                    "name": "size",
+                                                    "size": 0,
+                                                    "type": "buffer"
+                                                  }
+                                                ],
+                                                "name": "TIPC_NLA_UDP_REMOTE",
+                                                "type": "struct",
+                                                "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_UDP_REMOTE__int16___sockaddr_tipc_udp_"
+                                              }
+                                            ],
+                                            "name": "payload",
+                                            "type": "struct",
+                                            "type_name": "tipc_nl_udp_policy_AIXCC_FUZZ_tipc_nl_udp_policy"
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TIPC_NLA_BEARER_UDP_OPTS",
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_BEARER_UDP_OPTS__int16___tipc_nl_udp_policy_"
+                                      }
+                                    ],
+                                    "type": "union",
+                                    "type_name": "tipc_nl_bearer_policy_AIXCC_FUZZ_tipc_nl_bearer_policy"
+                                  },
+                                  "name": "payload",
+                                  "type": "array"
+                                },
+                                {
+                                  "name": "size",
+                                  "size": 0,
+                                  "type": "buffer"
+                                }
+                              ],
+                              "name": "TIPC_NLA_BEARER",
+                              "type": "struct",
+                              "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_BEARER__int16_14___0__1__array_tipc_nl_bearer_policy__"
+                            },
+                            {
+                              "fields": [
+                                {
+                                  "name": "nla_len",
+                                  "offset": true,
+                                  "size": 2,
+                                  "sizeof": "size",
+                                  "type": "len"
+                                },
+                                {
+                                  "name": "nla_type",
+                                  "size": 1,
+                                  "type": "const",
+                                  "value": 2
+                                },
+                                {
+                                  "name": "NLA_F_NET_BYTEORDER",
+                                  "size": 0,
+                                  "type": "const",
+                                  "value": 0
+                                },
+                                {
+                                  "name": "NLA_F_NESTED",
+                                  "size": 1,
+                                  "type": "const",
+                                  "value": 1
+                                },
+                                {
+                                  "elem": {
+                                    "candidates": [
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 1
+                                          },
+                                          {
+                                            "name": "payload",
+                                            "size": 4,
+                                            "type": "int"
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TIPC_NLA_SOCK_ADDR",
+                                        "size": 8,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_SOCK_ADDR__int16___int32_"
+                                      },
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 2
+                                          },
+                                          {
+                                            "name": "payload",
+                                            "size": 4,
+                                            "type": "int"
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TIPC_NLA_SOCK_REF",
+                                        "size": 8,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_SOCK_REF__int16___int32_"
+                                      },
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 4
+                                          },
+                                          {
+                                            "name": "payload",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TIPC_NLA_SOCK_HAS_PUBL",
+                                        "size": 4,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_SOCK_HAS_PUBL__int16___void_"
+                                      },
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 1,
+                                            "type": "const",
+                                            "value": 3
+                                          },
+                                          {
+                                            "name": "NLA_F_NET_BYTEORDER",
+                                            "size": 0,
+                                            "type": "const",
+                                            "value": 0
+                                          },
+                                          {
+                                            "name": "NLA_F_NESTED",
+                                            "size": 1,
+                                            "type": "const",
+                                            "value": 1
+                                          },
+                                          {
+                                            "elem": {
+                                              "candidates": [
+                                                {
+                                                  "fields": [
+                                                    {
+                                                      "name": "nla_len",
+                                                      "offset": true,
+                                                      "size": 2,
+                                                      "sizeof": "size",
+                                                      "type": "len"
+                                                    },
+                                                    {
+                                                      "name": "nla_type",
+                                                      "size": 2,
+                                                      "type": "const",
+                                                      "value": 2
+                                                    },
+                                                    {
+                                                      "name": "payload",
+                                                      "size": 4,
+                                                      "type": "int"
+                                                    },
+                                                    {
+                                                      "name": "size",
+                                                      "size": 0,
+                                                      "type": "buffer"
+                                                    }
+                                                  ],
+                                                  "name": "TIPC_NLA_CON_NODE",
+                                                  "size": 8,
+                                                  "type": "struct",
+                                                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_CON_NODE__int16___int32_"
+                                                },
+                                                {
+                                                  "fields": [
+                                                    {
+                                                      "name": "nla_len",
+                                                      "offset": true,
+                                                      "size": 2,
+                                                      "sizeof": "size",
+                                                      "type": "len"
+                                                    },
+                                                    {
+                                                      "name": "nla_type",
+                                                      "size": 2,
+                                                      "type": "const",
+                                                      "value": 1
+                                                    },
+                                                    {
+                                                      "name": "payload",
+                                                      "size": 4,
+                                                      "type": "int"
+                                                    },
+                                                    {
+                                                      "name": "size",
+                                                      "size": 0,
+                                                      "type": "buffer"
+                                                    }
+                                                  ],
+                                                  "name": "TIPC_NLA_CON_FLAG",
+                                                  "size": 8,
+                                                  "type": "struct",
+                                                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_CON_FLAG__int16___int32_"
+                                                }
+                                              ],
+                                              "type": "union",
+                                              "type_name": "tipc_nl_sock_con_policy_AIXCC_FUZZ_tipc_nl_sock_con_policy"
+                                            },
+                                            "name": "payload",
+                                            "type": "array"
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TIPC_NLA_SOCK_CON",
+                                        "type": "struct",
+                                        "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_SOCK_CON__int16_14___0__1__array_tipc_nl_sock_con_policy__"
+                                      }
+                                    ],
+                                    "type": "union",
+                                    "type_name": "tipc_nl_sock_policy_AIXCC_FUZZ_tipc_nl_sock_policy"
+                                  },
+                                  "name": "payload",
+                                  "type": "array"
+                                },
+                                {
+                                  "name": "size",
+                                  "size": 0,
+                                  "type": "buffer"
+                                }
+                              ],
+                              "name": "TIPC_NLA_SOCK",
+                              "type": "struct",
+                              "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_SOCK__int16_14___0__1__array_tipc_nl_sock_policy__"
+                            },
+                            {
+                              "fields": [
+                                {
+                                  "name": "nla_len",
+                                  "offset": true,
+                                  "size": 2,
+                                  "sizeof": "size",
+                                  "type": "len"
+                                },
+                                {
+                                  "name": "nla_type",
+                                  "size": 1,
+                                  "type": "const",
+                                  "value": 4
+                                },
+                                {
+                                  "name": "NLA_F_NET_BYTEORDER",
+                                  "size": 0,
+                                  "type": "const",
+                                  "value": 0
+                                },
+                                {
+                                  "name": "NLA_F_NESTED",
+                                  "size": 1,
+                                  "type": "const",
+                                  "value": 1
+                                },
+                                {
+                                  "elem": {
+                                    "candidates": [
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 1
+                                          },
+                                          {
+                                            "name": "payload",
+                                            "size": -1,
+                                            "type": "buffer",
+                                            "values": [
+                                              "broadcast-link\u0000",
+                                              "syz0\u0000",
+                                              "syz1\u0000"
+                                            ]
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TIPC_NLA_LINK_NAME",
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_LINK_NAME__int16___string_tipc_links__"
+                                      },
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 1,
+                                            "type": "const",
+                                            "value": 7
+                                          },
+                                          {
+                                            "name": "NLA_F_NET_BYTEORDER",
+                                            "size": 0,
+                                            "type": "const",
+                                            "value": 0
+                                          },
+                                          {
+                                            "name": "NLA_F_NESTED",
+                                            "size": 1,
+                                            "type": "const",
+                                            "value": 1
+                                          },
+                                          {
+                                            "elem": {
+                                              "type": "union",
+                                              "type_name": "tipc_nl_prop_policy_AIXCC_FUZZ_tipc_nl_prop_policy"
+                                            },
+                                            "name": "payload",
+                                            "type": "array"
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TIPC_NLA_LINK_PROP",
+                                        "type": "struct",
+                                        "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_LINK_PROP__int16_14___0__1__array_tipc_nl_prop_policy__"
+                                      }
+                                    ],
+                                    "type": "union",
+                                    "type_name": "tipc_nl_link_policy_AIXCC_FUZZ_tipc_nl_link_policy"
+                                  },
+                                  "name": "payload",
+                                  "type": "array"
+                                },
+                                {
+                                  "name": "size",
+                                  "size": 0,
+                                  "type": "buffer"
+                                }
+                              ],
+                              "name": "TIPC_NLA_LINK",
+                              "type": "struct",
+                              "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_LINK__int16_14___0__1__array_tipc_nl_link_policy__"
+                            },
+                            {
+                              "fields": [
+                                {
+                                  "name": "nla_len",
+                                  "offset": true,
+                                  "size": 2,
+                                  "sizeof": "size",
+                                  "type": "len"
+                                },
+                                {
+                                  "name": "nla_type",
+                                  "size": 1,
+                                  "type": "const",
+                                  "value": 5
+                                },
+                                {
+                                  "name": "NLA_F_NET_BYTEORDER",
+                                  "size": 0,
+                                  "type": "const",
+                                  "value": 0
+                                },
+                                {
+                                  "name": "NLA_F_NESTED",
+                                  "size": 1,
+                                  "type": "const",
+                                  "value": 1
+                                },
+                                {
+                                  "elem": {
+                                    "candidates": [
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 1
+                                          },
+                                          {
+                                            "name": "payload",
+                                            "size": -1,
+                                            "type": "buffer",
+                                            "values": [
+                                              "eth\u0000",
+                                              "ib\u0000",
+                                              "udp\u0000"
+                                            ]
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TIPC_NLA_MEDIA_NAME",
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_MEDIA_NAME__int16___string_tipc_media__"
+                                      },
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 1,
+                                            "type": "const",
+                                            "value": 2
+                                          },
+                                          {
+                                            "name": "NLA_F_NET_BYTEORDER",
+                                            "size": 0,
+                                            "type": "const",
+                                            "value": 0
+                                          },
+                                          {
+                                            "name": "NLA_F_NESTED",
+                                            "size": 1,
+                                            "type": "const",
+                                            "value": 1
+                                          },
+                                          {
+                                            "elem": {
+                                              "type": "union",
+                                              "type_name": "tipc_nl_prop_policy_AIXCC_FUZZ_tipc_nl_prop_policy"
+                                            },
+                                            "name": "payload",
+                                            "type": "array"
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TIPC_NLA_MEDIA_PROP",
+                                        "type": "struct",
+                                        "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MEDIA_PROP__int16_14___0__1__array_tipc_nl_prop_policy__"
+                                      }
+                                    ],
+                                    "type": "union",
+                                    "type_name": "tipc_nl_media_policy_AIXCC_FUZZ_tipc_nl_media_policy"
+                                  },
+                                  "name": "payload",
+                                  "type": "array"
+                                },
+                                {
+                                  "name": "size",
+                                  "size": 0,
+                                  "type": "buffer"
+                                }
+                              ],
+                              "name": "TIPC_NLA_MEDIA",
+                              "type": "struct",
+                              "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MEDIA__int16_14___0__1__array_tipc_nl_media_policy__"
+                            },
+                            {
+                              "fields": [
+                                {
+                                  "name": "nla_len",
+                                  "offset": true,
+                                  "size": 2,
+                                  "sizeof": "size",
+                                  "type": "len"
+                                },
+                                {
+                                  "name": "nla_type",
+                                  "size": 1,
+                                  "type": "const",
+                                  "value": 6
+                                },
+                                {
+                                  "name": "NLA_F_NET_BYTEORDER",
+                                  "size": 0,
+                                  "type": "const",
+                                  "value": 0
+                                },
+                                {
+                                  "name": "NLA_F_NESTED",
+                                  "size": 1,
+                                  "type": "const",
+                                  "value": 1
+                                },
+                                {
+                                  "elem": {
+                                    "candidates": [
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 1
+                                          },
+                                          {
+                                            "name": "payload",
+                                            "size": 4,
+                                            "type": "int"
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TIPC_NLA_NODE_ADDR",
+                                        "size": 8,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_ADDR__int16___int32_"
+                                      },
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 2
+                                          },
+                                          {
+                                            "name": "payload",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TIPC_NLA_NODE_UP",
+                                        "size": 4,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_UP__int16___void_"
+                                      },
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 3
+                                          },
+                                          {
+                                            "name": "payload",
+                                            "size": -1,
+                                            "type": "buffer"
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TIPC_NLA_NODE_ID",
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_ID__int16___array_int8__"
+                                      },
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 4
+                                          },
+                                          {
+                                            "fields": [
+                                              {
+                                                "name": "alg_name",
+                                                "size": 32,
+                                                "type": "buffer",
+                                                "values": [
+                                                  "gcm(aes)\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                                ]
+                                              },
+                                              {
+                                                "name": "keylen",
+                                                "offset": false,
+                                                "size": 4,
+                                                "sizeof": "key",
+                                                "type": "len"
+                                              },
+                                              {
+                                                "name": "key",
+                                                "size": -1,
+                                                "type": "buffer"
+                                              }
+                                            ],
+                                            "name": "payload",
+                                            "type": "struct",
+                                            "type_name": "tipc_aead_key_AIXCC_FUZZ_tipc_aead_key"
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TIPC_NLA_NODE_KEY",
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_KEY__int16___tipc_aead_key_"
+                                      },
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 5
+                                          },
+                                          {
+                                            "name": "payload",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TIPC_NLA_NODE_KEY_MASTER",
+                                        "size": 4,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_KEY_MASTER__int16___void_"
+                                      },
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 6
+                                          },
+                                          {
+                                            "name": "payload",
+                                            "size": 4,
+                                            "type": "int"
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TIPC_NLA_NODE_REKEYING",
+                                        "size": 8,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_REKEYING__int16___int32_"
+                                      }
+                                    ],
+                                    "type": "union",
+                                    "type_name": "tipc_nl_node_policy_AIXCC_FUZZ_tipc_nl_node_policy"
+                                  },
+                                  "name": "payload",
+                                  "type": "array"
+                                },
+                                {
+                                  "name": "size",
+                                  "size": 0,
+                                  "type": "buffer"
+                                }
+                              ],
+                              "name": "TIPC_NLA_NODE",
+                              "type": "struct",
+                              "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_NODE__int16_14___0__1__array_tipc_nl_node_policy__"
+                            },
+                            {
+                              "fields": [
+                                {
+                                  "name": "nla_len",
+                                  "offset": true,
+                                  "size": 2,
+                                  "sizeof": "size",
+                                  "type": "len"
+                                },
+                                {
+                                  "name": "nla_type",
+                                  "size": 1,
+                                  "type": "const",
+                                  "value": 7
+                                },
+                                {
+                                  "name": "NLA_F_NET_BYTEORDER",
+                                  "size": 0,
+                                  "type": "const",
+                                  "value": 0
+                                },
+                                {
+                                  "name": "NLA_F_NESTED",
+                                  "size": 1,
+                                  "type": "const",
+                                  "value": 1
+                                },
+                                {
+                                  "elem": {
+                                    "candidates": [
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 1
+                                          },
+                                          {
+                                            "name": "payload",
+                                            "size": 4,
+                                            "type": "int"
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TIPC_NLA_NET_ID",
+                                        "size": 8,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NET_ID__int16___int32_"
+                                      },
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 2
+                                          },
+                                          {
+                                            "name": "payload",
+                                            "size": 4,
+                                            "type": "int"
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TIPC_NLA_NET_ADDR",
+                                        "size": 8,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NET_ADDR__int16___int32_"
+                                      },
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 3
+                                          },
+                                          {
+                                            "name": "payload",
+                                            "size": 8,
+                                            "type": "int"
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TIPC_NLA_NET_NODEID",
+                                        "size": 12,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NET_NODEID__int16___int64_"
+                                      },
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 4
+                                          },
+                                          {
+                                            "name": "payload",
+                                            "size": 8,
+                                            "type": "int"
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TIPC_NLA_NET_NODEID_W1",
+                                        "size": 12,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NET_NODEID_W1__int16___int64_"
+                                      }
+                                    ],
+                                    "type": "union",
+                                    "type_name": "tipc_nl_net_policy_AIXCC_FUZZ_tipc_nl_net_policy"
+                                  },
+                                  "name": "payload",
+                                  "type": "array"
+                                },
+                                {
+                                  "name": "size",
+                                  "size": 0,
+                                  "type": "buffer"
+                                }
+                              ],
+                              "name": "TIPC_NLA_NET",
+                              "type": "struct",
+                              "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_NET__int16_14___0__1__array_tipc_nl_net_policy__"
+                            },
+                            {
+                              "fields": [
+                                {
+                                  "name": "nla_len",
+                                  "offset": true,
+                                  "size": 2,
+                                  "sizeof": "size",
+                                  "type": "len"
+                                },
+                                {
+                                  "name": "nla_type",
+                                  "size": 1,
+                                  "type": "const",
+                                  "value": 9
+                                },
+                                {
+                                  "name": "NLA_F_NET_BYTEORDER",
+                                  "size": 0,
+                                  "type": "const",
+                                  "value": 0
+                                },
+                                {
+                                  "name": "NLA_F_NESTED",
+                                  "size": 1,
+                                  "type": "const",
+                                  "value": 1
+                                },
+                                {
+                                  "elem": {
+                                    "candidates": [
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 2
+                                          },
+                                          {
+                                            "name": "payload",
+                                            "size": 4,
+                                            "type": "int"
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TIPC_NLA_MON_REF",
+                                        "size": 8,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_MON_REF__int16___int32_"
+                                      },
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 1
+                                          },
+                                          {
+                                            "name": "payload",
+                                            "size": 4,
+                                            "type": "int"
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TIPC_NLA_MON_ACTIVATION_THRESHOLD",
+                                        "size": 8,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_MON_ACTIVATION_THRESHOLD__int16___int32_"
+                                      }
+                                    ],
+                                    "type": "union",
+                                    "type_name": "tipc_nl_monitor_policy_AIXCC_FUZZ_tipc_nl_monitor_policy"
+                                  },
+                                  "name": "payload",
+                                  "type": "array"
+                                },
+                                {
+                                  "name": "size",
+                                  "size": 0,
+                                  "type": "buffer"
+                                }
+                              ],
+                              "name": "TIPC_NLA_MON",
+                              "type": "struct",
+                              "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MON__int16_14___0__1__array_tipc_nl_monitor_policy__"
+                            },
+                            {
+                              "fields": [
+                                {
+                                  "name": "nla_len",
+                                  "offset": true,
+                                  "size": 2,
+                                  "sizeof": "size",
+                                  "type": "len"
+                                },
+                                {
+                                  "name": "nla_type",
+                                  "size": 1,
+                                  "type": "const",
+                                  "value": 3
+                                },
+                                {
+                                  "name": "NLA_F_NET_BYTEORDER",
+                                  "size": 0,
+                                  "type": "const",
+                                  "value": 0
+                                },
+                                {
+                                  "name": "NLA_F_NESTED",
+                                  "size": 1,
+                                  "type": "const",
+                                  "value": 1
+                                },
+                                {
+                                  "elem": {
+                                    "candidates": [
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 1
+                                          },
+                                          {
+                                            "name": "payload",
+                                            "size": 4,
+                                            "type": "int"
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TIPC_NLA_PUBL_TYPE",
+                                        "size": 8,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PUBL_TYPE__int16___int32_"
+                                      },
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 2
+                                          },
+                                          {
+                                            "name": "payload",
+                                            "size": 4,
+                                            "type": "int"
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TIPC_NLA_PUBL_LOWER",
+                                        "size": 8,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PUBL_LOWER__int16___int32_"
+                                      },
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 3
+                                          },
+                                          {
+                                            "name": "payload",
+                                            "size": 4,
+                                            "type": "int"
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TIPC_NLA_PUBL_UPPER",
+                                        "size": 8,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PUBL_UPPER__int16___int32_"
+                                      }
+                                    ],
+                                    "type": "union",
+                                    "type_name": "tipc_nl_publ_policy_AIXCC_FUZZ_tipc_nl_publ_policy"
+                                  },
+                                  "name": "payload",
+                                  "type": "array"
+                                },
+                                {
+                                  "name": "size",
+                                  "size": 0,
+                                  "type": "buffer"
+                                }
+                              ],
+                              "name": "TIPC_NLA_PUBL",
+                              "type": "struct",
+                              "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_PUBL__int16_14___0__1__array_tipc_nl_publ_policy__"
+                            }
+                          ],
+                          "type": "union",
+                          "type_name": "tipc_nl_policy_AIXCC_FUZZ_tipc_nl_policy"
+                        },
+                        "name": "attrs",
+                        "type": "array"
+                      }
+                    ],
+                    "type": "struct",
+                    "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_genl_tipc2_family_id__genlmsghdr_t_TIPC_NL_MON_GET___tipc_nl_policy_"
+                  },
+                  "name": "addr",
+                  "type": "ptr"
+                },
+                {
+                  "name": "len",
+                  "offset": false,
+                  "size": 8,
+                  "sizeof": "addr",
+                  "type": "len"
+                }
+              ],
+              "size": 16,
+              "type": "struct",
+              "type_name": "iovec_AIXCC_FUZZ_iovec_in__netlink_msg_t_genl_tipc2_family_id__genlmsghdr_t_TIPC_NL_MON_GET___tipc_nl_policy__"
+            },
+            "name": "vec",
+            "type": "ptr"
+          },
+          {
+            "name": "vlen",
+            "size": 8,
+            "type": "const",
+            "value": 1
+          },
+          {
+            "name": "ctrl",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "ctrllen",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "f",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 56,
+        "type": "struct",
+        "type_name": "msghdr_netlink_AIXCC_FUZZ_msghdr_netlink_netlink_msg_t_genl_tipc2_family_id__genlmsghdr_t_TIPC_NL_MON_GET___tipc_nl_policy__"
+      },
+      "name": "msg",
+      "type": "ptr"
+    },
+    {
+      "name": "f",
+      "size": 8,
+      "type": "flags"
+    }
+  ],
+  "name": "sendmsg$TIPC_NL_MON_GET"
+}

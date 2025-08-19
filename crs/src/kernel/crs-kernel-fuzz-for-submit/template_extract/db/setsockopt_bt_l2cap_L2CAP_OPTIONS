@@ -1,0 +1,140 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "name": "fam",
+                            "size": 8,
+                            "type": "const",
+                            "value": 31
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "flags",
+                            "values": [
+                                1,
+                                2,
+                                3,
+                                5
+                            ]
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "socket$bt_l2cap"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fam",
+                            "size": 8,
+                            "type": "const",
+                            "value": 31
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "flags",
+                            "values": [
+                                1,
+                                2,
+                                3,
+                                5
+                            ]
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "socket$bt_l2cap"
+                }
+            ],
+            "resource_type_name": "sock_bt_l2cap",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "level",
+            "size": 4,
+            "type": "const",
+            "value": 6
+        },
+        {
+            "name": "opt",
+            "size": 4,
+            "type": "const",
+            "value": 1
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "omtu",
+                        "size": 2,
+                        "type": "int"
+                    },
+                    {
+                        "name": "imtu",
+                        "size": 2,
+                        "type": "int"
+                    },
+                    {
+                        "name": "flush_to",
+                        "size": 2,
+                        "type": "int"
+                    },
+                    {
+                        "name": "mode",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "fcs",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "max_tx",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "",
+                        "size": 1,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "txwin_size",
+                        "size": 2,
+                        "type": "int"
+                    }
+                ],
+                "size": 12,
+                "type": "struct",
+                "type_name": "l2cap_options_AIXCC_FUZZ_l2cap_options"
+            },
+            "name": "arg",
+            "type": "ptr"
+        },
+        {
+            "name": "arglen",
+            "offset": false,
+            "size": 8,
+            "sizeof": "arg",
+            "type": "len"
+        }
+    ],
+    "name": "setsockopt$bt_l2cap_L2CAP_OPTIONS"
+}

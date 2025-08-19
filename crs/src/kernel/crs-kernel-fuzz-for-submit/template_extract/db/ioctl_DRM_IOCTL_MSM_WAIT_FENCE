@@ -1,0 +1,139 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 9,
+                "type": "buffer",
+                "values": [
+                  "/dev/msm\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$msm"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 9,
+                "type": "buffer",
+                "values": [
+                  "/dev/msm\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$msm"
+        }
+      ],
+      "resource_type_name": "fd_msm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1075864647
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "fence",
+            "resource_ctors": [],
+            "resource_type_name": "msm_fence_id",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "fields": [
+              {
+                "name": "tv_sec",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "tv_nsec",
+                "size": 8,
+                "type": "int"
+              }
+            ],
+            "name": "timeout",
+            "size": 16,
+            "type": "struct",
+            "type_name": "drm_msm_timespec_AIXCC_FUZZ_drm_msm_timespec"
+          },
+          {
+            "name": "queueid",
+            "resource_ctors": [],
+            "resource_type_name": "msm_submitqueue_id",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 32,
+        "type": "struct",
+        "type_name": "drm_msm_wait_fence_AIXCC_FUZZ_drm_msm_wait_fence"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$DRM_IOCTL_MSM_WAIT_FENCE"
+}

@@ -1,0 +1,99 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 34
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "flags",
+              "values": [
+                1,
+                2,
+                3,
+                4,
+                16,
+                17,
+                33,
+                34,
+                35,
+                36,
+                37,
+                38
+              ]
+            }
+          ],
+          "name": "socket$isdn"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 34
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "flags",
+              "values": [
+                1,
+                2,
+                3,
+                4,
+                16,
+                17,
+                33,
+                34,
+                35,
+                36,
+                37,
+                38
+              ]
+            }
+          ],
+          "name": "socket$isdn"
+        }
+      ],
+      "resource_type_name": "sock_isdn",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 2147764552
+    },
+    {
+      "elem": {
+        "size": 4,
+        "type": "int"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$IMHOLD_L1"
+}

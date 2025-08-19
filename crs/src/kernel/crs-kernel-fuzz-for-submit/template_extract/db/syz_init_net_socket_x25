@@ -1,0 +1,23 @@
+{
+    "args": [
+        {
+            "name": "domain",
+            "size": 8,
+            "type": "const",
+            "value": 9
+        },
+        {
+            "name": "type",
+            "size": 8,
+            "type": "const",
+            "value": 5
+        },
+        {
+            "name": "proto",
+            "size": 8,
+            "type": "const",
+            "value": 0
+        }
+    ],
+    "name": "socket$x25"
+}

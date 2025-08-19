@@ -1,0 +1,35 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "size": 8,
+      "type": "const",
+      "value": 18446744073709551516
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer",
+        "values": [
+          "/sys/fs/smackfs/cipso\u0000",
+          "/sys/fs/smackfs/cipso2\u0000"
+        ]
+      },
+      "name": "file",
+      "type": "ptr"
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "const",
+      "value": 2
+    },
+    {
+      "name": "mode",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    }
+  ],
+  "name": "openat$smackfs_cipso"
+}

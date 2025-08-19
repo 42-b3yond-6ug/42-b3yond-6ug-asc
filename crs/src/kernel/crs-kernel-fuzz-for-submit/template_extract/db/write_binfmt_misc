@@ -1,0 +1,43 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "hdr",
+            "size": 4,
+            "type": "buffer",
+            "values": [
+              "syz0",
+              "syz1"
+            ]
+          },
+          {
+            "name": "data",
+            "size": -1,
+            "type": "buffer"
+          }
+        ],
+        "type": "struct",
+        "type_name": "binfmt_misc_AIXCC_FUZZ_binfmt_misc"
+      },
+      "name": "data",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "data",
+      "type": "len"
+    }
+  ],
+  "name": "write$binfmt_misc"
+}

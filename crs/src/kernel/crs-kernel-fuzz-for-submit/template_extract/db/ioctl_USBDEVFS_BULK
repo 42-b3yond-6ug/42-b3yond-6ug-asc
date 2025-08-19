@@ -1,0 +1,144 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 21,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/bus/usb/00#/00#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$usbfs"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 21,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/bus/usb/00#/00#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$usbfs"
+                }
+            ],
+            "resource_type_name": "fd_usbfs",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 3222820098
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "fields": [
+                            {
+                                "fields": [
+                                    {
+                                        "name": "num",
+                                        "size": 0,
+                                        "type": "int"
+                                    },
+                                    {
+                                        "name": "dir",
+                                        "size": 1,
+                                        "type": "int"
+                                    }
+                                ],
+                                "name": "v",
+                                "size": 1,
+                                "type": "struct",
+                                "type_name": "usbdevfs_ep_AIXCC_FUZZ_usbdevfs_ep"
+                            },
+                            {
+                                "name": "",
+                                "size": 3,
+                                "type": "const",
+                                "value": 0
+                            }
+                        ],
+                        "name": "ep",
+                        "size": 4,
+                        "type": "struct",
+                        "type_name": "align32_AIXCC_FUZZ_align32_usbdevfs_ep_"
+                    },
+                    {
+                        "name": "len",
+                        "offset": false,
+                        "size": 4,
+                        "sizeof": "data",
+                        "type": "len"
+                    },
+                    {
+                        "name": "timeout",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "elem": {
+                            "size": -1,
+                            "type": "buffer"
+                        },
+                        "name": "data",
+                        "type": "ptr"
+                    }
+                ],
+                "size": 24,
+                "type": "struct",
+                "type_name": "usbdevfs_bulktransfer_AIXCC_FUZZ_usbdevfs_bulktransfer"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$USBDEVFS_BULK"
+}

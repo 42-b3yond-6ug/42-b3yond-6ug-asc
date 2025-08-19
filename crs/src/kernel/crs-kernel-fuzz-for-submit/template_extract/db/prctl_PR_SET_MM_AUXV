@@ -1,0 +1,32 @@
+{
+  "args": [
+    {
+      "name": "option",
+      "size": 8,
+      "type": "const",
+      "value": 35
+    },
+    {
+      "name": "opt",
+      "size": 8,
+      "type": "const",
+      "value": 12
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "arg",
+      "type": "len"
+    }
+  ],
+  "name": "prctl$PR_SET_MM_AUXV"
+}

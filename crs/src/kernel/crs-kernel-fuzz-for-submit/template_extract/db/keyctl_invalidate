@@ -1,0 +1,18 @@
+{
+  "args": [
+    {
+      "name": "code",
+      "size": 8,
+      "type": "const",
+      "value": 21
+    },
+    {
+      "name": "key",
+      "resource_ctors": [],
+      "resource_type_name": "key",
+      "size": 4,
+      "type": "resource"
+    }
+  ],
+  "name": "keyctl$invalidate"
+}

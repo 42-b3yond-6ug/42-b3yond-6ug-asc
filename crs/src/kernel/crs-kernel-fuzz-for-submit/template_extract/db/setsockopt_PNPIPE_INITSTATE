@@ -1,0 +1,86 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 35
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 5
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 2
+            }
+          ],
+          "name": "socket$phonet_pipe"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 35
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 5
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 2
+            }
+          ],
+          "name": "socket$phonet_pipe"
+        }
+      ],
+      "resource_type_name": "sock_phonet_pipe",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "level",
+      "size": 4,
+      "type": "const",
+      "value": 275
+    },
+    {
+      "name": "opt",
+      "size": 4,
+      "type": "const",
+      "value": 4
+    },
+    {
+      "elem": {
+        "size": 4,
+        "type": "int"
+      },
+      "name": "val",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "val",
+      "type": "len"
+    }
+  ],
+  "name": "setsockopt$PNPIPE_INITSTATE"
+}

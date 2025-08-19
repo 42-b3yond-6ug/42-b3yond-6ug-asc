@@ -1,0 +1,112 @@
+{
+  "args": [
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 6
+    },
+    {
+      "elem": {
+        "candidates": [
+          {
+            "fields": [
+              {
+                "elem": {
+                  "size": -1,
+                  "type": "buffer"
+                },
+                "name": "path",
+                "type": "ptr"
+              },
+              {
+                "name": "fd",
+                "resource_ctors": [],
+                "resource_type_name": "fd_bpf_prog",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "flags",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "path_fd",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "generic",
+            "size": 24,
+            "type": "struct",
+            "type_name": "bpf_obj_pin_prog_generic_AIXCC_FUZZ_bpf_obj_pin_prog_generic"
+          },
+          {
+            "fields": [
+              {
+                "elem": {
+                  "size": -1,
+                  "type": "buffer"
+                },
+                "name": "path",
+                "type": "ptr"
+              },
+              {
+                "name": "fd",
+                "resource_ctors": [],
+                "resource_type_name": "fd_bpf_prog",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "flags",
+                "size": 4,
+                "type": "const",
+                "value": 16384
+              },
+              {
+                "name": "path_fd",
+                "resource_ctors": [],
+                "resource_type_name": "fd",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "o_path",
+            "size": 24,
+            "type": "struct",
+            "type_name": "bpf_obj_pin_prog_o_path_AIXCC_FUZZ_bpf_obj_pin_prog_o_path"
+          }
+        ],
+        "size": 24,
+        "type": "union",
+        "type_name": "bpf_obj_pin_prog_AIXCC_FUZZ_bpf_obj_pin_prog"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "arg",
+      "type": "len"
+    }
+  ],
+  "name": "bpf$OBJ_PIN_PROG"
+}

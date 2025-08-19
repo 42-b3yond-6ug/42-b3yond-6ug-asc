@@ -1,0 +1,129 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 10,
+                "type": "buffer",
+                "values": [
+                  "/dev/uhid\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                2,
+                2050
+              ]
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uhid"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 10,
+                "type": "buffer",
+                "values": [
+                  "/dev/uhid\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                2,
+                2050
+              ]
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uhid"
+        }
+      ],
+      "resource_type_name": "fd_uhid",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "type",
+            "size": 4,
+            "type": "const",
+            "value": 12
+          },
+          {
+            "fields": [
+              {
+                "name": "size",
+                "offset": false,
+                "size": 2,
+                "sizeof": "data",
+                "type": "len"
+              },
+              {
+                "name": "data",
+                "size": -1,
+                "type": "buffer"
+              }
+            ],
+            "name": "data",
+            "type": "struct",
+            "type_name": "uhid_input2_req_AIXCC_FUZZ_uhid_input2_req"
+          }
+        ],
+        "type": "struct",
+        "type_name": "uhid_req_AIXCC_FUZZ_uhid_req_UHID_INPUT2__uhid_input2_req_"
+      },
+      "name": "data",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "data",
+      "type": "len"
+    }
+  ],
+  "name": "write$UHID_INPUT2"
+}

@@ -1,0 +1,149 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                1,
+                2,
+                5
+              ]
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$unix"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                1,
+                2,
+                5
+              ]
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$unix"
+        }
+      ],
+      "resource_type_name": "sock_unix",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "candidates": [
+          {
+            "fields": [
+              {
+                "name": "family",
+                "size": 2,
+                "type": "flags",
+                "values": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "name": "path",
+                "size": 108,
+                "type": "buffer"
+              }
+            ],
+            "name": "file",
+            "size": 110,
+            "type": "struct",
+            "type_name": "sockaddr_un_file_AIXCC_FUZZ_sockaddr_un_file"
+          },
+          {
+            "fields": [
+              {
+                "name": "family",
+                "size": 2,
+                "type": "flags",
+                "values": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "name": "ind",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "id",
+                "size": 4,
+                "type": "int"
+              }
+            ],
+            "name": "abs",
+            "size": 8,
+            "type": "struct",
+            "type_name": "sockaddr_un_abstract_AIXCC_FUZZ_sockaddr_un_abstract"
+          }
+        ],
+        "size": 110,
+        "type": "union",
+        "type_name": "sockaddr_un_AIXCC_FUZZ_sockaddr_un"
+      },
+      "name": "peer",
+      "type": "ptr"
+    },
+    {
+      "elem": {
+        "offset": false,
+        "size": 4,
+        "sizeof": "peer",
+        "type": "len"
+      },
+      "name": "peerlen",
+      "type": "ptr"
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "flags"
+    }
+  ],
+  "name": "accept4$unix"
+}

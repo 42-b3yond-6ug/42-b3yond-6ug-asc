@@ -1,0 +1,49 @@
+{
+  "args": [
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 35
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "prog_fd",
+            "resource_ctors": [],
+            "resource_type_name": "fd_bpf_prog",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "map_fd",
+            "resource_ctors": [],
+            "resource_type_name": "fd_bpf_map",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 12,
+        "type": "struct",
+        "type_name": "bpf_prog_bind_map_arg_AIXCC_FUZZ_bpf_prog_bind_map_arg"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "arg",
+      "type": "len"
+    }
+  ],
+  "name": "bpf$PROG_BIND_MAP"
+}

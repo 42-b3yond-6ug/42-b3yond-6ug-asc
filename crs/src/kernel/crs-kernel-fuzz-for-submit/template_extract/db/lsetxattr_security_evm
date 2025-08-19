@@ -1,0 +1,168 @@
+{
+  "args": [
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer"
+      },
+      "name": "path",
+      "type": "ptr"
+    },
+    {
+      "elem": {
+        "size": 13,
+        "type": "buffer",
+        "values": [
+          "security.evm\u0000"
+        ]
+      },
+      "name": "name",
+      "type": "ptr"
+    },
+    {
+      "elem": {
+        "candidates": [
+          {
+            "fields": [
+              {
+                "name": "type",
+                "size": 1,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "digest",
+                "size": -1,
+                "type": "buffer"
+              }
+            ],
+            "name": "v1",
+            "type": "struct",
+            "type_name": "evm_ima_xattr_data_AIXCC_FUZZ_evm_ima_xattr_data"
+          },
+          {
+            "fields": [
+              {
+                "name": "type",
+                "size": 1,
+                "type": "flags",
+                "values": [
+                  3,
+                  5
+                ]
+              },
+              {
+                "name": "version",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "hash_algo",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "keyid",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "sig_size",
+                "offset": false,
+                "size": 2,
+                "sizeof": "sig",
+                "type": "len"
+              },
+              {
+                "name": "sig",
+                "size": -1,
+                "type": "buffer"
+              }
+            ],
+            "name": "v2",
+            "type": "struct",
+            "type_name": "signature_v2_hdr_AIXCC_FUZZ_signature_v2_hdr"
+          },
+          {
+            "fields": [
+              {
+                "name": "type",
+                "size": 1,
+                "type": "const",
+                "value": 1
+              },
+              {
+                "name": "digest",
+                "size": 16,
+                "type": "buffer"
+              }
+            ],
+            "name": "md5",
+            "size": 17,
+            "type": "struct",
+            "type_name": "evm_ima_xattr_digest_md5_AIXCC_FUZZ_evm_ima_xattr_digest_md5"
+          },
+          {
+            "fields": [
+              {
+                "name": "type",
+                "size": 1,
+                "type": "const",
+                "value": 1
+              },
+              {
+                "name": "digest",
+                "size": 20,
+                "type": "buffer"
+              }
+            ],
+            "name": "sha1",
+            "size": 21,
+            "type": "struct",
+            "type_name": "evm_ima_xattr_digest_sha1_AIXCC_FUZZ_evm_ima_xattr_digest_sha1"
+          },
+          {
+            "fields": [
+              {
+                "name": "type",
+                "size": 1,
+                "type": "const",
+                "value": 4
+              },
+              {
+                "name": "algo",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "digest",
+                "size": -1,
+                "type": "buffer"
+              }
+            ],
+            "name": "ng",
+            "type": "struct",
+            "type_name": "evm_ima_xattr_digest_ng_AIXCC_FUZZ_evm_ima_xattr_digest_ng"
+          }
+        ],
+        "type": "union",
+        "type_name": "evm_ima_xattr_AIXCC_FUZZ_evm_ima_xattr"
+      },
+      "name": "val",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "val",
+      "type": "len"
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "flags"
+    }
+  ],
+  "name": "lsetxattr$security_evm"
+}

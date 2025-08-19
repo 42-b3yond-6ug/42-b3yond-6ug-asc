@@ -1,0 +1,45 @@
+{
+  "args": [
+    {
+      "name": "key",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "unused",
+      "type": "len"
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "flags",
+      "values": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256,
+        512,
+        1024,
+        2048,
+        4096,
+        1409286144,
+        2013265920
+      ]
+    },
+    {
+      "name": "unused",
+      "size": 8,
+      "type": "vma"
+    }
+  ],
+  "name": "shmget$private"
+}

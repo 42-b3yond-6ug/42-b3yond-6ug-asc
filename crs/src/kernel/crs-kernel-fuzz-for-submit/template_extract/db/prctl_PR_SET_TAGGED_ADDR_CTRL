@@ -1,0 +1,23 @@
+{
+  "args": [
+    {
+      "name": "option",
+      "size": 8,
+      "type": "const",
+      "value": 55
+    },
+    {
+      "name": "arg2",
+      "size": 8,
+      "type": "flags",
+      "values": [
+        0,
+        1,
+        2,
+        4,
+        524280
+      ]
+    }
+  ],
+  "name": "prctl$PR_SET_TAGGED_ADDR_CTRL"
+}

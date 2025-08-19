@@ -1,0 +1,160 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fam",
+              "size": 8,
+              "type": "const",
+              "value": 31
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 6
+            }
+          ],
+          "name": "socket$bt_hidp"
+        },
+        {
+          "args": [
+            {
+              "name": "fam",
+              "size": 8,
+              "type": "const",
+              "value": 31
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 6
+            }
+          ],
+          "name": "socket$bt_hidp"
+        }
+      ],
+      "resource_type_name": "sock_bt_hidp",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074022600
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "ctrlsk",
+            "resource_ctors": [],
+            "resource_type_name": "sock",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "intrsk",
+            "resource_ctors": [],
+            "resource_type_name": "sock",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "parser",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "rdsize",
+            "offset": false,
+            "size": 2,
+            "sizeof": "rddata",
+            "type": "len"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "size": -1,
+              "type": "buffer"
+            },
+            "name": "rddata",
+            "type": "ptr"
+          },
+          {
+            "name": "country",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "subclas",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "vendor",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "product",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "version",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "idleto",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "name",
+            "size": 128,
+            "type": "buffer",
+            "values": [
+              "syz0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+              "syz1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+            ]
+          }
+        ],
+        "size": 168,
+        "type": "struct",
+        "type_name": "hidp_connadd_req_AIXCC_FUZZ_hidp_connadd_req"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$sock_bt_hidp_HIDPCONNADD"
+}

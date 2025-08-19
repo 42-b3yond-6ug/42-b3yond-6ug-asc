@@ -1,0 +1,330 @@
+{
+  "args": [
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 15
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "prog",
+            "resource_ctors": [],
+            "resource_type_name": "fd_bpf_prog",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "len",
+            "offset": false,
+            "size": 4,
+            "sizeof": "info",
+            "type": "len"
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "type",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "id",
+                  "resource_ctors": [],
+                  "resource_type_name": "bpf_prog_id",
+                  "size": 4,
+                  "type": "resource"
+                },
+                {
+                  "name": "tag",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "jited_prog_len",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "xlated_prog_len",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "jited_prog_insns",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "xlated_prog_insns",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "load_time",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "created_by_uid",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "nr_map_ids",
+                  "offset": false,
+                  "size": 4,
+                  "sizeof": "map_ids",
+                  "type": "len"
+                },
+                {
+                  "elem": {
+                    "elem": {
+                      "size": 4,
+                      "type": "int"
+                    },
+                    "type": "array"
+                  },
+                  "name": "map_ids",
+                  "type": "ptr"
+                },
+                {
+                  "name": "name",
+                  "size": 16,
+                  "type": "buffer"
+                },
+                {
+                  "name": "ifindex",
+                  "resource_ctors": [],
+                  "resource_type_name": "ifindex",
+                  "size": 4,
+                  "type": "resource"
+                },
+                {
+                  "name": "gpl_compatible",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "netns_dev",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "netns_ino",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "nr_jited_ksyms",
+                  "offset": false,
+                  "size": 4,
+                  "sizeof": "jited_ksyms",
+                  "type": "len"
+                },
+                {
+                  "name": "nr_jited_func_lens",
+                  "offset": false,
+                  "size": 4,
+                  "sizeof": "jited_func_lens",
+                  "type": "len"
+                },
+                {
+                  "elem": {
+                    "elem": {
+                      "size": 8,
+                      "type": "int"
+                    },
+                    "type": "array"
+                  },
+                  "name": "jited_ksyms",
+                  "type": "ptr"
+                },
+                {
+                  "elem": {
+                    "elem": {
+                      "size": 4,
+                      "type": "int"
+                    },
+                    "type": "array"
+                  },
+                  "name": "jited_func_lens",
+                  "type": "ptr"
+                },
+                {
+                  "name": "btf_id",
+                  "resource_ctors": [],
+                  "resource_type_name": "bpf_btf_id",
+                  "size": 4,
+                  "type": "resource"
+                },
+                {
+                  "name": "func_info_rec_size",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "elem": {
+                    "elem": {
+                      "fields": [
+                        {
+                          "name": "insn_off",
+                          "size": 4,
+                          "type": "int"
+                        },
+                        {
+                          "name": "type_id",
+                          "size": 4,
+                          "type": "int"
+                        }
+                      ],
+                      "size": 8,
+                      "type": "struct",
+                      "type_name": "bpf_func_info_AIXCC_FUZZ_bpf_func_info"
+                    },
+                    "type": "array"
+                  },
+                  "name": "func_info",
+                  "type": "ptr"
+                },
+                {
+                  "name": "nr_func_info",
+                  "offset": false,
+                  "size": 4,
+                  "sizeof": "func_info",
+                  "type": "len"
+                },
+                {
+                  "name": "nr_line_info",
+                  "offset": false,
+                  "size": 4,
+                  "sizeof": "line_info",
+                  "type": "len"
+                },
+                {
+                  "elem": {
+                    "fields": [
+                      {
+                        "name": "insn_off",
+                        "size": 4,
+                        "type": "int"
+                      },
+                      {
+                        "name": "file_name_off",
+                        "size": 4,
+                        "type": "int"
+                      },
+                      {
+                        "name": "line_off",
+                        "size": 4,
+                        "type": "int"
+                      },
+                      {
+                        "name": "line_col",
+                        "size": 4,
+                        "type": "int"
+                      }
+                    ],
+                    "size": 16,
+                    "type": "struct",
+                    "type_name": "bpf_line_info_AIXCC_FUZZ_bpf_line_info"
+                  },
+                  "name": "line_info",
+                  "type": "ptr"
+                },
+                {
+                  "elem": {
+                    "size": 8,
+                    "type": "int"
+                  },
+                  "name": "jited_line_info",
+                  "type": "ptr"
+                },
+                {
+                  "name": "nr_jited_line_info",
+                  "offset": false,
+                  "size": 4,
+                  "sizeof": "jited_line_info",
+                  "type": "len"
+                },
+                {
+                  "name": "line_info_rec_size",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "jited_line_info_rec_size",
+                  "size": 4,
+                  "type": "const",
+                  "value": 8
+                },
+                {
+                  "name": "nr_prog_tags",
+                  "offset": false,
+                  "size": 4,
+                  "sizeof": "prog_tags",
+                  "type": "len"
+                },
+                {
+                  "elem": {
+                    "size": 8,
+                    "type": "int"
+                  },
+                  "name": "prog_tags",
+                  "type": "ptr"
+                },
+                {
+                  "name": "run_time_ns",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "run_cnt",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "recursion_misses",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "verified_insns",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "",
+                  "size": 4,
+                  "type": "const",
+                  "value": 0
+                }
+              ],
+              "size": 224,
+              "type": "struct",
+              "type_name": "bpf_prog_info_AIXCC_FUZZ_bpf_prog_info"
+            },
+            "name": "info",
+            "type": "ptr"
+          }
+        ],
+        "size": 16,
+        "type": "struct",
+        "type_name": "bpf_get_prog_info_arg_AIXCC_FUZZ_bpf_get_prog_info_arg"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "arg",
+      "type": "len"
+    }
+  ],
+  "name": "bpf$BPF_GET_PROG_INFO"
+}

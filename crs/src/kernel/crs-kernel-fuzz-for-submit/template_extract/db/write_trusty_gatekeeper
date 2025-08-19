@@ -1,0 +1,299 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 21,
+                "type": "buffer",
+                "values": [
+                  "/dev/trusty-ipc-dev0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                2,
+                2050
+              ]
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$trusty_gatekeeper"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 21,
+                "type": "buffer",
+                "values": [
+                  "/dev/trusty-ipc-dev0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                2,
+                2050
+              ]
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$trusty_gatekeeper"
+        }
+      ],
+      "resource_type_name": "fd_trusty_gatekeeper",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "candidates": [
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "flags",
+                "values": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "name": "error",
+                "size": 4,
+                "type": "const",
+                "value": 1
+              },
+              {
+                "name": "user_id",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "err",
+            "size": 12,
+            "type": "struct",
+            "type_name": "trusty_gatekeeper_error_AIXCC_FUZZ_trusty_gatekeeper_error"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "flags",
+                "values": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "name": "error",
+                "size": 4,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "user_id",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "retry_timeout",
+                "size": 4,
+                "type": "int"
+              }
+            ],
+            "name": "retry",
+            "size": 16,
+            "type": "struct",
+            "type_name": "trusty_gatekeeper_retry_AIXCC_FUZZ_trusty_gatekeeper_retry"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "error",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "user_id",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "len",
+                    "offset": false,
+                    "size": 4,
+                    "sizeof": "data",
+                    "type": "len"
+                  },
+                  {
+                    "name": "data",
+                    "size": -1,
+                    "type": "buffer"
+                  }
+                ],
+                "name": "provided_password",
+                "type": "struct",
+                "type_name": "trusty_blob_AIXCC_FUZZ_trusty_blob"
+              },
+              {
+                "name": "enrolled_password",
+                "type": "struct",
+                "type_name": "trusty_blob_AIXCC_FUZZ_trusty_blob"
+              },
+              {
+                "name": "password_handle_len",
+                "offset": false,
+                "size": 4,
+                "sizeof": "password_handle",
+                "type": "len"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "version",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "user_id",
+                    "size": 8,
+                    "type": "int"
+                  },
+                  {
+                    "name": "flags",
+                    "size": 8,
+                    "type": "int"
+                  },
+                  {
+                    "name": "salt",
+                    "size": 8,
+                    "type": "int"
+                  },
+                  {
+                    "name": "signature",
+                    "size": 32,
+                    "type": "buffer"
+                  },
+                  {
+                    "name": "hardware_backed",
+                    "size": 1,
+                    "type": "int"
+                  }
+                ],
+                "name": "password_handle",
+                "size": 58,
+                "type": "struct",
+                "type_name": "trusty_password_handle_AIXCC_FUZZ_trusty_password_handle"
+              }
+            ],
+            "name": "enroll",
+            "type": "struct",
+            "type_name": "trusty_gatekeeper_enroll_AIXCC_FUZZ_trusty_gatekeeper_enroll"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "error",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "user_id",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "challenge",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "password_handle",
+                "type": "struct",
+                "type_name": "trusty_blob_AIXCC_FUZZ_trusty_blob"
+              },
+              {
+                "name": "provided_password",
+                "type": "struct",
+                "type_name": "trusty_blob_AIXCC_FUZZ_trusty_blob"
+              }
+            ],
+            "name": "verify",
+            "type": "struct",
+            "type_name": "trusty_gatekeeper_verify_AIXCC_FUZZ_trusty_gatekeeper_verify"
+          }
+        ],
+        "type": "union",
+        "type_name": "trusty_gatekeeper_msg_AIXCC_FUZZ_trusty_gatekeeper_msg"
+      },
+      "name": "msg",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "msg",
+      "type": "len"
+    }
+  ],
+  "name": "write$trusty_gatekeeper"
+}

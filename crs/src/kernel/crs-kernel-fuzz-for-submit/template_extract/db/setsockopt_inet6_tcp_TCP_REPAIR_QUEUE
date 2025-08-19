@@ -1,0 +1,137 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 10
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 262
+            }
+          ],
+          "name": "socket$inet6_mptcp"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 10
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 262
+            }
+          ],
+          "name": "socket$inet6_mptcp"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 10
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$inet6_tcp"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 10
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$inet6_tcp"
+        }
+      ],
+      "resource_type_name": "sock_tcp6",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "level",
+      "size": 4,
+      "type": "const",
+      "value": 6
+    },
+    {
+      "name": "optname",
+      "size": 4,
+      "type": "const",
+      "value": 20
+    },
+    {
+      "elem": {
+        "size": 4,
+        "type": "flags",
+        "values": [
+          0,
+          1,
+          2
+        ]
+      },
+      "name": "optval",
+      "type": "ptr"
+    },
+    {
+      "name": "optlen",
+      "offset": false,
+      "size": 8,
+      "sizeof": "optval",
+      "type": "len"
+    }
+  ],
+  "name": "setsockopt$inet6_tcp_TCP_REPAIR_QUEUE"
+}

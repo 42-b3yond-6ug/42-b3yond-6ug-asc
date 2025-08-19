@@ -1,0 +1,184 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/uverbs0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uverbs0"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/uverbs0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uverbs0"
+        }
+      ],
+      "resource_type_name": "fd_rdma",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "command",
+            "size": 4,
+            "type": "const",
+            "value": 32
+          },
+          {
+            "name": "in_words",
+            "size": 2,
+            "type": "const",
+            "value": 10
+          },
+          {
+            "name": "out_words",
+            "size": 2,
+            "type": "const",
+            "value": 4
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "srq_handle",
+                  "resource_ctors": [],
+                  "resource_type_name": "srq_handle",
+                  "size": 4,
+                  "type": "resource"
+                },
+                {
+                  "name": "max_wr",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_sge",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "srqn",
+                  "size": 4,
+                  "type": "int"
+                }
+              ],
+              "size": 16,
+              "type": "struct",
+              "type_name": "create_srq_resp_AIXCC_FUZZ_create_srq_resp"
+            },
+            "name": "response",
+            "type": "ptr"
+          },
+          {
+            "name": "user_handle",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "pd_handle",
+            "resource_ctors": [],
+            "resource_type_name": "pd_handle",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "max_wr",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "max_sge",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "srq_limit",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "elem": {
+              "size": 8,
+              "type": "int"
+            },
+            "name": "driver_data",
+            "type": "array"
+          }
+        ],
+        "type": "struct",
+        "type_name": "create_srq_cmd_AIXCC_FUZZ_create_srq_cmd"
+      },
+      "name": "buf",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    }
+  ],
+  "name": "write$CREATE_SRQ"
+}

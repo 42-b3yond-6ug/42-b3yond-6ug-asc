@@ -1,0 +1,940 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 13,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/video36\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "const",
+                            "value": 2
+                        },
+                        {
+                            "name": "mode",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "openat$vicodec0"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 13,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/video36\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "const",
+                            "value": 2
+                        },
+                        {
+                            "name": "mode",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "openat$vicodec0"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 13,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/video37\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "const",
+                            "value": 2
+                        },
+                        {
+                            "name": "mode",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "openat$vicodec1"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 13,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/video37\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "const",
+                            "value": 2
+                        },
+                        {
+                            "name": "mode",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "openat$vicodec1"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 12,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/video0\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "const",
+                            "value": 2
+                        },
+                        {
+                            "name": "mode",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "openat$vimc0"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 12,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/video0\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "const",
+                            "value": 2
+                        },
+                        {
+                            "name": "mode",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "openat$vimc0"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 12,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/video1\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "const",
+                            "value": 2
+                        },
+                        {
+                            "name": "mode",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "openat$vimc1"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 12,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/video1\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "const",
+                            "value": 2
+                        },
+                        {
+                            "name": "mode",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "openat$vimc1"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 12,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/video2\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "const",
+                            "value": 2
+                        },
+                        {
+                            "name": "mode",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "openat$vimc2"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 12,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/video2\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "const",
+                            "value": 2
+                        },
+                        {
+                            "name": "mode",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "openat$vimc2"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 12,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/radio#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$radio"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 12,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/radio#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$radio"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 14,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/swradio#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$swradio"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 14,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/swradio#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$swradio"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 10,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/vbi#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$vbi"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 10,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/vbi#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$vbi"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 12,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/video#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$video"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 12,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/video#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$video"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 17,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/v4l-subdev#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$video4linux"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 17,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/v4l-subdev#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$video4linux"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 12,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/video#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$vivid"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 12,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/video#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$vivid"
+                }
+            ],
+            "resource_type_name": "fd_video",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 2150651402
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "capability",
+                        "size": 4,
+                        "type": "flags"
+                    },
+                    {
+                        "name": "flags",
+                        "size": 4,
+                        "type": "flags"
+                    },
+                    {
+                        "elem": {
+                            "size": -1,
+                            "type": "buffer"
+                        },
+                        "name": "base",
+                        "type": "ptr"
+                    },
+                    {
+                        "fields": [
+                            {
+                                "name": "width",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "height",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "pixelformat",
+                                "size": 4,
+                                "type": "flags",
+                                "values": [
+                                    540029273,
+                                    540160345,
+                                    540291161,
+                                    540422233,
+                                    540422489,
+                                    540422490,
+                                    540563029,
+                                    541669465,
+                                    808530765,
+                                    808532307,
+                                    808534338,
+                                    808534599,
+                                    808535106,
+                                    808535874,
+                                    808535890,
+                                    808596557,
+                                    808597843,
+                                    808602698,
+                                    808865108,
+                                    808990291,
+                                    808996950,
+                                    809062486,
+                                    825242707,
+                                    825242963,
+                                    825308495,
+                                    825380174,
+                                    825380185,
+                                    825382478,
+                                    825636179,
+                                    825642318,
+                                    825642329,
+                                    825644622,
+                                    825770306,
+                                    826427218,
+                                    826496577,
+                                    826496848,
+                                    826757197,
+                                    842088770,
+                                    842089031,
+                                    842090306,
+                                    842090322,
+                                    842091848,
+                                    842091854,
+                                    842091860,
+                                    842091862,
+                                    842091865,
+                                    842093121,
+                                    842093144,
+                                    842093913,
+                                    842094158,
+                                    842094169,
+                                    842288473,
+                                    842290766,
+                                    843274064,
+                                    843534413,
+                                    844257602,
+                                    859189832,
+                                    859981650,
+                                    861030210,
+                                    875708738,
+                                    875710792,
+                                    875711833,
+                                    875713089,
+                                    875713112,
+                                    875714126,
+                                    875714626,
+                                    875836498,
+                                    875836505,
+                                    875967048,
+                                    875967053,
+                                    876758866,
+                                    877088845,
+                                    877807426,
+                                    878073177,
+                                    892351827,
+                                    892424769,
+                                    892424792,
+                                    892483141,
+                                    909200718,
+                                    909200729,
+                                    909203022,
+                                    925905488,
+                                    942683475,
+                                    942749007,
+                                    943800929,
+                                    943800930,
+                                    943802209,
+                                    943802210,
+                                    943805025,
+                                    943805026,
+                                    943810401,
+                                    944521552,
+                                    961893977,
+                                    961959257,
+                                    1094795888,
+                                    1094797168,
+                                    1094799984,
+                                    1094805360,
+                                    1095323715,
+                                    1096175191,
+                                    1110454617,
+                                    1111967570,
+                                    1127559225,
+                                    1129727304,
+                                    1145656920,
+                                    1194410838,
+                                    1195528775,
+                                    1195724874,
+                                    1195724877,
+                                    1196444237,
+                                    1196444240,
+                                    1196573255,
+                                    1213351746,
+                                    1228026201,
+                                    1229141331,
+                                    1229868875,
+                                    1278296918,
+                                    1279742026,
+                                    1329743698,
+                                    1331058009,
+                                    1345401140,
+                                    1345401945,
+                                    1345466932,
+                                    1346520914,
+                                    1347835225,
+                                    1363298130,
+                                    1380075346,
+                                    1431918169,
+                                    1448364355,
+                                    1448434009,
+                                    1448695129,
+                                    1481527123,
+                                    1497715271,
+                                    1498765654,
+                                    1498831189,
+                                    1685288548,
+                                    2687906137,
+                                    3039908417,
+                                    3039908440
+                                ]
+                            },
+                            {
+                                "name": "field",
+                                "size": 4,
+                                "type": "flags",
+                                "values": [
+                                    0,
+                                    1,
+                                    2,
+                                    3,
+                                    4,
+                                    5,
+                                    6,
+                                    7,
+                                    8,
+                                    9
+                                ]
+                            },
+                            {
+                                "name": "bytesperline",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "sizeimage",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "colorspace",
+                                "size": 4,
+                                "type": "flags",
+                                "values": [
+                                    0,
+                                    1,
+                                    2,
+                                    3,
+                                    4,
+                                    5,
+                                    6,
+                                    7,
+                                    8,
+                                    9,
+                                    10,
+                                    11,
+                                    12
+                                ]
+                            },
+                            {
+                                "name": "priv",
+                                "size": 4,
+                                "type": "int"
+                            }
+                        ],
+                        "name": "fmt",
+                        "size": 32,
+                        "type": "struct",
+                        "type_name": "v4l2_framebuffer_union_AIXCC_FUZZ_v4l2_framebuffer_union"
+                    }
+                ],
+                "size": 48,
+                "type": "struct",
+                "type_name": "v4l2_framebuffer_AIXCC_FUZZ_v4l2_framebuffer"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$VIDIOC_G_FBUF"
+}

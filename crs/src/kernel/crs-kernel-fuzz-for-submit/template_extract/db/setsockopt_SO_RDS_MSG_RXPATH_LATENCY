@@ -1,0 +1,100 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 21
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 5
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$rds"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 21
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 5
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$rds"
+        }
+      ],
+      "resource_type_name": "sock_rds",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "level",
+      "size": 4,
+      "type": "const",
+      "value": 276
+    },
+    {
+      "name": "opt",
+      "size": 4,
+      "type": "const",
+      "value": 10
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "rx_traces",
+            "offset": false,
+            "size": 1,
+            "sizeof": "rx_trace_pos",
+            "type": "len"
+          },
+          {
+            "name": "rx_trace_pos",
+            "size": -1,
+            "type": "buffer"
+          }
+        ],
+        "type": "struct",
+        "type_name": "rds_rx_trace_so_AIXCC_FUZZ_rds_rx_trace_so"
+      },
+      "name": "val",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "val",
+      "type": "len"
+    }
+  ],
+  "name": "setsockopt$SO_RDS_MSG_RXPATH_LATENCY"
+}

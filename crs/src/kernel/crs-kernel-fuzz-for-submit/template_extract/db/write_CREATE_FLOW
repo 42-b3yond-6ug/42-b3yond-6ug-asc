@@ -1,0 +1,1662 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/uverbs0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uverbs0"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/uverbs0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uverbs0"
+        }
+      ],
+      "resource_type_name": "fd_rdma",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "command",
+            "size": 4,
+            "type": "const",
+            "value": 2147483698
+          },
+          {
+            "name": "in_words",
+            "offset": false,
+            "size": 2,
+            "sizeof": "flow_ex",
+            "type": "len"
+          },
+          {
+            "name": "out_words",
+            "size": 2,
+            "type": "const",
+            "value": 1
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "comp_mask",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "flow_handle",
+                  "resource_ctors": [],
+                  "resource_type_name": "flow_handle",
+                  "size": 4,
+                  "type": "resource"
+                }
+              ],
+              "size": 8,
+              "type": "struct",
+              "type_name": "create_flow_resp_AIXCC_FUZZ_create_flow_resp"
+            },
+            "name": "response",
+            "type": "ptr"
+          },
+          {
+            "name": "provider_in_words",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "provider_out_words",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "reserved",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "fields": [
+              {
+                "name": "comp_mask",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "qp_handle",
+                "resource_ctors": [],
+                "resource_type_name": "qp_handle",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "type",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "size",
+                    "offset": false,
+                    "size": 2,
+                    "sizeof": "flow_specs",
+                    "type": "len"
+                  },
+                  {
+                    "name": "priority",
+                    "size": 2,
+                    "type": "int"
+                  },
+                  {
+                    "name": "num_of_specs",
+                    "offset": false,
+                    "size": 1,
+                    "sizeof": "flow_specs",
+                    "type": "len"
+                  },
+                  {
+                    "name": "reserved",
+                    "size": 2,
+                    "type": "buffer",
+                    "values": [
+                      "\u0000\u0000"
+                    ]
+                  },
+                  {
+                    "name": "port",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "flags",
+                    "size": 4,
+                    "type": "flags"
+                  },
+                  {
+                    "elem": {
+                      "candidates": [
+                        {
+                          "fields": [
+                            {
+                              "name": "type",
+                              "size": 4,
+                              "type": "const",
+                              "value": 32
+                            },
+                            {
+                              "name": "size",
+                              "offset": false,
+                              "size": 2,
+                              "sizeof": "parent",
+                              "type": "len"
+                            },
+                            {
+                              "name": "reserved",
+                              "size": 2,
+                              "type": "const",
+                              "value": 0
+                            },
+                            {
+                              "fields": [
+                                {
+                                  "candidates": [
+                                    {
+                                      "name": "empty",
+                                      "size": 6,
+                                      "type": "buffer",
+                                      "values": [
+                                        "\u0000\u0000\u0000\u0000\u0000\u0000"
+                                      ]
+                                    },
+                                    {
+                                      "fields": [
+                                        {
+                                          "name": "a0",
+                                          "size": 5,
+                                          "type": "buffer",
+                                          "values": [
+                                            "\ufffd\ufffd\ufffd\ufffd\ufffd"
+                                          ]
+                                        },
+                                        {
+                                          "name": "a1",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 170
+                                        }
+                                      ],
+                                      "name": "local",
+                                      "size": 6,
+                                      "type": "struct",
+                                      "type_name": "mac_addr_t_AIXCC_FUZZ_mac_addr_t_const_0xaa__int8__"
+                                    },
+                                    {
+                                      "fields": [
+                                        {
+                                          "name": "a0",
+                                          "size": 5,
+                                          "type": "buffer",
+                                          "values": [
+                                            "\ufffd\ufffd\ufffd\ufffd\ufffd"
+                                          ]
+                                        },
+                                        {
+                                          "name": "a1",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 187
+                                        }
+                                      ],
+                                      "name": "remote",
+                                      "size": 6,
+                                      "type": "struct",
+                                      "type_name": "mac_addr_t_AIXCC_FUZZ_mac_addr_t_const_0xbb__int8__"
+                                    },
+                                    {
+                                      "fields": [
+                                        {
+                                          "name": "a0",
+                                          "size": 5,
+                                          "type": "buffer",
+                                          "values": [
+                                            "\ufffd\ufffd\ufffd\ufffd\ufffd"
+                                          ]
+                                        },
+                                        {
+                                          "name": "a1",
+                                          "size": 1,
+                                          "type": "int"
+                                        }
+                                      ],
+                                      "name": "dev",
+                                      "size": 6,
+                                      "type": "struct",
+                                      "type_name": "mac_addr_t_AIXCC_FUZZ_mac_addr_t_netdev_addr_id_"
+                                    },
+                                    {
+                                      "name": "broadcast",
+                                      "size": 6,
+                                      "type": "buffer",
+                                      "values": [
+                                        "\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd"
+                                      ]
+                                    },
+                                    {
+                                      "name": "multicast",
+                                      "size": 6,
+                                      "type": "buffer",
+                                      "values": [
+                                        "\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd"
+                                      ]
+                                    },
+                                    {
+                                      "fields": [
+                                        {
+                                          "name": "a0",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 1
+                                        },
+                                        {
+                                          "name": "a1",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 128
+                                        },
+                                        {
+                                          "name": "a2",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 194
+                                        },
+                                        {
+                                          "name": "a3",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 0
+                                        },
+                                        {
+                                          "name": "a4",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 0
+                                        },
+                                        {
+                                          "name": "a5",
+                                          "size": 1,
+                                          "type": "flags",
+                                          "values": [
+                                            0,
+                                            1,
+                                            2,
+                                            3,
+                                            14
+                                          ]
+                                        }
+                                      ],
+                                      "name": "link_local",
+                                      "size": 6,
+                                      "type": "struct",
+                                      "type_name": "mac_addr_link_local_AIXCC_FUZZ_mac_addr_link_local"
+                                    },
+                                    {
+                                      "name": "random",
+                                      "size": 6,
+                                      "type": "buffer"
+                                    }
+                                  ],
+                                  "name": "dst_mac",
+                                  "size": 6,
+                                  "type": "union",
+                                  "type_name": "mac_addr_AIXCC_FUZZ_mac_addr"
+                                },
+                                {
+                                  "name": "src_mac",
+                                  "size": 6,
+                                  "type": "union",
+                                  "type_name": "mac_addr_AIXCC_FUZZ_mac_addr"
+                                },
+                                {
+                                  "name": "ether_type",
+                                  "size": 2,
+                                  "type": "flags",
+                                  "values": [
+                                    1,
+                                    2,
+                                    3,
+                                    4,
+                                    5,
+                                    6,
+                                    7,
+                                    8,
+                                    9,
+                                    12,
+                                    13,
+                                    16,
+                                    17,
+                                    21,
+                                    22,
+                                    23,
+                                    24,
+                                    25,
+                                    26,
+                                    27,
+                                    28,
+                                    96,
+                                    245,
+                                    246,
+                                    247,
+                                    248,
+                                    249,
+                                    512,
+                                    513,
+                                    1536,
+                                    2048,
+                                    2053,
+                                    2054,
+                                    2560,
+                                    2561,
+                                    8939,
+                                    8944,
+                                    17157,
+                                    24576,
+                                    24577,
+                                    24578,
+                                    24579,
+                                    24580,
+                                    24581,
+                                    24582,
+                                    24583,
+                                    25944,
+                                    32821,
+                                    32923,
+                                    33011,
+                                    33024,
+                                    34525,
+                                    34824,
+                                    34825,
+                                    34878,
+                                    34887,
+                                    34888,
+                                    34892,
+                                    34915,
+                                    34916,
+                                    34924,
+                                    34948,
+                                    34958,
+                                    34978,
+                                    34984,
+                                    34997,
+                                    35006,
+                                    35018,
+                                    35045,
+                                    35047,
+                                    35061,
+                                    35063,
+                                    35064,
+                                    35067,
+                                    35078,
+                                    35085,
+                                    35092,
+                                    35095,
+                                    35119,
+                                    36864,
+                                    37120,
+                                    37376,
+                                    37632,
+                                    56026,
+                                    64507
+                                  ]
+                                },
+                                {
+                                  "name": "vlan_tag",
+                                  "size": 2,
+                                  "type": "int"
+                                }
+                              ],
+                              "name": "val",
+                              "size": 16,
+                              "type": "struct",
+                              "type_name": "ib_flow_eth_filter_AIXCC_FUZZ_ib_flow_eth_filter"
+                            },
+                            {
+                              "name": "mask",
+                              "size": 16,
+                              "type": "struct",
+                              "type_name": "ib_flow_eth_filter_AIXCC_FUZZ_ib_flow_eth_filter"
+                            }
+                          ],
+                          "name": "eth",
+                          "size": 40,
+                          "type": "struct",
+                          "type_name": "ib_flow_spec_eth_AIXCC_FUZZ_ib_flow_spec_eth"
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "type",
+                              "size": 4,
+                              "type": "const",
+                              "value": 49
+                            },
+                            {
+                              "name": "size",
+                              "offset": false,
+                              "size": 2,
+                              "sizeof": "parent",
+                              "type": "len"
+                            },
+                            {
+                              "name": "reserved",
+                              "size": 2,
+                              "type": "const",
+                              "value": 0
+                            },
+                            {
+                              "fields": [
+                                {
+                                  "candidates": [
+                                    {
+                                      "name": "rand_addr",
+                                      "size": 16,
+                                      "type": "buffer",
+                                      "values": [
+                                        " \u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        " \u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001",
+                                        " \u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0002"
+                                      ]
+                                    },
+                                    {
+                                      "fields": [
+                                        {
+                                          "name": "a0",
+                                          "size": 16,
+                                          "type": "buffer",
+                                          "values": [
+                                            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                          ]
+                                        }
+                                      ],
+                                      "name": "empty",
+                                      "size": 16,
+                                      "type": "struct",
+                                      "type_name": "ipv6_addr_empty_AIXCC_FUZZ_ipv6_addr_empty"
+                                    },
+                                    {
+                                      "fields": [
+                                        {
+                                          "name": "a0",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 254
+                                        },
+                                        {
+                                          "name": "a1",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 128
+                                        },
+                                        {
+                                          "name": "a2",
+                                          "size": 13,
+                                          "type": "buffer",
+                                          "values": [
+                                            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                          ]
+                                        },
+                                        {
+                                          "name": "a3",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 170
+                                        }
+                                      ],
+                                      "name": "local",
+                                      "size": 16,
+                                      "type": "struct",
+                                      "type_name": "ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_const_0xaa__int8__"
+                                    },
+                                    {
+                                      "fields": [
+                                        {
+                                          "name": "a0",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 254
+                                        },
+                                        {
+                                          "name": "a1",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 128
+                                        },
+                                        {
+                                          "name": "a2",
+                                          "size": 13,
+                                          "type": "buffer",
+                                          "values": [
+                                            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                          ]
+                                        },
+                                        {
+                                          "name": "a3",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 187
+                                        }
+                                      ],
+                                      "name": "remote",
+                                      "size": 16,
+                                      "type": "struct",
+                                      "type_name": "ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_const_0xbb__int8__"
+                                    },
+                                    {
+                                      "fields": [
+                                        {
+                                          "name": "a0",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 254
+                                        },
+                                        {
+                                          "name": "a1",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 128
+                                        },
+                                        {
+                                          "name": "a2",
+                                          "size": 13,
+                                          "type": "buffer",
+                                          "values": [
+                                            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                          ]
+                                        },
+                                        {
+                                          "name": "a3",
+                                          "size": 1,
+                                          "type": "int"
+                                        }
+                                      ],
+                                      "name": "dev",
+                                      "size": 16,
+                                      "type": "struct",
+                                      "type_name": "ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_netdev_addr_id_"
+                                    },
+                                    {
+                                      "fields": [
+                                        {
+                                          "name": "a0",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 254
+                                        },
+                                        {
+                                          "name": "a1",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 136
+                                        },
+                                        {
+                                          "name": "a2",
+                                          "size": 12,
+                                          "type": "buffer",
+                                          "values": [
+                                            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                          ]
+                                        },
+                                        {
+                                          "name": "a3",
+                                          "size": 1,
+                                          "type": "int"
+                                        },
+                                        {
+                                          "name": "a4",
+                                          "size": 1,
+                                          "type": "proc"
+                                        }
+                                      ],
+                                      "name": "initdev",
+                                      "size": 16,
+                                      "type": "struct",
+                                      "type_name": "ipv6_addr_initdev_AIXCC_FUZZ_ipv6_addr_initdev"
+                                    },
+                                    {
+                                      "fields": [
+                                        {
+                                          "name": "a0",
+                                          "size": 8,
+                                          "type": "const",
+                                          "value": 0
+                                        },
+                                        {
+                                          "name": "a1",
+                                          "size": 8,
+                                          "type": "const",
+                                          "value": 1
+                                        }
+                                      ],
+                                      "name": "loopback",
+                                      "size": 16,
+                                      "type": "struct",
+                                      "type_name": "ipv6_addr_loopback_AIXCC_FUZZ_ipv6_addr_loopback"
+                                    },
+                                    {
+                                      "fields": [
+                                        {
+                                          "name": "a0",
+                                          "size": 10,
+                                          "type": "buffer",
+                                          "values": [
+                                            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                          ]
+                                        },
+                                        {
+                                          "name": "a1",
+                                          "size": 2,
+                                          "type": "buffer",
+                                          "values": [
+                                            "\ufffd\ufffd"
+                                          ]
+                                        },
+                                        {
+                                          "candidates": [
+                                            {
+                                              "name": "rand_addr",
+                                              "size": 4,
+                                              "type": "int"
+                                            },
+                                            {
+                                              "name": "empty",
+                                              "size": 4,
+                                              "type": "const",
+                                              "value": 0
+                                            },
+                                            {
+                                              "fields": [
+                                                {
+                                                  "name": "a0",
+                                                  "size": 1,
+                                                  "type": "const",
+                                                  "value": 172
+                                                },
+                                                {
+                                                  "name": "a1",
+                                                  "size": 1,
+                                                  "type": "const",
+                                                  "value": 20
+                                                },
+                                                {
+                                                  "name": "a2",
+                                                  "size": 1,
+                                                  "type": "const",
+                                                  "value": 20
+                                                },
+                                                {
+                                                  "name": "a3",
+                                                  "size": 1,
+                                                  "type": "const",
+                                                  "value": 170
+                                                }
+                                              ],
+                                              "name": "local",
+                                              "size": 4,
+                                              "type": "struct",
+                                              "type_name": "ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_170__int8__"
+                                            },
+                                            {
+                                              "fields": [
+                                                {
+                                                  "name": "a0",
+                                                  "size": 1,
+                                                  "type": "const",
+                                                  "value": 172
+                                                },
+                                                {
+                                                  "name": "a1",
+                                                  "size": 1,
+                                                  "type": "const",
+                                                  "value": 20
+                                                },
+                                                {
+                                                  "name": "a2",
+                                                  "size": 1,
+                                                  "type": "const",
+                                                  "value": 20
+                                                },
+                                                {
+                                                  "name": "a3",
+                                                  "size": 1,
+                                                  "type": "const",
+                                                  "value": 187
+                                                }
+                                              ],
+                                              "name": "remote",
+                                              "size": 4,
+                                              "type": "struct",
+                                              "type_name": "ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_187__int8__"
+                                            },
+                                            {
+                                              "fields": [
+                                                {
+                                                  "name": "a0",
+                                                  "size": 1,
+                                                  "type": "const",
+                                                  "value": 172
+                                                },
+                                                {
+                                                  "name": "a1",
+                                                  "size": 1,
+                                                  "type": "const",
+                                                  "value": 20
+                                                },
+                                                {
+                                                  "name": "a2",
+                                                  "size": 1,
+                                                  "type": "const",
+                                                  "value": 20
+                                                },
+                                                {
+                                                  "name": "a3",
+                                                  "size": 1,
+                                                  "type": "int"
+                                                }
+                                              ],
+                                              "name": "dev",
+                                              "size": 4,
+                                              "type": "struct",
+                                              "type_name": "ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_netdev_addr_id_"
+                                            },
+                                            {
+                                              "fields": [
+                                                {
+                                                  "name": "a0",
+                                                  "size": 1,
+                                                  "type": "const",
+                                                  "value": 172
+                                                },
+                                                {
+                                                  "name": "a1",
+                                                  "size": 1,
+                                                  "type": "const",
+                                                  "value": 30
+                                                },
+                                                {
+                                                  "name": "a2",
+                                                  "size": 1,
+                                                  "type": "int"
+                                                },
+                                                {
+                                                  "name": "a3",
+                                                  "size": 1,
+                                                  "type": "proc"
+                                                }
+                                              ],
+                                              "name": "initdev",
+                                              "size": 4,
+                                              "type": "struct",
+                                              "type_name": "ipv4_addr_initdev_AIXCC_FUZZ_ipv4_addr_initdev"
+                                            },
+                                            {
+                                              "name": "loopback",
+                                              "size": 4,
+                                              "type": "const",
+                                              "value": 2130706433
+                                            },
+                                            {
+                                              "name": "multicast1",
+                                              "size": 4,
+                                              "type": "const",
+                                              "value": 3758096385
+                                            },
+                                            {
+                                              "name": "multicast2",
+                                              "size": 4,
+                                              "type": "const",
+                                              "value": 3758096386
+                                            },
+                                            {
+                                              "name": "broadcast",
+                                              "size": 4,
+                                              "type": "const",
+                                              "value": 4294967295
+                                            },
+                                            {
+                                              "name": "private",
+                                              "size": 4,
+                                              "type": "int"
+                                            }
+                                          ],
+                                          "name": "a3",
+                                          "size": 4,
+                                          "type": "union",
+                                          "type_name": "ipv4_addr_AIXCC_FUZZ_ipv4_addr"
+                                        }
+                                      ],
+                                      "name": "ipv4",
+                                      "size": 16,
+                                      "type": "struct",
+                                      "type_name": "ipv6_addr_ipv4_AIXCC_FUZZ_ipv6_addr_ipv4"
+                                    },
+                                    {
+                                      "fields": [
+                                        {
+                                          "name": "a0",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 255
+                                        },
+                                        {
+                                          "name": "a1",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 1
+                                        },
+                                        {
+                                          "name": "a2",
+                                          "size": 13,
+                                          "type": "buffer",
+                                          "values": [
+                                            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                          ]
+                                        },
+                                        {
+                                          "name": "a3",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 1
+                                        }
+                                      ],
+                                      "name": "mcast1",
+                                      "size": 16,
+                                      "type": "struct",
+                                      "type_name": "ipv6_addr_multicast1_AIXCC_FUZZ_ipv6_addr_multicast1"
+                                    },
+                                    {
+                                      "fields": [
+                                        {
+                                          "name": "a0",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 255
+                                        },
+                                        {
+                                          "name": "a1",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 2
+                                        },
+                                        {
+                                          "name": "a2",
+                                          "size": 13,
+                                          "type": "buffer",
+                                          "values": [
+                                            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                          ]
+                                        },
+                                        {
+                                          "name": "a3",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 1
+                                        }
+                                      ],
+                                      "name": "mcast2",
+                                      "size": 16,
+                                      "type": "struct",
+                                      "type_name": "ipv6_addr_multicast2_AIXCC_FUZZ_ipv6_addr_multicast2"
+                                    },
+                                    {
+                                      "fields": [
+                                        {
+                                          "name": "a0",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 252
+                                        },
+                                        {
+                                          "name": "a1",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 0
+                                        },
+                                        {
+                                          "name": "a2",
+                                          "size": 13,
+                                          "type": "buffer",
+                                          "values": [
+                                            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                          ]
+                                        },
+                                        {
+                                          "name": "a3",
+                                          "size": 1,
+                                          "type": "int"
+                                        }
+                                      ],
+                                      "name": "private0",
+                                      "size": 16,
+                                      "type": "struct",
+                                      "type_name": "ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_0_"
+                                    },
+                                    {
+                                      "fields": [
+                                        {
+                                          "name": "a0",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 252
+                                        },
+                                        {
+                                          "name": "a1",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 1
+                                        },
+                                        {
+                                          "name": "a2",
+                                          "size": 13,
+                                          "type": "buffer",
+                                          "values": [
+                                            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                          ]
+                                        },
+                                        {
+                                          "name": "a3",
+                                          "size": 1,
+                                          "type": "int"
+                                        }
+                                      ],
+                                      "name": "private1",
+                                      "size": 16,
+                                      "type": "struct",
+                                      "type_name": "ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_1_"
+                                    },
+                                    {
+                                      "fields": [
+                                        {
+                                          "name": "a0",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 252
+                                        },
+                                        {
+                                          "name": "a1",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 2
+                                        },
+                                        {
+                                          "name": "a2",
+                                          "size": 13,
+                                          "type": "buffer",
+                                          "values": [
+                                            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                          ]
+                                        },
+                                        {
+                                          "name": "a3",
+                                          "size": 1,
+                                          "type": "int"
+                                        }
+                                      ],
+                                      "name": "private2",
+                                      "size": 16,
+                                      "type": "struct",
+                                      "type_name": "ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_2_"
+                                    }
+                                  ],
+                                  "name": "src_ip",
+                                  "size": 16,
+                                  "type": "union",
+                                  "type_name": "ipv6_addr_AIXCC_FUZZ_ipv6_addr"
+                                },
+                                {
+                                  "name": "dst_ip",
+                                  "size": 16,
+                                  "type": "union",
+                                  "type_name": "ipv6_addr_AIXCC_FUZZ_ipv6_addr"
+                                },
+                                {
+                                  "name": "flow_label",
+                                  "size": 4,
+                                  "type": "int"
+                                },
+                                {
+                                  "name": "next_hdr",
+                                  "size": 1,
+                                  "type": "flags",
+                                  "values": [
+                                    0,
+                                    0,
+                                    0,
+                                    1,
+                                    2,
+                                    4,
+                                    6,
+                                    8,
+                                    12,
+                                    17,
+                                    22,
+                                    29,
+                                    33,
+                                    41,
+                                    43,
+                                    43,
+                                    44,
+                                    44,
+                                    46,
+                                    47,
+                                    47,
+                                    50,
+                                    50,
+                                    51,
+                                    51,
+                                    58,
+                                    58,
+                                    59,
+                                    59,
+                                    60,
+                                    60,
+                                    92,
+                                    94,
+                                    98,
+                                    103,
+                                    108,
+                                    115,
+                                    132,
+                                    135,
+                                    135,
+                                    136,
+                                    137,
+                                    255
+                                  ]
+                                },
+                                {
+                                  "name": "traffic_class",
+                                  "size": 1,
+                                  "type": "int"
+                                },
+                                {
+                                  "name": "hop_limit",
+                                  "size": 1,
+                                  "type": "int"
+                                },
+                                {
+                                  "name": "reserved",
+                                  "size": 1,
+                                  "type": "const",
+                                  "value": 0
+                                }
+                              ],
+                              "name": "val",
+                              "size": 40,
+                              "type": "struct",
+                              "type_name": "ib_flow_ipv6_filter_AIXCC_FUZZ_ib_flow_ipv6_filter"
+                            },
+                            {
+                              "name": "mask",
+                              "size": 40,
+                              "type": "struct",
+                              "type_name": "ib_flow_ipv6_filter_AIXCC_FUZZ_ib_flow_ipv6_filter"
+                            }
+                          ],
+                          "name": "ipv6",
+                          "size": 88,
+                          "type": "struct",
+                          "type_name": "ib_flow_spec_ipv6_AIXCC_FUZZ_ib_flow_spec_ipv6"
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "type",
+                              "size": 4,
+                              "type": "const",
+                              "value": 48
+                            },
+                            {
+                              "name": "size",
+                              "offset": false,
+                              "size": 2,
+                              "sizeof": "parent",
+                              "type": "len"
+                            },
+                            {
+                              "name": "reserved",
+                              "size": 2,
+                              "type": "const",
+                              "value": 0
+                            },
+                            {
+                              "fields": [
+                                {
+                                  "name": "src_ip",
+                                  "size": 4,
+                                  "type": "union",
+                                  "type_name": "ipv4_addr_AIXCC_FUZZ_ipv4_addr"
+                                },
+                                {
+                                  "name": "dst_ip",
+                                  "size": 4,
+                                  "type": "union",
+                                  "type_name": "ipv4_addr_AIXCC_FUZZ_ipv4_addr"
+                                },
+                                {
+                                  "name": "proto",
+                                  "size": 1,
+                                  "type": "flags",
+                                  "values": [
+                                    0,
+                                    1,
+                                    2,
+                                    4,
+                                    6,
+                                    8,
+                                    12,
+                                    17,
+                                    22,
+                                    29,
+                                    33,
+                                    41,
+                                    46,
+                                    47,
+                                    50,
+                                    51,
+                                    92,
+                                    94,
+                                    98,
+                                    103,
+                                    108,
+                                    115,
+                                    132,
+                                    136,
+                                    137,
+                                    255
+                                  ]
+                                },
+                                {
+                                  "name": "tos",
+                                  "size": 1,
+                                  "type": "int"
+                                },
+                                {
+                                  "name": "ttl",
+                                  "size": 1,
+                                  "type": "int"
+                                },
+                                {
+                                  "name": "flags",
+                                  "size": 1,
+                                  "type": "flags"
+                                }
+                              ],
+                              "name": "val",
+                              "size": 12,
+                              "type": "struct",
+                              "type_name": "ib_flow_ipv4_filter_AIXCC_FUZZ_ib_flow_ipv4_filter"
+                            },
+                            {
+                              "name": "mask",
+                              "size": 12,
+                              "type": "struct",
+                              "type_name": "ib_flow_ipv4_filter_AIXCC_FUZZ_ib_flow_ipv4_filter"
+                            }
+                          ],
+                          "name": "ipv4",
+                          "size": 32,
+                          "type": "struct",
+                          "type_name": "ib_flow_spec_ipv4_AIXCC_FUZZ_ib_flow_spec_ipv4"
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "type",
+                              "size": 4,
+                              "type": "int"
+                            },
+                            {
+                              "name": "size",
+                              "offset": false,
+                              "size": 2,
+                              "sizeof": "parent",
+                              "type": "len"
+                            },
+                            {
+                              "name": "reserved",
+                              "size": 2,
+                              "type": "const",
+                              "value": 0
+                            },
+                            {
+                              "fields": [
+                                {
+                                  "name": "dst_port",
+                                  "size": 2,
+                                  "type": "int"
+                                },
+                                {
+                                  "name": "src_port",
+                                  "size": 2,
+                                  "type": "int"
+                                }
+                              ],
+                              "name": "val",
+                              "size": 4,
+                              "type": "struct",
+                              "type_name": "ib_flow_tcp_udp_filter_AIXCC_FUZZ_ib_flow_tcp_udp_filter"
+                            },
+                            {
+                              "name": "mask",
+                              "size": 4,
+                              "type": "struct",
+                              "type_name": "ib_flow_tcp_udp_filter_AIXCC_FUZZ_ib_flow_tcp_udp_filter"
+                            }
+                          ],
+                          "name": "tcp_udp",
+                          "size": 16,
+                          "type": "struct",
+                          "type_name": "ib_flow_spec_tcp_udp_AIXCC_FUZZ_ib_flow_spec_tcp_udp"
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "type",
+                              "size": 4,
+                              "type": "const",
+                              "value": 80
+                            },
+                            {
+                              "name": "size",
+                              "offset": false,
+                              "size": 2,
+                              "sizeof": "parent",
+                              "type": "len"
+                            },
+                            {
+                              "name": "reserved",
+                              "size": 2,
+                              "type": "const",
+                              "value": 0
+                            },
+                            {
+                              "fields": [
+                                {
+                                  "name": "tunnel_id",
+                                  "size": 4,
+                                  "type": "int"
+                                }
+                              ],
+                              "name": "val",
+                              "size": 4,
+                              "type": "struct",
+                              "type_name": "ib_flow_tunnel_filter_AIXCC_FUZZ_ib_flow_tunnel_filter"
+                            },
+                            {
+                              "name": "mask",
+                              "size": 4,
+                              "type": "struct",
+                              "type_name": "ib_flow_tunnel_filter_AIXCC_FUZZ_ib_flow_tunnel_filter"
+                            }
+                          ],
+                          "name": "tunnel",
+                          "size": 16,
+                          "type": "struct",
+                          "type_name": "ib_flow_spec_tunnel_AIXCC_FUZZ_ib_flow_spec_tunnel"
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "type",
+                              "size": 4,
+                              "type": "const",
+                              "value": 81
+                            },
+                            {
+                              "name": "size",
+                              "offset": false,
+                              "size": 2,
+                              "sizeof": "parent",
+                              "type": "len"
+                            },
+                            {
+                              "name": "reserved",
+                              "size": 2,
+                              "type": "const",
+                              "value": 0
+                            },
+                            {
+                              "fields": [
+                                {
+                                  "name": "c_ks_res0_ver",
+                                  "size": 2,
+                                  "type": "int"
+                                },
+                                {
+                                  "name": "protocol",
+                                  "size": 2,
+                                  "type": "int"
+                                },
+                                {
+                                  "name": "key",
+                                  "size": 4,
+                                  "type": "int"
+                                }
+                              ],
+                              "name": "val",
+                              "size": 8,
+                              "type": "struct",
+                              "type_name": "ib_flow_gre_filter_AIXCC_FUZZ_ib_flow_gre_filter"
+                            },
+                            {
+                              "name": "mask",
+                              "size": 8,
+                              "type": "struct",
+                              "type_name": "ib_flow_gre_filter_AIXCC_FUZZ_ib_flow_gre_filter"
+                            }
+                          ],
+                          "name": "gre",
+                          "size": 24,
+                          "type": "struct",
+                          "type_name": "ib_flow_spec_gre_AIXCC_FUZZ_ib_flow_spec_gre"
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "type",
+                              "size": 4,
+                              "type": "const",
+                              "value": 52
+                            },
+                            {
+                              "name": "size",
+                              "offset": false,
+                              "size": 2,
+                              "sizeof": "parent",
+                              "type": "len"
+                            },
+                            {
+                              "name": "reserved",
+                              "size": 2,
+                              "type": "const",
+                              "value": 0
+                            },
+                            {
+                              "fields": [
+                                {
+                                  "name": "spi",
+                                  "size": 4,
+                                  "type": "int"
+                                },
+                                {
+                                  "name": "seq",
+                                  "size": 4,
+                                  "type": "int"
+                                }
+                              ],
+                              "name": "val",
+                              "size": 8,
+                              "type": "struct",
+                              "type_name": "ib_flow_esp_filter_AIXCC_FUZZ_ib_flow_esp_filter"
+                            },
+                            {
+                              "name": "mask",
+                              "size": 8,
+                              "type": "struct",
+                              "type_name": "ib_flow_esp_filter_AIXCC_FUZZ_ib_flow_esp_filter"
+                            }
+                          ],
+                          "name": "esp",
+                          "size": 24,
+                          "type": "struct",
+                          "type_name": "ib_flow_spec_esp_AIXCC_FUZZ_ib_flow_spec_esp"
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "type",
+                              "size": 4,
+                              "type": "const",
+                              "value": 96
+                            },
+                            {
+                              "name": "size",
+                              "offset": false,
+                              "size": 2,
+                              "sizeof": "parent",
+                              "type": "len"
+                            },
+                            {
+                              "name": "reserved",
+                              "size": 2,
+                              "type": "const",
+                              "value": 0
+                            },
+                            {
+                              "fields": [
+                                {
+                                  "name": "tag",
+                                  "size": 4,
+                                  "type": "int"
+                                }
+                              ],
+                              "name": "val",
+                              "size": 4,
+                              "type": "struct",
+                              "type_name": "ib_flow_mpls_filter_AIXCC_FUZZ_ib_flow_mpls_filter"
+                            },
+                            {
+                              "name": "mask",
+                              "size": 4,
+                              "type": "struct",
+                              "type_name": "ib_flow_mpls_filter_AIXCC_FUZZ_ib_flow_mpls_filter"
+                            }
+                          ],
+                          "name": "mpls",
+                          "size": 16,
+                          "type": "struct",
+                          "type_name": "ib_flow_spec_mpls_AIXCC_FUZZ_ib_flow_spec_mpls"
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "type",
+                              "size": 4,
+                              "type": "const",
+                              "value": 4096
+                            },
+                            {
+                              "name": "size",
+                              "offset": false,
+                              "size": 2,
+                              "sizeof": "parent",
+                              "type": "len"
+                            },
+                            {
+                              "name": "reserved",
+                              "size": 2,
+                              "type": "const",
+                              "value": 0
+                            },
+                            {
+                              "name": "tag_id",
+                              "size": 4,
+                              "type": "int"
+                            },
+                            {
+                              "name": "reserved2",
+                              "size": 4,
+                              "type": "const",
+                              "value": 0
+                            }
+                          ],
+                          "name": "tag",
+                          "size": 16,
+                          "type": "struct",
+                          "type_name": "ib_flow_spec_action_tag_AIXCC_FUZZ_ib_flow_spec_action_tag"
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "type",
+                              "size": 4,
+                              "type": "const",
+                              "value": 4097
+                            },
+                            {
+                              "name": "size",
+                              "offset": false,
+                              "size": 2,
+                              "sizeof": "parent",
+                              "type": "len"
+                            },
+                            {
+                              "name": "reserved",
+                              "size": 2,
+                              "type": "const",
+                              "value": 0
+                            }
+                          ],
+                          "name": "drop",
+                          "size": 8,
+                          "type": "struct",
+                          "type_name": "ib_flow_spec_action_drop_AIXCC_FUZZ_ib_flow_spec_action_drop"
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "type",
+                              "size": 4,
+                              "type": "const",
+                              "value": 4099
+                            },
+                            {
+                              "name": "size",
+                              "offset": false,
+                              "size": 2,
+                              "sizeof": "parent",
+                              "type": "len"
+                            },
+                            {
+                              "name": "reserved",
+                              "size": 2,
+                              "type": "const",
+                              "value": 0
+                            },
+                            {
+                              "name": "handle",
+                              "size": 4,
+                              "type": "int"
+                            },
+                            {
+                              "name": "reserved1",
+                              "size": 4,
+                              "type": "const",
+                              "value": 0
+                            }
+                          ],
+                          "name": "count",
+                          "size": 16,
+                          "type": "struct",
+                          "type_name": "ib_uverbs_flow_spec_action_count_AIXCC_FUZZ_ib_uverbs_flow_spec_action_count"
+                        }
+                      ],
+                      "size": 88,
+                      "type": "union",
+                      "type_name": "union_ib_flow_spec_AIXCC_FUZZ_union_ib_flow_spec"
+                    },
+                    "name": "flow_specs",
+                    "type": "array"
+                  }
+                ],
+                "name": "flow_attr",
+                "type": "struct",
+                "type_name": "ib_uverbs_flow_attr_AIXCC_FUZZ_ib_uverbs_flow_attr"
+              }
+            ],
+            "name": "flow_ex",
+            "type": "struct",
+            "type_name": "create_flow_cmd_ex_AIXCC_FUZZ_create_flow_cmd_ex"
+          }
+        ],
+        "type": "struct",
+        "type_name": "create_flow_cmd_AIXCC_FUZZ_create_flow_cmd"
+      },
+      "name": "buf",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    }
+  ],
+  "name": "write$CREATE_FLOW"
+}

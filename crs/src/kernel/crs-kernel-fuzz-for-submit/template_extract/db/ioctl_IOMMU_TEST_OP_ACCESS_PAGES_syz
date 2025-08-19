@@ -1,0 +1,161 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 11,
+                "type": "buffer",
+                "values": [
+                  "/dev/iommu\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$iommufd"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 11,
+                "type": "buffer",
+                "values": [
+                  "/dev/iommu\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$iommufd"
+        }
+      ],
+      "resource_type_name": "fd_iommufd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 15264
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "size",
+            "offset": false,
+            "size": 4,
+            "sizeof": "parent",
+            "type": "len"
+          },
+          {
+            "name": "op",
+            "size": 4,
+            "type": "const",
+            "value": 7
+          },
+          {
+            "name": "id",
+            "resource_ctors": [],
+            "resource_type_name": "fd_access",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "__reserved",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "out_access_pages_id",
+            "resource_ctors": [],
+            "resource_type_name": "access_pages_handle",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "nth_area",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "offset",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "length",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "uptr",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "",
+            "size": 24,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 72,
+        "type": "struct",
+        "type_name": "iommu_test_cmd_access_pages_syz_AIXCC_FUZZ_iommu_test_cmd_access_pages_syz"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$IOMMU_TEST_OP_ACCESS_PAGES$syz"
+}

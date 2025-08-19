@@ -1,0 +1,45 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmvm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074310771
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "devid",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "entnr",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 8,
+        "type": "struct",
+        "type_name": "kvm_assigned_msix_nr_AIXCC_FUZZ_kvm_assigned_msix_nr"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_ASSIGN_SET_MSIX_NR"
+}

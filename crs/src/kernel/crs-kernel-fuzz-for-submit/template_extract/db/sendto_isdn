@@ -1,0 +1,166 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 34
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "flags",
+              "values": [
+                1,
+                2,
+                3,
+                4,
+                16,
+                17,
+                33,
+                34,
+                35,
+                36,
+                37,
+                38
+              ]
+            }
+          ],
+          "name": "socket$isdn"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 34
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "flags",
+              "values": [
+                1,
+                2,
+                3,
+                4,
+                16,
+                17,
+                33,
+                34,
+                35,
+                36,
+                37,
+                38
+              ]
+            }
+          ],
+          "name": "socket$isdn"
+        }
+      ],
+      "resource_type_name": "sock_isdn",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "prim",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "id",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "data",
+            "size": -1,
+            "type": "buffer"
+          }
+        ],
+        "type": "struct",
+        "type_name": "mISDNhead_AIXCC_FUZZ_mISDNhead"
+      },
+      "name": "buf",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    },
+    {
+      "name": "f",
+      "size": 8,
+      "type": "flags"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "family",
+            "size": 2,
+            "type": "const",
+            "value": 34
+          },
+          {
+            "name": "dev",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "channel",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "sapi",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "tei",
+            "size": 1,
+            "type": "int"
+          }
+        ],
+        "size": 6,
+        "type": "struct",
+        "type_name": "sockaddr_mISDN_AIXCC_FUZZ_sockaddr_mISDN"
+      },
+      "name": "addr",
+      "type": "ptr"
+    },
+    {
+      "name": "addrlen",
+      "offset": false,
+      "size": 8,
+      "sizeof": "addr",
+      "type": "len"
+    }
+  ],
+  "name": "sendto$isdn"
+}

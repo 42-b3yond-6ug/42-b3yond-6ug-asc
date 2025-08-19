@@ -1,0 +1,97 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 13,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/hidraw#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$hidraw"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 13,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/hidraw#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$hidraw"
+                }
+            ],
+            "resource_type_name": "fd_hidraw",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 2416199682
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "size",
+                        "offset": false,
+                        "size": 4,
+                        "sizeof": "value",
+                        "type": "len"
+                    },
+                    {
+                        "name": "value",
+                        "size": -1,
+                        "type": "buffer"
+                    }
+                ],
+                "type": "struct",
+                "type_name": "hidraw_report_descriptor_AIXCC_FUZZ_hidraw_report_descriptor"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$HIDIOCGRDESC"
+}

@@ -1,0 +1,62 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_hwcnt",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 2149629472
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "timestamp",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "event_id",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "buffer_idx",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "fields": [
+              {
+                "name": "top",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "shader_cores",
+                "size": 8,
+                "type": "int"
+              }
+            ],
+            "name": "cycles",
+            "size": 16,
+            "type": "struct",
+            "type_name": "kbase_hwcnt_reader_metadata_cycles_AIXCC_FUZZ_kbase_hwcnt_reader_metadata_cycles"
+          }
+        ],
+        "size": 32,
+        "type": "struct",
+        "type_name": "kbase_hwcnt_reader_metadata_with_cycles_AIXCC_FUZZ_kbase_hwcnt_reader_metadata_with_cycles"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KBASE_HWCNT_READER_GET_BUFFER_WITH_CYCLES"
+}

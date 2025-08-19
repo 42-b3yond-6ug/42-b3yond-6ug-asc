@@ -1,0 +1,120 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 10
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 2
+            }
+          ],
+          "name": "socket$igmp6"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 10
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 2
+            }
+          ],
+          "name": "socket$igmp6"
+        }
+      ],
+      "resource_type_name": "sock_igmp6",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "level",
+      "size": 4,
+      "type": "const",
+      "value": 41
+    },
+    {
+      "name": "opt",
+      "size": 4,
+      "type": "const",
+      "value": 202
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "mif6c_mifi",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "mif6c_flags",
+            "size": 1,
+            "type": "flags",
+            "values": [
+              0,
+              1
+            ]
+          },
+          {
+            "name": "vifc_threshold",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "mif6c_pifi",
+            "resource_ctors": [],
+            "resource_type_name": "ifindex",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "vifc_rate_limit",
+            "size": 4,
+            "type": "int"
+          }
+        ],
+        "size": 12,
+        "type": "struct",
+        "type_name": "mif6ctl_AIXCC_FUZZ_mif6ctl"
+      },
+      "name": "val",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "val",
+      "type": "len"
+    }
+  ],
+  "name": "setsockopt$MRT6_ADD_MIF"
+}

@@ -1,0 +1,230 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmvm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 2181607011
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "chipid",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "name": "pad",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "candidates": [
+              {
+                "fields": [
+                  {
+                    "name": "lastirr",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "irr",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "imr",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "isr",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "padd",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "irqbase",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "readreg",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "poll",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "special",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "initst",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "autoeoi",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "rotate",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "nestedm",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "init4",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "elcr",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "elcrmas",
+                    "size": 1,
+                    "type": "int"
+                  }
+                ],
+                "name": "pic",
+                "size": 16,
+                "type": "struct",
+                "type_name": "kvm_pic_state_AIXCC_FUZZ_kvm_pic_state"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "base",
+                    "size": 8,
+                    "type": "flags",
+                    "values": [
+                      0,
+                      1,
+                      2,
+                      4,
+                      4096,
+                      8192,
+                      12288,
+                      16384,
+                      20480,
+                      24576,
+                      53248,
+                      61440,
+                      65536,
+                      1048576
+                    ]
+                  },
+                  {
+                    "name": "ioregs",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "id",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "irr",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "pad",
+                    "size": 4,
+                    "type": "const",
+                    "value": 0
+                  },
+                  {
+                    "elem": {
+                      "fields": [
+                        {
+                          "name": "vector",
+                          "size": 1,
+                          "type": "int"
+                        },
+                        {
+                          "name": "f0",
+                          "size": 1,
+                          "type": "int"
+                        },
+                        {
+                          "name": "f1",
+                          "size": 1,
+                          "type": "int"
+                        },
+                        {
+                          "name": "reserv",
+                          "size": 4,
+                          "type": "buffer",
+                          "values": [
+                            "\u0000\u0000\u0000\u0000"
+                          ]
+                        },
+                        {
+                          "name": "destid",
+                          "size": 1,
+                          "type": "int"
+                        }
+                      ],
+                      "size": 8,
+                      "type": "struct",
+                      "type_name": "kvm_ioapic_redir_AIXCC_FUZZ_kvm_ioapic_redir"
+                    },
+                    "name": "redir",
+                    "type": "array"
+                  }
+                ],
+                "name": "ioapic",
+                "size": 216,
+                "type": "struct",
+                "type_name": "kvm_ioapic_state_AIXCC_FUZZ_kvm_ioapic_state"
+              }
+            ],
+            "name": "chip",
+            "size": 512,
+            "type": "union",
+            "type_name": "kvm_irq_chip_AIXCC_FUZZ_kvm_irq_chip"
+          }
+        ],
+        "size": 520,
+        "type": "struct",
+        "type_name": "kvm_irqchip_AIXCC_FUZZ_kvm_irqchip"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_SET_IRQCHIP"
+}

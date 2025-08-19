@@ -1,0 +1,397 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 12,
+                "type": "buffer",
+                "values": [
+                  "/dev/uinput\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                2,
+                2050
+              ]
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uinput"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 12,
+                "type": "buffer",
+                "values": [
+                  "/dev/uinput\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                2,
+                2050
+              ]
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uinput"
+        }
+      ],
+      "resource_type_name": "fd_uinput",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3228063176
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "request_id",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "retval",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "fields": [
+              {
+                "name": "type",
+                "size": 2,
+                "type": "flags",
+                "values": [
+                  81,
+                  82,
+                  83,
+                  84,
+                  85,
+                  86,
+                  87
+                ]
+              },
+              {
+                "name": "id",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "name": "dir",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "button",
+                    "size": 2,
+                    "type": "int"
+                  },
+                  {
+                    "name": "interv",
+                    "size": 2,
+                    "type": "int"
+                  }
+                ],
+                "name": "trigger",
+                "size": 4,
+                "type": "struct",
+                "type_name": "ff_trigger_AIXCC_FUZZ_ff_trigger"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "len",
+                    "size": 2,
+                    "type": "int"
+                  },
+                  {
+                    "name": "delay",
+                    "size": 2,
+                    "type": "int"
+                  }
+                ],
+                "name": "replay",
+                "size": 4,
+                "type": "struct",
+                "type_name": "ff_replay_AIXCC_FUZZ_ff_replay"
+              },
+              {
+                "name": "",
+                "size": 2,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "candidates": [
+                  {
+                    "fields": [
+                      {
+                        "name": "level",
+                        "size": 2,
+                        "type": "int"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "len",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "level",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "flen",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "flevel",
+                            "size": 2,
+                            "type": "int"
+                          }
+                        ],
+                        "name": "envelop",
+                        "size": 8,
+                        "type": "struct",
+                        "type_name": "ff_envelope_AIXCC_FUZZ_ff_envelope"
+                      }
+                    ],
+                    "name": "const",
+                    "size": 10,
+                    "type": "struct",
+                    "type_name": "ff_constant_effect_AIXCC_FUZZ_ff_constant_effect"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "slevel",
+                        "size": 2,
+                        "type": "int"
+                      },
+                      {
+                        "name": "elevel",
+                        "size": 2,
+                        "type": "int"
+                      },
+                      {
+                        "name": "envelop",
+                        "size": 8,
+                        "type": "struct",
+                        "type_name": "ff_envelope_AIXCC_FUZZ_ff_envelope"
+                      }
+                    ],
+                    "name": "ramp",
+                    "size": 12,
+                    "type": "struct",
+                    "type_name": "ff_ramp_effect_AIXCC_FUZZ_ff_ramp_effect"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "wave",
+                        "size": 2,
+                        "type": "flags",
+                        "values": [
+                          88,
+                          89,
+                          90,
+                          91,
+                          92,
+                          93
+                        ]
+                      },
+                      {
+                        "name": "period",
+                        "size": 2,
+                        "type": "int"
+                      },
+                      {
+                        "name": "magnit",
+                        "size": 2,
+                        "type": "int"
+                      },
+                      {
+                        "name": "offset",
+                        "size": 2,
+                        "type": "int"
+                      },
+                      {
+                        "name": "phase",
+                        "size": 2,
+                        "type": "int"
+                      },
+                      {
+                        "name": "envelope",
+                        "size": 8,
+                        "type": "struct",
+                        "type_name": "ff_envelope_AIXCC_FUZZ_ff_envelope"
+                      },
+                      {
+                        "name": "",
+                        "size": 2,
+                        "type": "const",
+                        "value": 0
+                      },
+                      {
+                        "name": "custom_len",
+                        "offset": false,
+                        "size": 4,
+                        "sizeof": "custom_data",
+                        "type": "len"
+                      },
+                      {
+                        "elem": {
+                          "elem": {
+                            "size": 2,
+                            "type": "int"
+                          },
+                          "type": "array"
+                        },
+                        "name": "custom_data",
+                        "type": "ptr"
+                      }
+                    ],
+                    "name": "period",
+                    "size": 32,
+                    "type": "struct",
+                    "type_name": "ff_periodic_effect_AIXCC_FUZZ_ff_periodic_effect"
+                  },
+                  {
+                    "elem": {
+                      "fields": [
+                        {
+                          "name": "rsatur",
+                          "size": 2,
+                          "type": "int"
+                        },
+                        {
+                          "name": "lsatur",
+                          "size": 2,
+                          "type": "int"
+                        },
+                        {
+                          "name": "rcoeff",
+                          "size": 2,
+                          "type": "int"
+                        },
+                        {
+                          "name": "lcoeff",
+                          "size": 2,
+                          "type": "int"
+                        },
+                        {
+                          "name": "dead",
+                          "size": 2,
+                          "type": "int"
+                        },
+                        {
+                          "name": "center",
+                          "size": 2,
+                          "type": "int"
+                        }
+                      ],
+                      "size": 12,
+                      "type": "struct",
+                      "type_name": "ff_condition_effect_AIXCC_FUZZ_ff_condition_effect"
+                    },
+                    "name": "cond",
+                    "type": "array"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "smagnit",
+                        "size": 2,
+                        "type": "int"
+                      },
+                      {
+                        "name": "wmagnit",
+                        "size": 2,
+                        "type": "int"
+                      }
+                    ],
+                    "name": "rumble",
+                    "size": 4,
+                    "type": "struct",
+                    "type_name": "ff_rumble_effect_AIXCC_FUZZ_ff_rumble_effect"
+                  }
+                ],
+                "name": "u",
+                "size": 32,
+                "type": "union",
+                "type_name": "ff_effect_u_AIXCC_FUZZ_ff_effect_u"
+              }
+            ],
+            "name": "effect",
+            "size": 48,
+            "type": "struct",
+            "type_name": "ff_effect_AIXCC_FUZZ_ff_effect"
+          },
+          {
+            "name": "old",
+            "size": 48,
+            "type": "struct",
+            "type_name": "ff_effect_AIXCC_FUZZ_ff_effect"
+          }
+        ],
+        "size": 104,
+        "type": "struct",
+        "type_name": "uinput_ff_upload_AIXCC_FUZZ_uinput_ff_upload"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$UI_BEGIN_FF_UPLOAD"
+}

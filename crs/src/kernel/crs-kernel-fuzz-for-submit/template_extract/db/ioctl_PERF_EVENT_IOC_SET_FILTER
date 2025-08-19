@@ -1,0 +1,26 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_perf",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074275334
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer"
+      },
+      "name": "filter",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$PERF_EVENT_IOC_SET_FILTER"
+}

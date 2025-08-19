@@ -1,0 +1,165 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 17
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                2,
+                3
+              ]
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 768
+            }
+          ],
+          "name": "socket$packet"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 17
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                2,
+                3
+              ]
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 768
+            }
+          ],
+          "name": "socket$packet"
+        }
+      ],
+      "resource_type_name": "sock_packet",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "level",
+      "size": 4,
+      "type": "const",
+      "value": 263
+    },
+    {
+      "name": "optname",
+      "size": 4,
+      "type": "const",
+      "value": 13
+    },
+    {
+      "elem": {
+        "candidates": [
+          {
+            "fields": [
+              {
+                "name": "tp_block_size",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "tp_block_nr",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "tp_frame_size",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "tp_frame_nr",
+                "size": 4,
+                "type": "int"
+              }
+            ],
+            "name": "req",
+            "size": 16,
+            "type": "struct",
+            "type_name": "tpacket_req_AIXCC_FUZZ_tpacket_req"
+          },
+          {
+            "fields": [
+              {
+                "name": "tp_block_size",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "tp_block_nr",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "tp_frame_size",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "tp_frame_nr",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "tp_retire_blk_tov",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "tp_sizeof_priv",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "tp_feature_req_word",
+                "size": 4,
+                "type": "int"
+              }
+            ],
+            "name": "req3",
+            "size": 28,
+            "type": "struct",
+            "type_name": "tpacket_req3_AIXCC_FUZZ_tpacket_req3"
+          }
+        ],
+        "type": "union",
+        "type_name": "tpacket_req_u_AIXCC_FUZZ_tpacket_req_u"
+      },
+      "name": "optval",
+      "type": "ptr"
+    },
+    {
+      "name": "optlen",
+      "offset": false,
+      "size": 8,
+      "sizeof": "optval",
+      "type": "len"
+    }
+  ],
+  "name": "setsockopt$packet_tx_ring"
+}

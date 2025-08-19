@@ -1,0 +1,29 @@
+{
+  "args": [
+    {
+      "name": "req",
+      "size": 8,
+      "type": "const",
+      "value": 30
+    },
+    {
+      "name": "pid",
+      "resource_ctors": [],
+      "resource_type_name": "pid",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "arg",
+      "size": 8,
+      "type": "int"
+    },
+    {
+      "name": "code",
+      "size": 8,
+      "type": "const",
+      "value": 8195
+    }
+  ],
+  "name": "ptrace$ARCH_MAP_VDSO_64"
+}

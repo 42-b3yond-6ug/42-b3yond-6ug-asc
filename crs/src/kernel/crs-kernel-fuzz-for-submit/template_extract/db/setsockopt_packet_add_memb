@@ -1,0 +1,275 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 17
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                2,
+                3
+              ]
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 768
+            }
+          ],
+          "name": "socket$packet"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 17
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                2,
+                3
+              ]
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 768
+            }
+          ],
+          "name": "socket$packet"
+        }
+      ],
+      "resource_type_name": "sock_packet",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "level",
+      "size": 4,
+      "type": "const",
+      "value": 263
+    },
+    {
+      "name": "optname",
+      "size": 4,
+      "type": "const",
+      "value": 1
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "mr_ifindex",
+            "resource_ctors": [],
+            "resource_type_name": "ifindex",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "mr_type",
+            "size": 2,
+            "type": "const",
+            "value": 1
+          },
+          {
+            "name": "mr_alen",
+            "offset": false,
+            "size": 2,
+            "sizeof": "mr_address",
+            "type": "len"
+          },
+          {
+            "candidates": [
+              {
+                "name": "empty",
+                "size": 6,
+                "type": "buffer",
+                "values": [
+                  "\u0000\u0000\u0000\u0000\u0000\u0000"
+                ]
+              },
+              {
+                "fields": [
+                  {
+                    "name": "a0",
+                    "size": 5,
+                    "type": "buffer",
+                    "values": [
+                      "\ufffd\ufffd\ufffd\ufffd\ufffd"
+                    ]
+                  },
+                  {
+                    "name": "a1",
+                    "size": 1,
+                    "type": "const",
+                    "value": 170
+                  }
+                ],
+                "name": "local",
+                "size": 6,
+                "type": "struct",
+                "type_name": "mac_addr_t_AIXCC_FUZZ_mac_addr_t_const_0xaa__int8__"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "a0",
+                    "size": 5,
+                    "type": "buffer",
+                    "values": [
+                      "\ufffd\ufffd\ufffd\ufffd\ufffd"
+                    ]
+                  },
+                  {
+                    "name": "a1",
+                    "size": 1,
+                    "type": "const",
+                    "value": 187
+                  }
+                ],
+                "name": "remote",
+                "size": 6,
+                "type": "struct",
+                "type_name": "mac_addr_t_AIXCC_FUZZ_mac_addr_t_const_0xbb__int8__"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "a0",
+                    "size": 5,
+                    "type": "buffer",
+                    "values": [
+                      "\ufffd\ufffd\ufffd\ufffd\ufffd"
+                    ]
+                  },
+                  {
+                    "name": "a1",
+                    "size": 1,
+                    "type": "int"
+                  }
+                ],
+                "name": "dev",
+                "size": 6,
+                "type": "struct",
+                "type_name": "mac_addr_t_AIXCC_FUZZ_mac_addr_t_netdev_addr_id_"
+              },
+              {
+                "name": "broadcast",
+                "size": 6,
+                "type": "buffer",
+                "values": [
+                  "\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd"
+                ]
+              },
+              {
+                "name": "multicast",
+                "size": 6,
+                "type": "buffer",
+                "values": [
+                  "\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd"
+                ]
+              },
+              {
+                "fields": [
+                  {
+                    "name": "a0",
+                    "size": 1,
+                    "type": "const",
+                    "value": 1
+                  },
+                  {
+                    "name": "a1",
+                    "size": 1,
+                    "type": "const",
+                    "value": 128
+                  },
+                  {
+                    "name": "a2",
+                    "size": 1,
+                    "type": "const",
+                    "value": 194
+                  },
+                  {
+                    "name": "a3",
+                    "size": 1,
+                    "type": "const",
+                    "value": 0
+                  },
+                  {
+                    "name": "a4",
+                    "size": 1,
+                    "type": "const",
+                    "value": 0
+                  },
+                  {
+                    "name": "a5",
+                    "size": 1,
+                    "type": "flags",
+                    "values": [
+                      0,
+                      1,
+                      2,
+                      3,
+                      14
+                    ]
+                  }
+                ],
+                "name": "link_local",
+                "size": 6,
+                "type": "struct",
+                "type_name": "mac_addr_link_local_AIXCC_FUZZ_mac_addr_link_local"
+              },
+              {
+                "name": "random",
+                "size": 6,
+                "type": "buffer"
+              }
+            ],
+            "name": "mr_address",
+            "size": 6,
+            "type": "union",
+            "type_name": "mac_addr_AIXCC_FUZZ_mac_addr"
+          },
+          {
+            "name": "pad",
+            "size": 2,
+            "type": "buffer",
+            "values": [
+              "\u0000\u0000"
+            ]
+          }
+        ],
+        "size": 16,
+        "type": "struct",
+        "type_name": "packet_mreq_AIXCC_FUZZ_packet_mreq"
+      },
+      "name": "optval",
+      "type": "ptr"
+    },
+    {
+      "name": "optlen",
+      "offset": false,
+      "size": 8,
+      "sizeof": "optval",
+      "type": "len"
+    }
+  ],
+  "name": "setsockopt$packet_add_memb"
+}

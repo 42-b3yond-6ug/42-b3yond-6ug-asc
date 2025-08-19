@@ -1,0 +1,32 @@
+{
+  "args": [
+    {
+      "name": "req",
+      "size": 8,
+      "type": "const",
+      "value": 30
+    },
+    {
+      "name": "pid",
+      "resource_ctors": [],
+      "resource_type_name": "pid",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "size": 8,
+        "type": "int"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "code",
+      "size": 8,
+      "type": "const",
+      "value": 4097
+    }
+  ],
+  "name": "ptrace$ARCH_SET_GS"
+}

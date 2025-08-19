@@ -1,0 +1,124 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 30
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                2,
+                2,
+                5
+              ]
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$tipc"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 30
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                2,
+                2,
+                5
+              ]
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$tipc"
+        }
+      ],
+      "resource_type_name": "sock_tipc",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "level",
+      "size": 4,
+      "type": "const",
+      "value": 271
+    },
+    {
+      "name": "opt",
+      "size": 4,
+      "type": "const",
+      "value": 135
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "type",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "instance",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "scope",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 16,
+        "type": "struct",
+        "type_name": "tipc_group_req_AIXCC_FUZZ_tipc_group_req"
+      },
+      "name": "val",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "val",
+      "type": "len"
+    }
+  ],
+  "name": "setsockopt$TIPC_GROUP_JOIN"
+}

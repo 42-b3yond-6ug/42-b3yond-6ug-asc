@@ -1,0 +1,29 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "size": 8,
+      "type": "const",
+      "value": 18446744073709551516
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer",
+        "values": [
+          "./binderfs/binder0\u0000",
+          "./binderfs/binder1\u0000",
+          "./binderfs/custom0\u0000",
+          "./binderfs/custom1\u0000",
+          "./binderfs2/binder0\u0000",
+          "./binderfs2/binder1\u0000",
+          "./binderfs2/custom0\u0000",
+          "./binderfs2/custom1\u0000"
+        ]
+      },
+      "name": "path",
+      "type": "ptr"
+    }
+  ],
+  "name": "unlinkat$binderfs_device"
+}

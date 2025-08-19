@@ -1,0 +1,46 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_uffd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3222841919
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "api",
+            "size": 8,
+            "type": "const",
+            "value": 170
+          },
+          {
+            "name": "featur",
+            "size": 8,
+            "type": "flags"
+          },
+          {
+            "name": "ioctls",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 24,
+        "type": "struct",
+        "type_name": "uffdio_api_AIXCC_FUZZ_uffdio_api"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$UFFDIO_API"
+}

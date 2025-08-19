@@ -1,0 +1,23 @@
+{
+  "args": [
+    {
+      "name": "domain",
+      "size": 8,
+      "type": "const",
+      "value": 35
+    },
+    {
+      "name": "type",
+      "size": 8,
+      "type": "const",
+      "value": 5
+    },
+    {
+      "name": "proto",
+      "size": 4,
+      "type": "const",
+      "value": 2
+    }
+  ],
+  "name": "socket$phonet_pipe"
+}

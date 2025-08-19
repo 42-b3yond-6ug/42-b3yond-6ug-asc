@@ -1,0 +1,82 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 38
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 5
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$alg"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 38
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 5
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$alg"
+        }
+      ],
+      "resource_type_name": "sock_alg",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "level",
+      "size": 4,
+      "type": "const",
+      "value": 279
+    },
+    {
+      "name": "opt",
+      "size": 4,
+      "type": "const",
+      "value": 5
+    },
+    {
+      "name": "val",
+      "size": 4,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "name": "size",
+      "size": 8,
+      "type": "int"
+    }
+  ],
+  "name": "setsockopt$ALG_SET_AEAD_AUTHSIZE"
+}

@@ -1,0 +1,125 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "wfd9p",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "size",
+            "offset": false,
+            "size": 4,
+            "sizeof": "parent",
+            "type": "len"
+          },
+          {
+            "name": "type",
+            "size": 1,
+            "type": "const",
+            "value": 41
+          },
+          {
+            "name": "tag",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "fields": [
+              {
+                "name": "count",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "elem": {
+                  "fields": [
+                    {
+                      "fields": [
+                        {
+                          "name": "type",
+                          "size": 1,
+                          "type": "flags",
+                          "values": [
+                            0,
+                            1,
+                            2,
+                            4,
+                            8,
+                            16,
+                            32,
+                            64,
+                            128
+                          ]
+                        },
+                        {
+                          "name": "version",
+                          "size": 4,
+                          "type": "int"
+                        },
+                        {
+                          "name": "path",
+                          "size": 8,
+                          "type": "int"
+                        }
+                      ],
+                      "name": "qid",
+                      "size": 13,
+                      "type": "struct",
+                      "type_name": "p9_qid_AIXCC_FUZZ_p9_qid"
+                    },
+                    {
+                      "name": "offset",
+                      "size": 8,
+                      "type": "int"
+                    },
+                    {
+                      "name": "type",
+                      "size": 1,
+                      "type": "int"
+                    },
+                    {
+                      "name": "name_len",
+                      "offset": false,
+                      "size": 2,
+                      "sizeof": "name",
+                      "type": "len"
+                    },
+                    {
+                      "name": "name",
+                      "size": -1,
+                      "type": "buffer"
+                    }
+                  ],
+                  "type": "struct",
+                  "type_name": "p9_dir_AIXCC_FUZZ_p9_dir"
+                },
+                "name": "entries",
+                "type": "array"
+              }
+            ],
+            "name": "payload",
+            "type": "struct",
+            "type_name": "p9_rreaddir_AIXCC_FUZZ_p9_rreaddir"
+          }
+        ],
+        "type": "struct",
+        "type_name": "p9_msg_AIXCC_FUZZ_p9_msg_P9_RREADDIR__p9_rreaddir_"
+      },
+      "name": "data",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "data",
+      "type": "len"
+    }
+  ],
+  "name": "write$P9_RREADDIR"
+}

@@ -1,0 +1,144 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmcpu",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1077980832
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "exinjec",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "exnr",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "exhec",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "pad1",
+            "size": 1,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "exec",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "ininjec",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "innr",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "insoft",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "inshad",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "nmiinj",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "nmipend",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "nmimask",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "pad2",
+            "size": 1,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "sipi_vector",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "smismm",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "smipend",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "smiinsi",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "smilatc",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "reserved",
+            "size": 27,
+            "type": "buffer",
+            "values": [
+              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+            ]
+          },
+          {
+            "name": "exception_has_payload",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "exception_payload",
+            "size": 8,
+            "type": "int"
+          }
+        ],
+        "size": 64,
+        "type": "struct",
+        "type_name": "kvm_vcpu_events_AIXCC_FUZZ_kvm_vcpu_events"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_SET_VCPU_EVENTS"
+}

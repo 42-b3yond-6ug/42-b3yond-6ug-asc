@@ -1,0 +1,76 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmcpu",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 2155916961
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "elem": {
+              "size": 8,
+              "type": "flags",
+              "values": [
+                0,
+                1,
+                2,
+                4,
+                4096,
+                8192,
+                12288,
+                16384,
+                20480,
+                24576,
+                53248,
+                61440,
+                65536,
+                1048576
+              ]
+            },
+            "name": "db",
+            "type": "array"
+          },
+          {
+            "name": "dr6",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "dr7",
+            "size": 8,
+            "type": "flags"
+          },
+          {
+            "name": "flags",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "reserv",
+            "size": 72,
+            "type": "buffer",
+            "values": [
+              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+            ]
+          }
+        ],
+        "size": 128,
+        "type": "struct",
+        "type_name": "kvm_debugregs_AIXCC_FUZZ_kvm_debugregs"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_GET_DEBUGREGS"
+}

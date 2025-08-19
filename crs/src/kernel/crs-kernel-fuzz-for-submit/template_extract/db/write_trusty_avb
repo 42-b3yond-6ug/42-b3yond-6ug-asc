@@ -1,0 +1,269 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 21,
+                "type": "buffer",
+                "values": [
+                  "/dev/trusty-ipc-dev0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                2,
+                2050
+              ]
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$trusty_avb"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 21,
+                "type": "buffer",
+                "values": [
+                  "/dev/trusty-ipc-dev0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                2,
+                2050
+              ]
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$trusty_avb"
+        }
+      ],
+      "resource_type_name": "fd_trusty_avb",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "candidates": [
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "fields": [
+                  {
+                    "name": "value",
+                    "size": 8,
+                    "type": "int"
+                  },
+                  {
+                    "name": "slot",
+                    "size": 4,
+                    "type": "int"
+                  }
+                ],
+                "name": "payload",
+                "size": 12,
+                "type": "struct",
+                "type_name": "trusty_avb_rollback_index_AIXCC_FUZZ_trusty_avb_rollback_index"
+              }
+            ],
+            "name": "READ_ROLLBACK_INDEX",
+            "size": 16,
+            "type": "struct",
+            "type_name": "trusty_avb_msg_t_AIXCC_FUZZ_trusty_avb_msg_t_TRUSTY_AVB_READ_ROLLBACK_INDEX__trusty_avb_rollback_index_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "payload",
+                "size": 12,
+                "type": "struct",
+                "type_name": "trusty_avb_rollback_index_AIXCC_FUZZ_trusty_avb_rollback_index"
+              }
+            ],
+            "name": "WRITE_ROLLBACK_INDEX",
+            "size": 16,
+            "type": "struct",
+            "type_name": "trusty_avb_msg_t_AIXCC_FUZZ_trusty_avb_msg_t_TRUSTY_AVB_WRITE_ROLLBACK_INDEX__trusty_avb_rollback_index_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 4
+              },
+              {
+                "name": "payload",
+                "size": 0,
+                "type": "buffer"
+              }
+            ],
+            "name": "AVB_GET_VERSION",
+            "size": 4,
+            "type": "struct",
+            "type_name": "trusty_avb_msg_t_AIXCC_FUZZ_trusty_avb_msg_t_TRUSTY_AVB_GET_VERSION__void_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 6
+              },
+              {
+                "name": "payload",
+                "size": 0,
+                "type": "buffer"
+              }
+            ],
+            "name": "READ_PERMANENT_ATTRIBUTES",
+            "size": 4,
+            "type": "struct",
+            "type_name": "trusty_avb_msg_t_AIXCC_FUZZ_trusty_avb_msg_t_TRUSTY_AVB_READ_PERMANENT_ATTRIBUTES__void_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 8
+              },
+              {
+                "name": "payload",
+                "size": -1,
+                "type": "buffer"
+              }
+            ],
+            "name": "WRITE_PERMANENT_ATTRIBUTES",
+            "type": "struct",
+            "type_name": "trusty_avb_msg_t_AIXCC_FUZZ_trusty_avb_msg_t_TRUSTY_AVB_WRITE_PERMANENT_ATTRIBUTES__array_int8__"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 10
+              },
+              {
+                "name": "payload",
+                "size": 0,
+                "type": "buffer"
+              }
+            ],
+            "name": "READ_LOCK_STATE",
+            "size": 4,
+            "type": "struct",
+            "type_name": "trusty_avb_msg_t_AIXCC_FUZZ_trusty_avb_msg_t_TRUSTY_AVB_READ_LOCK_STATE__void_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 12
+              },
+              {
+                "name": "payload",
+                "size": 1,
+                "type": "int"
+              }
+            ],
+            "name": "WRITE_LOCK_STATE",
+            "size": 5,
+            "type": "struct",
+            "type_name": "trusty_avb_msg_t_AIXCC_FUZZ_trusty_avb_msg_t_TRUSTY_AVB_WRITE_LOCK_STATE__int8_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 14
+              },
+              {
+                "name": "payload",
+                "size": 0,
+                "type": "buffer"
+              }
+            ],
+            "name": "LOCK_BOOT_STATE",
+            "size": 4,
+            "type": "struct",
+            "type_name": "trusty_avb_msg_t_AIXCC_FUZZ_trusty_avb_msg_t_TRUSTY_AVB_LOCK_BOOT_STATE__void_"
+          }
+        ],
+        "type": "union",
+        "type_name": "trusty_avb_msg_AIXCC_FUZZ_trusty_avb_msg"
+      },
+      "name": "msg",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "msg",
+      "type": "len"
+    }
+  ],
+  "name": "write$trusty_avb"
+}

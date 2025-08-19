@@ -1,0 +1,107 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 2
+            }
+          ],
+          "name": "socket$igmp"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 2
+            }
+          ],
+          "name": "socket$igmp"
+        }
+      ],
+      "resource_type_name": "sock_igmp",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 35296
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "vifi",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "",
+            "size": 6,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "icount",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "ocount",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "ibytes",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "obytes",
+            "size": 8,
+            "type": "int"
+          }
+        ],
+        "size": 40,
+        "type": "struct",
+        "type_name": "sioc_vif_req_AIXCC_FUZZ_sioc_vif_req"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$SIOCGETVIFCNT"
+}

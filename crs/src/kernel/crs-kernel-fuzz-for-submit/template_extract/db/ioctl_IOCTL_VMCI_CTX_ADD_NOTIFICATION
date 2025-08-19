@@ -1,0 +1,140 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 10,
+                "type": "buffer",
+                "values": [
+                  "/dev/vmci\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$vmci"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 10,
+                "type": "buffer",
+                "values": [
+                  "/dev/vmci\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$vmci"
+        }
+      ],
+      "resource_type_name": "fd_vmci",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1967
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "candidates": [
+              {
+                "name": "any",
+                "size": 4,
+                "type": "const",
+                "value": 4294967295
+              },
+              {
+                "name": "hyper",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "local",
+                "size": 4,
+                "type": "const",
+                "value": 1
+              },
+              {
+                "name": "host",
+                "size": 4,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "my",
+                "size": 4,
+                "type": "proc"
+              }
+            ],
+            "name": "remote_cid",
+            "size": 4,
+            "type": "union",
+            "type_name": "vmaddr_cid_AIXCC_FUZZ_vmaddr_cid"
+          },
+          {
+            "name": "result",
+            "size": 4,
+            "type": "int"
+          }
+        ],
+        "size": 8,
+        "type": "struct",
+        "type_name": "vmci_ctx_info_AIXCC_FUZZ_vmci_ctx_info"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$IOCTL_VMCI_CTX_ADD_NOTIFICATION"
+}

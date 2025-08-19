@@ -1,0 +1,26 @@
+{
+  "args": [
+    {
+      "name": "shmid",
+      "resource_ctors": [],
+      "resource_type_name": "ipc_shm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 3
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer"
+      },
+      "name": "buf",
+      "type": "ptr"
+    }
+  ],
+  "name": "shmctl$IPC_INFO"
+}

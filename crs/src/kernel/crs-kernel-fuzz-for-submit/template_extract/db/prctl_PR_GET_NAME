@@ -1,0 +1,19 @@
+{
+  "args": [
+    {
+      "name": "option",
+      "size": 8,
+      "type": "const",
+      "value": 16
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer"
+      },
+      "name": "name",
+      "type": "ptr"
+    }
+  ],
+  "name": "prctl$PR_GET_NAME"
+}

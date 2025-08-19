@@ -1,0 +1,172 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 22,
+                "type": "buffer",
+                "values": [
+                  "/dev/acpi_thermal_rel\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$acpi_thermal_rel"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 22,
+                "type": "buffer",
+                "values": [
+                  "/dev/acpi_thermal_rel\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$acpi_thermal_rel"
+        }
+      ],
+      "resource_type_name": "fd_acpi_thermal_rel",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 2148037382
+    },
+    {
+      "elem": {
+        "candidates": [
+          {
+            "fields": [
+              {
+                "name": "source_device",
+                "size": 8,
+                "type": "buffer"
+              },
+              {
+                "name": "target_device",
+                "size": 8,
+                "type": "buffer"
+              },
+              {
+                "name": "weight",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "ac0_max_level",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "ac1_max_level",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "ac2_max_level",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "ac3_max_level",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "ac4_max_level",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "ac6_max_level",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "ac7_max_level",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "ac8_max_level",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "ac9_max_level",
+                "size": 8,
+                "type": "int"
+              }
+            ],
+            "name": "header",
+            "size": 96,
+            "type": "struct",
+            "type_name": "art_struct_AIXCC_FUZZ_art_struct"
+          },
+          {
+            "elem": {
+              "size": 8,
+              "type": "int"
+            },
+            "name": "data",
+            "type": "array"
+          }
+        ],
+        "size": 104,
+        "type": "union",
+        "type_name": "art_object_AIXCC_FUZZ_art_object"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$ACPI_THERMAL_GET_ART"
+}

@@ -1,0 +1,46 @@
+{
+  "args": [
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 14
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "map_id",
+            "resource_ctors": [],
+            "resource_type_name": "bpf_map_id",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "next_id",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "open_flags",
+            "size": 4,
+            "type": "flags"
+          }
+        ],
+        "size": 12,
+        "type": "struct",
+        "type_name": "bpf_map_get_fd_by_id_arg_AIXCC_FUZZ_bpf_map_get_fd_by_id_arg"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "arg",
+      "type": "len"
+    }
+  ],
+  "name": "bpf$BPF_MAP_GET_FD_BY_ID"
+}

@@ -1,0 +1,316 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 13,
+                "type": "buffer",
+                "values": [
+                  "/dev/bifrost\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$bifrost"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 13,
+                "type": "buffer",
+                "values": [
+                  "/dev/bifrost\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$bifrost"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 11,
+                "type": "buffer",
+                "values": [
+                  "/dev/mali0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$mali"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 11,
+                "type": "buffer",
+                "values": [
+                  "/dev/mali0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$mali"
+        }
+      ],
+      "resource_type_name": "fd_bifrost",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074823170
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "elem": {
+              "elem": {
+                "fields": [
+                  {
+                    "name": "jc",
+                    "size": 8,
+                    "type": "int"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "elem": {
+                          "size": 8,
+                          "type": "int"
+                        },
+                        "name": "blob",
+                        "type": "array"
+                      }
+                    ],
+                    "name": "udata",
+                    "size": 16,
+                    "type": "struct",
+                    "type_name": "base_jd_udata_AIXCC_FUZZ_base_jd_udata"
+                  },
+                  {
+                    "name": "extres_list",
+                    "size": 8,
+                    "type": "int"
+                  },
+                  {
+                    "name": "nr_extres",
+                    "size": 2,
+                    "type": "int"
+                  },
+                  {
+                    "name": "compat_core_req",
+                    "size": 2,
+                    "type": "int"
+                  },
+                  {
+                    "elem": {
+                      "fields": [
+                        {
+                          "name": "atom_id",
+                          "size": 1,
+                          "type": "int"
+                        },
+                        {
+                          "name": "dependency_type",
+                          "size": 1,
+                          "type": "flags",
+                          "values": [
+                            0,
+                            1,
+                            2
+                          ]
+                        }
+                      ],
+                      "size": 2,
+                      "type": "struct",
+                      "type_name": "base_dependency_AIXCC_FUZZ_base_dependency"
+                    },
+                    "name": "pre_dep",
+                    "type": "array"
+                  },
+                  {
+                    "name": "atom_number",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "prio",
+                    "size": 1,
+                    "type": "flags",
+                    "values": [
+                      0,
+                      1,
+                      2
+                    ]
+                  },
+                  {
+                    "name": "device_nr",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "jobslot",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "core_req",
+                    "size": 4,
+                    "type": "flags",
+                    "values": [
+                      0,
+                      1,
+                      2,
+                      4,
+                      8,
+                      16,
+                      32,
+                      64,
+                      128,
+                      256,
+                      512,
+                      1024,
+                      2048,
+                      4096,
+                      8192,
+                      32768,
+                      65536,
+                      131072,
+                      262144,
+                      524288
+                    ]
+                  },
+                  {
+                    "name": "renderpass_id",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "padding",
+                    "size": 7,
+                    "type": "buffer",
+                    "values": [
+                      "\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                    ]
+                  }
+                ],
+                "size": 56,
+                "type": "struct",
+                "type_name": "base_jd_atom_v2_AIXCC_FUZZ_base_jd_atom_v2"
+              },
+              "type": "array"
+            },
+            "name": "addr",
+            "type": "ptr"
+          },
+          {
+            "name": "nr_atoms",
+            "offset": false,
+            "size": 4,
+            "sizeof": "addr",
+            "type": "len"
+          },
+          {
+            "name": "stride",
+            "size": 4,
+            "type": "const",
+            "value": 56
+          }
+        ],
+        "size": 16,
+        "type": "struct",
+        "type_name": "kbase_ioctl_job_submit_AIXCC_FUZZ_kbase_ioctl_job_submit"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KBASE_IOCTL_JOB_SUBMIT"
+}

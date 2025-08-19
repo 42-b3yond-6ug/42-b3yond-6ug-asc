@@ -1,0 +1,319 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/rdma_cm\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$rdma_cm"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/rdma_cm\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$rdma_cm"
+        }
+      ],
+      "resource_type_name": "fd_rdma_cm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 14
+          },
+          {
+            "name": "in",
+            "offset": false,
+            "size": 2,
+            "sizeof": "msg",
+            "type": "len"
+          },
+          {
+            "name": "out",
+            "size": 2,
+            "type": "const",
+            "value": 64000
+          },
+          {
+            "candidates": [
+              {
+                "fields": [
+                  {
+                    "elem": {
+                      "size": 1,
+                      "type": "int"
+                    },
+                    "name": "optval",
+                    "type": "ptr"
+                  },
+                  {
+                    "name": "id",
+                    "resource_ctors": [],
+                    "resource_type_name": "rdma_cm_id",
+                    "size": 4,
+                    "type": "resource"
+                  },
+                  {
+                    "name": "level",
+                    "size": 4,
+                    "type": "const",
+                    "value": 0
+                  },
+                  {
+                    "name": "optname",
+                    "size": 4,
+                    "type": "const",
+                    "value": 0
+                  },
+                  {
+                    "name": "optlen",
+                    "offset": false,
+                    "size": 4,
+                    "sizeof": "optval",
+                    "type": "len"
+                  }
+                ],
+                "name": "id_tos",
+                "size": 24,
+                "type": "struct",
+                "type_name": "rdma_ucm_set_option_t_AIXCC_FUZZ_rdma_ucm_set_option_t_RDMA_OPTION_ID__RDMA_OPTION_ID_TOS__int8_"
+              },
+              {
+                "fields": [
+                  {
+                    "elem": {
+                      "size": 4,
+                      "type": "int"
+                    },
+                    "name": "optval",
+                    "type": "ptr"
+                  },
+                  {
+                    "name": "id",
+                    "resource_ctors": [],
+                    "resource_type_name": "rdma_cm_id",
+                    "size": 4,
+                    "type": "resource"
+                  },
+                  {
+                    "name": "level",
+                    "size": 4,
+                    "type": "const",
+                    "value": 0
+                  },
+                  {
+                    "name": "optname",
+                    "size": 4,
+                    "type": "const",
+                    "value": 1
+                  },
+                  {
+                    "name": "optlen",
+                    "offset": false,
+                    "size": 4,
+                    "sizeof": "optval",
+                    "type": "len"
+                  }
+                ],
+                "name": "id_resuseaddr",
+                "size": 24,
+                "type": "struct",
+                "type_name": "rdma_ucm_set_option_t_AIXCC_FUZZ_rdma_ucm_set_option_t_RDMA_OPTION_ID__RDMA_OPTION_ID_REUSEADDR__bool32_"
+              },
+              {
+                "fields": [
+                  {
+                    "elem": {
+                      "size": 4,
+                      "type": "int"
+                    },
+                    "name": "optval",
+                    "type": "ptr"
+                  },
+                  {
+                    "name": "id",
+                    "resource_ctors": [],
+                    "resource_type_name": "rdma_cm_id",
+                    "size": 4,
+                    "type": "resource"
+                  },
+                  {
+                    "name": "level",
+                    "size": 4,
+                    "type": "const",
+                    "value": 0
+                  },
+                  {
+                    "name": "optname",
+                    "size": 4,
+                    "type": "const",
+                    "value": 2
+                  },
+                  {
+                    "name": "optlen",
+                    "offset": false,
+                    "size": 4,
+                    "sizeof": "optval",
+                    "type": "len"
+                  }
+                ],
+                "name": "id_afonly",
+                "size": 24,
+                "type": "struct",
+                "type_name": "rdma_ucm_set_option_t_AIXCC_FUZZ_rdma_ucm_set_option_t_RDMA_OPTION_ID__RDMA_OPTION_ID_AFONLY__bool32_"
+              },
+              {
+                "fields": [
+                  {
+                    "elem": {
+                      "elem": {
+                        "fields": [
+                          {
+                            "name": "flags",
+                            "size": 4,
+                            "type": "flags"
+                          },
+                          {
+                            "name": "reserved",
+                            "size": 4,
+                            "type": "const",
+                            "value": 0
+                          },
+                          {
+                            "elem": {
+                              "size": 4,
+                              "type": "int"
+                            },
+                            "name": "path_rec",
+                            "type": "array"
+                          }
+                        ],
+                        "size": 72,
+                        "type": "struct",
+                        "type_name": "ib_path_rec_data_AIXCC_FUZZ_ib_path_rec_data"
+                      },
+                      "type": "array"
+                    },
+                    "name": "optval",
+                    "type": "ptr"
+                  },
+                  {
+                    "name": "id",
+                    "resource_ctors": [],
+                    "resource_type_name": "rdma_cm_id",
+                    "size": 4,
+                    "type": "resource"
+                  },
+                  {
+                    "name": "level",
+                    "size": 4,
+                    "type": "const",
+                    "value": 1
+                  },
+                  {
+                    "name": "optname",
+                    "size": 4,
+                    "type": "const",
+                    "value": 1
+                  },
+                  {
+                    "name": "optlen",
+                    "offset": false,
+                    "size": 4,
+                    "sizeof": "optval",
+                    "type": "len"
+                  }
+                ],
+                "name": "ib_path",
+                "size": 24,
+                "type": "struct",
+                "type_name": "rdma_ucm_set_option_t_AIXCC_FUZZ_rdma_ucm_set_option_t_RDMA_OPTION_IB__RDMA_OPTION_IB_PATH__array_ib_path_rec_data__"
+              }
+            ],
+            "name": "msg",
+            "size": 24,
+            "type": "union",
+            "type_name": "rdma_ucm_set_option_AIXCC_FUZZ_rdma_ucm_set_option"
+          }
+        ],
+        "size": 32,
+        "type": "struct",
+        "type_name": "rdma_ucm_cmd_t_AIXCC_FUZZ_rdma_ucm_cmd_t_RDMA_USER_CM_CMD_SET_OPTION__rdma_ucm_set_option_"
+      },
+      "name": "data",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "data",
+      "type": "len"
+    }
+  ],
+  "name": "write$RDMA_USER_CM_CMD_SET_OPTION"
+}

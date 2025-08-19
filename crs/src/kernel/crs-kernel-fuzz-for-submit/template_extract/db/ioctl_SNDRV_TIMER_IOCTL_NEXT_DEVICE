@@ -1,0 +1,136 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 15,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/snd/timer\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "flags"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$sndtimer"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 15,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/snd/timer\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "flags"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$sndtimer"
+                }
+            ],
+            "resource_type_name": "fd_sndtimer",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 3222557697
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "class",
+                        "size": 4,
+                        "type": "flags",
+                        "values": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            18446744073709551615
+                        ]
+                    },
+                    {
+                        "name": "sclass",
+                        "size": 4,
+                        "type": "flags",
+                        "values": [
+                            0,
+                            1,
+                            2,
+                            3
+                        ]
+                    },
+                    {
+                        "name": "card",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "dev",
+                        "size": 4,
+                        "type": "flags",
+                        "values": [
+                            0,
+                            1,
+                            2,
+                            3
+                        ]
+                    },
+                    {
+                        "name": "subdev",
+                        "size": 4,
+                        "type": "int"
+                    }
+                ],
+                "size": 20,
+                "type": "struct",
+                "type_name": "snd_timer_id_AIXCC_FUZZ_snd_timer_id"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$SNDRV_TIMER_IOCTL_NEXT_DEVICE"
+}

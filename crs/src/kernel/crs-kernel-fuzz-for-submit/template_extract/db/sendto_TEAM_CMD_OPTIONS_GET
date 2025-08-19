@@ -1,0 +1,1767 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 16
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 16
+            }
+          ],
+          "name": "socket$nl_generic"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 16
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 16
+            }
+          ],
+          "name": "socket$nl_generic"
+        }
+      ],
+      "resource_type_name": "sock_nl_generic",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "len",
+            "offset": false,
+            "size": 4,
+            "sizeof": "parent",
+            "type": "len"
+          },
+          {
+            "name": "type",
+            "resource_ctors": [],
+            "resource_type_name": "genl_team_family_id",
+            "size": 2,
+            "type": "resource"
+          },
+          {
+            "name": "flags",
+            "size": 2,
+            "type": "flags",
+            "values": [
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              256,
+              256,
+              512,
+              512,
+              768,
+              1024,
+              1024,
+              2048
+            ]
+          },
+          {
+            "name": "seq",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "pid",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 1,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "version",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "reserved",
+                "size": 2,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "payload",
+            "size": 4,
+            "type": "struct",
+            "type_name": "genlmsghdr_t_AIXCC_FUZZ_genlmsghdr_t_TEAM_CMD_OPTIONS_GET_"
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 1
+                    },
+                    {
+                      "name": "payload",
+                      "resource_ctors": [],
+                      "resource_type_name": "ifindex_team",
+                      "size": 4,
+                      "type": "resource"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "TEAM_ATTR_TEAM_IFINDEX",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_TEAM_IFINDEX__int16___ifindex_team_"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 1,
+                      "type": "const",
+                      "value": 2
+                    },
+                    {
+                      "name": "NLA_F_NET_BYTEORDER",
+                      "size": 0,
+                      "type": "const",
+                      "value": 0
+                    },
+                    {
+                      "name": "NLA_F_NESTED",
+                      "size": 1,
+                      "type": "const",
+                      "value": 1
+                    },
+                    {
+                      "elem": {
+                        "fields": [
+                          {
+                            "name": "nla_len",
+                            "offset": true,
+                            "size": 2,
+                            "sizeof": "size",
+                            "type": "len"
+                          },
+                          {
+                            "name": "nla_type",
+                            "size": 2,
+                            "type": "const",
+                            "value": 1
+                          },
+                          {
+                            "candidates": [
+                              {
+                                "fields": [
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "nla_len",
+                                        "offset": true,
+                                        "size": 2,
+                                        "sizeof": "size",
+                                        "type": "len"
+                                      },
+                                      {
+                                        "name": "nla_type",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 1
+                                      },
+                                      {
+                                        "name": "payload",
+                                        "size": 32,
+                                        "type": "buffer",
+                                        "values": [
+                                          "mode\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                        ]
+                                      },
+                                      {
+                                        "name": "size",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "TEAM_ATTR_OPTION_NAME",
+                                    "size": 36,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_NAME__int16___string__mode___TEAM_STRING_MAX_LEN__"
+                                  },
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "nla_len",
+                                        "offset": true,
+                                        "size": 2,
+                                        "sizeof": "size",
+                                        "type": "len"
+                                      },
+                                      {
+                                        "name": "nla_type",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 3
+                                      },
+                                      {
+                                        "name": "payload",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 5
+                                      },
+                                      {
+                                        "name": "size",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      },
+                                      {
+                                        "name": "",
+                                        "size": 3,
+                                        "type": "const",
+                                        "value": 0
+                                      }
+                                    ],
+                                    "name": "TEAM_ATTR_OPTION_TYPE",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_TYPE__int16___const_NLA_STRING__int8__"
+                                  },
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "nla_len",
+                                        "offset": true,
+                                        "size": 2,
+                                        "sizeof": "size",
+                                        "type": "len"
+                                      },
+                                      {
+                                        "name": "nla_type",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 4
+                                      },
+                                      {
+                                        "name": "payload",
+                                        "size": -1,
+                                        "type": "buffer",
+                                        "values": [
+                                          "activebackup\u0000",
+                                          "broadcast\u0000",
+                                          "loadbalance\u0000",
+                                          "random\u0000",
+                                          "roundrobin\u0000"
+                                        ]
+                                      },
+                                      {
+                                        "name": "size",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "TEAM_ATTR_OPTION_DATA",
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_DATA__int16___string_team_attr_option_mode__"
+                                  }
+                                ],
+                                "name": "name",
+                                "type": "struct",
+                                "type_name": "team_nl_option_policy_AIXCC_FUZZ_team_nl_option_policy__mode___NLA_STRING__string_team_attr_option_mode__"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "nla_len",
+                                        "offset": true,
+                                        "size": 2,
+                                        "sizeof": "size",
+                                        "type": "len"
+                                      },
+                                      {
+                                        "name": "nla_type",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 1
+                                      },
+                                      {
+                                        "name": "payload",
+                                        "size": 32,
+                                        "type": "buffer",
+                                        "values": [
+                                          "notify_peers_count\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                        ]
+                                      },
+                                      {
+                                        "name": "size",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "TEAM_ATTR_OPTION_NAME",
+                                    "size": 36,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_NAME__int16___string__notify_peers_count___TEAM_STRING_MAX_LEN__"
+                                  },
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "nla_len",
+                                        "offset": true,
+                                        "size": 2,
+                                        "sizeof": "size",
+                                        "type": "len"
+                                      },
+                                      {
+                                        "name": "nla_type",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 3
+                                      },
+                                      {
+                                        "name": "payload",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 3
+                                      },
+                                      {
+                                        "name": "size",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      },
+                                      {
+                                        "name": "",
+                                        "size": 3,
+                                        "type": "const",
+                                        "value": 0
+                                      }
+                                    ],
+                                    "name": "TEAM_ATTR_OPTION_TYPE",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_TYPE__int16___const_NLA_U32__int8__"
+                                  },
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "nla_len",
+                                        "offset": true,
+                                        "size": 2,
+                                        "sizeof": "size",
+                                        "type": "len"
+                                      },
+                                      {
+                                        "name": "nla_type",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 4
+                                      },
+                                      {
+                                        "name": "payload",
+                                        "size": 4,
+                                        "type": "int"
+                                      },
+                                      {
+                                        "name": "size",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "TEAM_ATTR_OPTION_DATA",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_DATA__int16___int32_"
+                                  }
+                                ],
+                                "name": "notify_peers_count",
+                                "size": 52,
+                                "type": "struct",
+                                "type_name": "team_nl_option_policy_AIXCC_FUZZ_team_nl_option_policy__notify_peers_count___NLA_U32__int32_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "nla_len",
+                                        "offset": true,
+                                        "size": 2,
+                                        "sizeof": "size",
+                                        "type": "len"
+                                      },
+                                      {
+                                        "name": "nla_type",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 1
+                                      },
+                                      {
+                                        "name": "payload",
+                                        "size": 32,
+                                        "type": "buffer",
+                                        "values": [
+                                          "notify_peers_interval\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                        ]
+                                      },
+                                      {
+                                        "name": "size",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "TEAM_ATTR_OPTION_NAME",
+                                    "size": 36,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_NAME__int16___string__notify_peers_interval___TEAM_STRING_MAX_LEN__"
+                                  },
+                                  {
+                                    "name": "TEAM_ATTR_OPTION_TYPE",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_TYPE__int16___const_NLA_U32__int8__"
+                                  },
+                                  {
+                                    "name": "TEAM_ATTR_OPTION_DATA",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_DATA__int16___int32_"
+                                  }
+                                ],
+                                "name": "notify_peers_interval",
+                                "size": 52,
+                                "type": "struct",
+                                "type_name": "team_nl_option_policy_AIXCC_FUZZ_team_nl_option_policy__notify_peers_interval___NLA_U32__int32_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "nla_len",
+                                        "offset": true,
+                                        "size": 2,
+                                        "sizeof": "size",
+                                        "type": "len"
+                                      },
+                                      {
+                                        "name": "nla_type",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 1
+                                      },
+                                      {
+                                        "name": "payload",
+                                        "size": 32,
+                                        "type": "buffer",
+                                        "values": [
+                                          "mcast_rejoin_count\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                        ]
+                                      },
+                                      {
+                                        "name": "size",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "TEAM_ATTR_OPTION_NAME",
+                                    "size": 36,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_NAME__int16___string__mcast_rejoin_count___TEAM_STRING_MAX_LEN__"
+                                  },
+                                  {
+                                    "name": "TEAM_ATTR_OPTION_TYPE",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_TYPE__int16___const_NLA_U32__int8__"
+                                  },
+                                  {
+                                    "name": "TEAM_ATTR_OPTION_DATA",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_DATA__int16___int32_"
+                                  }
+                                ],
+                                "name": "mcast_rejoin_count",
+                                "size": 52,
+                                "type": "struct",
+                                "type_name": "team_nl_option_policy_AIXCC_FUZZ_team_nl_option_policy__mcast_rejoin_count___NLA_U32__int32_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "nla_len",
+                                        "offset": true,
+                                        "size": 2,
+                                        "sizeof": "size",
+                                        "type": "len"
+                                      },
+                                      {
+                                        "name": "nla_type",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 1
+                                      },
+                                      {
+                                        "name": "payload",
+                                        "size": 32,
+                                        "type": "buffer",
+                                        "values": [
+                                          "mcast_rejoin_interval\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                        ]
+                                      },
+                                      {
+                                        "name": "size",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "TEAM_ATTR_OPTION_NAME",
+                                    "size": 36,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_NAME__int16___string__mcast_rejoin_interval___TEAM_STRING_MAX_LEN__"
+                                  },
+                                  {
+                                    "name": "TEAM_ATTR_OPTION_TYPE",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_TYPE__int16___const_NLA_U32__int8__"
+                                  },
+                                  {
+                                    "name": "TEAM_ATTR_OPTION_DATA",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_DATA__int16___int32_"
+                                  }
+                                ],
+                                "name": "mcast_rejoin_interval",
+                                "size": 52,
+                                "type": "struct",
+                                "type_name": "team_nl_option_policy_AIXCC_FUZZ_team_nl_option_policy__mcast_rejoin_interval___NLA_U32__int32_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "fields": [
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 1
+                                          },
+                                          {
+                                            "name": "payload",
+                                            "size": 32,
+                                            "type": "buffer",
+                                            "values": [
+                                              "enabled\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                            ]
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TEAM_ATTR_OPTION_NAME",
+                                        "size": 36,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_NAME__int16___string__enabled___TEAM_STRING_MAX_LEN__"
+                                      },
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 3
+                                          },
+                                          {
+                                            "name": "payload",
+                                            "size": 1,
+                                            "type": "const",
+                                            "value": 6
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          },
+                                          {
+                                            "name": "",
+                                            "size": 3,
+                                            "type": "const",
+                                            "value": 0
+                                          }
+                                        ],
+                                        "name": "TEAM_ATTR_OPTION_TYPE",
+                                        "size": 8,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_TYPE__int16___const_NLA_FLAG__int8__"
+                                      },
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 4
+                                          },
+                                          {
+                                            "name": "payload",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TEAM_ATTR_OPTION_DATA",
+                                        "size": 4,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_DATA__int16___void_"
+                                      }
+                                    ],
+                                    "name": "opt",
+                                    "size": 48,
+                                    "type": "struct",
+                                    "type_name": "team_nl_option_policy_AIXCC_FUZZ_team_nl_option_policy__enabled___NLA_FLAG__void_"
+                                  },
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "nla_len",
+                                        "offset": true,
+                                        "size": 2,
+                                        "sizeof": "size",
+                                        "type": "len"
+                                      },
+                                      {
+                                        "name": "nla_type",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 6
+                                      },
+                                      {
+                                        "name": "payload",
+                                        "resource_ctors": [],
+                                        "resource_type_name": "ifindex",
+                                        "size": 4,
+                                        "type": "resource"
+                                      },
+                                      {
+                                        "name": "size",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "TEAM_ATTR_OPTION_PORT_IFINDEX",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_PORT_IFINDEX__int16___ifindex_"
+                                  }
+                                ],
+                                "name": "enabled",
+                                "size": 56,
+                                "type": "struct",
+                                "type_name": "team_nl_option_policy_per_port_AIXCC_FUZZ_team_nl_option_policy_per_port__enabled___NLA_FLAG__void_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "fields": [
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 1
+                                          },
+                                          {
+                                            "name": "payload",
+                                            "size": 32,
+                                            "type": "buffer",
+                                            "values": [
+                                              "user_linkup\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                            ]
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TEAM_ATTR_OPTION_NAME",
+                                        "size": 36,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_NAME__int16___string__user_linkup___TEAM_STRING_MAX_LEN__"
+                                      },
+                                      {
+                                        "name": "TEAM_ATTR_OPTION_TYPE",
+                                        "size": 8,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_TYPE__int16___const_NLA_FLAG__int8__"
+                                      },
+                                      {
+                                        "name": "TEAM_ATTR_OPTION_DATA",
+                                        "size": 4,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_DATA__int16___void_"
+                                      }
+                                    ],
+                                    "name": "opt",
+                                    "size": 48,
+                                    "type": "struct",
+                                    "type_name": "team_nl_option_policy_AIXCC_FUZZ_team_nl_option_policy__user_linkup___NLA_FLAG__void_"
+                                  },
+                                  {
+                                    "name": "TEAM_ATTR_OPTION_PORT_IFINDEX",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_PORT_IFINDEX__int16___ifindex_"
+                                  }
+                                ],
+                                "name": "user_linkup",
+                                "size": 56,
+                                "type": "struct",
+                                "type_name": "team_nl_option_policy_per_port_AIXCC_FUZZ_team_nl_option_policy_per_port__user_linkup___NLA_FLAG__void_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "fields": [
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 1
+                                          },
+                                          {
+                                            "name": "payload",
+                                            "size": 32,
+                                            "type": "buffer",
+                                            "values": [
+                                              "user_linkup_enabled\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                            ]
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TEAM_ATTR_OPTION_NAME",
+                                        "size": 36,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_NAME__int16___string__user_linkup_enabled___TEAM_STRING_MAX_LEN__"
+                                      },
+                                      {
+                                        "name": "TEAM_ATTR_OPTION_TYPE",
+                                        "size": 8,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_TYPE__int16___const_NLA_FLAG__int8__"
+                                      },
+                                      {
+                                        "name": "TEAM_ATTR_OPTION_DATA",
+                                        "size": 4,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_DATA__int16___void_"
+                                      }
+                                    ],
+                                    "name": "opt",
+                                    "size": 48,
+                                    "type": "struct",
+                                    "type_name": "team_nl_option_policy_AIXCC_FUZZ_team_nl_option_policy__user_linkup_enabled___NLA_FLAG__void_"
+                                  },
+                                  {
+                                    "name": "TEAM_ATTR_OPTION_PORT_IFINDEX",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_PORT_IFINDEX__int16___ifindex_"
+                                  }
+                                ],
+                                "name": "user_linkup_enabled",
+                                "size": 56,
+                                "type": "struct",
+                                "type_name": "team_nl_option_policy_per_port_AIXCC_FUZZ_team_nl_option_policy_per_port__user_linkup_enabled___NLA_FLAG__void_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "fields": [
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 1
+                                          },
+                                          {
+                                            "name": "payload",
+                                            "size": 32,
+                                            "type": "buffer",
+                                            "values": [
+                                              "priority\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                            ]
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TEAM_ATTR_OPTION_NAME",
+                                        "size": 36,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_NAME__int16___string__priority___TEAM_STRING_MAX_LEN__"
+                                      },
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 3
+                                          },
+                                          {
+                                            "name": "payload",
+                                            "size": 1,
+                                            "type": "const",
+                                            "value": 14
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          },
+                                          {
+                                            "name": "",
+                                            "size": 3,
+                                            "type": "const",
+                                            "value": 0
+                                          }
+                                        ],
+                                        "name": "TEAM_ATTR_OPTION_TYPE",
+                                        "size": 8,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_TYPE__int16___const_NLA_S32__int8__"
+                                      },
+                                      {
+                                        "name": "TEAM_ATTR_OPTION_DATA",
+                                        "size": 8,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_DATA__int16___int32_"
+                                      }
+                                    ],
+                                    "name": "opt",
+                                    "size": 52,
+                                    "type": "struct",
+                                    "type_name": "team_nl_option_policy_AIXCC_FUZZ_team_nl_option_policy__priority___NLA_S32__int32_"
+                                  },
+                                  {
+                                    "name": "TEAM_ATTR_OPTION_PORT_IFINDEX",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_PORT_IFINDEX__int16___ifindex_"
+                                  }
+                                ],
+                                "name": "priority",
+                                "size": 60,
+                                "type": "struct",
+                                "type_name": "team_nl_option_policy_per_port_AIXCC_FUZZ_team_nl_option_policy_per_port__priority___NLA_S32__int32_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "fields": [
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 1
+                                          },
+                                          {
+                                            "name": "payload",
+                                            "size": 32,
+                                            "type": "buffer",
+                                            "values": [
+                                              "queue_id\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                            ]
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TEAM_ATTR_OPTION_NAME",
+                                        "size": 36,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_NAME__int16___string__queue_id___TEAM_STRING_MAX_LEN__"
+                                      },
+                                      {
+                                        "name": "TEAM_ATTR_OPTION_TYPE",
+                                        "size": 8,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_TYPE__int16___const_NLA_U32__int8__"
+                                      },
+                                      {
+                                        "name": "TEAM_ATTR_OPTION_DATA",
+                                        "size": 8,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_DATA__int16___int32_"
+                                      }
+                                    ],
+                                    "name": "opt",
+                                    "size": 52,
+                                    "type": "struct",
+                                    "type_name": "team_nl_option_policy_AIXCC_FUZZ_team_nl_option_policy__queue_id___NLA_U32__int32_"
+                                  },
+                                  {
+                                    "name": "TEAM_ATTR_OPTION_PORT_IFINDEX",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_PORT_IFINDEX__int16___ifindex_"
+                                  }
+                                ],
+                                "name": "queue_id",
+                                "size": 60,
+                                "type": "struct",
+                                "type_name": "team_nl_option_policy_per_port_AIXCC_FUZZ_team_nl_option_policy_per_port__queue_id___NLA_U32__int32_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "nla_len",
+                                        "offset": true,
+                                        "size": 2,
+                                        "sizeof": "size",
+                                        "type": "len"
+                                      },
+                                      {
+                                        "name": "nla_type",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 1
+                                      },
+                                      {
+                                        "name": "payload",
+                                        "size": 32,
+                                        "type": "buffer",
+                                        "values": [
+                                          "activeport\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                        ]
+                                      },
+                                      {
+                                        "name": "size",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "TEAM_ATTR_OPTION_NAME",
+                                    "size": 36,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_NAME__int16___string__activeport___TEAM_STRING_MAX_LEN__"
+                                  },
+                                  {
+                                    "name": "TEAM_ATTR_OPTION_TYPE",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_TYPE__int16___const_NLA_U32__int8__"
+                                  },
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "nla_len",
+                                        "offset": true,
+                                        "size": 2,
+                                        "sizeof": "size",
+                                        "type": "len"
+                                      },
+                                      {
+                                        "name": "nla_type",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 4
+                                      },
+                                      {
+                                        "name": "payload",
+                                        "resource_ctors": [],
+                                        "resource_type_name": "ifindex",
+                                        "size": 4,
+                                        "type": "resource"
+                                      },
+                                      {
+                                        "name": "size",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "TEAM_ATTR_OPTION_DATA",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_DATA__int16___ifindex_"
+                                  }
+                                ],
+                                "name": "activeport",
+                                "size": 52,
+                                "type": "struct",
+                                "type_name": "team_nl_option_policy_AIXCC_FUZZ_team_nl_option_policy__activeport___NLA_U32__ifindex_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "nla_len",
+                                        "offset": true,
+                                        "size": 2,
+                                        "sizeof": "size",
+                                        "type": "len"
+                                      },
+                                      {
+                                        "name": "nla_type",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 1
+                                      },
+                                      {
+                                        "name": "payload",
+                                        "size": 32,
+                                        "type": "buffer",
+                                        "values": [
+                                          "bpf_hash_func\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                        ]
+                                      },
+                                      {
+                                        "name": "size",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "TEAM_ATTR_OPTION_NAME",
+                                    "size": 36,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_NAME__int16___string__bpf_hash_func___TEAM_STRING_MAX_LEN__"
+                                  },
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "nla_len",
+                                        "offset": true,
+                                        "size": 2,
+                                        "sizeof": "size",
+                                        "type": "len"
+                                      },
+                                      {
+                                        "name": "nla_type",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 3
+                                      },
+                                      {
+                                        "name": "payload",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 11
+                                      },
+                                      {
+                                        "name": "size",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      },
+                                      {
+                                        "name": "",
+                                        "size": 3,
+                                        "type": "const",
+                                        "value": 0
+                                      }
+                                    ],
+                                    "name": "TEAM_ATTR_OPTION_TYPE",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_TYPE__int16___const_NLA_BINARY__int8__"
+                                  },
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "nla_len",
+                                        "offset": true,
+                                        "size": 2,
+                                        "sizeof": "size",
+                                        "type": "len"
+                                      },
+                                      {
+                                        "name": "nla_type",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 4
+                                      },
+                                      {
+                                        "elem": {
+                                          "fields": [
+                                            {
+                                              "name": "code",
+                                              "size": 2,
+                                              "type": "int"
+                                            },
+                                            {
+                                              "name": "jt",
+                                              "size": 1,
+                                              "type": "int"
+                                            },
+                                            {
+                                              "name": "jf",
+                                              "size": 1,
+                                              "type": "int"
+                                            },
+                                            {
+                                              "name": "k",
+                                              "size": 4,
+                                              "type": "int"
+                                            }
+                                          ],
+                                          "size": 8,
+                                          "type": "struct",
+                                          "type_name": "sock_filter_AIXCC_FUZZ_sock_filter"
+                                        },
+                                        "name": "payload",
+                                        "type": "array"
+                                      },
+                                      {
+                                        "name": "size",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "TEAM_ATTR_OPTION_DATA",
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_DATA__int16___array_sock_filter__"
+                                  }
+                                ],
+                                "name": "bpf_hash_func",
+                                "type": "struct",
+                                "type_name": "team_nl_option_policy_AIXCC_FUZZ_team_nl_option_policy__bpf_hash_func___NLA_BINARY__array_sock_filter__"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "nla_len",
+                                        "offset": true,
+                                        "size": 2,
+                                        "sizeof": "size",
+                                        "type": "len"
+                                      },
+                                      {
+                                        "name": "nla_type",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 1
+                                      },
+                                      {
+                                        "name": "payload",
+                                        "size": 32,
+                                        "type": "buffer",
+                                        "values": [
+                                          "lb_tx_method\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                        ]
+                                      },
+                                      {
+                                        "name": "size",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "TEAM_ATTR_OPTION_NAME",
+                                    "size": 36,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_NAME__int16___string__lb_tx_method___TEAM_STRING_MAX_LEN__"
+                                  },
+                                  {
+                                    "name": "TEAM_ATTR_OPTION_TYPE",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_TYPE__int16___const_NLA_STRING__int8__"
+                                  },
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "nla_len",
+                                        "offset": true,
+                                        "size": 2,
+                                        "sizeof": "size",
+                                        "type": "len"
+                                      },
+                                      {
+                                        "name": "nla_type",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 4
+                                      },
+                                      {
+                                        "name": "payload",
+                                        "size": -1,
+                                        "type": "buffer",
+                                        "values": [
+                                          "hash\u0000",
+                                          "hash_to_port_mapping\u0000"
+                                        ]
+                                      },
+                                      {
+                                        "name": "size",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "TEAM_ATTR_OPTION_DATA",
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_DATA__int16___string_team_attr_option_lb_tx_method__"
+                                  }
+                                ],
+                                "name": "lb_tx_method",
+                                "type": "struct",
+                                "type_name": "team_nl_option_policy_AIXCC_FUZZ_team_nl_option_policy__lb_tx_method___NLA_STRING__string_team_attr_option_lb_tx_method__"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "fields": [
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 1
+                                          },
+                                          {
+                                            "name": "payload",
+                                            "size": 32,
+                                            "type": "buffer",
+                                            "values": [
+                                              "lb_tx_hash_to_port_mapping\u0000\u0000\u0000\u0000\u0000\u0000"
+                                            ]
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TEAM_ATTR_OPTION_NAME",
+                                        "size": 36,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_NAME__int16___string__lb_tx_hash_to_port_mapping___TEAM_STRING_MAX_LEN__"
+                                      },
+                                      {
+                                        "name": "TEAM_ATTR_OPTION_TYPE",
+                                        "size": 8,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_TYPE__int16___const_NLA_U32__int8__"
+                                      },
+                                      {
+                                        "name": "TEAM_ATTR_OPTION_DATA",
+                                        "size": 8,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_DATA__int16___ifindex_"
+                                      }
+                                    ],
+                                    "name": "opt",
+                                    "size": 52,
+                                    "type": "struct",
+                                    "type_name": "team_nl_option_policy_AIXCC_FUZZ_team_nl_option_policy__lb_tx_hash_to_port_mapping___NLA_U32__ifindex_"
+                                  },
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "nla_len",
+                                        "offset": true,
+                                        "size": 2,
+                                        "sizeof": "size",
+                                        "type": "len"
+                                      },
+                                      {
+                                        "name": "nla_type",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 7
+                                      },
+                                      {
+                                        "name": "payload",
+                                        "size": 4,
+                                        "type": "int"
+                                      },
+                                      {
+                                        "name": "size",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "TEAM_ATTR_OPTION_ARRAY_INDEX",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_ARRAY_INDEX__int16___int32_0_0__"
+                                  }
+                                ],
+                                "name": "lb_tx_hash_to_port_mapping",
+                                "size": 60,
+                                "type": "struct",
+                                "type_name": "team_nl_option_policy_array_AIXCC_FUZZ_team_nl_option_policy_array__lb_tx_hash_to_port_mapping___NLA_U32__ifindex__256_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "fields": [
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 1
+                                          },
+                                          {
+                                            "name": "payload",
+                                            "size": 32,
+                                            "type": "buffer",
+                                            "values": [
+                                              "lb_hash_stats\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                            ]
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TEAM_ATTR_OPTION_NAME",
+                                        "size": 36,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_NAME__int16___string__lb_hash_stats___TEAM_STRING_MAX_LEN__"
+                                      },
+                                      {
+                                        "name": "TEAM_ATTR_OPTION_TYPE",
+                                        "size": 8,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_TYPE__int16___const_NLA_BINARY__int8__"
+                                      },
+                                      {
+                                        "name": "TEAM_ATTR_OPTION_DATA",
+                                        "size": 8,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_DATA__int16___int32_"
+                                      }
+                                    ],
+                                    "name": "opt",
+                                    "size": 52,
+                                    "type": "struct",
+                                    "type_name": "team_nl_option_policy_AIXCC_FUZZ_team_nl_option_policy__lb_hash_stats___NLA_BINARY__int32_"
+                                  },
+                                  {
+                                    "name": "TEAM_ATTR_OPTION_ARRAY_INDEX",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_ARRAY_INDEX__int16___int32_0_0__"
+                                  }
+                                ],
+                                "name": "lb_hash_stats",
+                                "size": 60,
+                                "type": "struct",
+                                "type_name": "team_nl_option_policy_array_AIXCC_FUZZ_team_nl_option_policy_array__lb_hash_stats___NLA_BINARY__int32__256_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "fields": [
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                          },
+                                          {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 1
+                                          },
+                                          {
+                                            "name": "payload",
+                                            "size": 32,
+                                            "type": "buffer",
+                                            "values": [
+                                              "lb_port_stats\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                            ]
+                                          },
+                                          {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                          }
+                                        ],
+                                        "name": "TEAM_ATTR_OPTION_NAME",
+                                        "size": 36,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_NAME__int16___string__lb_port_stats___TEAM_STRING_MAX_LEN__"
+                                      },
+                                      {
+                                        "name": "TEAM_ATTR_OPTION_TYPE",
+                                        "size": 8,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_TYPE__int16___const_NLA_BINARY__int8__"
+                                      },
+                                      {
+                                        "name": "TEAM_ATTR_OPTION_DATA",
+                                        "size": 8,
+                                        "type": "struct",
+                                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_DATA__int16___int32_"
+                                      }
+                                    ],
+                                    "name": "opt",
+                                    "size": 52,
+                                    "type": "struct",
+                                    "type_name": "team_nl_option_policy_AIXCC_FUZZ_team_nl_option_policy__lb_port_stats___NLA_BINARY__int32_"
+                                  },
+                                  {
+                                    "name": "TEAM_ATTR_OPTION_PORT_IFINDEX",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_PORT_IFINDEX__int16___ifindex_"
+                                  }
+                                ],
+                                "name": "lb_port_stats",
+                                "size": 60,
+                                "type": "struct",
+                                "type_name": "team_nl_option_policy_per_port_AIXCC_FUZZ_team_nl_option_policy_per_port__lb_port_stats___NLA_BINARY__int32_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "nla_len",
+                                        "offset": true,
+                                        "size": 2,
+                                        "sizeof": "size",
+                                        "type": "len"
+                                      },
+                                      {
+                                        "name": "nla_type",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 1
+                                      },
+                                      {
+                                        "name": "payload",
+                                        "size": 32,
+                                        "type": "buffer",
+                                        "values": [
+                                          "lb_stats_refresh_interval\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                        ]
+                                      },
+                                      {
+                                        "name": "size",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "TEAM_ATTR_OPTION_NAME",
+                                    "size": 36,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_NAME__int16___string__lb_stats_refresh_interval___TEAM_STRING_MAX_LEN__"
+                                  },
+                                  {
+                                    "name": "TEAM_ATTR_OPTION_TYPE",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_TYPE__int16___const_NLA_U32__int8__"
+                                  },
+                                  {
+                                    "name": "TEAM_ATTR_OPTION_DATA",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_OPTION_DATA__int16___int32_"
+                                  }
+                                ],
+                                "name": "lb_stats_refresh_interval",
+                                "size": 52,
+                                "type": "struct",
+                                "type_name": "team_nl_option_policy_AIXCC_FUZZ_team_nl_option_policy__lb_stats_refresh_interval___NLA_U32__int32_"
+                              }
+                            ],
+                            "name": "payload",
+                            "type": "union",
+                            "type_name": "team_attr_option_AIXCC_FUZZ_team_attr_option"
+                          },
+                          {
+                            "name": "size",
+                            "size": 0,
+                            "type": "buffer"
+                          }
+                        ],
+                        "type": "struct",
+                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_TEAM_ATTR_ITEM_OPTION__int16___team_attr_option_"
+                      },
+                      "name": "payload",
+                      "type": "array"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "TEAM_ATTR_LIST_OPTION",
+                  "type": "struct",
+                  "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TEAM_ATTR_LIST_OPTION__int16_14___0__1__array_nlattr_TEAM_ATTR_ITEM_OPTION__team_attr_option___"
+                }
+              ],
+              "type": "struct",
+              "type_name": "team_nl_policy_AIXCC_FUZZ_team_nl_policy"
+            },
+            "name": "attrs",
+            "type": "array"
+          }
+        ],
+        "type": "struct",
+        "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_genl_team_family_id__genlmsghdr_t_TEAM_CMD_OPTIONS_GET___team_nl_policy_"
+      },
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    },
+    {
+      "name": "f",
+      "size": 8,
+      "type": "flags"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "nl_family",
+            "size": 2,
+            "type": "const",
+            "value": 16
+          },
+          {
+            "name": "nl_pad",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "nl_pid",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "nl_groups",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              64,
+              128,
+              256,
+              512,
+              1024,
+              2048,
+              4096,
+              8192,
+              16384,
+              32768,
+              65536,
+              131072,
+              262144,
+              524288,
+              1048576,
+              2097152,
+              4194304,
+              8388608,
+              16777216,
+              33554432,
+              67108864,
+              134217728,
+              268435456,
+              536870912,
+              1073741824,
+              2147483648
+            ]
+          }
+        ],
+        "size": 12,
+        "type": "struct",
+        "type_name": "sockaddr_nl_t_AIXCC_FUZZ_sockaddr_nl_t_AF_NETLINK__const_0__int32___flags_netlink_group_bitmap__int32__"
+      },
+      "name": "addr",
+      "type": "ptr"
+    },
+    {
+      "name": "addrlen",
+      "offset": false,
+      "size": 8,
+      "sizeof": "addr",
+      "type": "len"
+    }
+  ],
+  "name": "sendto$TEAM_CMD_OPTIONS_GET"
+}

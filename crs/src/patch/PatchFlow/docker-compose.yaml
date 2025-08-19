@@ -1,0 +1,50 @@
+services:
+  pagt:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      labels:
+        - "org.opencontainers.image.source=https://github.com/aixcc-sc/asc-crs-42-b3yond-6ug"
+        - "org.opencontainers.image.description=CRS"
+        - "org.opencontainers.image.licenses=MIT"
+    volumes:
+      - ./cp_root:/cp_root:ro
+      - /crs_scratch:/crs_scratch
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    environment:
+      - DEBUG_CP_NAME=${DEBUG_CP_NAME:-nginx-cp}
+      - AIXCC_PATCH_NPROC=${AIXCC_PATCH_NPROC:-4}
+      - AIXCC_CP_ROOT=${AIXCC_CP_ROOT:-/cp_root}
+      - AIXCC_CRS_SCRATCH_SPACE=${AIXCC_CRS_SCRATCH_SPACE:-/crs_scratch}
+      - MYDB_HOST=${MYDB_HOST:-tcp://mydb:3306}
+      - AIXCC_LITELLM_HOSTNAME=${OPENAI_BASE_URL}
+      - LITELLM_KEY=${OPENAI_API_KEY}
+      - OPENAI_BASE_URL=${OPENAI_BASE_URL}
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+    privileged: true
+    image: ghcr.io/tbd-aixcc/asc-crs-42-b3yond-6ug/crs-patch:v2.0.2
+
+# docker compose build && docker compose run pagt
+# docker compose up -d --build pagt && docker compose run pagt ./start.py
+
+# Official Example:
+# DEBUG_CP_NAME=linux-cp docker compose run pagt "/app/test/test_linux_verifier.py"
+# DEBUG_CP_NAME=nginx-cp docker compose run pagt "/app/test/test_nginx_verifier.py"
+# DEBUG_CP_NAME=mock-cp docker compose run pagt "/app/test/test_mock_verifier.py"
+# DEBUG_CP_NAME=jenkins-cp docker compose run pagt "/app/test/test_java_verifier.py"
+# DEBUG_CP_NAME=linux-cp docker compose run pagt "/app/test/test_linux_lsp.py"
+# DEBUG_CP_NAME=nginx-cp docker compose run pagt "/app/test/test_nginx_lsp.py"
+# DEBUG_CP_NAME=mock-cp docker compose run pagt "/app/test/test_mock_lsp.py"
+# DEBUG_CP_NAME=jenkins-cp docker compose run pagt "/app/test/test_java_lsp.py"
+# DEBUG_CP_NAME=linux-cp docker compose run pagt "/app/test/test_linux_patch.py"
+# DEBUG_CP_NAME=nginx-cp docker compose run pagt "/app/test/test_nginx_patch.py"
+# DEBUG_CP_NAME=mock-cp docker compose run pagt "/app/test/test_mock_patch.py"
+# DEBUG_CP_NAME=jenkins-cp docker compose run pagt "/app/test/test_java_patch.py"
+
+# Custom Example (C):
+# DEBUG_CP_NAME=zstd docker compose run pagt "/app/test/test_custom_verifier.py"
+# DEBUG_CP_NAME=zstd docker compose run pagt "/app/test/test_custom_patch.py"
+
+# Custom Example (Java):
+# DEBUG_CP_NAME=demo-jenkins-cp docker compose run pagt "/app/test/test_demo_jenkins_patch.py"
+# DEBUG_CP_NAME=demo-jenkins-cp docker compose run pagt "/app/test/test_demo_jenkins_verifier.py"

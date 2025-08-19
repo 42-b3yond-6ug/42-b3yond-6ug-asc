@@ -1,0 +1,8 @@
+.DS_Store
+.env
+crash-*
+Crash_*
+data/results.json
+.idea/
+plugins/
+out/

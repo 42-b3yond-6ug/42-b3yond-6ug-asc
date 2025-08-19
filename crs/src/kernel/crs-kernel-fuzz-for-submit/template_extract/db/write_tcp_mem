@@ -1,0 +1,134 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 28,
+                "type": "buffer",
+                "values": [
+                  "/proc/sys/net/ipv4/tcp_rmem\u0000",
+                  "/proc/sys/net/ipv4/tcp_wmem\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$tcp_mem"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 28,
+                "type": "buffer",
+                "values": [
+                  "/proc/sys/net/ipv4/tcp_rmem\u0000",
+                  "/proc/sys/net/ipv4/tcp_wmem\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$tcp_mem"
+        }
+      ],
+      "resource_type_name": "fd_tcp_mem",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "v0",
+            "size": 23,
+            "type": "int"
+          },
+          {
+            "name": "sp0",
+            "size": 1,
+            "type": "const",
+            "value": 32
+          },
+          {
+            "name": "v1",
+            "size": 23,
+            "type": "int"
+          },
+          {
+            "name": "sp1",
+            "size": 1,
+            "type": "const",
+            "value": 32
+          },
+          {
+            "name": "v2",
+            "size": 23,
+            "type": "int"
+          },
+          {
+            "name": "z",
+            "size": 1,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 72,
+        "type": "struct",
+        "type_name": "tcp_mem_values_AIXCC_FUZZ_tcp_mem_values"
+      },
+      "name": "val",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "val",
+      "type": "len"
+    }
+  ],
+  "name": "write$tcp_mem"
+}

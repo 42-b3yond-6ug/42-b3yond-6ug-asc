@@ -1,0 +1,162 @@
+{
+  "args": [
+    {
+      "name": "domain",
+      "size": 8,
+      "type": "const",
+      "value": 1
+    },
+    {
+      "name": "type",
+      "size": 8,
+      "type": "flags",
+      "values": [
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "name": "proto",
+      "size": 4,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "fd0",
+            "resource_ctors": [
+              {
+                "args": [
+                  {
+                    "name": "domain",
+                    "size": 8,
+                    "type": "const",
+                    "value": 1
+                  },
+                  {
+                    "name": "type",
+                    "size": 8,
+                    "type": "flags",
+                    "values": [
+                      1,
+                      2,
+                      5
+                    ]
+                  },
+                  {
+                    "name": "proto",
+                    "size": 4,
+                    "type": "const",
+                    "value": 0
+                  }
+                ],
+                "name": "socket$unix"
+              },
+              {
+                "args": [
+                  {
+                    "name": "domain",
+                    "size": 8,
+                    "type": "const",
+                    "value": 1
+                  },
+                  {
+                    "name": "type",
+                    "size": 8,
+                    "type": "flags",
+                    "values": [
+                      1,
+                      2,
+                      5
+                    ]
+                  },
+                  {
+                    "name": "proto",
+                    "size": 4,
+                    "type": "const",
+                    "value": 0
+                  }
+                ],
+                "name": "socket$unix"
+              }
+            ],
+            "resource_type_name": "sock_unix",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "fd1",
+            "resource_ctors": [
+              {
+                "args": [
+                  {
+                    "name": "domain",
+                    "size": 8,
+                    "type": "const",
+                    "value": 1
+                  },
+                  {
+                    "name": "type",
+                    "size": 8,
+                    "type": "flags",
+                    "values": [
+                      1,
+                      2,
+                      5
+                    ]
+                  },
+                  {
+                    "name": "proto",
+                    "size": 4,
+                    "type": "const",
+                    "value": 0
+                  }
+                ],
+                "name": "socket$unix"
+              },
+              {
+                "args": [
+                  {
+                    "name": "domain",
+                    "size": 8,
+                    "type": "const",
+                    "value": 1
+                  },
+                  {
+                    "name": "type",
+                    "size": 8,
+                    "type": "flags",
+                    "values": [
+                      1,
+                      2,
+                      5
+                    ]
+                  },
+                  {
+                    "name": "proto",
+                    "size": 4,
+                    "type": "const",
+                    "value": 0
+                  }
+                ],
+                "name": "socket$unix"
+              }
+            ],
+            "resource_type_name": "sock_unix",
+            "size": 4,
+            "type": "resource"
+          }
+        ],
+        "size": 8,
+        "type": "struct",
+        "type_name": "unix_pair_AIXCC_FUZZ_unix_pair"
+      },
+      "name": "fds",
+      "type": "ptr"
+    }
+  ],
+  "name": "socketpair$unix"
+}

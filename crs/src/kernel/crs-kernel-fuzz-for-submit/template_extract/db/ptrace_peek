@@ -1,0 +1,25 @@
+{
+  "args": [
+    {
+      "name": "req",
+      "size": 8,
+      "type": "flags"
+    },
+    {
+      "name": "pid",
+      "resource_ctors": [],
+      "resource_type_name": "pid",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "size": 8,
+        "type": "int"
+      },
+      "name": "addr",
+      "type": "ptr"
+    }
+  ],
+  "name": "ptrace$peek"
+}

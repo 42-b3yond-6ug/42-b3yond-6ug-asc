@@ -1,0 +1,60 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "flags",
+      "values": [
+        18446744071562069248,
+        18446744071562069249,
+        18446744071562069250
+      ]
+    },
+    {
+      "name": "id",
+      "resource_ctors": [],
+      "resource_type_name": "uid",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "dqi_bgrace",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "dqi_igrace",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "dqi_flags",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "dqi_valid",
+            "size": 4,
+            "type": "flags"
+          }
+        ],
+        "size": 24,
+        "type": "struct",
+        "type_name": "if_dqinfo_AIXCC_FUZZ_if_dqinfo"
+      },
+      "name": "addr",
+      "type": "ptr"
+    }
+  ],
+  "name": "quotactl_fd$Q_GETINFO"
+}

@@ -1,0 +1,194 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 11,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/vim2m\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "const",
+                            "value": 2
+                        },
+                        {
+                            "name": "mode",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "openat$vim2m"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 11,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/vim2m\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "const",
+                            "value": 2
+                        },
+                        {
+                            "name": "mode",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "openat$vim2m"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 12,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/video#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$vim2m"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 12,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/video#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$vim2m"
+                }
+            ],
+            "resource_type_name": "fd_vim2m",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 3222558216
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "count",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "type",
+                        "size": 4,
+                        "type": "flags"
+                    },
+                    {
+                        "name": "memory",
+                        "size": 4,
+                        "type": "flags",
+                        "values": [
+                            1,
+                            2,
+                            3,
+                            4
+                        ]
+                    },
+                    {
+                        "name": "capabilities",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "flags",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "reserved",
+                        "size": 3,
+                        "type": "buffer",
+                        "values": [
+                            "\u0000\u0000\u0000"
+                        ]
+                    }
+                ],
+                "size": 20,
+                "type": "struct",
+                "type_name": "v4l2_requestbuffers_AIXCC_FUZZ_v4l2_requestbuffers_v4l2_buf_type_vim2m_"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$vim2m_VIDIOC_REQBUFS"
+}

@@ -1,0 +1,62 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1075599392
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "fsx_xflags",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "fsx_extsize",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "fsx_nextents",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "fsx_projid",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "fsx_cowextsize",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "fsx_pad",
+            "size": 8,
+            "type": "buffer",
+            "values": [
+              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+            ]
+          }
+        ],
+        "size": 28,
+        "type": "struct",
+        "type_name": "fsxattr_AIXCC_FUZZ_fsxattr"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$FS_IOC_FSSETXATTR"
+}

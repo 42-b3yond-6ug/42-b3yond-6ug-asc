@@ -1,0 +1,262 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 13,
+                "type": "buffer",
+                "values": [
+                  "/dev/net/tun\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$tun"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 13,
+                "type": "buffer",
+                "values": [
+                  "/dev/net/tun\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$tun"
+        }
+      ],
+      "resource_type_name": "fd_tun",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074025681
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "flags",
+            "size": 2,
+            "type": "flags"
+          },
+          {
+            "name": "count",
+            "offset": false,
+            "size": 2,
+            "sizeof": "addr",
+            "type": "len"
+          },
+          {
+            "elem": {
+              "candidates": [
+                {
+                  "name": "empty",
+                  "size": 6,
+                  "type": "buffer",
+                  "values": [
+                    "\u0000\u0000\u0000\u0000\u0000\u0000"
+                  ]
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "a0",
+                      "size": 5,
+                      "type": "buffer",
+                      "values": [
+                        "\ufffd\ufffd\ufffd\ufffd\ufffd"
+                      ]
+                    },
+                    {
+                      "name": "a1",
+                      "size": 1,
+                      "type": "const",
+                      "value": 170
+                    }
+                  ],
+                  "name": "local",
+                  "size": 6,
+                  "type": "struct",
+                  "type_name": "mac_addr_t_AIXCC_FUZZ_mac_addr_t_const_0xaa__int8__"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "a0",
+                      "size": 5,
+                      "type": "buffer",
+                      "values": [
+                        "\ufffd\ufffd\ufffd\ufffd\ufffd"
+                      ]
+                    },
+                    {
+                      "name": "a1",
+                      "size": 1,
+                      "type": "const",
+                      "value": 187
+                    }
+                  ],
+                  "name": "remote",
+                  "size": 6,
+                  "type": "struct",
+                  "type_name": "mac_addr_t_AIXCC_FUZZ_mac_addr_t_const_0xbb__int8__"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "a0",
+                      "size": 5,
+                      "type": "buffer",
+                      "values": [
+                        "\ufffd\ufffd\ufffd\ufffd\ufffd"
+                      ]
+                    },
+                    {
+                      "name": "a1",
+                      "size": 1,
+                      "type": "int"
+                    }
+                  ],
+                  "name": "dev",
+                  "size": 6,
+                  "type": "struct",
+                  "type_name": "mac_addr_t_AIXCC_FUZZ_mac_addr_t_netdev_addr_id_"
+                },
+                {
+                  "name": "broadcast",
+                  "size": 6,
+                  "type": "buffer",
+                  "values": [
+                    "\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd"
+                  ]
+                },
+                {
+                  "name": "multicast",
+                  "size": 6,
+                  "type": "buffer",
+                  "values": [
+                    "\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd"
+                  ]
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "a0",
+                      "size": 1,
+                      "type": "const",
+                      "value": 1
+                    },
+                    {
+                      "name": "a1",
+                      "size": 1,
+                      "type": "const",
+                      "value": 128
+                    },
+                    {
+                      "name": "a2",
+                      "size": 1,
+                      "type": "const",
+                      "value": 194
+                    },
+                    {
+                      "name": "a3",
+                      "size": 1,
+                      "type": "const",
+                      "value": 0
+                    },
+                    {
+                      "name": "a4",
+                      "size": 1,
+                      "type": "const",
+                      "value": 0
+                    },
+                    {
+                      "name": "a5",
+                      "size": 1,
+                      "type": "flags",
+                      "values": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        14
+                      ]
+                    }
+                  ],
+                  "name": "link_local",
+                  "size": 6,
+                  "type": "struct",
+                  "type_name": "mac_addr_link_local_AIXCC_FUZZ_mac_addr_link_local"
+                },
+                {
+                  "name": "random",
+                  "size": 6,
+                  "type": "buffer"
+                }
+              ],
+              "size": 6,
+              "type": "union",
+              "type_name": "mac_addr_AIXCC_FUZZ_mac_addr"
+            },
+            "name": "addr",
+            "type": "array"
+          }
+        ],
+        "type": "struct",
+        "type_name": "tun_filter_AIXCC_FUZZ_tun_filter"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$TUNSETTXFILTER"
+}

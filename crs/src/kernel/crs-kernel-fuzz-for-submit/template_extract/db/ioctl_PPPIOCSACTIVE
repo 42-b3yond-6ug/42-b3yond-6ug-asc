@@ -1,0 +1,143 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 9,
+                "type": "buffer",
+                "values": [
+                  "/dev/ppp\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$ppp"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 9,
+                "type": "buffer",
+                "values": [
+                  "/dev/ppp\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$ppp"
+        }
+      ],
+      "resource_type_name": "fd_ppp",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074820166
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "len",
+            "offset": false,
+            "size": 2,
+            "sizeof": "filter",
+            "type": "len"
+          },
+          {
+            "name": "",
+            "size": 6,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "elem": {
+                "fields": [
+                  {
+                    "name": "code",
+                    "size": 2,
+                    "type": "int"
+                  },
+                  {
+                    "name": "jt",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "jf",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "k",
+                    "size": 4,
+                    "type": "int"
+                  }
+                ],
+                "size": 8,
+                "type": "struct",
+                "type_name": "sock_filter_AIXCC_FUZZ_sock_filter"
+              },
+              "type": "array"
+            },
+            "name": "filter",
+            "type": "ptr"
+          }
+        ],
+        "size": 16,
+        "type": "struct",
+        "type_name": "sock_fprog_AIXCC_FUZZ_sock_fprog"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$PPPIOCSACTIVE"
+}

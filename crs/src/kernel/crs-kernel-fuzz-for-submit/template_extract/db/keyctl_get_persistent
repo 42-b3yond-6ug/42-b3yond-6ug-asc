@@ -1,0 +1,25 @@
+{
+  "args": [
+    {
+      "name": "code",
+      "size": 8,
+      "type": "const",
+      "value": 22
+    },
+    {
+      "name": "uid",
+      "resource_ctors": [],
+      "resource_type_name": "uid",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "keyring",
+      "resource_ctors": [],
+      "resource_type_name": "keyring",
+      "size": 4,
+      "type": "resource"
+    }
+  ],
+  "name": "keyctl$get_persistent"
+}

@@ -1,0 +1,42 @@
+{
+  "args": [
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer"
+      },
+      "name": "file",
+      "type": "ptr"
+    },
+    {
+      "name": "mode",
+      "size": 8,
+      "type": "flags",
+      "values": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256,
+        512,
+        1024,
+        2048,
+        4096,
+        8192,
+        24576,
+        32768,
+        49152
+      ]
+    },
+    {
+      "name": "dev",
+      "size": 4,
+      "type": "proc"
+    }
+  ],
+  "name": "mknod$loop"
+}

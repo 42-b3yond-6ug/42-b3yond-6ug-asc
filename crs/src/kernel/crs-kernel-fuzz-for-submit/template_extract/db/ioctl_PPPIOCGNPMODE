@@ -1,0 +1,137 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 9,
+                "type": "buffer",
+                "values": [
+                  "/dev/ppp\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$ppp"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 9,
+                "type": "buffer",
+                "values": [
+                  "/dev/ppp\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$ppp"
+        }
+      ],
+      "resource_type_name": "fd_ppp",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3221779532
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "protocol",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              33,
+              41,
+              43,
+              45,
+              47,
+              61,
+              87,
+              251,
+              253,
+              641,
+              643,
+              32801,
+              32809,
+              32811,
+              32855,
+              33019,
+              33021,
+              33021,
+              49185,
+              49187,
+              49189,
+              49193,
+              49699
+            ]
+          },
+          {
+            "name": "mode",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "size": 8,
+        "type": "struct",
+        "type_name": "npioctl_AIXCC_FUZZ_npioctl"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$PPPIOCGNPMODE"
+}

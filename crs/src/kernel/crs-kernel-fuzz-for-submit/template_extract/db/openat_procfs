@@ -1,0 +1,63 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "size": 8,
+      "type": "const",
+      "value": 18446744073709551516
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer",
+        "values": [
+          "/proc/keys\u0000",
+          "/proc/key-users\u0000",
+          "/proc/crypto\u0000",
+          "/proc/consoles\u0000",
+          "/proc/cgroups\u0000",
+          "/proc/zoneinfo\u0000",
+          "/proc/vmstat\u0000",
+          "/proc/vmallocinfo\u0000",
+          "/proc/tty/drivers\u0000",
+          "/proc/tty/ldiscs\u0000",
+          "/proc/timer_list\u0000",
+          "/proc/sysvipc/sem\u0000",
+          "/proc/sysvipc/msg\u0000",
+          "/proc/sysvipc/shm\u0000",
+          "/proc/stat\u0000",
+          "/proc/slabinfo\u0000",
+          "/proc/schedstat\u0000",
+          "/proc/partitions\u0000",
+          "/proc/meminfo\u0000",
+          "/proc/mdstat\u0000",
+          "/proc/locks\u0000",
+          "/proc/diskstats\u0000",
+          "/proc/cpuinfo\u0000",
+          "/proc/consoles\u0000",
+          "/proc/bus/input/devices\u0000",
+          "/proc/bus/input/handlers\u0000",
+          "/proc/asound/seq/clients\u0000",
+          "/proc/asound/seq/clients\u0000",
+          "/proc/asound/seq/timer\u0000",
+          "/proc/asound/timers\u0000"
+        ]
+      },
+      "name": "file",
+      "type": "ptr"
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "name": "mode",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    }
+  ],
+  "name": "openat$procfs"
+}

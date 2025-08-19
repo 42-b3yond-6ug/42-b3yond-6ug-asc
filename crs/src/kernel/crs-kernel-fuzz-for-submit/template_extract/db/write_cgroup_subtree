@@ -1,0 +1,148 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "resource_ctors": [],
+              "resource_type_name": "fd_cgroup",
+              "size": 4,
+              "type": "resource"
+            },
+            {
+              "elem": {
+                "size": 23,
+                "type": "buffer",
+                "values": [
+                  "cgroup.subtree_control\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$cgroup_subtree"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "resource_ctors": [],
+              "resource_type_name": "fd_cgroup",
+              "size": 4,
+              "type": "resource"
+            },
+            {
+              "elem": {
+                "size": 23,
+                "type": "buffer",
+                "values": [
+                  "cgroup.subtree_control\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$cgroup_subtree"
+        }
+      ],
+      "resource_type_name": "fd_cgroup_subtree",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "sign",
+                  "size": 1,
+                  "type": "flags",
+                  "values": [
+                    43,
+                    45
+                  ]
+                },
+                {
+                  "name": "subsys",
+                  "size": -1,
+                  "type": "buffer",
+                  "values": [
+                    "cpu",
+                    "memory",
+                    "io",
+                    "pids",
+                    "rdma",
+                    "net",
+                    "net_cls",
+                    "net_prio",
+                    "devices",
+                    "blkio",
+                    "freezer",
+                    "cpuset",
+                    "cpuacct",
+                    "perf_event",
+                    "hugetlb",
+                    "rlimit"
+                  ]
+                },
+                {
+                  "name": "sp",
+                  "size": 1,
+                  "type": "const",
+                  "value": 32
+                }
+              ],
+              "type": "struct",
+              "type_name": "cgroup_control_AIXCC_FUZZ_cgroup_control"
+            },
+            "name": "controls",
+            "type": "array"
+          }
+        ],
+        "type": "struct",
+        "type_name": "cgroup_subtree_AIXCC_FUZZ_cgroup_subtree"
+      },
+      "name": "buf",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    }
+  ],
+  "name": "write$cgroup_subtree"
+}

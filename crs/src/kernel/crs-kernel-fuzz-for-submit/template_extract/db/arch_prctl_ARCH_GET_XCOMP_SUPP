@@ -1,0 +1,19 @@
+{
+  "args": [
+    {
+      "name": "code",
+      "size": 8,
+      "type": "const",
+      "value": 4129
+    },
+    {
+      "elem": {
+        "size": 8,
+        "type": "int"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "arch_prctl$ARCH_GET_XCOMP_SUPP"
+}

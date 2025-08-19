@@ -1,0 +1,41 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_fscontext",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 3
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer"
+      },
+      "name": "key",
+      "type": "ptr"
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer"
+      },
+      "name": "value",
+      "type": "ptr"
+    },
+    {
+      "name": "aux",
+      "resource_ctors": [],
+      "resource_type_name": "fd_dir",
+      "size": 4,
+      "type": "resource"
+    }
+  ],
+  "name": "fsconfig$FSCONFIG_SET_PATH"
+}

@@ -1,0 +1,25 @@
+{
+  "args": [
+    {
+      "name": "epfd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_epoll",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "op",
+      "size": 8,
+      "type": "const",
+      "value": 2
+    },
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    }
+  ],
+  "name": "epoll_ctl$EPOLL_CTL_DEL"
+}

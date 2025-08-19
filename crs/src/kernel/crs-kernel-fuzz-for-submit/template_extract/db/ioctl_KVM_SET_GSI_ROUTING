@@ -1,0 +1,185 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmvm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074310762
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "nr",
+            "offset": false,
+            "size": 4,
+            "sizeof": "entries",
+            "type": "len"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "gsi",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "type",
+                  "size": 4,
+                  "type": "flags",
+                  "values": [
+                    1,
+                    2,
+                    3,
+                    4
+                  ]
+                },
+                {
+                  "name": "flags",
+                  "size": 4,
+                  "type": "const",
+                  "value": 0
+                },
+                {
+                  "name": "pad",
+                  "size": 4,
+                  "type": "const",
+                  "value": 0
+                },
+                {
+                  "candidates": [
+                    {
+                      "fields": [
+                        {
+                          "name": "irqchip",
+                          "size": 4,
+                          "type": "int"
+                        },
+                        {
+                          "name": "pin",
+                          "size": 4,
+                          "type": "int"
+                        }
+                      ],
+                      "name": "irqchip",
+                      "size": 8,
+                      "type": "struct",
+                      "type_name": "kvm_irq_routing_irqchip_AIXCC_FUZZ_kvm_irq_routing_irqchip"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "address_lo",
+                          "size": 4,
+                          "type": "int"
+                        },
+                        {
+                          "name": "address_hi",
+                          "size": 4,
+                          "type": "int"
+                        },
+                        {
+                          "name": "data",
+                          "size": 4,
+                          "type": "int"
+                        },
+                        {
+                          "name": "devid",
+                          "size": 4,
+                          "type": "int"
+                        }
+                      ],
+                      "name": "msi",
+                      "size": 16,
+                      "type": "struct",
+                      "type_name": "kvm_irq_routing_msi_AIXCC_FUZZ_kvm_irq_routing_msi"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "indaddr",
+                          "size": 8,
+                          "type": "int"
+                        },
+                        {
+                          "name": "saddr",
+                          "size": 8,
+                          "type": "int"
+                        },
+                        {
+                          "name": "indoff",
+                          "size": 8,
+                          "type": "int"
+                        },
+                        {
+                          "name": "soff",
+                          "size": 4,
+                          "type": "int"
+                        },
+                        {
+                          "name": "aid",
+                          "size": 4,
+                          "type": "int"
+                        }
+                      ],
+                      "name": "adapter",
+                      "size": 32,
+                      "type": "struct",
+                      "type_name": "kvm_irq_routing_s390_adapter_AIXCC_FUZZ_kvm_irq_routing_s390_adapter"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "vcpu",
+                          "size": 4,
+                          "type": "int"
+                        },
+                        {
+                          "name": "sint",
+                          "size": 4,
+                          "type": "int"
+                        }
+                      ],
+                      "name": "sint",
+                      "size": 8,
+                      "type": "struct",
+                      "type_name": "kvm_irq_routing_hv_sint_AIXCC_FUZZ_kvm_irq_routing_hv_sint"
+                    }
+                  ],
+                  "name": "u",
+                  "size": 32,
+                  "type": "union",
+                  "type_name": "kvm_irq_routing_entry_u_AIXCC_FUZZ_kvm_irq_routing_entry_u"
+                }
+              ],
+              "size": 48,
+              "type": "struct",
+              "type_name": "kvm_irq_routing_entry_AIXCC_FUZZ_kvm_irq_routing_entry"
+            },
+            "name": "entries",
+            "type": "array"
+          }
+        ],
+        "type": "struct",
+        "type_name": "kvm_irq_routing_AIXCC_FUZZ_kvm_irq_routing"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_SET_GSI_ROUTING"
+}

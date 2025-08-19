@@ -1,0 +1,61 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "sock",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "level",
+      "size": 4,
+      "type": "const",
+      "value": 1
+    },
+    {
+      "name": "optname",
+      "size": 4,
+      "type": "flags",
+      "values": [
+        20,
+        21,
+        66,
+        67
+      ]
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "sec",
+            "resource_ctors": [],
+            "resource_type_name": "time_sec",
+            "size": 8,
+            "type": "resource"
+          },
+          {
+            "name": "usec",
+            "resource_ctors": [],
+            "resource_type_name": "time_usec",
+            "size": 8,
+            "type": "resource"
+          }
+        ],
+        "size": 16,
+        "type": "struct",
+        "type_name": "timeval_AIXCC_FUZZ_timeval"
+      },
+      "name": "optval",
+      "type": "ptr"
+    },
+    {
+      "name": "optlen",
+      "offset": false,
+      "size": 8,
+      "sizeof": "optval",
+      "type": "len"
+    }
+  ],
+  "name": "setsockopt$sock_timeval"
+}

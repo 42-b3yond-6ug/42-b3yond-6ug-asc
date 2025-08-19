@@ -1,0 +1,45 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "size": 8,
+      "type": "const",
+      "value": 18446744073709551516
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer",
+        "values": [
+          "/sys/kernel/mm/ksm/run\u0000",
+          "/proc/sys/vm/compact_memory\u0000",
+          "/proc/sys/vm/drop_caches\u0000",
+          "/proc/sys/net/ipv4/tcp_timestamps\u0000",
+          "/proc/sys/net/ipv4/tcp_sack\u0000",
+          "/proc/sys/net/ipv4/tcp_dsack\u0000",
+          "/proc/sys/net/ipv4/tcp_window_scaling\u0000",
+          "/proc/sys/net/ipv4/tcp_syncookies\u0000",
+          "/proc/sys/net/ipv4/tcp_recovery\u0000",
+          "/proc/sys/net/ipv4/tcp_mtu_probing\u0000",
+          "/proc/sys/net/ipv4/tcp_rfc1337\u0000",
+          "/proc/self/clear_refs\u0000"
+        ]
+      },
+      "name": "file",
+      "type": "ptr"
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "const",
+      "value": 1
+    },
+    {
+      "name": "mode",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    }
+  ],
+  "name": "openat$sysctl"
+}

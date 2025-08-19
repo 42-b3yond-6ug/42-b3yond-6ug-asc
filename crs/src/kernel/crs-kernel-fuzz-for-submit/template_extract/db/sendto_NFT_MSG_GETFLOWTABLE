@@ -1,0 +1,704 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 16
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 12
+            }
+          ],
+          "name": "socket$nl_netfilter"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 16
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 12
+            }
+          ],
+          "name": "socket$nl_netfilter"
+        }
+      ],
+      "resource_type_name": "sock_nl_netfilter",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "len",
+            "offset": false,
+            "size": 4,
+            "sizeof": "parent",
+            "type": "len"
+          },
+          {
+            "name": "type",
+            "size": 1,
+            "type": "const",
+            "value": 23
+          },
+          {
+            "name": "subsys",
+            "size": 1,
+            "type": "const",
+            "value": 10
+          },
+          {
+            "name": "flags",
+            "size": 2,
+            "type": "flags",
+            "values": [
+              3,
+              5,
+              257,
+              257,
+              513,
+              513,
+              769,
+              1025,
+              2049
+            ]
+          },
+          {
+            "name": "seq",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "pid",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "fields": [
+              {
+                "name": "nfgen_family",
+                "size": 1,
+                "type": "flags",
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  5,
+                  7,
+                  10
+                ]
+              },
+              {
+                "name": "version",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "res_id",
+                "size": 2,
+                "type": "int"
+              }
+            ],
+            "name": "hdr",
+            "size": 4,
+            "type": "struct",
+            "type_name": "nfgenmsg_AIXCC_FUZZ_nfgenmsg"
+          },
+          {
+            "elem": {
+              "candidates": [
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 1
+                    },
+                    {
+                      "name": "payload",
+                      "size": 5,
+                      "type": "buffer",
+                      "values": [
+                        "syz0\u0000",
+                        "syz1\u0000"
+                      ]
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    },
+                    {
+                      "name": "",
+                      "size": 3,
+                      "type": "const",
+                      "value": 0
+                    }
+                  ],
+                  "name": "NFTA_FLOWTABLE_TABLE",
+                  "size": 12,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NFTA_FLOWTABLE_TABLE__int16___string_nft_table_name__"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 2
+                    },
+                    {
+                      "name": "payload",
+                      "size": 5,
+                      "type": "buffer",
+                      "values": [
+                        "syz0\u0000",
+                        "syz1\u0000",
+                        "syz2\u0000"
+                      ]
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    },
+                    {
+                      "name": "",
+                      "size": 3,
+                      "type": "const",
+                      "value": 0
+                    }
+                  ],
+                  "name": "NFTA_FLOWTABLE_NAME",
+                  "size": 12,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NFTA_FLOWTABLE_NAME__int16___string_nft_flowtable_name__"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 1,
+                      "type": "const",
+                      "value": 3
+                    },
+                    {
+                      "name": "NLA_F_NET_BYTEORDER",
+                      "size": 0,
+                      "type": "const",
+                      "value": 0
+                    },
+                    {
+                      "name": "NLA_F_NESTED",
+                      "size": 1,
+                      "type": "const",
+                      "value": 1
+                    },
+                    {
+                      "elem": {
+                        "candidates": [
+                          {
+                            "fields": [
+                              {
+                                "name": "nla_len",
+                                "offset": true,
+                                "size": 2,
+                                "sizeof": "size",
+                                "type": "len"
+                              },
+                              {
+                                "name": "nla_type",
+                                "size": 1,
+                                "type": "const",
+                                "value": 1
+                              },
+                              {
+                                "name": "NLA_F_NET_BYTEORDER",
+                                "size": 0,
+                                "type": "const",
+                                "value": 1
+                              },
+                              {
+                                "name": "NLA_F_NESTED",
+                                "size": 1,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "payload",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "size",
+                                "size": 0,
+                                "type": "buffer"
+                              }
+                            ],
+                            "name": "NFTA_FLOWTABLE_HOOK_NUM",
+                            "size": 8,
+                            "type": "struct",
+                            "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_NFTA_FLOWTABLE_HOOK_NUM__int16_14___1__0__const_NF_NETDEV_INGRESS__int32be__"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "nla_len",
+                                "offset": true,
+                                "size": 2,
+                                "sizeof": "size",
+                                "type": "len"
+                              },
+                              {
+                                "name": "nla_type",
+                                "size": 1,
+                                "type": "const",
+                                "value": 2
+                              },
+                              {
+                                "name": "NLA_F_NET_BYTEORDER",
+                                "size": 0,
+                                "type": "const",
+                                "value": 1
+                              },
+                              {
+                                "name": "NLA_F_NESTED",
+                                "size": 1,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "payload",
+                                "size": 4,
+                                "type": "int"
+                              },
+                              {
+                                "name": "size",
+                                "size": 0,
+                                "type": "buffer"
+                              }
+                            ],
+                            "name": "NFTA_FLOWTABLE_HOOK_PRIORITY",
+                            "size": 8,
+                            "type": "struct",
+                            "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_NFTA_FLOWTABLE_HOOK_PRIORITY__int16_14___1__0__int32be_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "nla_len",
+                                "offset": true,
+                                "size": 2,
+                                "sizeof": "size",
+                                "type": "len"
+                              },
+                              {
+                                "name": "nla_type",
+                                "size": 1,
+                                "type": "const",
+                                "value": 3
+                              },
+                              {
+                                "name": "NLA_F_NET_BYTEORDER",
+                                "size": 0,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "NLA_F_NESTED",
+                                "size": 1,
+                                "type": "const",
+                                "value": 1
+                              },
+                              {
+                                "elem": {
+                                  "fields": [
+                                    {
+                                      "name": "nla_len",
+                                      "offset": true,
+                                      "size": 2,
+                                      "sizeof": "size",
+                                      "type": "len"
+                                    },
+                                    {
+                                      "name": "nla_type",
+                                      "size": 2,
+                                      "type": "const",
+                                      "value": 1
+                                    },
+                                    {
+                                      "name": "payload",
+                                      "size": 16,
+                                      "type": "buffer",
+                                      "values": [
+                                        "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "lo\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "tunl0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "gre0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "gretap0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "ip_vti0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "ip6_vti0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "sit0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "ip6tnl0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "ip6gre0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "ip6gretap0\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "bond0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "dummy0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "nr0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "rose0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "erspan0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "vlan0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "bridge0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "vcan0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "team0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "syz_tun\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "veth0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "veth1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "veth0_to_bridge\u0000",
+                                        "veth1_to_bridge\u0000",
+                                        "veth0_to_bond\u0000\u0000\u0000",
+                                        "veth1_to_bond\u0000\u0000\u0000",
+                                        "veth0_to_team\u0000\u0000\u0000",
+                                        "veth1_to_team\u0000\u0000\u0000",
+                                        "bridge_slave_0\u0000\u0000",
+                                        "bridge_slave_1\u0000\u0000",
+                                        "bond_slave_0\u0000\u0000\u0000\u0000",
+                                        "bond_slave_1\u0000\u0000\u0000\u0000",
+                                        "team_slave_0\u0000\u0000\u0000\u0000",
+                                        "team_slave_1\u0000\u0000\u0000\u0000",
+                                        "syzkaller0\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "syzkaller1\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "veth0_to_hsr\u0000\u0000\u0000\u0000",
+                                        "veth1_to_hsr\u0000\u0000\u0000\u0000",
+                                        "hsr0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "ip6erspan0\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "vxcan1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "caif0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "batadv0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "veth0_to_batadv\u0000",
+                                        "veth1_to_batadv\u0000",
+                                        "batadv_slave_0\u0000\u0000",
+                                        "batadv_slave_1\u0000\u0000",
+                                        "netdevsim0\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "netpci0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "nicvf0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "xfrm0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "veth0_virt_wifi\u0000",
+                                        "veth1_virt_wifi\u0000",
+                                        "virt_wifi0\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "veth0_vlan\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "veth1_vlan\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "vlan0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "vlan1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "macvlan0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "macvlan1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "ipvlan0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "ipvlan1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "veth0_macvtap\u0000\u0000\u0000",
+                                        "veth1_macvtap\u0000\u0000\u0000",
+                                        "macvtap0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "macsec0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "geneve0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "geneve1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "wg0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "wg1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "wg2\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "wlan0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "wlan1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "dvmrp0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "dvmrp1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "pimreg\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "pimreg0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "pimreg1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "pim6reg\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "pim6reg0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                        "pim6reg1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                      ]
+                                    },
+                                    {
+                                      "name": "size",
+                                      "size": 0,
+                                      "type": "buffer"
+                                    }
+                                  ],
+                                  "size": 20,
+                                  "type": "struct",
+                                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NFTA_DEVICE_NAME__int16___devname_"
+                                },
+                                "name": "payload",
+                                "type": "array"
+                              },
+                              {
+                                "name": "size",
+                                "size": 0,
+                                "type": "buffer"
+                              }
+                            ],
+                            "name": "NFTA_FLOWTABLE_HOOK_DEVS",
+                            "type": "struct",
+                            "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_NFTA_FLOWTABLE_HOOK_DEVS__int16_14___0__1__array_nlattr_NFTA_DEVICE_NAME__devname___"
+                          }
+                        ],
+                        "type": "union",
+                        "type_name": "nft_flowtable_hook_policy_AIXCC_FUZZ_nft_flowtable_hook_policy"
+                      },
+                      "name": "payload",
+                      "type": "array"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "NFTA_FLOWTABLE_HOOK",
+                  "type": "struct",
+                  "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_NFTA_FLOWTABLE_HOOK__int16_14___0__1__array_nft_flowtable_hook_policy__"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 1,
+                      "type": "const",
+                      "value": 5
+                    },
+                    {
+                      "name": "NLA_F_NET_BYTEORDER",
+                      "size": 0,
+                      "type": "const",
+                      "value": 1
+                    },
+                    {
+                      "name": "NLA_F_NESTED",
+                      "size": 1,
+                      "type": "const",
+                      "value": 0
+                    },
+                    {
+                      "name": "payload",
+                      "size": 8,
+                      "type": "int"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "NFTA_FLOWTABLE_HANDLE",
+                  "size": 12,
+                  "type": "struct",
+                  "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_NFTA_FLOWTABLE_HANDLE__int16_14___1__0__nft_handle_"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 1,
+                      "type": "const",
+                      "value": 7
+                    },
+                    {
+                      "name": "NLA_F_NET_BYTEORDER",
+                      "size": 0,
+                      "type": "const",
+                      "value": 1
+                    },
+                    {
+                      "name": "NLA_F_NESTED",
+                      "size": 1,
+                      "type": "const",
+                      "value": 0
+                    },
+                    {
+                      "name": "payload",
+                      "size": 4,
+                      "type": "flags"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "NFTA_FLOWTABLE_FLAGS",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_NFTA_FLOWTABLE_FLAGS__int16_14___1__0__flags_nf_flowtable_flags__int32be__"
+                }
+              ],
+              "type": "union",
+              "type_name": "nft_flowtable_policy_AIXCC_FUZZ_nft_flowtable_policy"
+            },
+            "name": "attrs",
+            "type": "array"
+          }
+        ],
+        "type": "struct",
+        "type_name": "netlink_msg_netfilter_tt_AIXCC_FUZZ_netlink_msg_netfilter_tt_NFNL_SUBSYS_NFTABLES__NFT_MSG_GETFLOWTABLE__array_nft_flowtable_policy__"
+      },
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    },
+    {
+      "name": "f",
+      "size": 8,
+      "type": "flags"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "nl_family",
+            "size": 2,
+            "type": "const",
+            "value": 16
+          },
+          {
+            "name": "nl_pad",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "nl_pid",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "nl_groups",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              64,
+              128,
+              256,
+              512,
+              1024,
+              2048,
+              4096,
+              8192,
+              16384,
+              32768,
+              65536,
+              131072,
+              262144,
+              524288,
+              1048576,
+              2097152,
+              4194304,
+              8388608,
+              16777216,
+              33554432,
+              67108864,
+              134217728,
+              268435456,
+              536870912,
+              1073741824,
+              2147483648
+            ]
+          }
+        ],
+        "size": 12,
+        "type": "struct",
+        "type_name": "sockaddr_nl_t_AIXCC_FUZZ_sockaddr_nl_t_AF_NETLINK__const_0__int32___flags_netlink_group_bitmap__int32__"
+      },
+      "name": "addr",
+      "type": "ptr"
+    },
+    {
+      "name": "addrlen",
+      "offset": false,
+      "size": 8,
+      "sizeof": "addr",
+      "type": "len"
+    }
+  ],
+  "name": "sendto$NFT_MSG_GETFLOWTABLE"
+}

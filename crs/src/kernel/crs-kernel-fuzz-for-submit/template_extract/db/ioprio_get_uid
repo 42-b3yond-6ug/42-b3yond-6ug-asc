@@ -1,0 +1,17 @@
+{
+  "args": [
+    {
+      "name": "which",
+      "size": 8,
+      "type": "flags"
+    },
+    {
+      "name": "who",
+      "resource_ctors": [],
+      "resource_type_name": "uid",
+      "size": 4,
+      "type": "resource"
+    }
+  ],
+  "name": "ioprio_get$uid"
+}

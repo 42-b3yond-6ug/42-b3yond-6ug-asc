@@ -1,0 +1,425 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 11,
+                "type": "buffer",
+                "values": [
+                  "/dev/cdrom\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$cdrom"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 11,
+                "type": "buffer",
+                "values": [
+                  "/dev/cdrom\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$cdrom"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 12,
+                "type": "buffer",
+                "values": [
+                  "/dev/cdrom1\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$cdrom1"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 12,
+                "type": "buffer",
+                "values": [
+                  "/dev/cdrom1\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$cdrom1"
+        }
+      ],
+      "resource_type_name": "fd_cdrom",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 21392
+    },
+    {
+      "elem": {
+        "candidates": [
+          {
+            "name": "type",
+            "size": 1,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              7,
+              8,
+              9,
+              10,
+              10
+            ]
+          },
+          {
+            "fields": [
+              {
+                "name": "type",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "agid",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "",
+                "size": 2,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "lsa",
+            "size": 4,
+            "type": "struct",
+            "type_name": "dvd_lu_send_agid_AIXCC_FUZZ_dvd_lu_send_agid"
+          },
+          {
+            "fields": [
+              {
+                "name": "type",
+                "size": 1,
+                "type": "const",
+                "value": 1
+              },
+              {
+                "name": "agid",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "chal",
+                "size": 10,
+                "type": "buffer"
+              }
+            ],
+            "name": "hsc",
+            "size": 12,
+            "type": "struct",
+            "type_name": "dvd_host_send_challenge_AIXCC_FUZZ_dvd_host_send_challenge"
+          },
+          {
+            "fields": [
+              {
+                "name": "type",
+                "size": 1,
+                "type": "flags"
+              },
+              {
+                "name": "agid",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "key",
+                "size": 5,
+                "type": "buffer"
+              },
+              {
+                "name": "",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "lsk",
+            "size": 8,
+            "type": "struct",
+            "type_name": "dvd_send_key_AIXCC_FUZZ_dvd_send_key"
+          },
+          {
+            "fields": [
+              {
+                "name": "type",
+                "size": 1,
+                "type": "const",
+                "value": 3
+              },
+              {
+                "name": "agid",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "chal",
+                "size": 10,
+                "type": "buffer"
+              }
+            ],
+            "name": "lsc",
+            "size": 12,
+            "type": "struct",
+            "type_name": "dvd_lu_send_challenge_AIXCC_FUZZ_dvd_lu_send_challenge"
+          },
+          {
+            "name": "hsk",
+            "size": 8,
+            "type": "struct",
+            "type_name": "dvd_send_key_AIXCC_FUZZ_dvd_send_key"
+          },
+          {
+            "fields": [
+              {
+                "name": "type",
+                "size": 1,
+                "type": "const",
+                "value": 7
+              },
+              {
+                "name": "agid",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "title_key",
+                "size": 5,
+                "type": "buffer"
+              },
+              {
+                "name": "",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "lba",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "cpm",
+                "size": 0,
+                "type": "int"
+              },
+              {
+                "name": "cp_sec",
+                "size": 0,
+                "type": "int"
+              },
+              {
+                "name": "cgms",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "",
+                "size": 3,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "lstk",
+            "size": 16,
+            "type": "struct",
+            "type_name": "dvd_lu_send_title_key_AIXCC_FUZZ_dvd_lu_send_title_key"
+          },
+          {
+            "fields": [
+              {
+                "name": "type",
+                "size": 1,
+                "type": "const",
+                "value": 8
+              },
+              {
+                "name": "agid",
+                "size": 0,
+                "type": "int"
+              },
+              {
+                "name": "asf",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "",
+                "size": 2,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "lsasf",
+            "size": 4,
+            "type": "struct",
+            "type_name": "dvd_lu_send_asf_AIXCC_FUZZ_dvd_lu_send_asf"
+          },
+          {
+            "fields": [
+              {
+                "name": "type",
+                "size": 1,
+                "type": "const",
+                "value": 11
+              },
+              {
+                "name": "pdrc",
+                "size": 1,
+                "type": "int"
+              }
+            ],
+            "name": "hrpcs",
+            "size": 2,
+            "type": "struct",
+            "type_name": "dvd_host_send_rpcstate_AIXCC_FUZZ_dvd_host_send_rpcstate"
+          },
+          {
+            "fields": [
+              {
+                "name": "type",
+                "size": 0,
+                "type": "int"
+              },
+              {
+                "name": "vra",
+                "size": 0,
+                "type": "int"
+              },
+              {
+                "name": "ucca",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "region_mask",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "rpc_scheme",
+                "size": 1,
+                "type": "int"
+              }
+            ],
+            "name": "lrpcs",
+            "size": 3,
+            "type": "struct",
+            "type_name": "dvd_lu_send_rpcstate_AIXCC_FUZZ_dvd_lu_send_rpcstate"
+          }
+        ],
+        "size": 16,
+        "type": "union",
+        "type_name": "dvd_authinfo_AIXCC_FUZZ_dvd_authinfo"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$DVD_AUTH"
+}

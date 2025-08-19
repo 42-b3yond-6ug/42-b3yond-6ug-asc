@@ -1,0 +1,39 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmcpu",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074835115
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "id",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "addr",
+            "size": 8,
+            "type": "int"
+          }
+        ],
+        "size": 16,
+        "type": "struct",
+        "type_name": "kvm_one_reg_AIXCC_FUZZ_kvm_one_reg"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_GET_ONE_REG"
+}

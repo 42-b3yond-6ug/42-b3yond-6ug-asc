@@ -1,0 +1,128 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 9,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/fd#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$floppy"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 9,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/fd#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$floppy"
+                }
+            ],
+            "resource_type_name": "fd_floppy",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 2150105623
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "write_errors",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "first_error_sector",
+                        "size": 8,
+                        "type": "int"
+                    },
+                    {
+                        "name": "first_error_generation",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "last_error_sector",
+                        "size": 8,
+                        "type": "int"
+                    },
+                    {
+                        "name": "lsat_error_generation",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "badness",
+                        "size": 4,
+                        "type": "int"
+                    }
+                ],
+                "size": 40,
+                "type": "struct",
+                "type_name": "floppy_write_errors_AIXCC_FUZZ_floppy_write_errors"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$FLOPPY_FDWERRORGET"
+}

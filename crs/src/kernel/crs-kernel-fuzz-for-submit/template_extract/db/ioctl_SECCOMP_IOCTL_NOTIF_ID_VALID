@@ -1,0 +1,28 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_seccomp",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074274562
+    },
+    {
+      "elem": {
+        "resource_ctors": [],
+        "resource_type_name": "seccomp_id",
+        "size": 8,
+        "type": "resource"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$SECCOMP_IOCTL_NOTIF_ID_VALID"
+}

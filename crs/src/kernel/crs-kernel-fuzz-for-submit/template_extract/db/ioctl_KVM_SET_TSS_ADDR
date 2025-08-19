@@ -1,0 +1,23 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmvm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 44615
+    },
+    {
+      "name": "arg",
+      "size": 8,
+      "type": "flags"
+    }
+  ],
+  "name": "ioctl$KVM_SET_TSS_ADDR"
+}

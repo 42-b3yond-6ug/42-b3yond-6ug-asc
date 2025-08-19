@@ -1,0 +1,17 @@
+{
+  "args": [
+    {
+      "name": "option",
+      "size": 8,
+      "type": "const",
+      "value": 53
+    },
+    {
+      "name": "arg2",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    }
+  ],
+  "name": "prctl$PR_SET_SPECULATION_CTRL"
+}

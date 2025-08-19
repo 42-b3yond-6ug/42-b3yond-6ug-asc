@@ -1,0 +1,134 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 21535
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "type",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "line",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "port",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "irq",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "xmit_fifo_size",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "custom_divisor",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "baud_base",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "close_delay",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "io_type",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "reserved_char",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "hub6",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "closing_wait",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "closing_wait2",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "size": -1,
+              "type": "buffer"
+            },
+            "name": "iomem_base",
+            "type": "ptr"
+          },
+          {
+            "name": "iomem_reg_shift",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "port_high",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "iomap_base",
+            "size": 8,
+            "type": "int"
+          }
+        ],
+        "size": 72,
+        "type": "struct",
+        "type_name": "serial_struct_AIXCC_FUZZ_serial_struct"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$TIOCSSERIAL"
+}

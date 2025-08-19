@@ -1,0 +1,368 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 29
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 2
+            }
+          ],
+          "name": "socket$can_bcm"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 29
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 2
+            }
+          ],
+          "name": "socket$can_bcm"
+        }
+      ],
+      "resource_type_name": "sock_can_bcm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "can_family",
+                  "size": 2,
+                  "type": "const",
+                  "value": 29
+                },
+                {
+                  "name": "",
+                  "size": 2,
+                  "type": "const",
+                  "value": 0
+                },
+                {
+                  "name": "can_ifindex",
+                  "resource_ctors": [],
+                  "resource_type_name": "ifindex_vcan",
+                  "size": 4,
+                  "type": "resource"
+                },
+                {
+                  "name": "rx_id",
+                  "size": 4,
+                  "type": "const",
+                  "value": 0
+                },
+                {
+                  "name": "tx_id",
+                  "size": 4,
+                  "type": "const",
+                  "value": 0
+                }
+              ],
+              "size": 16,
+              "type": "struct",
+              "type_name": "sockaddr_can_AIXCC_FUZZ_sockaddr_can"
+            },
+            "name": "addr",
+            "type": "ptr"
+          },
+          {
+            "name": "addrlen",
+            "offset": false,
+            "size": 4,
+            "sizeof": "addr",
+            "type": "len"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "elem": {
+                    "fields": [
+                      {
+                        "name": "opcode",
+                        "size": 4,
+                        "type": "flags",
+                        "values": [
+                          1,
+                          2,
+                          3,
+                          4,
+                          5,
+                          6,
+                          7
+                        ]
+                      },
+                      {
+                        "name": "flags",
+                        "size": 4,
+                        "type": "flags"
+                      },
+                      {
+                        "name": "count",
+                        "size": 4,
+                        "type": "int"
+                      },
+                      {
+                        "name": "",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "sec",
+                            "resource_ctors": [],
+                            "resource_type_name": "time_sec",
+                            "size": 8,
+                            "type": "resource"
+                          },
+                          {
+                            "name": "usec",
+                            "resource_ctors": [],
+                            "resource_type_name": "time_usec",
+                            "size": 8,
+                            "type": "resource"
+                          }
+                        ],
+                        "name": "ival1",
+                        "size": 16,
+                        "type": "struct",
+                        "type_name": "timeval_AIXCC_FUZZ_timeval"
+                      },
+                      {
+                        "name": "ival2",
+                        "size": 16,
+                        "type": "struct",
+                        "type_name": "timeval_AIXCC_FUZZ_timeval"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "id",
+                            "size": 0,
+                            "type": "int"
+                          },
+                          {
+                            "name": "err",
+                            "size": 0,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rtr",
+                            "size": 0,
+                            "type": "int"
+                          },
+                          {
+                            "name": "eff",
+                            "size": 4,
+                            "type": "int"
+                          }
+                        ],
+                        "name": "can_id",
+                        "size": 4,
+                        "type": "struct",
+                        "type_name": "canid_t_AIXCC_FUZZ_canid_t"
+                      },
+                      {
+                        "name": "nframes",
+                        "size": 4,
+                        "type": "const",
+                        "value": 1
+                      },
+                      {
+                        "candidates": [
+                          {
+                            "fields": [
+                              {
+                                "name": "can_id",
+                                "size": 4,
+                                "type": "struct",
+                                "type_name": "canid_t_AIXCC_FUZZ_canid_t"
+                              },
+                              {
+                                "name": "len",
+                                "size": 1,
+                                "type": "int"
+                              },
+                              {
+                                "name": "flags",
+                                "size": 1,
+                                "type": "flags"
+                              },
+                              {
+                                "name": "__res0",
+                                "size": 1,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "__res1",
+                                "size": 1,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "data",
+                                "size": 8,
+                                "type": "buffer"
+                              }
+                            ],
+                            "name": "can",
+                            "size": 16,
+                            "type": "struct",
+                            "type_name": "can_frame_t_AIXCC_FUZZ_can_frame_t_CAN_MAX_DLEN_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "can_id",
+                                "size": 4,
+                                "type": "struct",
+                                "type_name": "canid_t_AIXCC_FUZZ_canid_t"
+                              },
+                              {
+                                "name": "len",
+                                "size": 1,
+                                "type": "int"
+                              },
+                              {
+                                "name": "flags",
+                                "size": 1,
+                                "type": "flags"
+                              },
+                              {
+                                "name": "__res0",
+                                "size": 1,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "__res1",
+                                "size": 1,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "data",
+                                "size": 64,
+                                "type": "buffer"
+                              }
+                            ],
+                            "name": "canfd",
+                            "size": 72,
+                            "type": "struct",
+                            "type_name": "can_frame_t_AIXCC_FUZZ_can_frame_t_CANFD_MAX_DLEN_"
+                          }
+                        ],
+                        "name": "frames",
+                        "type": "union",
+                        "type_name": "can_raw_msg_AIXCC_FUZZ_can_raw_msg"
+                      }
+                    ],
+                    "type": "struct",
+                    "type_name": "can_bcm_msg_AIXCC_FUZZ_can_bcm_msg"
+                  },
+                  "name": "addr",
+                  "type": "ptr"
+                },
+                {
+                  "name": "len",
+                  "offset": false,
+                  "size": 8,
+                  "sizeof": "addr",
+                  "type": "len"
+                }
+              ],
+              "size": 16,
+              "type": "struct",
+              "type_name": "iovec_AIXCC_FUZZ_iovec_in__can_bcm_msg_"
+            },
+            "name": "vec",
+            "type": "ptr"
+          },
+          {
+            "name": "vlen",
+            "size": 8,
+            "type": "const",
+            "value": 1
+          },
+          {
+            "name": "ctrl",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "ctrllen",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "f",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 56,
+        "type": "struct",
+        "type_name": "msghdr_can_AIXCC_FUZZ_msghdr_can_can_bcm_msg_"
+      },
+      "name": "msg",
+      "type": "ptr"
+    },
+    {
+      "name": "f",
+      "size": 8,
+      "type": "flags"
+    }
+  ],
+  "name": "sendmsg$can_bcm"
+}

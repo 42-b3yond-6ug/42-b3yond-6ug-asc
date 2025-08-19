@@ -1,0 +1,36 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_fscontext",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 7
+    },
+    {
+      "name": "key",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "name": "value",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "name": "aux",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    }
+  ],
+  "name": "fsconfig$FSCONFIG_CMD_RECONFIGURE"
+}

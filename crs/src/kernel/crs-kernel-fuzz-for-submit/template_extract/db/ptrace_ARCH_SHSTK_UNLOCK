@@ -1,0 +1,29 @@
+{
+  "args": [
+    {
+      "name": "req",
+      "size": 8,
+      "type": "const",
+      "value": 30
+    },
+    {
+      "name": "pid",
+      "resource_ctors": [],
+      "resource_type_name": "pid",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "features",
+      "size": 8,
+      "type": "flags"
+    },
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 20484
+    }
+  ],
+  "name": "ptrace$ARCH_SHSTK_UNLOCK"
+}

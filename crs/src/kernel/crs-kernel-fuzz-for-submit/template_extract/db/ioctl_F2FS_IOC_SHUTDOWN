@@ -1,0 +1,33 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 2147768445
+    },
+    {
+      "elem": {
+        "size": 4,
+        "type": "flags",
+        "values": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "name": "args",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$F2FS_IOC_SHUTDOWN"
+}

@@ -1,0 +1,57 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "sock",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "level",
+      "size": 4,
+      "type": "const",
+      "value": 1
+    },
+    {
+      "name": "opt",
+      "size": 4,
+      "type": "const",
+      "value": 83
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "op",
+            "size": 4,
+            "type": "const",
+            "value": 256
+          },
+          {
+            "name": "version",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 8,
+        "type": "struct",
+        "type_name": "ip_set_req_version_AIXCC_FUZZ_ip_set_req_version"
+      },
+      "name": "val",
+      "type": "ptr"
+    },
+    {
+      "elem": {
+        "offset": false,
+        "size": 4,
+        "sizeof": "val",
+        "type": "len"
+      },
+      "name": "len",
+      "type": "ptr"
+    }
+  ],
+  "name": "getsockopt$IP_SET_OP_VERSION"
+}

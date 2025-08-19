@@ -1,0 +1,63 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmcpu",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1083223682
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "elem": {
+              "size": 8,
+              "type": "int"
+            },
+            "name": "gp",
+            "type": "array"
+          },
+          {
+            "name": "rip",
+            "size": 8,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              4,
+              4096,
+              8192,
+              12288,
+              16384,
+              20480,
+              24576,
+              53248,
+              61440,
+              65536,
+              1048576
+            ]
+          },
+          {
+            "name": "rflags",
+            "size": 8,
+            "type": "flags"
+          }
+        ],
+        "size": 144,
+        "type": "struct",
+        "type_name": "kvm_regs_AIXCC_FUZZ_kvm_regs"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_SET_REGS"
+}

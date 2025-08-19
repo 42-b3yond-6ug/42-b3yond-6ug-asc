@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package seedgen;
+
+option go_package = "BigBoss/internal/seedgen";
+
+service SeedGen {
+    rpc GenerateSeeds(SeedGenRequest) returns (SeedGenResponse);
+}
+
+message SeedGenRequest {
+    string cp = 1;
+    string harness_id = 2;
+}
+
+message SeedGenResponse {
+    bool success = 1;
+    string seed_path = 2;
+}

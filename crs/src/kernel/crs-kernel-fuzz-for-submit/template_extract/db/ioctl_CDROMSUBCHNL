@@ -1,0 +1,240 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 11,
+                "type": "buffer",
+                "values": [
+                  "/dev/cdrom\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$cdrom"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 11,
+                "type": "buffer",
+                "values": [
+                  "/dev/cdrom\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$cdrom"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 12,
+                "type": "buffer",
+                "values": [
+                  "/dev/cdrom1\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$cdrom1"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 12,
+                "type": "buffer",
+                "values": [
+                  "/dev/cdrom1\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$cdrom1"
+        }
+      ],
+      "resource_type_name": "fd_cdrom",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 21259
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "cdsc_format",
+            "size": 1,
+            "type": "flags"
+          },
+          {
+            "name": "cdsc_audiostatus",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "cdsc_adr",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "cdsc_ctrl",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "cdsc_trk",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "cdsc_ind",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "",
+            "size": 3,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "candidates": [
+              {
+                "fields": [
+                  {
+                    "name": "minute",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "second",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "frame",
+                    "size": 1,
+                    "type": "int"
+                  }
+                ],
+                "name": "msf",
+                "size": 3,
+                "type": "struct",
+                "type_name": "cdrom_msf0_AIXCC_FUZZ_cdrom_msf0"
+              },
+              {
+                "name": "lba",
+                "size": 4,
+                "type": "int"
+              }
+            ],
+            "name": "cdsc_absaddr",
+            "size": 4,
+            "type": "union",
+            "type_name": "cdrom_addr_AIXCC_FUZZ_cdrom_addr"
+          },
+          {
+            "name": "cdsc_reladdr",
+            "size": 4,
+            "type": "union",
+            "type_name": "cdrom_addr_AIXCC_FUZZ_cdrom_addr"
+          }
+        ],
+        "size": 16,
+        "type": "struct",
+        "type_name": "cdrom_subchnl_AIXCC_FUZZ_cdrom_subchnl"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$CDROMSUBCHNL"
+}

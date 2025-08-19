@@ -1,0 +1,44 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmcpu",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074835092
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "type",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "parm",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "parm64",
+            "size": 8,
+            "type": "int"
+          }
+        ],
+        "size": 16,
+        "type": "struct",
+        "type_name": "kvm_s390_interrupt_AIXCC_FUZZ_kvm_s390_interrupt"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_S390_INTERRUPT_CPU"
+}

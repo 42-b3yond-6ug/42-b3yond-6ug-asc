@@ -1,0 +1,44 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 2149094457
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "compat_flags",
+            "size": 8,
+            "type": "flags"
+          },
+          {
+            "name": "compat_ro_flags",
+            "size": 8,
+            "type": "flags"
+          },
+          {
+            "name": "incompat_flags",
+            "size": 8,
+            "type": "flags"
+          }
+        ],
+        "size": 24,
+        "type": "struct",
+        "type_name": "btrfs_ioctl_feature_flags_AIXCC_FUZZ_btrfs_ioctl_feature_flags"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$BTRFS_IOC_GET_FEATURES"
+}

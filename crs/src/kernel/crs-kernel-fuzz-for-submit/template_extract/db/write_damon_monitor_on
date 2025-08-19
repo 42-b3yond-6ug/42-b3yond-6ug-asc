@@ -1,0 +1,95 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 35,
+                "type": "buffer",
+                "values": [
+                  "/sys/kernel/debug/damon/monitor_on\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "flags"
+            }
+          ],
+          "name": "openat$damon_monitor_on"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 35,
+                "type": "buffer",
+                "values": [
+                  "/sys/kernel/debug/damon/monitor_on\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "flags"
+            }
+          ],
+          "name": "openat$damon_monitor_on"
+        }
+      ],
+      "resource_type_name": "fd_damon_monitor_on",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "size": 3,
+        "type": "buffer",
+        "values": [
+          "on\u0000"
+        ]
+      },
+      "name": "buf",
+      "type": "ptr"
+    },
+    {
+      "name": "count",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    }
+  ],
+  "name": "write$damon_monitor_on"
+}

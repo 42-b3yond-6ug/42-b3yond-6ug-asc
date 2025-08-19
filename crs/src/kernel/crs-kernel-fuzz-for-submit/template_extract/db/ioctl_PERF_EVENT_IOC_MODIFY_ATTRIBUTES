@@ -1,0 +1,413 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_perf",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074275339
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "type",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "name": "size",
+            "offset": false,
+            "size": 4,
+            "sizeof": "parent",
+            "type": "len"
+          },
+          {
+            "name": "config0",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "config1",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "config2",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "config3",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "config4",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "sample_freq",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "sample_type",
+            "size": 8,
+            "type": "flags"
+          },
+          {
+            "name": "read_format",
+            "size": 8,
+            "type": "flags"
+          },
+          {
+            "name": "disabled",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "inherit",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "pinned",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "exclusive",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "exclude_user",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "exclude_kernel",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "exclude_hv",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "exclude_idle",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "mmap",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "comm",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "freq",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "inherit_stat",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "enable_on_exec",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "task",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "watermark",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "precise_ip",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "mmap_data",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "sample_id_all",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "exclude_host",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "exclude_guest",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "exclude_callchain_kernel",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "exclude_callchain_user",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "mmap2",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "comm_exec",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "use_clockid",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "context_switch",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "write_backward",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "namespaces",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "ksymbol",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "bpf_event",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "aux_output",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "cgroup",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "text_poke",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "build_id",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "inherit_thread",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "remove_on_exec",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "sigtrap",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "__reserved_1",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "wakeup_events",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "bp_type",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "fields": [
+                  {
+                    "elem": {
+                      "size": 1,
+                      "type": "int"
+                    },
+                    "name": "bp_addr",
+                    "type": "ptr"
+                  },
+                  {
+                    "name": "bp_len",
+                    "size": 8,
+                    "type": "flags"
+                  }
+                ],
+                "name": "perf_bp",
+                "size": 16,
+                "type": "struct",
+                "type_name": "perf_bp_AIXCC_FUZZ_perf_bp"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "config1",
+                    "size": 8,
+                    "type": "int"
+                  },
+                  {
+                    "name": "config2",
+                    "size": 8,
+                    "type": "int"
+                  }
+                ],
+                "name": "perf_config_ext",
+                "size": 16,
+                "type": "struct",
+                "type_name": "perf_config_ext_AIXCC_FUZZ_perf_config_ext"
+              }
+            ],
+            "name": "bp_config",
+            "size": 16,
+            "type": "union",
+            "type_name": "perf_bp_config_AIXCC_FUZZ_perf_bp_config"
+          },
+          {
+            "name": "branch_sample_type",
+            "size": 8,
+            "type": "flags"
+          },
+          {
+            "name": "sample_regs_user",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "sample_stack_user",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "clockid",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "name": "sample_regs_intr",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "aux_watermark",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "sample_max_stack",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "__reserved_2",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "aux_sample_size",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "__reserved_3",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "sig_data",
+            "size": 8,
+            "type": "int"
+          }
+        ],
+        "size": 128,
+        "type": "struct",
+        "type_name": "perf_event_attr_AIXCC_FUZZ_perf_event_attr"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$PERF_EVENT_IOC_MODIFY_ATTRIBUTES"
+}

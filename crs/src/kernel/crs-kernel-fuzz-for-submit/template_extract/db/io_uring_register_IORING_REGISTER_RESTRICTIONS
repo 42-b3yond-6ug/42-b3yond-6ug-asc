@@ -1,0 +1,283 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_io_uring",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "opcode",
+      "size": 8,
+      "type": "const",
+      "value": 11
+    },
+    {
+      "elem": {
+        "elem": {
+          "candidates": [
+            {
+              "fields": [
+                {
+                  "name": "op",
+                  "size": 2,
+                  "type": "const",
+                  "value": 0
+                },
+                {
+                  "name": "oparg",
+                  "size": 1,
+                  "type": "flags",
+                  "values": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20,
+                    21,
+                    22,
+                    23,
+                    24,
+                    25
+                  ]
+                },
+                {
+                  "name": "resv",
+                  "size": 1,
+                  "type": "const",
+                  "value": 0
+                },
+                {
+                  "name": "resv2",
+                  "size": 12,
+                  "type": "buffer",
+                  "values": [
+                    "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                  ]
+                }
+              ],
+              "name": "ioring_restriction_register_op",
+              "size": 16,
+              "type": "struct",
+              "type_name": "io_uring_restriction_AIXCC_FUZZ_io_uring_restriction_IORING_RESTRICTION_REGISTER_OP__flags_io_uring_register_opcodes__int8__"
+            },
+            {
+              "fields": [
+                {
+                  "name": "op",
+                  "size": 2,
+                  "type": "const",
+                  "value": 1
+                },
+                {
+                  "name": "oparg",
+                  "size": 1,
+                  "type": "flags",
+                  "values": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20,
+                    21,
+                    22,
+                    23,
+                    24,
+                    25
+                  ]
+                },
+                {
+                  "name": "resv",
+                  "size": 1,
+                  "type": "const",
+                  "value": 0
+                },
+                {
+                  "name": "resv2",
+                  "size": 12,
+                  "type": "buffer",
+                  "values": [
+                    "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                  ]
+                }
+              ],
+              "name": "ioring_restriction_sqe_op",
+              "size": 16,
+              "type": "struct",
+              "type_name": "io_uring_restriction_AIXCC_FUZZ_io_uring_restriction_IORING_RESTRICTION_SQE_OP__flags_io_uring_register_opcodes__int8__"
+            },
+            {
+              "fields": [
+                {
+                  "name": "op",
+                  "size": 2,
+                  "type": "const",
+                  "value": 2
+                },
+                {
+                  "name": "oparg",
+                  "size": 1,
+                  "type": "flags",
+                  "values": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20,
+                    21,
+                    22,
+                    23,
+                    24,
+                    25
+                  ]
+                },
+                {
+                  "name": "resv",
+                  "size": 1,
+                  "type": "const",
+                  "value": 0
+                },
+                {
+                  "name": "resv2",
+                  "size": 12,
+                  "type": "buffer",
+                  "values": [
+                    "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                  ]
+                }
+              ],
+              "name": "ioring_restriction_sqe_flags_allowed",
+              "size": 16,
+              "type": "struct",
+              "type_name": "io_uring_restriction_AIXCC_FUZZ_io_uring_restriction_IORING_RESTRICTION_SQE_FLAGS_ALLOWED__flags_io_uring_register_opcodes__int8__"
+            },
+            {
+              "fields": [
+                {
+                  "name": "op",
+                  "size": 2,
+                  "type": "const",
+                  "value": 3
+                },
+                {
+                  "name": "oparg",
+                  "size": 1,
+                  "type": "flags",
+                  "values": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20,
+                    21,
+                    22,
+                    23,
+                    24,
+                    25
+                  ]
+                },
+                {
+                  "name": "resv",
+                  "size": 1,
+                  "type": "const",
+                  "value": 0
+                },
+                {
+                  "name": "resv2",
+                  "size": 12,
+                  "type": "buffer",
+                  "values": [
+                    "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                  ]
+                }
+              ],
+              "name": "ioring_restriction_sqe_flags_required",
+              "size": 16,
+              "type": "struct",
+              "type_name": "io_uring_restriction_AIXCC_FUZZ_io_uring_restriction_IORING_RESTRICTION_SQE_FLAGS_REQUIRED__flags_io_uring_register_opcodes__int8__"
+            }
+          ],
+          "size": 16,
+          "type": "union",
+          "type_name": "io_uring_restriction_st_AIXCC_FUZZ_io_uring_restriction_st"
+        },
+        "type": "array"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "nr_args",
+      "offset": false,
+      "size": 8,
+      "sizeof": "arg",
+      "type": "len"
+    }
+  ],
+  "name": "io_uring_register$IORING_REGISTER_RESTRICTIONS"
+}

@@ -1,0 +1,81 @@
+{
+  "args": [
+    {
+      "name": "req",
+      "size": 8,
+      "type": "const",
+      "value": 16905
+    },
+    {
+      "name": "pid",
+      "resource_ctors": [],
+      "resource_type_name": "pid",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "off",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "nr",
+            "offset": false,
+            "size": 4,
+            "sizeof": "syscall",
+            "type": "len"
+          }
+        ],
+        "size": 16,
+        "type": "struct",
+        "type_name": "ptrace_peeksiginfo_args_AIXCC_FUZZ_ptrace_peeksiginfo_args"
+      },
+      "name": "args",
+      "type": "ptr"
+    },
+    {
+      "elem": {
+        "elem": {
+          "fields": [
+            {
+              "name": "signo",
+              "size": 4,
+              "type": "int"
+            },
+            {
+              "name": "errno",
+              "size": 4,
+              "type": "int"
+            },
+            {
+              "name": "code",
+              "size": 4,
+              "type": "int"
+            },
+            {
+              "name": "",
+              "size": 116,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "size": 128,
+          "type": "struct",
+          "type_name": "siginfo_AIXCC_FUZZ_siginfo"
+        },
+        "type": "array"
+      },
+      "name": "data",
+      "type": "ptr"
+    }
+  ],
+  "name": "ptrace$peeksig"
+}

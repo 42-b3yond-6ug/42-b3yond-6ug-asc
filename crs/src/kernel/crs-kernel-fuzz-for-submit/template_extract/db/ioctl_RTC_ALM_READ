@@ -1,0 +1,202 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 10,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/rtc0\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "flags"
+                        },
+                        {
+                            "name": "mode",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "openat$rtc"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 10,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/rtc0\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "flags"
+                        },
+                        {
+                            "name": "mode",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "openat$rtc"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 10,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/rtc#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$rtc"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 10,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/rtc#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$rtc"
+                }
+            ],
+            "resource_type_name": "fd_rtc",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 2149871624
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "tm_sec",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "tm_min",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "tm_hour",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "tm_mday",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "tm_mon",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "tm_year",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "tm_wday",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "tm_yday",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "tm_isdst",
+                        "size": 4,
+                        "type": "flags",
+                        "values": [
+                            0,
+                            1,
+                            18446744073709551615
+                        ]
+                    }
+                ],
+                "size": 36,
+                "type": "struct",
+                "type_name": "rtc_time_AIXCC_FUZZ_rtc_time"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$RTC_ALM_READ"
+}

@@ -1,0 +1,44 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3222820985
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "start",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "len",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "minlen",
+            "size": 8,
+            "type": "int"
+          }
+        ],
+        "size": 24,
+        "type": "struct",
+        "type_name": "fstrim_range_AIXCC_FUZZ_fstrim_range"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$FITRIM"
+}

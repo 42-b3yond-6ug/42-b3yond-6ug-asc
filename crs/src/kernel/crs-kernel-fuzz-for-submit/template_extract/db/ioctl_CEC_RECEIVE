@@ -1,0 +1,162 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 10,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/cec#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$cec"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 10,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/cec#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$cec"
+                }
+            ],
+            "resource_type_name": "fd_cec",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 3224920326
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "tx_ts",
+                        "size": 8,
+                        "type": "int"
+                    },
+                    {
+                        "name": "rx_ts",
+                        "size": 8,
+                        "type": "int"
+                    },
+                    {
+                        "name": "len",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "timeout",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "sequence",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "flags",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "msg",
+                        "size": 16,
+                        "type": "buffer"
+                    },
+                    {
+                        "name": "reply",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "rx_status",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "tx_status",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "tx_arb_lost_cnt",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "tx_nack_cnt",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "tx_low_drive_cnt",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "tx_error_cnt",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "",
+                        "size": 1,
+                        "type": "const",
+                        "value": 0
+                    }
+                ],
+                "size": 56,
+                "type": "struct",
+                "type_name": "cec_msg_AIXCC_FUZZ_cec_msg"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$CEC_RECEIVE"
+}

@@ -1,0 +1,144 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 9,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/sg#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$sg"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 9,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/sg#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$sg"
+                }
+            ],
+            "resource_type_name": "fd_sg",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 3225948787
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "name",
+                        "size": 32,
+                        "type": "buffer",
+                        "values": [
+                            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                        ]
+                    },
+                    {
+                        "name": "act_mask",
+                        "size": 2,
+                        "type": "int"
+                    },
+                    {
+                        "name": "",
+                        "size": 2,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "buf_size",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "buf_nr",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "start_lba",
+                        "size": 8,
+                        "type": "int"
+                    },
+                    {
+                        "name": "end_lba",
+                        "size": 8,
+                        "type": "int"
+                    },
+                    {
+                        "name": "pid",
+                        "resource_ctors": [],
+                        "resource_type_name": "pid",
+                        "size": 4,
+                        "type": "resource"
+                    },
+                    {
+                        "name": "",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    }
+                ],
+                "size": 72,
+                "type": "struct",
+                "type_name": "blk_user_trace_setup_AIXCC_FUZZ_blk_user_trace_setup"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$SG_BLKTRACESETUP"
+}

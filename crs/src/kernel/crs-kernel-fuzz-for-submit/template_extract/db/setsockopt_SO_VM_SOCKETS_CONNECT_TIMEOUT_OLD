@@ -1,0 +1,103 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 40
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$vsock_stream"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 40
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$vsock_stream"
+        }
+      ],
+      "resource_type_name": "sock_vsock_stream",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "level",
+      "size": 4,
+      "type": "const",
+      "value": 40
+    },
+    {
+      "name": "opt",
+      "size": 4,
+      "type": "const",
+      "value": 6
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "sec",
+            "resource_ctors": [],
+            "resource_type_name": "time_sec",
+            "size": 8,
+            "type": "resource"
+          },
+          {
+            "name": "usec",
+            "resource_ctors": [],
+            "resource_type_name": "time_usec",
+            "size": 8,
+            "type": "resource"
+          }
+        ],
+        "size": 16,
+        "type": "struct",
+        "type_name": "timeval_AIXCC_FUZZ_timeval"
+      },
+      "name": "val",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "val",
+      "type": "len"
+    }
+  ],
+  "name": "setsockopt$SO_VM_SOCKETS_CONNECT_TIMEOUT_OLD"
+}

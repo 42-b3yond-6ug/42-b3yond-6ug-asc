@@ -1,0 +1,239 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 18,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/snd/pcmC#D#c\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$sndpcmc"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 18,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/snd/pcmC#D#c\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$sndpcmc"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 18,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/snd/pcmC#D#p\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$sndpcmp"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 18,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/snd/pcmC#D#p\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$sndpcmp"
+                }
+            ],
+            "resource_type_name": "fd_snd_dsp",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 3231203620
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "state",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "rsvd",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "trigger_tstamp_sec",
+                        "size": 8,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "trigger_tstamp_nsec",
+                        "size": 8,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "tstamp_sec",
+                        "size": 8,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "tstamp_nsec",
+                        "size": 8,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "appl_ptr",
+                        "size": 8,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "hw_ptr",
+                        "size": 8,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "delay",
+                        "size": 8,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "avail",
+                        "size": 8,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "avail_max",
+                        "size": 8,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "overrange",
+                        "size": 8,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "suspended_state",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "audio_tstamp_data",
+                        "size": 4,
+                        "type": "flags",
+                        "values": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5
+                        ]
+                    },
+                    {
+                        "name": "",
+                        "size": 56,
+                        "type": "const",
+                        "value": 0
+                    }
+                ],
+                "size": 152,
+                "type": "struct",
+                "type_name": "snd_pcm_status64_AIXCC_FUZZ_snd_pcm_status64"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$SNDRV_PCM_IOCTL_STATUS_EXT64"
+}

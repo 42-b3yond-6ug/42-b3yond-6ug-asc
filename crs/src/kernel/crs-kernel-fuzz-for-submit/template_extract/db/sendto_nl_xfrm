@@ -1,0 +1,4385 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 16
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 6
+            }
+          ],
+          "name": "socket$nl_xfrm"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 16
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 6
+            }
+          ],
+          "name": "socket$nl_xfrm"
+        }
+      ],
+      "resource_type_name": "sock_nl_xfrm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "candidates": [
+          {
+            "fields": [
+              {
+                "name": "len",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "type",
+                "size": 2,
+                "type": "const",
+                "value": 16
+              },
+              {
+                "name": "flags",
+                "size": 2,
+                "type": "flags",
+                "values": [
+                  1,
+                  2,
+                  4,
+                  8,
+                  16,
+                  32,
+                  256,
+                  256,
+                  512,
+                  512,
+                  768,
+                  1024,
+                  1024,
+                  2048
+                ]
+              },
+              {
+                "name": "seq",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "pid",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "fields": [
+                  {
+                    "fields": [
+                      {
+                        "candidates": [
+                          {
+                            "candidates": [
+                              {
+                                "name": "rand_addr",
+                                "size": 4,
+                                "type": "int"
+                              },
+                              {
+                                "name": "empty",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "a0",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 172
+                                  },
+                                  {
+                                    "name": "a1",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 20
+                                  },
+                                  {
+                                    "name": "a2",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 20
+                                  },
+                                  {
+                                    "name": "a3",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 170
+                                  }
+                                ],
+                                "name": "local",
+                                "size": 4,
+                                "type": "struct",
+                                "type_name": "ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_170__int8__"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "a0",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 172
+                                  },
+                                  {
+                                    "name": "a1",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 20
+                                  },
+                                  {
+                                    "name": "a2",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 20
+                                  },
+                                  {
+                                    "name": "a3",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 187
+                                  }
+                                ],
+                                "name": "remote",
+                                "size": 4,
+                                "type": "struct",
+                                "type_name": "ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_187__int8__"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "a0",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 172
+                                  },
+                                  {
+                                    "name": "a1",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 20
+                                  },
+                                  {
+                                    "name": "a2",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 20
+                                  },
+                                  {
+                                    "name": "a3",
+                                    "size": 1,
+                                    "type": "int"
+                                  }
+                                ],
+                                "name": "dev",
+                                "size": 4,
+                                "type": "struct",
+                                "type_name": "ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_netdev_addr_id_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "a0",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 172
+                                  },
+                                  {
+                                    "name": "a1",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 30
+                                  },
+                                  {
+                                    "name": "a2",
+                                    "size": 1,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "a3",
+                                    "size": 1,
+                                    "type": "proc"
+                                  }
+                                ],
+                                "name": "initdev",
+                                "size": 4,
+                                "type": "struct",
+                                "type_name": "ipv4_addr_initdev_AIXCC_FUZZ_ipv4_addr_initdev"
+                              },
+                              {
+                                "name": "loopback",
+                                "size": 4,
+                                "type": "const",
+                                "value": 2130706433
+                              },
+                              {
+                                "name": "multicast1",
+                                "size": 4,
+                                "type": "const",
+                                "value": 3758096385
+                              },
+                              {
+                                "name": "multicast2",
+                                "size": 4,
+                                "type": "const",
+                                "value": 3758096386
+                              },
+                              {
+                                "name": "broadcast",
+                                "size": 4,
+                                "type": "const",
+                                "value": 4294967295
+                              },
+                              {
+                                "name": "private",
+                                "size": 4,
+                                "type": "int"
+                              }
+                            ],
+                            "name": "in",
+                            "size": 4,
+                            "type": "union",
+                            "type_name": "ipv4_addr_AIXCC_FUZZ_ipv4_addr"
+                          },
+                          {
+                            "candidates": [
+                              {
+                                "name": "rand_addr",
+                                "size": 16,
+                                "type": "buffer",
+                                "values": [
+                                  " \u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  " \u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001",
+                                  " \u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0002"
+                                ]
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "a0",
+                                    "size": 16,
+                                    "type": "buffer",
+                                    "values": [
+                                      "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                    ]
+                                  }
+                                ],
+                                "name": "empty",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "ipv6_addr_empty_AIXCC_FUZZ_ipv6_addr_empty"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "a0",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 254
+                                  },
+                                  {
+                                    "name": "a1",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 128
+                                  },
+                                  {
+                                    "name": "a2",
+                                    "size": 13,
+                                    "type": "buffer",
+                                    "values": [
+                                      "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                    ]
+                                  },
+                                  {
+                                    "name": "a3",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 170
+                                  }
+                                ],
+                                "name": "local",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_const_0xaa__int8__"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "a0",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 254
+                                  },
+                                  {
+                                    "name": "a1",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 128
+                                  },
+                                  {
+                                    "name": "a2",
+                                    "size": 13,
+                                    "type": "buffer",
+                                    "values": [
+                                      "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                    ]
+                                  },
+                                  {
+                                    "name": "a3",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 187
+                                  }
+                                ],
+                                "name": "remote",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_const_0xbb__int8__"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "a0",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 254
+                                  },
+                                  {
+                                    "name": "a1",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 128
+                                  },
+                                  {
+                                    "name": "a2",
+                                    "size": 13,
+                                    "type": "buffer",
+                                    "values": [
+                                      "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                    ]
+                                  },
+                                  {
+                                    "name": "a3",
+                                    "size": 1,
+                                    "type": "int"
+                                  }
+                                ],
+                                "name": "dev",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_netdev_addr_id_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "a0",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 254
+                                  },
+                                  {
+                                    "name": "a1",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 136
+                                  },
+                                  {
+                                    "name": "a2",
+                                    "size": 12,
+                                    "type": "buffer",
+                                    "values": [
+                                      "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                    ]
+                                  },
+                                  {
+                                    "name": "a3",
+                                    "size": 1,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "a4",
+                                    "size": 1,
+                                    "type": "proc"
+                                  }
+                                ],
+                                "name": "initdev",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "ipv6_addr_initdev_AIXCC_FUZZ_ipv6_addr_initdev"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "a0",
+                                    "size": 8,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "a1",
+                                    "size": 8,
+                                    "type": "const",
+                                    "value": 1
+                                  }
+                                ],
+                                "name": "loopback",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "ipv6_addr_loopback_AIXCC_FUZZ_ipv6_addr_loopback"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "a0",
+                                    "size": 10,
+                                    "type": "buffer",
+                                    "values": [
+                                      "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                    ]
+                                  },
+                                  {
+                                    "name": "a1",
+                                    "size": 2,
+                                    "type": "buffer",
+                                    "values": [
+                                      "\ufffd\ufffd"
+                                    ]
+                                  },
+                                  {
+                                    "name": "a3",
+                                    "size": 4,
+                                    "type": "union",
+                                    "type_name": "ipv4_addr_AIXCC_FUZZ_ipv4_addr"
+                                  }
+                                ],
+                                "name": "ipv4",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "ipv6_addr_ipv4_AIXCC_FUZZ_ipv6_addr_ipv4"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "a0",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 255
+                                  },
+                                  {
+                                    "name": "a1",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "a2",
+                                    "size": 13,
+                                    "type": "buffer",
+                                    "values": [
+                                      "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                    ]
+                                  },
+                                  {
+                                    "name": "a3",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 1
+                                  }
+                                ],
+                                "name": "mcast1",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "ipv6_addr_multicast1_AIXCC_FUZZ_ipv6_addr_multicast1"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "a0",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 255
+                                  },
+                                  {
+                                    "name": "a1",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 2
+                                  },
+                                  {
+                                    "name": "a2",
+                                    "size": 13,
+                                    "type": "buffer",
+                                    "values": [
+                                      "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                    ]
+                                  },
+                                  {
+                                    "name": "a3",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 1
+                                  }
+                                ],
+                                "name": "mcast2",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "ipv6_addr_multicast2_AIXCC_FUZZ_ipv6_addr_multicast2"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "a0",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 252
+                                  },
+                                  {
+                                    "name": "a1",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "a2",
+                                    "size": 13,
+                                    "type": "buffer",
+                                    "values": [
+                                      "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                    ]
+                                  },
+                                  {
+                                    "name": "a3",
+                                    "size": 1,
+                                    "type": "int"
+                                  }
+                                ],
+                                "name": "private0",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_0_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "a0",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 252
+                                  },
+                                  {
+                                    "name": "a1",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "a2",
+                                    "size": 13,
+                                    "type": "buffer",
+                                    "values": [
+                                      "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                    ]
+                                  },
+                                  {
+                                    "name": "a3",
+                                    "size": 1,
+                                    "type": "int"
+                                  }
+                                ],
+                                "name": "private1",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_1_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "a0",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 252
+                                  },
+                                  {
+                                    "name": "a1",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 2
+                                  },
+                                  {
+                                    "name": "a2",
+                                    "size": 13,
+                                    "type": "buffer",
+                                    "values": [
+                                      "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                    ]
+                                  },
+                                  {
+                                    "name": "a3",
+                                    "size": 1,
+                                    "type": "int"
+                                  }
+                                ],
+                                "name": "private2",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_2_"
+                              }
+                            ],
+                            "name": "in6",
+                            "size": 16,
+                            "type": "union",
+                            "type_name": "ipv6_addr_AIXCC_FUZZ_ipv6_addr"
+                          }
+                        ],
+                        "name": "daddr",
+                        "size": 16,
+                        "type": "union",
+                        "type_name": "xfrm_address_t_AIXCC_FUZZ_xfrm_address_t"
+                      },
+                      {
+                        "name": "saddr",
+                        "size": 16,
+                        "type": "union",
+                        "type_name": "xfrm_address_t_AIXCC_FUZZ_xfrm_address_t"
+                      },
+                      {
+                        "name": "dport",
+                        "size": 2,
+                        "type": "int"
+                      },
+                      {
+                        "name": "dport_mask",
+                        "size": 2,
+                        "type": "int"
+                      },
+                      {
+                        "name": "sport",
+                        "size": 2,
+                        "type": "int"
+                      },
+                      {
+                        "name": "sport_mask",
+                        "size": 2,
+                        "type": "int"
+                      },
+                      {
+                        "name": "family",
+                        "size": 2,
+                        "type": "flags",
+                        "values": [
+                          2,
+                          10
+                        ]
+                      },
+                      {
+                        "name": "prefixlen_d",
+                        "size": 1,
+                        "type": "flags"
+                      },
+                      {
+                        "name": "prefixlen_s",
+                        "size": 1,
+                        "type": "flags"
+                      },
+                      {
+                        "name": "proto",
+                        "size": 1,
+                        "type": "flags",
+                        "values": [
+                          0,
+                          0,
+                          0,
+                          1,
+                          2,
+                          4,
+                          6,
+                          8,
+                          12,
+                          17,
+                          22,
+                          29,
+                          33,
+                          41,
+                          43,
+                          43,
+                          44,
+                          44,
+                          46,
+                          47,
+                          47,
+                          50,
+                          50,
+                          51,
+                          51,
+                          58,
+                          58,
+                          59,
+                          59,
+                          60,
+                          60,
+                          92,
+                          94,
+                          98,
+                          103,
+                          108,
+                          115,
+                          132,
+                          135,
+                          135,
+                          136,
+                          137,
+                          255
+                        ]
+                      },
+                      {
+                        "name": "",
+                        "size": 3,
+                        "type": "const",
+                        "value": 0
+                      },
+                      {
+                        "name": "ifindex",
+                        "resource_ctors": [],
+                        "resource_type_name": "ifindex",
+                        "size": 4,
+                        "type": "resource"
+                      },
+                      {
+                        "name": "user",
+                        "resource_ctors": [],
+                        "resource_type_name": "uid",
+                        "size": 4,
+                        "type": "resource"
+                      }
+                    ],
+                    "name": "sel",
+                    "size": 56,
+                    "type": "struct",
+                    "type_name": "xfrm_selector_AIXCC_FUZZ_xfrm_selector"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "daddr",
+                        "size": 16,
+                        "type": "union",
+                        "type_name": "xfrm_address_t_AIXCC_FUZZ_xfrm_address_t"
+                      },
+                      {
+                        "name": "spi",
+                        "size": 4,
+                        "type": "int"
+                      },
+                      {
+                        "name": "proto",
+                        "size": 1,
+                        "type": "flags",
+                        "values": [
+                          43,
+                          50,
+                          51,
+                          60,
+                          108,
+                          255
+                        ]
+                      },
+                      {
+                        "name": "",
+                        "size": 3,
+                        "type": "const",
+                        "value": 0
+                      }
+                    ],
+                    "name": "id",
+                    "size": 24,
+                    "type": "struct",
+                    "type_name": "xfrm_id_AIXCC_FUZZ_xfrm_id"
+                  },
+                  {
+                    "name": "saddr",
+                    "size": 16,
+                    "type": "union",
+                    "type_name": "xfrm_address_t_AIXCC_FUZZ_xfrm_address_t"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "soft_byte_limit",
+                        "size": 8,
+                        "type": "int"
+                      },
+                      {
+                        "name": "hard_byte_limit",
+                        "size": 8,
+                        "type": "int"
+                      },
+                      {
+                        "name": "soft_packet_limit",
+                        "size": 8,
+                        "type": "int"
+                      },
+                      {
+                        "name": "hard_packet_limit",
+                        "size": 8,
+                        "type": "int"
+                      },
+                      {
+                        "name": "soft_add_expires_seconds",
+                        "size": 8,
+                        "type": "int"
+                      },
+                      {
+                        "name": "hard_add_expires_seconds",
+                        "size": 8,
+                        "type": "int"
+                      },
+                      {
+                        "name": "soft_use_expires_seconds",
+                        "size": 8,
+                        "type": "int"
+                      },
+                      {
+                        "name": "hard_use_expires_seconds",
+                        "size": 8,
+                        "type": "int"
+                      }
+                    ],
+                    "name": "lft",
+                    "size": 64,
+                    "type": "struct",
+                    "type_name": "xfrm_lifetime_cfg_AIXCC_FUZZ_xfrm_lifetime_cfg"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "bytes",
+                        "size": 8,
+                        "type": "int"
+                      },
+                      {
+                        "name": "packets",
+                        "size": 8,
+                        "type": "int"
+                      },
+                      {
+                        "name": "add_time",
+                        "size": 8,
+                        "type": "int"
+                      },
+                      {
+                        "name": "use_time",
+                        "size": 8,
+                        "type": "int"
+                      }
+                    ],
+                    "name": "curlft",
+                    "size": 32,
+                    "type": "struct",
+                    "type_name": "xfrm_lifetime_cur_AIXCC_FUZZ_xfrm_lifetime_cur"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "replay_window",
+                        "size": 4,
+                        "type": "int"
+                      },
+                      {
+                        "name": "replay",
+                        "size": 4,
+                        "type": "int"
+                      },
+                      {
+                        "name": "integrity_failed",
+                        "size": 4,
+                        "type": "int"
+                      }
+                    ],
+                    "name": "stats",
+                    "size": 12,
+                    "type": "struct",
+                    "type_name": "xfrm_stats_AIXCC_FUZZ_xfrm_stats"
+                  },
+                  {
+                    "name": "seq",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "reqid",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "family",
+                    "size": 2,
+                    "type": "flags",
+                    "values": [
+                      2,
+                      10
+                    ]
+                  },
+                  {
+                    "name": "mode",
+                    "size": 1,
+                    "type": "flags",
+                    "values": [
+                      0,
+                      1,
+                      2,
+                      3,
+                      4
+                    ]
+                  },
+                  {
+                    "name": "replay_window",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "flags",
+                    "size": 1,
+                    "type": "flags"
+                  },
+                  {
+                    "name": "",
+                    "size": 7,
+                    "type": "const",
+                    "value": 0
+                  }
+                ],
+                "name": "payload",
+                "size": 224,
+                "type": "struct",
+                "type_name": "xfrm_usersa_info_AIXCC_FUZZ_xfrm_usersa_info"
+              },
+              {
+                "elem": {
+                  "candidates": [
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 6
+                        },
+                        {
+                          "name": "payload",
+                          "size": 224,
+                          "type": "struct",
+                          "type_name": "xfrm_usersa_info_AIXCC_FUZZ_xfrm_usersa_info"
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        }
+                      ],
+                      "name": "sa",
+                      "size": 228,
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_SA__int16___xfrm_usersa_info_"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 7
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "sel",
+                              "size": 56,
+                              "type": "struct",
+                              "type_name": "xfrm_selector_AIXCC_FUZZ_xfrm_selector"
+                            },
+                            {
+                              "name": "lft",
+                              "size": 64,
+                              "type": "struct",
+                              "type_name": "xfrm_lifetime_cfg_AIXCC_FUZZ_xfrm_lifetime_cfg"
+                            },
+                            {
+                              "name": "curlft",
+                              "size": 32,
+                              "type": "struct",
+                              "type_name": "xfrm_lifetime_cur_AIXCC_FUZZ_xfrm_lifetime_cur"
+                            },
+                            {
+                              "name": "priority",
+                              "size": 4,
+                              "type": "int"
+                            },
+                            {
+                              "name": "index",
+                              "size": 4,
+                              "type": "int"
+                            },
+                            {
+                              "name": "dir",
+                              "size": 1,
+                              "type": "flags",
+                              "values": [
+                                0,
+                                1,
+                                2
+                              ]
+                            },
+                            {
+                              "name": "action",
+                              "size": 1,
+                              "type": "flags",
+                              "values": [
+                                0,
+                                1
+                              ]
+                            },
+                            {
+                              "name": "flags",
+                              "size": 1,
+                              "type": "flags"
+                            },
+                            {
+                              "name": "share",
+                              "size": 1,
+                              "type": "flags",
+                              "values": [
+                                0,
+                                1,
+                                2,
+                                3
+                              ]
+                            },
+                            {
+                              "name": "",
+                              "size": 4,
+                              "type": "const",
+                              "value": 0
+                            }
+                          ],
+                          "name": "payload",
+                          "size": 168,
+                          "type": "struct",
+                          "type_name": "xfrm_userpolicy_info_AIXCC_FUZZ_xfrm_userpolicy_info"
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        }
+                      ],
+                      "name": "policy",
+                      "size": 172,
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_POLICY__int16___xfrm_userpolicy_info_"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 15
+                        },
+                        {
+                          "name": "payload",
+                          "size": 8,
+                          "type": "int"
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        }
+                      ],
+                      "name": "lastused",
+                      "size": 12,
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_LASTUSED__int16___int64_"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 20
+                        },
+                        {
+                          "fields": [
+                            {
+                              "fields": [
+                                {
+                                  "name": "name",
+                                  "size": 64,
+                                  "type": "buffer",
+                                  "values": [
+                                    "AUTOGENERATED\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                  ]
+                                }
+                              ],
+                              "name": "alg_name",
+                              "size": 64,
+                              "type": "struct",
+                              "type_name": "alg_hash_name_AIXCC_FUZZ_alg_hash_name"
+                            },
+                            {
+                              "name": "alg_key_len",
+                              "offset": false,
+                              "size": 4,
+                              "sizeof": "alg_key",
+                              "type": "len"
+                            },
+                            {
+                              "name": "alg_icv_len",
+                              "size": 4,
+                              "type": "flags",
+                              "values": [
+                                0,
+                                64,
+                                96,
+                                128,
+                                160,
+                                192,
+                                256,
+                                384,
+                                512
+                              ]
+                            },
+                            {
+                              "name": "alg_key",
+                              "size": -1,
+                              "type": "buffer"
+                            }
+                          ],
+                          "name": "payload",
+                          "type": "struct",
+                          "type_name": "xfrm_algo_auth_AIXCC_FUZZ_xfrm_algo_auth"
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        }
+                      ],
+                      "name": "algo_auth_trunc",
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_ALG_AUTH_TRUNC__int16___xfrm_algo_auth_"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 18
+                        },
+                        {
+                          "fields": [
+                            {
+                              "fields": [
+                                {
+                                  "name": "name",
+                                  "size": 64,
+                                  "type": "buffer",
+                                  "values": [
+                                    "AUTOGENERATED\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                  ]
+                                }
+                              ],
+                              "name": "alg_name",
+                              "size": 64,
+                              "type": "struct",
+                              "type_name": "alg_aead_name_AIXCC_FUZZ_alg_aead_name"
+                            },
+                            {
+                              "name": "alg_key_len",
+                              "offset": false,
+                              "size": 4,
+                              "sizeof": "alg_key",
+                              "type": "len"
+                            },
+                            {
+                              "name": "alg_icv_len",
+                              "size": 4,
+                              "type": "flags",
+                              "values": [
+                                0,
+                                64,
+                                96,
+                                128,
+                                160,
+                                192,
+                                256,
+                                384,
+                                512
+                              ]
+                            },
+                            {
+                              "name": "alg_key",
+                              "size": -1,
+                              "type": "buffer"
+                            }
+                          ],
+                          "name": "payload",
+                          "type": "struct",
+                          "type_name": "xfrm_algo_aead_AIXCC_FUZZ_xfrm_algo_aead"
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        }
+                      ],
+                      "name": "algo_aead",
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_ALG_AEAD__int16___xfrm_algo_aead_"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 1
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "alg_name",
+                              "size": 64,
+                              "type": "struct",
+                              "type_name": "alg_hash_name_AIXCC_FUZZ_alg_hash_name"
+                            },
+                            {
+                              "name": "alg_key_len",
+                              "offset": false,
+                              "size": 4,
+                              "sizeof": "alg_key",
+                              "type": "len"
+                            },
+                            {
+                              "name": "alg_key",
+                              "size": -1,
+                              "type": "buffer"
+                            }
+                          ],
+                          "name": "payload",
+                          "type": "struct",
+                          "type_name": "xfrm_algo_hash_AIXCC_FUZZ_xfrm_algo_hash"
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        }
+                      ],
+                      "name": "algo_auth",
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_ALG_AUTH__int16___xfrm_algo_hash_"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 2
+                        },
+                        {
+                          "fields": [
+                            {
+                              "fields": [
+                                {
+                                  "name": "name",
+                                  "size": 64,
+                                  "type": "buffer",
+                                  "values": [
+                                    "AUTOGENERATED\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                  ]
+                                }
+                              ],
+                              "name": "alg_name",
+                              "size": 64,
+                              "type": "struct",
+                              "type_name": "alg_skcipher_name_AIXCC_FUZZ_alg_skcipher_name"
+                            },
+                            {
+                              "name": "alg_key_len",
+                              "offset": false,
+                              "size": 4,
+                              "sizeof": "alg_key",
+                              "type": "len"
+                            },
+                            {
+                              "name": "alg_key",
+                              "size": -1,
+                              "type": "buffer"
+                            }
+                          ],
+                          "name": "payload",
+                          "type": "struct",
+                          "type_name": "xfrm_algo_skcipher_AIXCC_FUZZ_xfrm_algo_skcipher"
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        }
+                      ],
+                      "name": "algo_crypt",
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_ALG_CRYPT__int16___xfrm_algo_skcipher_"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 3
+                        },
+                        {
+                          "fields": [
+                            {
+                              "fields": [
+                                {
+                                  "name": "name",
+                                  "size": 64,
+                                  "type": "buffer",
+                                  "values": [
+                                    "deflate\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                    "lzs\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                    "lzjh\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                  ]
+                                }
+                              ],
+                              "name": "alg_name",
+                              "size": 64,
+                              "type": "struct",
+                              "type_name": "alg_compress_name_AIXCC_FUZZ_alg_compress_name"
+                            },
+                            {
+                              "name": "alg_key_len",
+                              "offset": false,
+                              "size": 4,
+                              "sizeof": "alg_key",
+                              "type": "len"
+                            },
+                            {
+                              "name": "alg_key",
+                              "size": -1,
+                              "type": "buffer"
+                            }
+                          ],
+                          "name": "payload",
+                          "type": "struct",
+                          "type_name": "xfrm_algo_compress_AIXCC_FUZZ_xfrm_algo_compress"
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        }
+                      ],
+                      "name": "algo_comp",
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_ALG_COMP__int16___xfrm_algo_compress_"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 13
+                        },
+                        {
+                          "name": "payload",
+                          "size": 16,
+                          "type": "union",
+                          "type_name": "xfrm_address_t_AIXCC_FUZZ_xfrm_address_t"
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        }
+                      ],
+                      "name": "srcaddr",
+                      "size": 20,
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_SRCADDR__int16___xfrm_address_t_"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 14
+                        },
+                        {
+                          "name": "payload",
+                          "size": 16,
+                          "type": "union",
+                          "type_name": "xfrm_address_t_AIXCC_FUZZ_xfrm_address_t"
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        }
+                      ],
+                      "name": "coaddr",
+                      "size": 20,
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_COADDR__int16___xfrm_address_t_"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 24
+                        },
+                        {
+                          "name": "payload",
+                          "size": 4,
+                          "type": "int"
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        }
+                      ],
+                      "name": "extra_flags",
+                      "size": 8,
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_SA_EXTRA_FLAGS__int16___int32_"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 22
+                        },
+                        {
+                          "name": "payload",
+                          "size": 4,
+                          "type": "int"
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        }
+                      ],
+                      "name": "tfcpad",
+                      "size": 8,
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_TFCPAD__int16___int32_"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 11
+                        },
+                        {
+                          "name": "payload",
+                          "size": 4,
+                          "type": "int"
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        }
+                      ],
+                      "name": "replay_thresh",
+                      "size": 8,
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_REPLAY_THRESH__int16___int32_"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 12
+                        },
+                        {
+                          "name": "payload",
+                          "size": 4,
+                          "type": "int"
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        }
+                      ],
+                      "name": "etimer_thresh",
+                      "size": 8,
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_ETIMER_THRESH__int16___int32_"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 4
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "encap_type",
+                              "size": 2,
+                              "type": "flags",
+                              "values": [
+                                0,
+                                1,
+                                2,
+                                3,
+                                18446744073709551613,
+                                18446744073709551614,
+                                18446744073709551615
+                              ]
+                            },
+                            {
+                              "name": "encap_sport",
+                              "size": 2,
+                              "type": "int"
+                            },
+                            {
+                              "name": "encap_dport",
+                              "size": 2,
+                              "type": "int"
+                            },
+                            {
+                              "name": "",
+                              "size": 2,
+                              "type": "const",
+                              "value": 0
+                            },
+                            {
+                              "name": "encap_oa",
+                              "size": 16,
+                              "type": "union",
+                              "type_name": "xfrm_address_t_AIXCC_FUZZ_xfrm_address_t"
+                            }
+                          ],
+                          "name": "payload",
+                          "size": 24,
+                          "type": "struct",
+                          "type_name": "xfrm_encap_tmpl_AIXCC_FUZZ_xfrm_encap_tmpl"
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        }
+                      ],
+                      "name": "encap",
+                      "size": 28,
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_ENCAP__int16___xfrm_encap_tmpl_"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 28
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "ifindex",
+                              "resource_ctors": [],
+                              "resource_type_name": "ifindex",
+                              "size": 4,
+                              "type": "resource"
+                            },
+                            {
+                              "name": "flags",
+                              "size": 1,
+                              "type": "flags"
+                            },
+                            {
+                              "name": "",
+                              "size": 3,
+                              "type": "const",
+                              "value": 0
+                            }
+                          ],
+                          "name": "payload",
+                          "size": 8,
+                          "type": "struct",
+                          "type_name": "xfrm_user_offload_AIXCC_FUZZ_xfrm_user_offload"
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        }
+                      ],
+                      "name": "offload",
+                      "size": 12,
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_OFFLOAD_DEV__int16___xfrm_user_offload_"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 8
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "len",
+                              "offset": false,
+                              "size": 2,
+                              "sizeof": "parent",
+                              "type": "len"
+                            },
+                            {
+                              "name": "exttype",
+                              "size": 2,
+                              "type": "const",
+                              "value": 8
+                            },
+                            {
+                              "name": "ctx_alg",
+                              "size": 1,
+                              "type": "flags"
+                            },
+                            {
+                              "name": "ctx_doi",
+                              "size": 1,
+                              "type": "int"
+                            },
+                            {
+                              "name": "ctx_len",
+                              "offset": false,
+                              "size": 2,
+                              "sizeof": "payload",
+                              "type": "len"
+                            },
+                            {
+                              "name": "payload",
+                              "size": -1,
+                              "type": "buffer"
+                            }
+                          ],
+                          "name": "payload",
+                          "type": "struct",
+                          "type_name": "xfrm_user_sec_ctx_AIXCC_FUZZ_xfrm_user_sec_ctx"
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        }
+                      ],
+                      "name": "sec_ctx",
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_SEC_CTX__int16___xfrm_user_sec_ctx_"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 9
+                        },
+                        {
+                          "name": "payload",
+                          "size": 32,
+                          "type": "struct",
+                          "type_name": "xfrm_lifetime_cur_AIXCC_FUZZ_xfrm_lifetime_cur"
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        }
+                      ],
+                      "name": "lifetime_val",
+                      "size": 36,
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_LTIME_VAL__int16___xfrm_lifetime_cur_"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 5
+                        },
+                        {
+                          "elem": {
+                            "fields": [
+                              {
+                                "name": "id",
+                                "size": 24,
+                                "type": "struct",
+                                "type_name": "xfrm_id_AIXCC_FUZZ_xfrm_id"
+                              },
+                              {
+                                "name": "family",
+                                "size": 2,
+                                "type": "flags",
+                                "values": [
+                                  2,
+                                  10
+                                ]
+                              },
+                              {
+                                "name": "",
+                                "size": 2,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "saddr",
+                                "size": 16,
+                                "type": "union",
+                                "type_name": "xfrm_address_t_AIXCC_FUZZ_xfrm_address_t"
+                              },
+                              {
+                                "name": "reqid",
+                                "size": 4,
+                                "type": "int"
+                              },
+                              {
+                                "name": "mode",
+                                "size": 1,
+                                "type": "flags",
+                                "values": [
+                                  0,
+                                  1,
+                                  2,
+                                  3,
+                                  4
+                                ]
+                              },
+                              {
+                                "name": "share",
+                                "size": 1,
+                                "type": "flags",
+                                "values": [
+                                  0,
+                                  1,
+                                  2,
+                                  3
+                                ]
+                              },
+                              {
+                                "name": "optional",
+                                "size": 1,
+                                "type": "int"
+                              },
+                              {
+                                "name": "",
+                                "size": 1,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "aalgos",
+                                "size": 4,
+                                "type": "int"
+                              },
+                              {
+                                "name": "ealgos",
+                                "size": 4,
+                                "type": "int"
+                              },
+                              {
+                                "name": "calgos",
+                                "size": 4,
+                                "type": "int"
+                              }
+                            ],
+                            "size": 64,
+                            "type": "struct",
+                            "type_name": "xfrm_user_tmpl_AIXCC_FUZZ_xfrm_user_tmpl"
+                          },
+                          "name": "payload",
+                          "type": "array"
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        }
+                      ],
+                      "name": "tmpl",
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_TMPL__int16___array_xfrm_user_tmpl__1_XFRM_MAX_DEPTH__"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 10
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "oseq",
+                              "size": 4,
+                              "type": "int"
+                            },
+                            {
+                              "name": "seq",
+                              "size": 4,
+                              "type": "int"
+                            },
+                            {
+                              "name": "bitmap",
+                              "size": 4,
+                              "type": "int"
+                            }
+                          ],
+                          "name": "payload",
+                          "size": 12,
+                          "type": "struct",
+                          "type_name": "xfrm_replay_state_AIXCC_FUZZ_xfrm_replay_state"
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        }
+                      ],
+                      "name": "replay_val",
+                      "size": 16,
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_REPLAY_VAL__int16___xfrm_replay_state_"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 23
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "bmp_len",
+                              "offset": false,
+                              "size": 4,
+                              "sizeof": "bmp",
+                              "type": "len"
+                            },
+                            {
+                              "name": "oseq",
+                              "size": 4,
+                              "type": "int"
+                            },
+                            {
+                              "name": "seq",
+                              "size": 4,
+                              "type": "int"
+                            },
+                            {
+                              "name": "oseq_hi",
+                              "size": 4,
+                              "type": "int"
+                            },
+                            {
+                              "name": "seq_hi",
+                              "size": 4,
+                              "type": "int"
+                            },
+                            {
+                              "name": "replay_window",
+                              "size": 4,
+                              "type": "int"
+                            },
+                            {
+                              "elem": {
+                                "size": 4,
+                                "type": "int"
+                              },
+                              "name": "bmp",
+                              "type": "array"
+                            }
+                          ],
+                          "name": "payload",
+                          "type": "struct",
+                          "type_name": "xfrm_replay_state_esn_AIXCC_FUZZ_xfrm_replay_state_esn"
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        }
+                      ],
+                      "name": "replay_esn_val",
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_REPLAY_ESN_VAL__int16___xfrm_replay_state_esn_"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 16
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "type",
+                              "size": 1,
+                              "type": "flags",
+                              "values": [
+                                0,
+                                1
+                              ]
+                            },
+                            {
+                              "name": "",
+                              "size": 1,
+                              "type": "const",
+                              "value": 0
+                            },
+                            {
+                              "name": "reserved1",
+                              "size": 2,
+                              "type": "const",
+                              "value": 0
+                            },
+                            {
+                              "name": "reserved2",
+                              "size": 1,
+                              "type": "const",
+                              "value": 0
+                            },
+                            {
+                              "name": "",
+                              "size": 1,
+                              "type": "const",
+                              "value": 0
+                            }
+                          ],
+                          "name": "payload",
+                          "size": 6,
+                          "type": "struct",
+                          "type_name": "xfrm_userpolicy_type_AIXCC_FUZZ_xfrm_userpolicy_type"
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        },
+                        {
+                          "name": "",
+                          "size": 2,
+                          "type": "const",
+                          "value": 0
+                        }
+                      ],
+                      "name": "policy_type",
+                      "size": 12,
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_POLICY_TYPE__int16___xfrm_userpolicy_type_"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 17
+                        },
+                        {
+                          "elem": {
+                            "fields": [
+                              {
+                                "name": "old_daddr",
+                                "size": 16,
+                                "type": "union",
+                                "type_name": "xfrm_address_t_AIXCC_FUZZ_xfrm_address_t"
+                              },
+                              {
+                                "name": "old_saddr",
+                                "size": 16,
+                                "type": "union",
+                                "type_name": "xfrm_address_t_AIXCC_FUZZ_xfrm_address_t"
+                              },
+                              {
+                                "name": "new_daddr",
+                                "size": 16,
+                                "type": "union",
+                                "type_name": "xfrm_address_t_AIXCC_FUZZ_xfrm_address_t"
+                              },
+                              {
+                                "name": "new_saddr",
+                                "size": 16,
+                                "type": "union",
+                                "type_name": "xfrm_address_t_AIXCC_FUZZ_xfrm_address_t"
+                              },
+                              {
+                                "name": "proto",
+                                "size": 1,
+                                "type": "flags",
+                                "values": [
+                                  43,
+                                  50,
+                                  51,
+                                  60,
+                                  108,
+                                  255
+                                ]
+                              },
+                              {
+                                "name": "mode",
+                                "size": 1,
+                                "type": "flags",
+                                "values": [
+                                  0,
+                                  1,
+                                  2,
+                                  3,
+                                  4
+                                ]
+                              },
+                              {
+                                "name": "reserved",
+                                "size": 2,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "reqid",
+                                "size": 4,
+                                "type": "int"
+                              },
+                              {
+                                "name": "old_family",
+                                "size": 2,
+                                "type": "flags",
+                                "values": [
+                                  2,
+                                  10
+                                ]
+                              },
+                              {
+                                "name": "new_family",
+                                "size": 2,
+                                "type": "flags",
+                                "values": [
+                                  2,
+                                  10
+                                ]
+                              }
+                            ],
+                            "size": 76,
+                            "type": "struct",
+                            "type_name": "xfrm_user_migrate_AIXCC_FUZZ_xfrm_user_migrate"
+                          },
+                          "name": "payload",
+                          "type": "array"
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        }
+                      ],
+                      "name": "migrate",
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_MIGRATE__int16___array_xfrm_user_migrate__1_XFRM_MAX_DEPTH__"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 19
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "local",
+                              "size": 16,
+                              "type": "union",
+                              "type_name": "xfrm_address_t_AIXCC_FUZZ_xfrm_address_t"
+                            },
+                            {
+                              "name": "remote",
+                              "size": 16,
+                              "type": "union",
+                              "type_name": "xfrm_address_t_AIXCC_FUZZ_xfrm_address_t"
+                            },
+                            {
+                              "name": "reserved",
+                              "size": 4,
+                              "type": "const",
+                              "value": 0
+                            },
+                            {
+                              "name": "family",
+                              "size": 2,
+                              "type": "flags",
+                              "values": [
+                                2,
+                                10
+                              ]
+                            },
+                            {
+                              "name": "",
+                              "size": 2,
+                              "type": "const",
+                              "value": 0
+                            }
+                          ],
+                          "name": "payload",
+                          "size": 40,
+                          "type": "struct",
+                          "type_name": "xfrm_user_kmaddress_AIXCC_FUZZ_xfrm_user_kmaddress"
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        }
+                      ],
+                      "name": "user_kmaddress",
+                      "size": 44,
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_KMADDRESS__int16___xfrm_user_kmaddress_"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 21
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "v",
+                              "size": 4,
+                              "type": "int"
+                            },
+                            {
+                              "name": "m",
+                              "size": 4,
+                              "type": "int"
+                            }
+                          ],
+                          "name": "payload",
+                          "size": 8,
+                          "type": "struct",
+                          "type_name": "xfrm_mark_AIXCC_FUZZ_xfrm_mark"
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        }
+                      ],
+                      "name": "mark",
+                      "size": 12,
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_MARK__int16___xfrm_mark_"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 25
+                        },
+                        {
+                          "name": "payload",
+                          "size": 1,
+                          "type": "flags",
+                          "values": [
+                            43,
+                            50,
+                            51,
+                            60,
+                            108,
+                            255
+                          ]
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        },
+                        {
+                          "name": "",
+                          "size": 3,
+                          "type": "const",
+                          "value": 0
+                        }
+                      ],
+                      "name": "proto",
+                      "size": 8,
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_PROTO__int16___flags_xfrm_proto__int8__"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 26
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "saddr",
+                              "size": 16,
+                              "type": "union",
+                              "type_name": "xfrm_address_t_AIXCC_FUZZ_xfrm_address_t"
+                            },
+                            {
+                              "name": "daddr",
+                              "size": 16,
+                              "type": "union",
+                              "type_name": "xfrm_address_t_AIXCC_FUZZ_xfrm_address_t"
+                            },
+                            {
+                              "name": "family",
+                              "size": 2,
+                              "type": "flags",
+                              "values": [
+                                2,
+                                10
+                              ]
+                            },
+                            {
+                              "name": "splen",
+                              "size": 1,
+                              "type": "int"
+                            },
+                            {
+                              "name": "dplen",
+                              "size": 1,
+                              "type": "int"
+                            }
+                          ],
+                          "name": "payload",
+                          "size": 36,
+                          "type": "struct",
+                          "type_name": "xfrm_address_filter_AIXCC_FUZZ_xfrm_address_filter"
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        }
+                      ],
+                      "name": "address_filter",
+                      "size": 40,
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_ADDRESS_FILTER__int16___xfrm_address_filter_"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 29
+                        },
+                        {
+                          "name": "payload",
+                          "size": 4,
+                          "type": "int"
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        }
+                      ],
+                      "name": "XFRMA_SET_MARK",
+                      "size": 8,
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_SET_MARK__int16___int32_"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 30
+                        },
+                        {
+                          "name": "payload",
+                          "size": 4,
+                          "type": "int"
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        }
+                      ],
+                      "name": "XFRMA_SET_MARK_MASK",
+                      "size": 8,
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_SET_MARK_MASK__int16___int32_"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 31
+                        },
+                        {
+                          "name": "payload",
+                          "size": 4,
+                          "type": "int"
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        }
+                      ],
+                      "name": "XFRMA_IF_ID",
+                      "size": 8,
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_IF_ID__int16___xfrm_if_id_"
+                    }
+                  ],
+                  "type": "union",
+                  "type_name": "xfrma_policy_AIXCC_FUZZ_xfrma_policy"
+                },
+                "name": "attrs",
+                "type": "array"
+              }
+            ],
+            "name": "newsa",
+            "type": "struct",
+            "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_const_XFRM_MSG_NEWSA__int16___xfrm_usersa_info__xfrma_policy_"
+          },
+          {
+            "fields": [
+              {
+                "name": "len",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "type",
+                "size": 2,
+                "type": "const",
+                "value": 26
+              },
+              {
+                "name": "flags",
+                "size": 2,
+                "type": "flags",
+                "values": [
+                  1,
+                  2,
+                  4,
+                  8,
+                  16,
+                  32,
+                  256,
+                  256,
+                  512,
+                  512,
+                  768,
+                  1024,
+                  1024,
+                  2048
+                ]
+              },
+              {
+                "name": "seq",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "pid",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "payload",
+                "size": 224,
+                "type": "struct",
+                "type_name": "xfrm_usersa_info_AIXCC_FUZZ_xfrm_usersa_info"
+              },
+              {
+                "elem": {
+                  "type": "union",
+                  "type_name": "xfrma_policy_AIXCC_FUZZ_xfrma_policy"
+                },
+                "name": "attrs",
+                "type": "array"
+              }
+            ],
+            "name": "updsa",
+            "type": "struct",
+            "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_const_XFRM_MSG_UPDSA__int16___xfrm_usersa_info__xfrma_policy_"
+          },
+          {
+            "fields": [
+              {
+                "name": "len",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "type",
+                "size": 2,
+                "type": "const",
+                "value": 17
+              },
+              {
+                "name": "flags",
+                "size": 2,
+                "type": "flags",
+                "values": [
+                  1,
+                  2,
+                  4,
+                  8,
+                  16,
+                  32,
+                  256,
+                  256,
+                  512,
+                  512,
+                  768,
+                  1024,
+                  1024,
+                  2048
+                ]
+              },
+              {
+                "name": "seq",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "pid",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "daddr",
+                    "size": 16,
+                    "type": "union",
+                    "type_name": "xfrm_address_t_AIXCC_FUZZ_xfrm_address_t"
+                  },
+                  {
+                    "name": "spi",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "family",
+                    "size": 2,
+                    "type": "flags",
+                    "values": [
+                      2,
+                      10
+                    ]
+                  },
+                  {
+                    "name": "proto",
+                    "size": 1,
+                    "type": "flags",
+                    "values": [
+                      43,
+                      50,
+                      51,
+                      60,
+                      108,
+                      255
+                    ]
+                  },
+                  {
+                    "name": "",
+                    "size": 1,
+                    "type": "const",
+                    "value": 0
+                  }
+                ],
+                "name": "payload",
+                "size": 24,
+                "type": "struct",
+                "type_name": "xfrm_usersa_id_AIXCC_FUZZ_xfrm_usersa_id"
+              },
+              {
+                "elem": {
+                  "type": "union",
+                  "type_name": "xfrma_policy_AIXCC_FUZZ_xfrma_policy"
+                },
+                "name": "attrs",
+                "type": "array"
+              }
+            ],
+            "name": "delsa",
+            "type": "struct",
+            "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_const_XFRM_MSG_DELSA__int16___xfrm_usersa_id__xfrma_policy_"
+          },
+          {
+            "fields": [
+              {
+                "name": "len",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "type",
+                "size": 2,
+                "type": "const",
+                "value": 18
+              },
+              {
+                "name": "flags",
+                "size": 2,
+                "type": "flags",
+                "values": [
+                  1,
+                  2,
+                  4,
+                  8,
+                  16,
+                  32,
+                  256,
+                  256,
+                  512,
+                  512,
+                  768,
+                  1024,
+                  1024,
+                  2048
+                ]
+              },
+              {
+                "name": "seq",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "pid",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "payload",
+                "size": 24,
+                "type": "struct",
+                "type_name": "xfrm_usersa_id_AIXCC_FUZZ_xfrm_usersa_id"
+              },
+              {
+                "elem": {
+                  "type": "union",
+                  "type_name": "xfrma_policy_AIXCC_FUZZ_xfrma_policy"
+                },
+                "name": "attrs",
+                "type": "array"
+              }
+            ],
+            "name": "getsa",
+            "type": "struct",
+            "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_const_XFRM_MSG_GETSA__int16___xfrm_usersa_id__xfrma_policy_"
+          },
+          {
+            "fields": [
+              {
+                "name": "len",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "type",
+                "size": 2,
+                "type": "const",
+                "value": 19
+              },
+              {
+                "name": "flags",
+                "size": 2,
+                "type": "flags",
+                "values": [
+                  1,
+                  2,
+                  4,
+                  8,
+                  16,
+                  32,
+                  256,
+                  256,
+                  512,
+                  512,
+                  768,
+                  1024,
+                  1024,
+                  2048
+                ]
+              },
+              {
+                "name": "seq",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "pid",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "payload",
+                "size": 168,
+                "type": "struct",
+                "type_name": "xfrm_userpolicy_info_AIXCC_FUZZ_xfrm_userpolicy_info"
+              },
+              {
+                "elem": {
+                  "type": "union",
+                  "type_name": "xfrma_policy_AIXCC_FUZZ_xfrma_policy"
+                },
+                "name": "attrs",
+                "type": "array"
+              }
+            ],
+            "name": "newpolicy",
+            "type": "struct",
+            "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_const_XFRM_MSG_NEWPOLICY__int16___xfrm_userpolicy_info__xfrma_policy_"
+          },
+          {
+            "fields": [
+              {
+                "name": "len",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "type",
+                "size": 2,
+                "type": "const",
+                "value": 25
+              },
+              {
+                "name": "flags",
+                "size": 2,
+                "type": "flags",
+                "values": [
+                  1,
+                  2,
+                  4,
+                  8,
+                  16,
+                  32,
+                  256,
+                  256,
+                  512,
+                  512,
+                  768,
+                  1024,
+                  1024,
+                  2048
+                ]
+              },
+              {
+                "name": "seq",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "pid",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "payload",
+                "size": 168,
+                "type": "struct",
+                "type_name": "xfrm_userpolicy_info_AIXCC_FUZZ_xfrm_userpolicy_info"
+              },
+              {
+                "elem": {
+                  "type": "union",
+                  "type_name": "xfrma_policy_AIXCC_FUZZ_xfrma_policy"
+                },
+                "name": "attrs",
+                "type": "array"
+              }
+            ],
+            "name": "updpolicy",
+            "type": "struct",
+            "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_const_XFRM_MSG_UPDPOLICY__int16___xfrm_userpolicy_info__xfrma_policy_"
+          },
+          {
+            "fields": [
+              {
+                "name": "len",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "type",
+                "size": 2,
+                "type": "const",
+                "value": 20
+              },
+              {
+                "name": "flags",
+                "size": 2,
+                "type": "flags",
+                "values": [
+                  1,
+                  2,
+                  4,
+                  8,
+                  16,
+                  32,
+                  256,
+                  256,
+                  512,
+                  512,
+                  768,
+                  1024,
+                  1024,
+                  2048
+                ]
+              },
+              {
+                "name": "seq",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "pid",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "sel",
+                    "size": 56,
+                    "type": "struct",
+                    "type_name": "xfrm_selector_AIXCC_FUZZ_xfrm_selector"
+                  },
+                  {
+                    "name": "index",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "dir",
+                    "size": 1,
+                    "type": "flags",
+                    "values": [
+                      0,
+                      1,
+                      2
+                    ]
+                  },
+                  {
+                    "name": "",
+                    "size": 3,
+                    "type": "const",
+                    "value": 0
+                  }
+                ],
+                "name": "payload",
+                "size": 64,
+                "type": "struct",
+                "type_name": "xfrm_userpolicy_id_AIXCC_FUZZ_xfrm_userpolicy_id"
+              },
+              {
+                "elem": {
+                  "type": "union",
+                  "type_name": "xfrma_policy_AIXCC_FUZZ_xfrma_policy"
+                },
+                "name": "attrs",
+                "type": "array"
+              }
+            ],
+            "name": "delpolicy",
+            "type": "struct",
+            "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_const_XFRM_MSG_DELPOLICY__int16___xfrm_userpolicy_id__xfrma_policy_"
+          },
+          {
+            "fields": [
+              {
+                "name": "len",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "type",
+                "size": 2,
+                "type": "const",
+                "value": 21
+              },
+              {
+                "name": "flags",
+                "size": 2,
+                "type": "flags",
+                "values": [
+                  1,
+                  2,
+                  4,
+                  8,
+                  16,
+                  32,
+                  256,
+                  256,
+                  512,
+                  512,
+                  768,
+                  1024,
+                  1024,
+                  2048
+                ]
+              },
+              {
+                "name": "seq",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "pid",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "payload",
+                "size": 64,
+                "type": "struct",
+                "type_name": "xfrm_userpolicy_id_AIXCC_FUZZ_xfrm_userpolicy_id"
+              },
+              {
+                "elem": {
+                  "type": "union",
+                  "type_name": "xfrma_policy_AIXCC_FUZZ_xfrma_policy"
+                },
+                "name": "attrs",
+                "type": "array"
+              }
+            ],
+            "name": "getpolicy",
+            "type": "struct",
+            "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_const_XFRM_MSG_GETPOLICY__int16___xfrm_userpolicy_id__xfrma_policy_"
+          },
+          {
+            "fields": [
+              {
+                "name": "len",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "type",
+                "size": 2,
+                "type": "const",
+                "value": 33
+              },
+              {
+                "name": "flags",
+                "size": 2,
+                "type": "flags",
+                "values": [
+                  1,
+                  2,
+                  4,
+                  8,
+                  16,
+                  32,
+                  256,
+                  256,
+                  512,
+                  512,
+                  768,
+                  1024,
+                  1024,
+                  2048
+                ]
+              },
+              {
+                "name": "seq",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "pid",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "payload",
+                "size": 64,
+                "type": "struct",
+                "type_name": "xfrm_userpolicy_id_AIXCC_FUZZ_xfrm_userpolicy_id"
+              },
+              {
+                "elem": {
+                  "type": "union",
+                  "type_name": "xfrma_policy_AIXCC_FUZZ_xfrma_policy"
+                },
+                "name": "attrs",
+                "type": "array"
+              }
+            ],
+            "name": "migrate",
+            "type": "struct",
+            "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_const_XFRM_MSG_MIGRATE__int16___xfrm_userpolicy_id__xfrma_policy_"
+          },
+          {
+            "fields": [
+              {
+                "name": "len",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "type",
+                "size": 2,
+                "type": "const",
+                "value": 22
+              },
+              {
+                "name": "flags",
+                "size": 2,
+                "type": "flags",
+                "values": [
+                  1,
+                  2,
+                  4,
+                  8,
+                  16,
+                  32,
+                  256,
+                  256,
+                  512,
+                  512,
+                  768,
+                  1024,
+                  1024,
+                  2048
+                ]
+              },
+              {
+                "name": "seq",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "pid",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "info",
+                    "size": 224,
+                    "type": "struct",
+                    "type_name": "xfrm_usersa_info_AIXCC_FUZZ_xfrm_usersa_info"
+                  },
+                  {
+                    "name": "min",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "max",
+                    "size": 4,
+                    "type": "int"
+                  }
+                ],
+                "name": "payload",
+                "size": 232,
+                "type": "struct",
+                "type_name": "xfrm_userspi_info_AIXCC_FUZZ_xfrm_userspi_info"
+              },
+              {
+                "elem": {
+                  "type": "union",
+                  "type_name": "xfrma_policy_AIXCC_FUZZ_xfrma_policy"
+                },
+                "name": "attrs",
+                "type": "array"
+              }
+            ],
+            "name": "allocspi",
+            "type": "struct",
+            "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_const_XFRM_MSG_ALLOCSPI__int16___xfrm_userspi_info__xfrma_policy_"
+          },
+          {
+            "fields": [
+              {
+                "name": "len",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "type",
+                "size": 2,
+                "type": "const",
+                "value": 23
+              },
+              {
+                "name": "flags",
+                "size": 2,
+                "type": "flags",
+                "values": [
+                  1,
+                  2,
+                  4,
+                  8,
+                  16,
+                  32,
+                  256,
+                  256,
+                  512,
+                  512,
+                  768,
+                  1024,
+                  1024,
+                  2048
+                ]
+              },
+              {
+                "name": "seq",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "pid",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "id",
+                    "size": 24,
+                    "type": "struct",
+                    "type_name": "xfrm_id_AIXCC_FUZZ_xfrm_id"
+                  },
+                  {
+                    "name": "saddr",
+                    "size": 16,
+                    "type": "union",
+                    "type_name": "xfrm_address_t_AIXCC_FUZZ_xfrm_address_t"
+                  },
+                  {
+                    "name": "sel",
+                    "size": 56,
+                    "type": "struct",
+                    "type_name": "xfrm_selector_AIXCC_FUZZ_xfrm_selector"
+                  },
+                  {
+                    "name": "policy",
+                    "size": 168,
+                    "type": "struct",
+                    "type_name": "xfrm_userpolicy_info_AIXCC_FUZZ_xfrm_userpolicy_info"
+                  },
+                  {
+                    "name": "aalgos",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "ealgos",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "calgo",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "seq",
+                    "size": 4,
+                    "type": "int"
+                  }
+                ],
+                "name": "payload",
+                "size": 280,
+                "type": "struct",
+                "type_name": "xfrm_user_acquire_AIXCC_FUZZ_xfrm_user_acquire"
+              },
+              {
+                "elem": {
+                  "type": "union",
+                  "type_name": "xfrma_policy_AIXCC_FUZZ_xfrma_policy"
+                },
+                "name": "attrs",
+                "type": "array"
+              }
+            ],
+            "name": "acquire",
+            "type": "struct",
+            "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_const_XFRM_MSG_ACQUIRE__int16___xfrm_user_acquire__xfrma_policy_"
+          },
+          {
+            "fields": [
+              {
+                "name": "len",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "type",
+                "size": 2,
+                "type": "const",
+                "value": 24
+              },
+              {
+                "name": "flags",
+                "size": 2,
+                "type": "flags",
+                "values": [
+                  1,
+                  2,
+                  4,
+                  8,
+                  16,
+                  32,
+                  256,
+                  256,
+                  512,
+                  512,
+                  768,
+                  1024,
+                  1024,
+                  2048
+                ]
+              },
+              {
+                "name": "seq",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "pid",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "state",
+                    "size": 224,
+                    "type": "struct",
+                    "type_name": "xfrm_usersa_info_AIXCC_FUZZ_xfrm_usersa_info"
+                  },
+                  {
+                    "name": "hard",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "",
+                    "size": 7,
+                    "type": "const",
+                    "value": 0
+                  }
+                ],
+                "name": "payload",
+                "size": 232,
+                "type": "struct",
+                "type_name": "xfrm_user_expire_AIXCC_FUZZ_xfrm_user_expire"
+              },
+              {
+                "elem": {
+                  "type": "union",
+                  "type_name": "xfrma_policy_AIXCC_FUZZ_xfrma_policy"
+                },
+                "name": "attrs",
+                "type": "array"
+              }
+            ],
+            "name": "expire",
+            "type": "struct",
+            "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_const_XFRM_MSG_EXPIRE__int16___xfrm_user_expire__xfrma_policy_"
+          },
+          {
+            "fields": [
+              {
+                "name": "len",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "type",
+                "size": 2,
+                "type": "const",
+                "value": 27
+              },
+              {
+                "name": "flags",
+                "size": 2,
+                "type": "flags",
+                "values": [
+                  1,
+                  2,
+                  4,
+                  8,
+                  16,
+                  32,
+                  256,
+                  256,
+                  512,
+                  512,
+                  768,
+                  1024,
+                  1024,
+                  2048
+                ]
+              },
+              {
+                "name": "seq",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "pid",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "pol",
+                    "size": 168,
+                    "type": "struct",
+                    "type_name": "xfrm_userpolicy_info_AIXCC_FUZZ_xfrm_userpolicy_info"
+                  },
+                  {
+                    "name": "hard",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "",
+                    "size": 7,
+                    "type": "const",
+                    "value": 0
+                  }
+                ],
+                "name": "payload",
+                "size": 176,
+                "type": "struct",
+                "type_name": "xfrm_user_polexpire_AIXCC_FUZZ_xfrm_user_polexpire"
+              },
+              {
+                "elem": {
+                  "type": "union",
+                  "type_name": "xfrma_policy_AIXCC_FUZZ_xfrma_policy"
+                },
+                "name": "attrs",
+                "type": "array"
+              }
+            ],
+            "name": "polexpire",
+            "type": "struct",
+            "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_const_XFRM_MSG_POLEXPIRE__int16___xfrm_user_polexpire__xfrma_policy_"
+          },
+          {
+            "fields": [
+              {
+                "name": "len",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "type",
+                "size": 2,
+                "type": "const",
+                "value": 28
+              },
+              {
+                "name": "flags",
+                "size": 2,
+                "type": "flags",
+                "values": [
+                  1,
+                  2,
+                  4,
+                  8,
+                  16,
+                  32,
+                  256,
+                  256,
+                  512,
+                  512,
+                  768,
+                  1024,
+                  1024,
+                  2048
+                ]
+              },
+              {
+                "name": "seq",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "pid",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "proto",
+                    "size": 1,
+                    "type": "flags",
+                    "values": [
+                      43,
+                      50,
+                      51,
+                      60,
+                      108,
+                      255
+                    ]
+                  }
+                ],
+                "name": "payload",
+                "size": 1,
+                "type": "struct",
+                "type_name": "xfrm_usersa_flush_AIXCC_FUZZ_xfrm_usersa_flush"
+              },
+              {
+                "elem": {
+                  "type": "union",
+                  "type_name": "xfrma_policy_AIXCC_FUZZ_xfrma_policy"
+                },
+                "name": "attrs",
+                "type": "array"
+              }
+            ],
+            "name": "flushsa",
+            "type": "struct",
+            "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_const_XFRM_MSG_FLUSHSA__int16___xfrm_usersa_flush__xfrma_policy_"
+          },
+          {
+            "fields": [
+              {
+                "name": "len",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "type",
+                "size": 2,
+                "type": "const",
+                "value": 32
+              },
+              {
+                "name": "flags",
+                "size": 2,
+                "type": "flags",
+                "values": [
+                  1,
+                  2,
+                  4,
+                  8,
+                  16,
+                  32,
+                  256,
+                  256,
+                  512,
+                  512,
+                  768,
+                  1024,
+                  1024,
+                  2048
+                ]
+              },
+              {
+                "name": "seq",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "pid",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "proto",
+                    "size": 1,
+                    "type": "flags",
+                    "values": [
+                      43,
+                      50,
+                      51,
+                      60,
+                      108,
+                      255
+                    ]
+                  },
+                  {
+                    "name": "",
+                    "size": 3,
+                    "type": "const",
+                    "value": 0
+                  },
+                  {
+                    "name": "sel",
+                    "size": 56,
+                    "type": "struct",
+                    "type_name": "xfrm_selector_AIXCC_FUZZ_xfrm_selector"
+                  }
+                ],
+                "name": "payload",
+                "size": 60,
+                "type": "struct",
+                "type_name": "xfrm_user_report_AIXCC_FUZZ_xfrm_user_report"
+              },
+              {
+                "elem": {
+                  "type": "union",
+                  "type_name": "xfrma_policy_AIXCC_FUZZ_xfrma_policy"
+                },
+                "name": "attrs",
+                "type": "array"
+              }
+            ],
+            "name": "report",
+            "type": "struct",
+            "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_const_XFRM_MSG_REPORT__int16___xfrm_user_report__xfrma_policy_"
+          },
+          {
+            "fields": [
+              {
+                "name": "len",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "type",
+                "size": 2,
+                "type": "const",
+                "value": 29
+              },
+              {
+                "name": "flags",
+                "size": 2,
+                "type": "flags",
+                "values": [
+                  1,
+                  2,
+                  4,
+                  8,
+                  16,
+                  32,
+                  256,
+                  256,
+                  512,
+                  512,
+                  768,
+                  1024,
+                  1024,
+                  2048
+                ]
+              },
+              {
+                "name": "seq",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "pid",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "payload",
+                "size": 0,
+                "type": "buffer"
+              },
+              {
+                "elem": {
+                  "type": "union",
+                  "type_name": "xfrma_policy_AIXCC_FUZZ_xfrma_policy"
+                },
+                "name": "attrs",
+                "type": "array"
+              }
+            ],
+            "name": "flushpolicy",
+            "type": "struct",
+            "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_const_XFRM_MSG_FLUSHPOLICY__int16___void__xfrma_policy_"
+          },
+          {
+            "fields": [
+              {
+                "name": "len",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "type",
+                "size": 2,
+                "type": "const",
+                "value": 30
+              },
+              {
+                "name": "flags",
+                "size": 2,
+                "type": "flags",
+                "values": [
+                  1,
+                  2,
+                  4,
+                  8,
+                  16,
+                  32,
+                  256,
+                  256,
+                  512,
+                  512,
+                  768,
+                  1024,
+                  1024,
+                  2048
+                ]
+              },
+              {
+                "name": "seq",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "pid",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "sa_id",
+                    "size": 24,
+                    "type": "struct",
+                    "type_name": "xfrm_usersa_id_AIXCC_FUZZ_xfrm_usersa_id"
+                  },
+                  {
+                    "name": "saddr",
+                    "size": 16,
+                    "type": "union",
+                    "type_name": "xfrm_address_t_AIXCC_FUZZ_xfrm_address_t"
+                  },
+                  {
+                    "name": "flags",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "reqid",
+                    "size": 4,
+                    "type": "int"
+                  }
+                ],
+                "name": "payload",
+                "size": 48,
+                "type": "struct",
+                "type_name": "xfrm_aevent_id_AIXCC_FUZZ_xfrm_aevent_id"
+              },
+              {
+                "elem": {
+                  "type": "union",
+                  "type_name": "xfrma_policy_AIXCC_FUZZ_xfrma_policy"
+                },
+                "name": "attrs",
+                "type": "array"
+              }
+            ],
+            "name": "newae",
+            "type": "struct",
+            "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_const_XFRM_MSG_NEWAE__int16___xfrm_aevent_id__xfrma_policy_"
+          },
+          {
+            "fields": [
+              {
+                "name": "len",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "type",
+                "size": 2,
+                "type": "const",
+                "value": 31
+              },
+              {
+                "name": "flags",
+                "size": 2,
+                "type": "flags",
+                "values": [
+                  1,
+                  2,
+                  4,
+                  8,
+                  16,
+                  32,
+                  256,
+                  256,
+                  512,
+                  512,
+                  768,
+                  1024,
+                  1024,
+                  2048
+                ]
+              },
+              {
+                "name": "seq",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "pid",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "payload",
+                "size": 48,
+                "type": "struct",
+                "type_name": "xfrm_aevent_id_AIXCC_FUZZ_xfrm_aevent_id"
+              },
+              {
+                "elem": {
+                  "type": "union",
+                  "type_name": "xfrma_policy_AIXCC_FUZZ_xfrma_policy"
+                },
+                "name": "attrs",
+                "type": "array"
+              }
+            ],
+            "name": "getae",
+            "type": "struct",
+            "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_const_XFRM_MSG_GETAE__int16___xfrm_aevent_id__xfrma_policy_"
+          },
+          {
+            "fields": [
+              {
+                "name": "len",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "type",
+                "size": 2,
+                "type": "const",
+                "value": 35
+              },
+              {
+                "name": "flags",
+                "size": 2,
+                "type": "flags",
+                "values": [
+                  1,
+                  2,
+                  4,
+                  8,
+                  16,
+                  32,
+                  256,
+                  256,
+                  512,
+                  512,
+                  768,
+                  1024,
+                  1024,
+                  2048
+                ]
+              },
+              {
+                "name": "seq",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "pid",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "payload",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "elem": {
+                  "type": "union",
+                  "type_name": "xfrma_policy_AIXCC_FUZZ_xfrma_policy"
+                },
+                "name": "attrs",
+                "type": "array"
+              }
+            ],
+            "name": "getsadinfo",
+            "type": "struct",
+            "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_const_XFRM_MSG_GETSADINFO__int16___const_0__int32___xfrma_policy_"
+          },
+          {
+            "fields": [
+              {
+                "name": "len",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "type",
+                "size": 2,
+                "type": "const",
+                "value": 36
+              },
+              {
+                "name": "flags",
+                "size": 2,
+                "type": "flags",
+                "values": [
+                  1,
+                  2,
+                  4,
+                  8,
+                  16,
+                  32,
+                  256,
+                  256,
+                  512,
+                  512,
+                  768,
+                  1024,
+                  1024,
+                  2048
+                ]
+              },
+              {
+                "name": "seq",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "pid",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "payload",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "elem": {
+                  "candidates": [
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 3
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "lbits",
+                              "size": 1,
+                              "type": "int"
+                            },
+                            {
+                              "name": "rbits",
+                              "size": 1,
+                              "type": "int"
+                            }
+                          ],
+                          "name": "payload",
+                          "size": 2,
+                          "type": "struct",
+                          "type_name": "xfrmu_spdhthresh_AIXCC_FUZZ_xfrmu_spdhthresh_32_"
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        },
+                        {
+                          "name": "",
+                          "size": 2,
+                          "type": "const",
+                          "value": 0
+                        }
+                      ],
+                      "name": "XFRMA_SPD_IPV4_HTHRESH",
+                      "size": 8,
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_SPD_IPV4_HTHRESH__int16___xfrmu_spdhthresh_32__"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "nla_len",
+                          "offset": true,
+                          "size": 2,
+                          "sizeof": "size",
+                          "type": "len"
+                        },
+                        {
+                          "name": "nla_type",
+                          "size": 2,
+                          "type": "const",
+                          "value": 4
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "lbits",
+                              "size": 1,
+                              "type": "int"
+                            },
+                            {
+                              "name": "rbits",
+                              "size": 1,
+                              "type": "int"
+                            }
+                          ],
+                          "name": "payload",
+                          "size": 2,
+                          "type": "struct",
+                          "type_name": "xfrmu_spdhthresh_AIXCC_FUZZ_xfrmu_spdhthresh_128_"
+                        },
+                        {
+                          "name": "size",
+                          "size": 0,
+                          "type": "buffer"
+                        },
+                        {
+                          "name": "",
+                          "size": 2,
+                          "type": "const",
+                          "value": 0
+                        }
+                      ],
+                      "name": "XFRMA_SPD_IPV6_HTHRESH",
+                      "size": 8,
+                      "type": "struct",
+                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_XFRMA_SPD_IPV6_HTHRESH__int16___xfrmu_spdhthresh_128__"
+                    }
+                  ],
+                  "type": "union",
+                  "type_name": "xfrma_spd_policy_AIXCC_FUZZ_xfrma_spd_policy"
+                },
+                "name": "attrs",
+                "type": "array"
+              }
+            ],
+            "name": "newspdinfo",
+            "type": "struct",
+            "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_const_XFRM_MSG_NEWSPDINFO__int16___int32__xfrma_spd_policy_"
+          },
+          {
+            "fields": [
+              {
+                "name": "len",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "type",
+                "size": 2,
+                "type": "const",
+                "value": 37
+              },
+              {
+                "name": "flags",
+                "size": 2,
+                "type": "flags",
+                "values": [
+                  1,
+                  2,
+                  4,
+                  8,
+                  16,
+                  32,
+                  256,
+                  256,
+                  512,
+                  512,
+                  768,
+                  1024,
+                  1024,
+                  2048
+                ]
+              },
+              {
+                "name": "seq",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "pid",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "payload",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "elem": {
+                  "size": 0,
+                  "type": "buffer"
+                },
+                "name": "attrs",
+                "type": "array"
+              }
+            ],
+            "name": "getspdinfo",
+            "size": 20,
+            "type": "struct",
+            "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_const_XFRM_MSG_GETSPDINFO__int16___int32__void_"
+          }
+        ],
+        "type": "union",
+        "type_name": "netlink_msg_xfrm_AIXCC_FUZZ_netlink_msg_xfrm"
+      },
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    },
+    {
+      "name": "f",
+      "size": 8,
+      "type": "flags"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "nl_family",
+            "size": 2,
+            "type": "const",
+            "value": 16
+          },
+          {
+            "name": "nl_pad",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "nl_pid",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "nl_groups",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              64,
+              128,
+              256,
+              512,
+              1024,
+              2048,
+              4096,
+              8192,
+              16384,
+              32768,
+              65536,
+              131072,
+              262144,
+              524288,
+              1048576,
+              2097152,
+              4194304,
+              8388608,
+              16777216,
+              33554432,
+              67108864,
+              134217728,
+              268435456,
+              536870912,
+              1073741824,
+              2147483648
+            ]
+          }
+        ],
+        "size": 12,
+        "type": "struct",
+        "type_name": "sockaddr_nl_t_AIXCC_FUZZ_sockaddr_nl_t_AF_NETLINK__const_0__int32___flags_netlink_group_bitmap__int32__"
+      },
+      "name": "addr",
+      "type": "ptr"
+    },
+    {
+      "name": "addrlen",
+      "offset": false,
+      "size": 8,
+      "sizeof": "addr",
+      "type": "len"
+    }
+  ],
+  "name": "sendto$nl_xfrm"
+}

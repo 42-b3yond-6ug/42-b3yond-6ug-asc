@@ -1,0 +1,113 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 31,
+                "type": "buffer",
+                "values": [
+                  "/sys/kernel/debug/sync/sw_sync\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$sw_sync"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 31,
+                "type": "buffer",
+                "values": [
+                  "/sys/kernel/debug/sync/sw_sync\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$sw_sync"
+        }
+      ],
+      "resource_type_name": "fd_sw_sync",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3223869184
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "value",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "name",
+            "size": 32,
+            "type": "buffer"
+          },
+          {
+            "name": "fence",
+            "resource_ctors": [],
+            "resource_type_name": "fd_sync_file",
+            "size": 4,
+            "type": "resource"
+          }
+        ],
+        "size": 40,
+        "type": "struct",
+        "type_name": "sw_sync_create_fence_data_AIXCC_FUZZ_sw_sync_create_fence_data"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$SW_SYNC_IOC_CREATE_FENCE"
+}

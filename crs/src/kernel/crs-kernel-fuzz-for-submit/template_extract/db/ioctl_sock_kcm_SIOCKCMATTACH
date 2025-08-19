@@ -1,0 +1,88 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 41
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$kcm"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 41
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$kcm"
+        }
+      ],
+      "resource_type_name": "sock_kcm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 35296
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "fd",
+            "resource_ctors": [],
+            "resource_type_name": "sock",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "bpf_fd",
+            "resource_ctors": [],
+            "resource_type_name": "fd_bpf_prog",
+            "size": 4,
+            "type": "resource"
+          }
+        ],
+        "size": 8,
+        "type": "struct",
+        "type_name": "kcm_attach_AIXCC_FUZZ_kcm_attach"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$sock_kcm_SIOCKCMATTACH"
+}

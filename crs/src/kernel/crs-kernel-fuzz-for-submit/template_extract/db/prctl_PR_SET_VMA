@@ -1,0 +1,37 @@
+{
+  "args": [
+    {
+      "name": "option",
+      "size": 8,
+      "type": "const",
+      "value": 1398164801
+    },
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "name": "addr",
+      "size": 8,
+      "type": "vma"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "addr",
+      "type": "len"
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer"
+      },
+      "name": "name",
+      "type": "ptr"
+    }
+  ],
+  "name": "prctl$PR_SET_VMA"
+}

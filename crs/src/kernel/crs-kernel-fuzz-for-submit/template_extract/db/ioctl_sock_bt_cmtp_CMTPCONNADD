@@ -1,0 +1,88 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fam",
+              "size": 8,
+              "type": "const",
+              "value": 31
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 5
+            }
+          ],
+          "name": "socket$bt_cmtp"
+        },
+        {
+          "args": [
+            {
+              "name": "fam",
+              "size": 8,
+              "type": "const",
+              "value": 31
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 5
+            }
+          ],
+          "name": "socket$bt_cmtp"
+        }
+      ],
+      "resource_type_name": "sock_bt_cmtp",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074021320
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "sock",
+            "resource_ctors": [],
+            "resource_type_name": "sock",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "int"
+          }
+        ],
+        "size": 8,
+        "type": "struct",
+        "type_name": "cmtp_connadd_req_AIXCC_FUZZ_cmtp_connadd_req"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$sock_bt_cmtp_CMTPCONNADD"
+}

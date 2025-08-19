@@ -1,0 +1,49 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "sock",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "level",
+      "size": 4,
+      "type": "const",
+      "value": 1
+    },
+    {
+      "name": "optname",
+      "size": 4,
+      "type": "flags",
+      "values": [
+        26,
+        28,
+        31,
+        55,
+        59,
+        61
+      ]
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer"
+      },
+      "name": "optval",
+      "type": "ptr"
+    },
+    {
+      "elem": {
+        "offset": false,
+        "size": 4,
+        "sizeof": "optval",
+        "type": "len"
+      },
+      "name": "optlen",
+      "type": "ptr"
+    }
+  ],
+  "name": "getsockopt$sock_buf"
+}

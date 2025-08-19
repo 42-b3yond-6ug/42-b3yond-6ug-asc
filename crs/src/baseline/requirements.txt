@@ -1,0 +1,9 @@
+python-dotenv
+sqlalchemy
+kubernetes==29.0.0
+pika==1.3.2
+requests
+flask
+pymysql
+gunicorn
+docker

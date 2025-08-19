@@ -1,0 +1,467 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 20,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/dri/renderD128\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "flags"
+                        },
+                        {
+                            "name": "mode",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "openat$drirender128"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 20,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/dri/renderD128\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "flags"
+                        },
+                        {
+                            "name": "mode",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "openat$drirender128"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 15,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/dri/card#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$dri"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 15,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/dri/card#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$dri"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 19,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/dri/controlD#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$dricontrol"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 19,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/dri/controlD#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$dricontrol"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 18,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/dri/renderD#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$drirender"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 18,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/dri/renderD#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$drirender"
+                }
+            ],
+            "resource_type_name": "fd_dri",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 3226494119
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "elem": {
+                            "elem": {
+                                "resource_ctors": [],
+                                "resource_type_name": "drm_encoder_id",
+                                "size": 4,
+                                "type": "resource"
+                            },
+                            "type": "array"
+                        },
+                        "name": "encoders_ptr",
+                        "type": "ptr"
+                    },
+                    {
+                        "elem": {
+                            "elem": {
+                                "fields": [
+                                    {
+                                        "name": "clock",
+                                        "size": 4,
+                                        "type": "int"
+                                    },
+                                    {
+                                        "name": "hdisplay",
+                                        "size": 2,
+                                        "type": "int"
+                                    },
+                                    {
+                                        "name": "hsync_start",
+                                        "size": 2,
+                                        "type": "int"
+                                    },
+                                    {
+                                        "name": "hsync_end",
+                                        "size": 2,
+                                        "type": "int"
+                                    },
+                                    {
+                                        "name": "htotal",
+                                        "size": 2,
+                                        "type": "int"
+                                    },
+                                    {
+                                        "name": "hskew",
+                                        "size": 2,
+                                        "type": "int"
+                                    },
+                                    {
+                                        "name": "vdisplay",
+                                        "size": 2,
+                                        "type": "int"
+                                    },
+                                    {
+                                        "name": "vsync_start",
+                                        "size": 2,
+                                        "type": "int"
+                                    },
+                                    {
+                                        "name": "vsync_end",
+                                        "size": 2,
+                                        "type": "int"
+                                    },
+                                    {
+                                        "name": "vtotal",
+                                        "size": 2,
+                                        "type": "int"
+                                    },
+                                    {
+                                        "name": "vscan",
+                                        "size": 2,
+                                        "type": "int"
+                                    },
+                                    {
+                                        "name": "vrefresh",
+                                        "size": 4,
+                                        "type": "int"
+                                    },
+                                    {
+                                        "name": "flags",
+                                        "size": 4,
+                                        "type": "int"
+                                    },
+                                    {
+                                        "name": "type",
+                                        "size": 4,
+                                        "type": "int"
+                                    },
+                                    {
+                                        "name": "name",
+                                        "size": 32,
+                                        "type": "buffer"
+                                    }
+                                ],
+                                "size": 68,
+                                "type": "struct",
+                                "type_name": "drm_mode_modeinfo_AIXCC_FUZZ_drm_mode_modeinfo"
+                            },
+                            "type": "array"
+                        },
+                        "name": "modes_ptr",
+                        "type": "ptr"
+                    },
+                    {
+                        "elem": {
+                            "elem": {
+                                "resource_ctors": [],
+                                "resource_type_name": "drm_prop_id",
+                                "size": 4,
+                                "type": "resource"
+                            },
+                            "type": "array"
+                        },
+                        "name": "props_ptr",
+                        "type": "ptr"
+                    },
+                    {
+                        "elem": {
+                            "elem": {
+                                "size": 8,
+                                "type": "int"
+                            },
+                            "type": "array"
+                        },
+                        "name": "prop_values_ptr",
+                        "type": "ptr"
+                    },
+                    {
+                        "name": "count_modes",
+                        "offset": false,
+                        "size": 4,
+                        "sizeof": "modes_ptr",
+                        "type": "len"
+                    },
+                    {
+                        "name": "count_props",
+                        "offset": false,
+                        "size": 4,
+                        "sizeof": "props_ptr",
+                        "type": "len"
+                    },
+                    {
+                        "name": "count_encoders",
+                        "offset": false,
+                        "size": 4,
+                        "sizeof": "encoders_ptr",
+                        "type": "len"
+                    },
+                    {
+                        "name": "encoder_id",
+                        "resource_ctors": [],
+                        "resource_type_name": "drm_encoder_id",
+                        "size": 4,
+                        "type": "resource"
+                    },
+                    {
+                        "name": "connector_id",
+                        "resource_ctors": [],
+                        "resource_type_name": "drm_connector_id",
+                        "size": 4,
+                        "type": "resource"
+                    },
+                    {
+                        "name": "connector_type",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "connector_type_id",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "connection",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "mm_width",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "mm_height",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "subpixel",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "pad",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    }
+                ],
+                "size": 80,
+                "type": "struct",
+                "type_name": "drm_mode_get_connector_AIXCC_FUZZ_drm_mode_get_connector"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$DRM_IOCTL_MODE_GETCONNECTOR"
+}

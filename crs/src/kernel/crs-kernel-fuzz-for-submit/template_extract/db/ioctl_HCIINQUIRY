@@ -1,0 +1,107 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "name": "fam",
+                            "size": 8,
+                            "type": "const",
+                            "value": 31
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 1
+                        }
+                    ],
+                    "name": "socket$bt_hci"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fam",
+                            "size": 8,
+                            "type": "const",
+                            "value": 31
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 1
+                        }
+                    ],
+                    "name": "socket$bt_hci"
+                }
+            ],
+            "resource_type_name": "sock_bt_hci",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 2147764464
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "dev",
+                        "size": 2,
+                        "type": "int"
+                    },
+                    {
+                        "name": "flags",
+                        "size": 2,
+                        "type": "int"
+                    },
+                    {
+                        "name": "lap",
+                        "size": 3,
+                        "type": "buffer"
+                    },
+                    {
+                        "name": "len",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "rsp",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "",
+                        "size": 1,
+                        "type": "const",
+                        "value": 0
+                    }
+                ],
+                "size": 10,
+                "type": "struct",
+                "type_name": "hci_inquiry_req_AIXCC_FUZZ_hci_inquiry_req"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$HCIINQUIRY"
+}

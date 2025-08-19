@@ -1,0 +1,122 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 12,
+                "type": "buffer",
+                "values": [
+                  "/dev/rfkill\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$rfkill"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 12,
+                "type": "buffer",
+                "values": [
+                  "/dev/rfkill\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$rfkill"
+        }
+      ],
+      "resource_type_name": "fd_rfkill",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "idx",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "type",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "op",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "soft",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "hard",
+            "size": 1,
+            "type": "int"
+          }
+        ],
+        "size": 8,
+        "type": "struct",
+        "type_name": "rfkill_event_AIXCC_FUZZ_rfkill_event"
+      },
+      "name": "data",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "data",
+      "type": "len"
+    }
+  ],
+  "name": "read$rfkill"
+}

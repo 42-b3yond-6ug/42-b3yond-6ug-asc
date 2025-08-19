@@ -1,0 +1,144 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 11,
+                "type": "buffer",
+                "values": [
+                  "/dev/iommu\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$iommufd"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 11,
+                "type": "buffer",
+                "values": [
+                  "/dev/iommu\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$iommufd"
+        }
+      ],
+      "resource_type_name": "fd_iommufd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 15244
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "size",
+            "offset": false,
+            "size": 4,
+            "sizeof": "parent",
+            "type": "len"
+          },
+          {
+            "name": "hwpt_id",
+            "resource_ctors": [],
+            "resource_type_name": "hwpt_handle",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "__reserved",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "iova",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "length",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "page_size",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "elem": {
+              "size": -1,
+              "type": "buffer"
+            },
+            "name": "data",
+            "type": "ptr"
+          }
+        ],
+        "size": 48,
+        "type": "struct",
+        "type_name": "iommu_hwpt_get_dirty_bitmap_AIXCC_FUZZ_iommu_hwpt_get_dirty_bitmap"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$IOMMU_HWPT_GET_DIRTY_BITMAP"
+}

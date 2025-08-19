@@ -1,0 +1,220 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/uverbs0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uverbs0"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/uverbs0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uverbs0"
+        }
+      ],
+      "resource_type_name": "fd_rdma",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "command",
+            "size": 4,
+            "type": "const",
+            "value": 5
+          },
+          {
+            "name": "in_words",
+            "offset": false,
+            "size": 2,
+            "sizeof": "parent",
+            "type": "len"
+          },
+          {
+            "name": "out_words",
+            "offset": false,
+            "size": 2,
+            "sizeof": "response",
+            "type": "len"
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "ah_handle",
+                  "size": 4,
+                  "type": "int"
+                }
+              ],
+              "size": 4,
+              "type": "struct",
+              "type_name": "create_ah_cmd_resp_AIXCC_FUZZ_create_ah_cmd_resp"
+            },
+            "name": "response",
+            "type": "ptr"
+          },
+          {
+            "name": "user_handle",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "pd_handle",
+            "resource_ctors": [],
+            "resource_type_name": "pd_handle",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "reserved",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "dgid",
+            "size": 16,
+            "type": "buffer"
+          },
+          {
+            "name": "flow_label",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "sgid_index",
+            "size": 1,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "hop_limit",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "traffic_class",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "reserved1",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "dlid",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "sl",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "src_path_bits",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "static_rate",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "is_global",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "port_num",
+            "size": 1,
+            "type": "const",
+            "value": 1
+          },
+          {
+            "name": "reserved2",
+            "size": 1,
+            "type": "int"
+          }
+        ],
+        "size": 64,
+        "type": "struct",
+        "type_name": "create_ah_cmd_AIXCC_FUZZ_create_ah_cmd"
+      },
+      "name": "buf",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    }
+  ],
+  "name": "write$CREATE_AH"
+}

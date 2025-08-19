@@ -1,0 +1,57 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmvm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3222056672
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "type",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              1,
+              2,
+              3,
+              4,
+              6
+            ]
+          },
+          {
+            "name": "fd",
+            "resource_ctors": [],
+            "resource_type_name": "fd_kvmdev",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1
+            ]
+          }
+        ],
+        "size": 12,
+        "type": "struct",
+        "type_name": "kvm_create_device_AIXCC_FUZZ_kvm_create_device"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_CREATE_DEVICE"
+}

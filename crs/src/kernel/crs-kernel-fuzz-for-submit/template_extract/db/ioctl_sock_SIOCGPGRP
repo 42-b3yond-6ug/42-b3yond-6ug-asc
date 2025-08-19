@@ -1,0 +1,28 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "sock",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 35076
+    },
+    {
+      "elem": {
+        "resource_ctors": [],
+        "resource_type_name": "pid",
+        "size": 4,
+        "type": "resource"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$sock_SIOCGPGRP"
+}

@@ -1,0 +1,25 @@
+digraph "CFG for 'main' function" {
+	label="CFG for 'main' function";
+
+	Node0x563f31813410 [shape=record,color="#b70d28ff", style=filled, fillcolor="#b70d2870",label="{%2:\l  %3 = alloca %struct.stat, align 8\l  %4 = bitcast %struct.stat* %3 to i8*\l  call void @llvm.lifetime.start.p0i8(i64 144, i8* nonnull %4) #9\l  %5 = icmp slt i32 %0, 2\l  br i1 %5, label %6, label %8\l|{<s0>T|<s1>F}}"];
+	Node0x563f31813410:s0 -> Node0x563f31813750;
+	Node0x563f31813410:s1 -> Node0x563f318137a0;
+	Node0x563f31813750 [shape=record,color="#3d50c3ff", style=filled, fillcolor="#e5705870",label="{%6:\l6:                                                \l  %7 = tail call i32 @puts(i8* nonnull dereferenceable(1) getelementptr\l... inbounds ([10 x i8], [10 x i8]* @str.17, i64 0, i64 0))\l  br label %31\l}"];
+	Node0x563f31813750 -> Node0x563f31817560;
+	Node0x563f318137a0 [shape=record,color="#3d50c3ff", style=filled, fillcolor="#e5705870",label="{%8:\l8:                                                \l  %9 = getelementptr inbounds i8*, i8** %1, i64 1\l  %10 = load i8*, i8** %9, align 8, !tbaa !2\l  %11 = call i32 @stat(i8* %10, %struct.stat* nonnull %3) #9\l  %12 = icmp eq i32 %11, 0\l  br i1 %12, label %15, label %13\l|{<s0>T|<s1>F}}"];
+	Node0x563f318137a0:s0 -> Node0x563f31817ac0;
+	Node0x563f318137a0:s1 -> Node0x563f31817b10;
+	Node0x563f31817b10 [shape=record,color="#3d50c3ff", style=filled, fillcolor="#f59c7d70",label="{%13:\l13:                                               \l  %14 = tail call i32 @puts(i8* nonnull dereferenceable(1) getelementptr\l... inbounds ([20 x i8], [20 x i8]* @str.16, i64 0, i64 0))\l  br label %31\l}"];
+	Node0x563f31817b10 -> Node0x563f31817560;
+	Node0x563f31817ac0 [shape=record,color="#3d50c3ff", style=filled, fillcolor="#f6bfa670",label="{%15:\l15:                                               \l  %16 = load i8*, i8** %9, align 8, !tbaa !2\l  %17 = tail call i32 (i8*, i32, ...) @open(i8* %16, i32 0) #9\l  %18 = icmp slt i32 %17, 0\l  br i1 %18, label %19, label %21\l|{<s0>T|<s1>F}}"];
+	Node0x563f31817ac0:s0 -> Node0x563f31818680;
+	Node0x563f31817ac0:s1 -> Node0x563f318186d0;
+	Node0x563f31818680 [shape=record,color="#3d50c3ff", style=filled, fillcolor="#cedaeb70",label="{%19:\l19:                                               \l  %20 = tail call i32 @puts(i8* nonnull dereferenceable(1) getelementptr\l... inbounds ([28 x i8], [28 x i8]* @str.15, i64 0, i64 0))\l  br label %31\l}"];
+	Node0x563f31818680 -> Node0x563f31817560;
+	Node0x563f318186d0 [shape=record,color="#3d50c3ff", style=filled, fillcolor="#e8d6cc70",label="{%21:\l21:                                               \l  %22 = getelementptr inbounds %struct.stat, %struct.stat* %3, i64 0, i32 8\l  %23 = load i64, i64* %22, align 8, !tbaa !6\l  %24 = tail call noalias i8* @malloc(i64 %23) #9\l  %25 = icmp eq i8* %24, null\l  br i1 %25, label %31, label %26\l|{<s0>T|<s1>F}}"];
+	Node0x563f318186d0:s0 -> Node0x563f31817560;
+	Node0x563f318186d0:s1 -> Node0x563f31818d30;
+	Node0x563f31818d30 [shape=record,color="#3d50c3ff", style=filled, fillcolor="#cedaeb70",label="{%26:\l26:                                               \l  %27 = tail call i64 @read(i32 %17, i8* nonnull %24, i64 %23) #9\l  %28 = tail call i32 @close(i32 %17) #9\l  %29 = trunc i64 %23 to i32\l  %30 = tail call i32 @harness(i8* nonnull %24, i32 %29)\l  br label %31\l}"];
+	Node0x563f31818d30 -> Node0x563f31817560;
+	Node0x563f31817560 [shape=record,color="#b70d28ff", style=filled, fillcolor="#b70d2870",label="{%31:\l31:                                               \l  %32 = phi i32 [ -1, %6 ], [ -1, %13 ], [ -1, %19 ], [ 0, %26 ], [ 0, %21 ]\l  call void @llvm.lifetime.end.p0i8(i64 144, i8* nonnull %4) #9\l  ret i32 %32\l}"];
+}

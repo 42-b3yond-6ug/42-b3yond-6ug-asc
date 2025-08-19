@@ -1,0 +1,371 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 17,
+                "type": "buffer",
+                "values": [
+                  "/dev/vga_arbiter\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$vga_arbiter"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 17,
+                "type": "buffer",
+                "values": [
+                  "/dev/vga_arbiter\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$vga_arbiter"
+        }
+      ],
+      "resource_type_name": "fd_vga_arbiter",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "candidates": [
+          {
+            "name": "target_default",
+            "size": 15,
+            "type": "buffer",
+            "values": [
+              "target default\u0000"
+            ]
+          },
+          {
+            "name": "unlock_all",
+            "size": 11,
+            "type": "buffer",
+            "values": [
+              "unlock all\u0000"
+            ]
+          },
+          {
+            "fields": [
+              {
+                "name": "prefix",
+                "size": 7,
+                "type": "buffer",
+                "values": [
+                  "target "
+                ]
+              },
+              {
+                "fields": [
+                  {
+                    "name": "prefix",
+                    "size": 4,
+                    "type": "buffer",
+                    "values": [
+                      "PCI:"
+                    ]
+                  },
+                  {
+                    "name": "domain",
+                    "size": -1,
+                    "type": "buffer",
+                    "values": [
+                      "0",
+                      "1",
+                      "2",
+                      "3",
+                      "4",
+                      "5",
+                      "6",
+                      "7",
+                      "8",
+                      "9",
+                      "a",
+                      "b",
+                      "c",
+                      "d",
+                      "e",
+                      "f",
+                      "10",
+                      "11",
+                      "12",
+                      "13",
+                      "14",
+                      "15",
+                      "16",
+                      "17",
+                      "18",
+                      "19",
+                      "1a",
+                      "1b",
+                      "1c",
+                      "1d",
+                      "1e",
+                      "1f"
+                    ]
+                  },
+                  {
+                    "name": "colon1",
+                    "size": 1,
+                    "type": "buffer",
+                    "values": [
+                      ":"
+                    ]
+                  },
+                  {
+                    "name": "bus",
+                    "size": -1,
+                    "type": "buffer",
+                    "values": [
+                      "0",
+                      "1",
+                      "2",
+                      "3",
+                      "4",
+                      "5",
+                      "6",
+                      "7",
+                      "8",
+                      "9",
+                      "a",
+                      "b",
+                      "c",
+                      "d",
+                      "e",
+                      "f",
+                      "10",
+                      "11",
+                      "12",
+                      "13",
+                      "14",
+                      "15",
+                      "16",
+                      "17",
+                      "18",
+                      "19",
+                      "1a",
+                      "1b",
+                      "1c",
+                      "1d",
+                      "1e",
+                      "1f"
+                    ]
+                  },
+                  {
+                    "name": "colon2",
+                    "size": 1,
+                    "type": "buffer",
+                    "values": [
+                      ":"
+                    ]
+                  },
+                  {
+                    "name": "dev",
+                    "size": -1,
+                    "type": "buffer",
+                    "values": [
+                      "0",
+                      "1",
+                      "2",
+                      "3",
+                      "4",
+                      "5",
+                      "6",
+                      "7",
+                      "8",
+                      "9",
+                      "a",
+                      "b",
+                      "c",
+                      "d",
+                      "e",
+                      "f",
+                      "10",
+                      "11",
+                      "12",
+                      "13",
+                      "14",
+                      "15",
+                      "16",
+                      "17",
+                      "18",
+                      "19",
+                      "1a",
+                      "1b",
+                      "1c",
+                      "1d",
+                      "1e",
+                      "1f"
+                    ]
+                  },
+                  {
+                    "name": "dot",
+                    "size": 1,
+                    "type": "buffer",
+                    "values": [
+                      "."
+                    ]
+                  },
+                  {
+                    "name": "fn",
+                    "size": -1,
+                    "type": "buffer",
+                    "values": [
+                      "0",
+                      "1",
+                      "2",
+                      "3",
+                      "4",
+                      "5",
+                      "6",
+                      "7",
+                      "8",
+                      "9",
+                      "a",
+                      "b",
+                      "c",
+                      "d",
+                      "e",
+                      "f",
+                      "10",
+                      "11",
+                      "12",
+                      "13",
+                      "14",
+                      "15",
+                      "16",
+                      "17",
+                      "18",
+                      "19",
+                      "1a",
+                      "1b",
+                      "1c",
+                      "1d",
+                      "1e",
+                      "1f"
+                    ]
+                  }
+                ],
+                "name": "card_id",
+                "type": "struct",
+                "type_name": "vga_arbiter_card_id_AIXCC_FUZZ_vga_arbiter_card_id"
+              },
+              {
+                "name": "end",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "target",
+            "type": "struct",
+            "type_name": "vga_arbiter_target_cmd_AIXCC_FUZZ_vga_arbiter_target_cmd"
+          },
+          {
+            "fields": [
+              {
+                "name": "name",
+                "size": -1,
+                "type": "buffer",
+                "values": [
+                  "lock",
+                  "trylock",
+                  "unlock",
+                  "decodes"
+                ]
+              },
+              {
+                "name": "space",
+                "size": 1,
+                "type": "buffer",
+                "values": [
+                  " "
+                ]
+              },
+              {
+                "name": "io_state",
+                "size": -1,
+                "type": "buffer",
+                "values": [
+                  "io",
+                  "mem",
+                  "io+mem",
+                  "none"
+                ]
+              },
+              {
+                "name": "end",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "other",
+            "type": "struct",
+            "type_name": "vga_arbiter_io_state_cmd_AIXCC_FUZZ_vga_arbiter_io_state_cmd"
+          }
+        ],
+        "type": "union",
+        "type_name": "data_vga_arbiter_AIXCC_FUZZ_data_vga_arbiter"
+      },
+      "name": "data",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "data",
+      "type": "len"
+    }
+  ],
+  "name": "write$vga_arbiter"
+}

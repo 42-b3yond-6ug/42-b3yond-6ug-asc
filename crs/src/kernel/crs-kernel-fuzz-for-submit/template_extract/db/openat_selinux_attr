@@ -1,0 +1,43 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "size": 8,
+      "type": "const",
+      "value": 18446744073709551516
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer",
+        "values": [
+          "/proc/self/attr/current\u0000",
+          "/proc/self/attr/exec\u0000",
+          "/proc/self/attr/fscreate\u0000",
+          "/proc/self/attr/keycreate\u0000",
+          "/proc/self/attr/sockcreate\u0000",
+          "/proc/thread-self/attr/current\u0000",
+          "/proc/thread-self/attr/exec\u0000",
+          "/proc/thread-self/attr/fscreate\u0000",
+          "/proc/thread-self/attr/keycreate\u0000",
+          "/proc/thread-self/attr/sockcreate\u0000"
+        ]
+      },
+      "name": "file",
+      "type": "ptr"
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "const",
+      "value": 2
+    },
+    {
+      "name": "mode",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    }
+  ],
+  "name": "openat$selinux_attr"
+}

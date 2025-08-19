@@ -1,0 +1,57 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_uffd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3223890435
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "dst",
+            "size": 8,
+            "type": "vma"
+          },
+          {
+            "name": "src",
+            "size": 8,
+            "type": "vma"
+          },
+          {
+            "name": "len",
+            "offset": false,
+            "size": 8,
+            "sizeof": "dst",
+            "type": "len"
+          },
+          {
+            "name": "mode",
+            "size": 8,
+            "type": "flags"
+          },
+          {
+            "name": "copy",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 40,
+        "type": "struct",
+        "type_name": "uffdio_copy_AIXCC_FUZZ_uffdio_copy"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$UFFDIO_COPY"
+}

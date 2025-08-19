@@ -1,0 +1,86 @@
+{
+  "args": [
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 20
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "pid",
+            "resource_ctors": [],
+            "resource_type_name": "pid",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "fd",
+            "resource_ctors": [],
+            "resource_type_name": "fd_perf_base",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "buf_len",
+            "offset": false,
+            "size": 4,
+            "sizeof": "buf",
+            "type": "len"
+          },
+          {
+            "elem": {
+              "size": -1,
+              "type": "buffer"
+            },
+            "name": "buf",
+            "type": "ptr"
+          },
+          {
+            "name": "prog_id",
+            "resource_ctors": [],
+            "resource_type_name": "bpf_prog_id",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "fd_type",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "probe_offset",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "probe_addr",
+            "size": 8,
+            "type": "int"
+          }
+        ],
+        "size": 48,
+        "type": "struct",
+        "type_name": "bpf_task_fd_query_AIXCC_FUZZ_bpf_task_fd_query"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "arg",
+      "type": "len"
+    }
+  ],
+  "name": "bpf$BPF_TASK_FD_QUERY"
+}

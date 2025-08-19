@@ -1,0 +1,41 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "sock",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "level",
+      "size": 4,
+      "type": "const",
+      "value": 1
+    },
+    {
+      "name": "optname",
+      "size": 4,
+      "type": "const",
+      "value": 50
+    },
+    {
+      "elem": {
+        "resource_ctors": [],
+        "resource_type_name": "fd_bpf_prog",
+        "size": 4,
+        "type": "resource"
+      },
+      "name": "optval",
+      "type": "ptr"
+    },
+    {
+      "name": "optlen",
+      "offset": false,
+      "size": 8,
+      "sizeof": "optval",
+      "type": "len"
+    }
+  ],
+  "name": "setsockopt$sock_attach_bpf"
+}

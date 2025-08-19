@@ -1,0 +1,185 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 13,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/snd/seq\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "flags"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$sndseq"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 13,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/snd/seq\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "flags"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$sndseq"
+                }
+            ],
+            "resource_type_name": "fd_sndseq",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 1077957454
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "remove_mode",
+                        "size": 4,
+                        "type": "flags"
+                    },
+                    {
+                        "candidates": [
+                            {
+                                "name": "tick",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "fields": [
+                                    {
+                                        "name": "tv_sec",
+                                        "size": 4,
+                                        "type": "int"
+                                    },
+                                    {
+                                        "name": "tv_nsec",
+                                        "size": 4,
+                                        "type": "int"
+                                    }
+                                ],
+                                "name": "time",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "snd_seq_real_time_AIXCC_FUZZ_snd_seq_real_time"
+                            }
+                        ],
+                        "name": "time",
+                        "size": 8,
+                        "type": "union",
+                        "type_name": "snd_seq_timestamp_AIXCC_FUZZ_snd_seq_timestamp"
+                    },
+                    {
+                        "name": "queue",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "fields": [
+                            {
+                                "name": "client",
+                                "size": 1,
+                                "type": "int"
+                            },
+                            {
+                                "name": "port",
+                                "size": 1,
+                                "type": "int"
+                            }
+                        ],
+                        "name": "dest",
+                        "size": 2,
+                        "type": "struct",
+                        "type_name": "snd_seq_addr_AIXCC_FUZZ_snd_seq_addr"
+                    },
+                    {
+                        "name": "channel",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "type",
+                        "size": 4,
+                        "type": "flags",
+                        "values": [
+                            0,
+                            1,
+                            2
+                        ]
+                    },
+                    {
+                        "name": "tag",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "",
+                        "size": 3,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "pad",
+                        "size": 40,
+                        "type": "buffer",
+                        "values": [
+                            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                        ]
+                    }
+                ],
+                "size": 64,
+                "type": "struct",
+                "type_name": "snd_seq_remove_events_AIXCC_FUZZ_snd_seq_remove_events"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$SNDRV_SEQ_IOCTL_REMOVE_EVENTS"
+}

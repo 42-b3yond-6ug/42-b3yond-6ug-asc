@@ -1,0 +1,26 @@
+{
+  "args": [
+    {
+      "name": "func",
+      "size": 8,
+      "type": "const",
+      "value": 2
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer"
+      },
+      "name": "buf",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    }
+  ],
+  "name": "modify_ldt$read_default"
+}

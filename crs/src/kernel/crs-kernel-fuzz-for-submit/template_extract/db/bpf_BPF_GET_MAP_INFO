@@ -1,0 +1,147 @@
+{
+  "args": [
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 15
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "prog",
+            "resource_ctors": [],
+            "resource_type_name": "fd_bpf_map",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "len",
+            "offset": false,
+            "size": 4,
+            "sizeof": "info",
+            "type": "len"
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "type",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "id",
+                  "resource_ctors": [],
+                  "resource_type_name": "bpf_map_id",
+                  "size": 4,
+                  "type": "resource"
+                },
+                {
+                  "name": "key_size",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "value_size",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_entries",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "map_flags",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "name",
+                  "size": 16,
+                  "type": "buffer"
+                },
+                {
+                  "name": "ifindex",
+                  "resource_ctors": [],
+                  "resource_type_name": "ifindex",
+                  "size": 4,
+                  "type": "resource"
+                },
+                {
+                  "name": "btf_vmlinux_value_type_id",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "netns_dev",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "netns_ino",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "btf_id",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "btf_key_type_id",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "btf_value_type_id",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "",
+                  "size": 4,
+                  "type": "const",
+                  "value": 0
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "v",
+                      "size": 8,
+                      "type": "int"
+                    }
+                  ],
+                  "name": "map_extra",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "align64_AIXCC_FUZZ_align64_int64_"
+                }
+              ],
+              "size": 88,
+              "type": "struct",
+              "type_name": "bpf_map_info_AIXCC_FUZZ_bpf_map_info"
+            },
+            "name": "info",
+            "type": "ptr"
+          }
+        ],
+        "size": 16,
+        "type": "struct",
+        "type_name": "bpf_get_map_info_arg_AIXCC_FUZZ_bpf_get_map_info_arg"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "arg",
+      "type": "len"
+    }
+  ],
+  "name": "bpf$BPF_GET_MAP_INFO"
+}

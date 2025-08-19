@@ -1,0 +1,62 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3288896564
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "devid",
+            "resource_ctors": [],
+            "resource_type_name": "devid",
+            "size": 8,
+            "type": "resource"
+          },
+          {
+            "name": "nr_items",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "flags",
+            "size": 8,
+            "type": "flags"
+          },
+          {
+            "elem": {
+              "size": 8,
+              "type": "int"
+            },
+            "name": "values",
+            "type": "array"
+          },
+          {
+            "elem": {
+              "size": 8,
+              "type": "int"
+            },
+            "name": "unused",
+            "type": "array"
+          }
+        ],
+        "size": 1032,
+        "type": "struct",
+        "type_name": "btrfs_ioctl_get_dev_stats_AIXCC_FUZZ_btrfs_ioctl_get_dev_stats"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$BTRFS_IOC_GET_DEV_STATS"
+}

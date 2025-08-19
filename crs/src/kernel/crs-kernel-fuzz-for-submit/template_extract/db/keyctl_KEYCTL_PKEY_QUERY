@@ -1,0 +1,40 @@
+{
+  "args": [
+    {
+      "name": "code",
+      "size": 8,
+      "type": "const",
+      "value": 24
+    },
+    {
+      "name": "key",
+      "resource_ctors": [],
+      "resource_type_name": "key",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "arg3",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer"
+      },
+      "name": "info",
+      "type": "ptr"
+    },
+    {
+      "elem": {
+        "size": 56,
+        "type": "buffer"
+      },
+      "name": "query",
+      "type": "ptr"
+    }
+  ],
+  "name": "keyctl$KEYCTL_PKEY_QUERY"
+}

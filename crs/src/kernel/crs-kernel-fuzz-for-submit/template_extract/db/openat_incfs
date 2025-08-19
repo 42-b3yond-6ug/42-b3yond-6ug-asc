@@ -1,0 +1,34 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_dir",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer",
+        "values": [
+          ".pending_reads\u0000",
+          ".log\u0000"
+        ]
+      },
+      "name": "file",
+      "type": "ptr"
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "flags"
+    },
+    {
+      "name": "mode",
+      "size": 8,
+      "type": "flags"
+    }
+  ],
+  "name": "openat$incfs"
+}

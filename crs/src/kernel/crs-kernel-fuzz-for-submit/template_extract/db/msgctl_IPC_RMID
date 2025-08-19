@@ -1,0 +1,18 @@
+{
+  "args": [
+    {
+      "name": "msqid",
+      "resource_ctors": [],
+      "resource_type_name": "ipc_msq",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    }
+  ],
+  "name": "msgctl$IPC_RMID"
+}

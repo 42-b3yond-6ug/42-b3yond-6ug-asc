@@ -1,0 +1,16 @@
+{
+  "args": [
+    {
+      "name": "code",
+      "size": 8,
+      "type": "const",
+      "value": 4114
+    },
+    {
+      "name": "arg",
+      "size": 8,
+      "type": "int"
+    }
+  ],
+  "name": "arch_prctl$ARCH_SET_CPUID"
+}

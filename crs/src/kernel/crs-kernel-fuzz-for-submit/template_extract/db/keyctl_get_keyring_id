@@ -1,0 +1,23 @@
+{
+  "args": [
+    {
+      "name": "code",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "name": "key",
+      "resource_ctors": [],
+      "resource_type_name": "key",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "create",
+      "size": 8,
+      "type": "int"
+    }
+  ],
+  "name": "keyctl$get_keyring_id"
+}

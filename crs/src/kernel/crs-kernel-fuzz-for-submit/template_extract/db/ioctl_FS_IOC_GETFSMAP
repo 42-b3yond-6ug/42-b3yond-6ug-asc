@@ -1,0 +1,121 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3233830971
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "fmh_iflags",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "fmh_oflags",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "fmh_count",
+            "offset": false,
+            "size": 4,
+            "sizeof": "fmh_recs",
+            "type": "len"
+          },
+          {
+            "name": "fmh_entries",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "fmh_reserved",
+            "size": 48,
+            "type": "buffer",
+            "values": [
+              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+            ]
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "fmr_device",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "fmr_flags",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "fmr_physical",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "fmr_owner",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "fmr_offset",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "fmr_length",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "fmr_reserved",
+                  "size": 24,
+                  "type": "buffer",
+                  "values": [
+                    "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                  ]
+                }
+              ],
+              "size": 64,
+              "type": "struct",
+              "type_name": "fsmap_AIXCC_FUZZ_fsmap"
+            },
+            "name": "fmh_keys",
+            "type": "array"
+          },
+          {
+            "elem": {
+              "size": 64,
+              "type": "buffer",
+              "values": [
+                "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+              ]
+            },
+            "name": "fmh_recs",
+            "type": "array"
+          }
+        ],
+        "type": "struct",
+        "type_name": "fsmap_head_AIXCC_FUZZ_fsmap_head"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$FS_IOC_GETFSMAP"
+}

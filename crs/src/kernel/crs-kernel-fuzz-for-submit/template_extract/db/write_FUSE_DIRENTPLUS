@@ -1,0 +1,385 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 10,
+                "type": "buffer",
+                "values": [
+                  "/dev/cuse\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$cuse"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 10,
+                "type": "buffer",
+                "values": [
+                  "/dev/cuse\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$cuse"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 10,
+                "type": "buffer",
+                "values": [
+                  "/dev/fuse\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$fuse"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 10,
+                "type": "buffer",
+                "values": [
+                  "/dev/fuse\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$fuse"
+        }
+      ],
+      "resource_type_name": "fd_fuse",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "len",
+            "offset": false,
+            "size": 4,
+            "sizeof": "parent",
+            "type": "len"
+          },
+          {
+            "name": "err",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              18446744073709551578,
+              18446744073709551605,
+              18446744073709551614
+            ]
+          },
+          {
+            "name": "unique",
+            "resource_ctors": [],
+            "resource_type_name": "fuse_unique",
+            "size": 8,
+            "type": "resource"
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "fields": [
+                    {
+                      "name": "nodeid",
+                      "size": 8,
+                      "type": "int"
+                    },
+                    {
+                      "name": "generation",
+                      "size": 8,
+                      "type": "int"
+                    },
+                    {
+                      "name": "entry_valid",
+                      "size": 8,
+                      "type": "int"
+                    },
+                    {
+                      "name": "attr_valid",
+                      "size": 8,
+                      "type": "int"
+                    },
+                    {
+                      "name": "entry_valid_nsec",
+                      "size": 4,
+                      "type": "int"
+                    },
+                    {
+                      "name": "attr_valid_nsec",
+                      "size": 4,
+                      "type": "int"
+                    },
+                    {
+                      "fields": [
+                        {
+                          "name": "ino",
+                          "size": 8,
+                          "type": "int"
+                        },
+                        {
+                          "name": "size",
+                          "size": 8,
+                          "type": "int"
+                        },
+                        {
+                          "name": "blocks",
+                          "size": 8,
+                          "type": "int"
+                        },
+                        {
+                          "name": "atime",
+                          "size": 8,
+                          "type": "int"
+                        },
+                        {
+                          "name": "mtime",
+                          "size": 8,
+                          "type": "int"
+                        },
+                        {
+                          "name": "ctime",
+                          "size": 8,
+                          "type": "int"
+                        },
+                        {
+                          "name": "atimensec",
+                          "size": 4,
+                          "type": "int"
+                        },
+                        {
+                          "name": "mtimensec",
+                          "size": 4,
+                          "type": "int"
+                        },
+                        {
+                          "name": "ctimensec",
+                          "size": 4,
+                          "type": "int"
+                        },
+                        {
+                          "name": "mode",
+                          "size": 4,
+                          "type": "flags",
+                          "values": [
+                            4096,
+                            8192,
+                            16384,
+                            24576,
+                            32768,
+                            40960,
+                            49152
+                          ]
+                        },
+                        {
+                          "name": "nlink",
+                          "size": 4,
+                          "type": "int"
+                        },
+                        {
+                          "name": "uid",
+                          "resource_ctors": [],
+                          "resource_type_name": "uid",
+                          "size": 4,
+                          "type": "resource"
+                        },
+                        {
+                          "name": "gid",
+                          "resource_ctors": [],
+                          "resource_type_name": "gid",
+                          "size": 4,
+                          "type": "resource"
+                        },
+                        {
+                          "name": "rdev",
+                          "size": 4,
+                          "type": "int"
+                        },
+                        {
+                          "name": "blksize",
+                          "size": 4,
+                          "type": "int"
+                        },
+                        {
+                          "name": "padding",
+                          "size": 4,
+                          "type": "const",
+                          "value": 0
+                        }
+                      ],
+                      "name": "attr",
+                      "size": 88,
+                      "type": "struct",
+                      "type_name": "fuse_attr_AIXCC_FUZZ_fuse_attr"
+                    }
+                  ],
+                  "name": "entry",
+                  "size": 128,
+                  "type": "struct",
+                  "type_name": "fuse_entry_out_AIXCC_FUZZ_fuse_entry_out"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "ino",
+                      "size": 8,
+                      "type": "int"
+                    },
+                    {
+                      "name": "off",
+                      "size": 8,
+                      "type": "int"
+                    },
+                    {
+                      "name": "namelen",
+                      "offset": false,
+                      "size": 4,
+                      "sizeof": "name",
+                      "type": "len"
+                    },
+                    {
+                      "name": "type",
+                      "size": 4,
+                      "type": "int"
+                    },
+                    {
+                      "name": "name",
+                      "size": -1,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "dirent",
+                  "type": "struct",
+                  "type_name": "fuse_dirent_AIXCC_FUZZ_fuse_dirent"
+                }
+              ],
+              "type": "struct",
+              "type_name": "fuse_direntplus_AIXCC_FUZZ_fuse_direntplus"
+            },
+            "name": "payload",
+            "type": "array"
+          }
+        ],
+        "type": "struct",
+        "type_name": "fuse_out_t_AIXCC_FUZZ_fuse_out_t_fuse_unique__array_fuse_direntplus__"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "arg",
+      "type": "len"
+    }
+  ],
+  "name": "write$FUSE_DIRENTPLUS"
+}

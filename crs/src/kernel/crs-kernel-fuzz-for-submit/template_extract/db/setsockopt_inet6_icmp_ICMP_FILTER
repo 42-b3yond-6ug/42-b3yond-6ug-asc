@@ -1,0 +1,140 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 10
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 58
+            }
+          ],
+          "name": "socket$inet6_icmp"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 10
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 58
+            }
+          ],
+          "name": "socket$inet6_icmp"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 10
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 58
+            }
+          ],
+          "name": "socket$inet6_icmp_raw"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 10
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 58
+            }
+          ],
+          "name": "socket$inet6_icmp_raw"
+        }
+      ],
+      "resource_type_name": "sock_icmp6",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "level",
+      "size": 4,
+      "type": "const",
+      "value": 1
+    },
+    {
+      "name": "optname",
+      "size": 4,
+      "type": "const",
+      "value": 1
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "data",
+            "size": 4,
+            "type": "int"
+          }
+        ],
+        "size": 4,
+        "type": "struct",
+        "type_name": "icmp_filter_AIXCC_FUZZ_icmp_filter"
+      },
+      "name": "optval",
+      "type": "ptr"
+    },
+    {
+      "name": "optlen",
+      "offset": false,
+      "size": 8,
+      "sizeof": "optval",
+      "type": "len"
+    }
+  ],
+  "name": "setsockopt$inet6_icmp_ICMP_FILTER"
+}

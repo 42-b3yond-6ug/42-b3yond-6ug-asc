@@ -1,0 +1,187 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3288372256
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "flags",
+            "size": 8,
+            "type": "flags"
+          },
+          {
+            "name": "state",
+            "size": 8,
+            "type": "flags"
+          },
+          {
+            "fields": [
+              {
+                "name": "profiles",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "candidates": [
+                  {
+                    "name": "usage",
+                    "size": 8,
+                    "type": "int"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "usage_min",
+                        "size": 4,
+                        "type": "int"
+                      },
+                      {
+                        "name": "usage_max",
+                        "size": 4,
+                        "type": "int"
+                      }
+                    ],
+                    "name": "struct",
+                    "size": 8,
+                    "type": "struct",
+                    "type_name": "btrfs_balance_args_u_s1_AIXCC_FUZZ_btrfs_balance_args_u_s1"
+                  }
+                ],
+                "name": "union1",
+                "size": 8,
+                "type": "union",
+                "type_name": "btrfs_balance_args_u_AIXCC_FUZZ_btrfs_balance_args_u"
+              },
+              {
+                "name": "devid",
+                "resource_ctors": [],
+                "resource_type_name": "devid",
+                "size": 8,
+                "type": "resource"
+              },
+              {
+                "name": "pstart",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "pend",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "vstart",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "vend",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "target",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "flags",
+                "size": 8,
+                "type": "flags"
+              },
+              {
+                "name": "union2",
+                "size": 8,
+                "type": "union",
+                "type_name": "btrfs_balance_args_u_AIXCC_FUZZ_btrfs_balance_args_u"
+              },
+              {
+                "name": "stripes_min",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "stripes_max",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "elem": {
+                  "size": 8,
+                  "type": "int"
+                },
+                "name": "unused",
+                "type": "array"
+              }
+            ],
+            "name": "data",
+            "size": 136,
+            "type": "struct",
+            "type_name": "btrfs_balance_args_AIXCC_FUZZ_btrfs_balance_args"
+          },
+          {
+            "name": "meta",
+            "size": 136,
+            "type": "struct",
+            "type_name": "btrfs_balance_args_AIXCC_FUZZ_btrfs_balance_args"
+          },
+          {
+            "name": "sys",
+            "size": 136,
+            "type": "struct",
+            "type_name": "btrfs_balance_args_AIXCC_FUZZ_btrfs_balance_args"
+          },
+          {
+            "fields": [
+              {
+                "name": "expected",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "considered",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "completed",
+                "size": 8,
+                "type": "int"
+              }
+            ],
+            "name": "stat",
+            "size": 24,
+            "type": "struct",
+            "type_name": "btrfs_balance_progress_AIXCC_FUZZ_btrfs_balance_progress"
+          },
+          {
+            "name": "unused",
+            "size": 576,
+            "type": "buffer",
+            "values": [
+              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+            ]
+          }
+        ],
+        "size": 1024,
+        "type": "struct",
+        "type_name": "btrfs_ioctl_balance_args_AIXCC_FUZZ_btrfs_ioctl_balance_args"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$BTRFS_IOC_BALANCE_V2"
+}

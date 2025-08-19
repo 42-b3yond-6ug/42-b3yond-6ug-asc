@@ -1,0 +1,128 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": -1,
+                "type": "buffer",
+                "values": [
+                  "/sys/kernel/mm/ksm/run\u0000",
+                  "/proc/sys/vm/compact_memory\u0000",
+                  "/proc/sys/vm/drop_caches\u0000",
+                  "/proc/sys/net/ipv4/tcp_timestamps\u0000",
+                  "/proc/sys/net/ipv4/tcp_sack\u0000",
+                  "/proc/sys/net/ipv4/tcp_dsack\u0000",
+                  "/proc/sys/net/ipv4/tcp_window_scaling\u0000",
+                  "/proc/sys/net/ipv4/tcp_syncookies\u0000",
+                  "/proc/sys/net/ipv4/tcp_recovery\u0000",
+                  "/proc/sys/net/ipv4/tcp_mtu_probing\u0000",
+                  "/proc/sys/net/ipv4/tcp_rfc1337\u0000",
+                  "/proc/self/clear_refs\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$sysctl"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": -1,
+                "type": "buffer",
+                "values": [
+                  "/sys/kernel/mm/ksm/run\u0000",
+                  "/proc/sys/vm/compact_memory\u0000",
+                  "/proc/sys/vm/drop_caches\u0000",
+                  "/proc/sys/net/ipv4/tcp_timestamps\u0000",
+                  "/proc/sys/net/ipv4/tcp_sack\u0000",
+                  "/proc/sys/net/ipv4/tcp_dsack\u0000",
+                  "/proc/sys/net/ipv4/tcp_window_scaling\u0000",
+                  "/proc/sys/net/ipv4/tcp_syncookies\u0000",
+                  "/proc/sys/net/ipv4/tcp_recovery\u0000",
+                  "/proc/sys/net/ipv4/tcp_mtu_probing\u0000",
+                  "/proc/sys/net/ipv4/tcp_rfc1337\u0000",
+                  "/proc/self/clear_refs\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$sysctl"
+        }
+      ],
+      "resource_type_name": "fd_sysctl",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "size": 2,
+        "type": "buffer",
+        "values": [
+          "0\u0000",
+          "1\u0000",
+          "2\u0000",
+          "3\u0000",
+          "4\u0000",
+          "5\u0000",
+          "6\u0000",
+          "7\u0000"
+        ]
+      },
+      "name": "val",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "val",
+      "type": "len"
+    }
+  ],
+  "name": "write$sysctl"
+}

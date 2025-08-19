@@ -1,0 +1,115 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmcpu",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074310800
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "n",
+            "offset": false,
+            "size": 4,
+            "sizeof": "entries",
+            "type": "len"
+          },
+          {
+            "name": "pad",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "func",
+                  "size": 4,
+                  "type": "flags",
+                  "values": [
+                    0,
+                    1,
+                    2,
+                    4,
+                    6,
+                    7,
+                    10,
+                    11,
+                    13,
+                    1073741824,
+                    1073741825,
+                    2147483648,
+                    2147483649,
+                    2147483655,
+                    2147483656,
+                    2147483673,
+                    3221225472,
+                    3221225473
+                  ]
+                },
+                {
+                  "name": "index",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "flags",
+                  "size": 4,
+                  "type": "flags"
+                },
+                {
+                  "name": "eax",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "ebx",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "ecx",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "edx",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "pad",
+                  "size": 12,
+                  "type": "buffer",
+                  "values": [
+                    "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                  ]
+                }
+              ],
+              "size": 40,
+              "type": "struct",
+              "type_name": "kvm_cpuid_entry2_AIXCC_FUZZ_kvm_cpuid_entry2"
+            },
+            "name": "entries",
+            "type": "array"
+          }
+        ],
+        "type": "struct",
+        "type_name": "kvm_cpuid2_AIXCC_FUZZ_kvm_cpuid2"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_SET_CPUID2"
+}

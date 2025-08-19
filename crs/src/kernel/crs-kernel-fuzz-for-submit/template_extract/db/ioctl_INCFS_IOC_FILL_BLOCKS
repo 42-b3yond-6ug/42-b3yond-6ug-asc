@@ -1,0 +1,106 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 2148558624
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "count",
+            "offset": false,
+            "size": 8,
+            "sizeof": "fill_blocks",
+            "type": "len"
+          },
+          {
+            "elem": {
+              "elem": {
+                "fields": [
+                  {
+                    "name": "block_index",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "data_len",
+                    "offset": false,
+                    "size": 4,
+                    "sizeof": "data",
+                    "type": "len"
+                  },
+                  {
+                    "elem": {
+                      "size": -1,
+                      "type": "buffer"
+                    },
+                    "name": "data",
+                    "type": "ptr"
+                  },
+                  {
+                    "name": "compression",
+                    "size": 1,
+                    "type": "flags",
+                    "values": [
+                      0,
+                      1
+                    ]
+                  },
+                  {
+                    "name": "flags",
+                    "size": 1,
+                    "type": "flags",
+                    "values": [
+                      0,
+                      1
+                    ]
+                  },
+                  {
+                    "name": "reserved1",
+                    "size": 2,
+                    "type": "const",
+                    "value": 0
+                  },
+                  {
+                    "name": "reserved2",
+                    "size": 4,
+                    "type": "const",
+                    "value": 0
+                  },
+                  {
+                    "name": "reserved3",
+                    "size": 8,
+                    "type": "const",
+                    "value": 0
+                  }
+                ],
+                "size": 32,
+                "type": "struct",
+                "type_name": "incfs_fill_block_AIXCC_FUZZ_incfs_fill_block"
+              },
+              "type": "array"
+            },
+            "name": "fill_blocks",
+            "type": "ptr"
+          }
+        ],
+        "size": 16,
+        "type": "struct",
+        "type_name": "incfs_fill_blocks_AIXCC_FUZZ_incfs_fill_blocks"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$INCFS_IOC_FILL_BLOCKS"
+}

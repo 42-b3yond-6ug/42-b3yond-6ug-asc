@@ -1,0 +1,37 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "size": 8,
+      "type": "const",
+      "value": 18446744073709551516
+    },
+    {
+      "elem": {
+        "size": 21,
+        "type": "buffer",
+        "values": [
+          "/dev/trusty-ipc-dev0\u0000"
+        ]
+      },
+      "name": "file",
+      "type": "ptr"
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "flags",
+      "values": [
+        2,
+        2050
+      ]
+    },
+    {
+      "name": "mode",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    }
+  ],
+  "name": "openat$trusty_km_secure"
+}

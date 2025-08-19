@@ -1,0 +1,128 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 11,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/i2c-#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$I2C"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 11,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/i2c-#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$I2C"
+                }
+            ],
+            "resource_type_name": "fd_i2c",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 1824
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "read_write",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "command",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "",
+                        "size": 2,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "size",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "elem": {
+                            "fields": [
+                                {
+                                    "name": "size",
+                                    "size": 1,
+                                    "type": "int"
+                                },
+                                {
+                                    "name": "block",
+                                    "size": 33,
+                                    "type": "buffer"
+                                }
+                            ],
+                            "size": 34,
+                            "type": "struct",
+                            "type_name": "i2c_smbus_data_AIXCC_FUZZ_i2c_smbus_data"
+                        },
+                        "name": "data",
+                        "type": "ptr"
+                    }
+                ],
+                "size": 16,
+                "type": "struct",
+                "type_name": "i2c_smbus_ioctl_data_AIXCC_FUZZ_i2c_smbus_ioctl_data"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$I2C_SMBUS"
+}

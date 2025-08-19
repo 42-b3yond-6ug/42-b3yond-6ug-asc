@@ -1,0 +1,20 @@
+version: '3.8'
+services:
+  crs-java-fuzzing:
+    image: ghcr.io/tbd-aixcc/asc-crs-42-b3yond-6ug/crs-java-fuzzing:v1.0.7
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - ./cp_root:/cp_root:ro
+      - /crs_scratch:/crs_scratch
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    environment:
+      - AIXCC_CP_ROOT=${AIXCC_CP_ROOT:-/cp_root}
+      - AIXCC_CRS_SCRATCH_SPACE=${AIXCC_CRS_SCRATCH_SPACE:-/crs_scratch}
+      - MYDB_HOST=${MYDB_HOST:-tcp://mydb:3306}
+      - AIXCC_LITELLM_HOSTNAME=${AIXCC_LITELLM_HOSTNAME:-http://litellm}
+      - LITELLM_KEY=${LITELLM_KEY:-sk-1234}
+      - DOCKER_HOST=${DOCKER_HOST:-unix:///var/run/docker.sock}
+      - REAL_DOCKER_HOST=${REAL_DOCKER_HOST:-DOCKER_HOST}
+

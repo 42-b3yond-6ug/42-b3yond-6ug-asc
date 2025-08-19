@@ -1,0 +1,111 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 18,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/input/event#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$evdev"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 18,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/input/event#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$evdev"
+                }
+            ],
+            "resource_type_name": "fd_evdev",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 1076380932
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "flags",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "len",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "index",
+                        "size": 2,
+                        "type": "int"
+                    },
+                    {
+                        "name": "keycode",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "scancod",
+                        "size": 32,
+                        "type": "buffer"
+                    }
+                ],
+                "size": 40,
+                "type": "struct",
+                "type_name": "input_keymap_entry_AIXCC_FUZZ_input_keymap_entry"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$EVIOCSKEYCODE_V2"
+}

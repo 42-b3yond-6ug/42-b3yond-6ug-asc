@@ -1,0 +1,67 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 2150667307
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "qgroupid",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "fields": [
+              {
+                "name": "flags",
+                "size": 8,
+                "type": "flags"
+              },
+              {
+                "name": "max_rfer",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "max_excl",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "rsv_rfer",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "rsv_excl",
+                "size": 8,
+                "type": "int"
+              }
+            ],
+            "name": "lim",
+            "size": 40,
+            "type": "struct",
+            "type_name": "btrfs_qgroup_limit_AIXCC_FUZZ_btrfs_qgroup_limit"
+          }
+        ],
+        "size": 48,
+        "type": "struct",
+        "type_name": "btrfs_ioctl_qgroup_limit_args_AIXCC_FUZZ_btrfs_ioctl_qgroup_limit_args"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$BTRFS_IOC_QGROUP_LIMIT"
+}

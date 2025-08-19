@@ -1,0 +1,300 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 16
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 16
+                        }
+                    ],
+                    "name": "socket$nl_generic"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 16
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 16
+                        }
+                    ],
+                    "name": "socket$nl_generic"
+                }
+            ],
+            "resource_type_name": "sock_nl_generic_init",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "len",
+                        "offset": false,
+                        "size": 4,
+                        "sizeof": "parent",
+                        "type": "len"
+                    },
+                    {
+                        "name": "type",
+                        "resource_ctors": [],
+                        "resource_type_name": "genl_nfc_family_id",
+                        "size": 2,
+                        "type": "resource"
+                    },
+                    {
+                        "name": "flags",
+                        "size": 2,
+                        "type": "flags",
+                        "values": [
+                            1,
+                            2,
+                            4,
+                            8,
+                            16,
+                            32,
+                            256,
+                            256,
+                            512,
+                            512,
+                            768,
+                            1024,
+                            1024,
+                            2048
+                        ]
+                    },
+                    {
+                        "name": "seq",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "pid",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "fields": [
+                            {
+                                "name": "cmd",
+                                "size": 1,
+                                "type": "const",
+                                "value": 15
+                            },
+                            {
+                                "name": "version",
+                                "size": 1,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "name": "reserved",
+                                "size": 2,
+                                "type": "const",
+                                "value": 0
+                            }
+                        ],
+                        "name": "payload",
+                        "size": 4,
+                        "type": "struct",
+                        "type_name": "genlmsghdr_t_AIXCC_FUZZ_genlmsghdr_t_NFC_CMD_LLC_GET_PARAMS_"
+                    },
+                    {
+                        "elem": {
+                            "candidates": [
+                                {
+                                    "fields": [
+                                        {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                        },
+                                        {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 1
+                                        },
+                                        {
+                                            "name": "payload",
+                                            "resource_ctors": [],
+                                            "resource_type_name": "nfc_dev_id",
+                                            "size": 4,
+                                            "type": "resource"
+                                        },
+                                        {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                        }
+                                    ],
+                                    "name": "NFC_ATTR_DEVICE_INDEX",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NFC_ATTR_DEVICE_INDEX__int16___nfc_dev_id_"
+                                },
+                                {
+                                    "fields": [
+                                        {
+                                            "name": "nla_len",
+                                            "offset": true,
+                                            "size": 2,
+                                            "sizeof": "size",
+                                            "type": "len"
+                                        },
+                                        {
+                                            "name": "nla_type",
+                                            "size": 2,
+                                            "type": "const",
+                                            "value": 20
+                                        },
+                                        {
+                                            "name": "payload",
+                                            "size": -1,
+                                            "type": "buffer"
+                                        },
+                                        {
+                                            "name": "size",
+                                            "size": 0,
+                                            "type": "buffer"
+                                        }
+                                    ],
+                                    "name": "NFC_ATTR_FIRMWARE_NAME",
+                                    "type": "struct",
+                                    "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NFC_ATTR_FIRMWARE_NAME__int16___stringnoz_"
+                                }
+                            ],
+                            "type": "union",
+                            "type_name": "nfc_genl_policy_LLC_GET_PARAMS_AIXCC_FUZZ_nfc_genl_policy_LLC_GET_PARAMS"
+                        },
+                        "name": "attrs",
+                        "type": "array"
+                    }
+                ],
+                "type": "struct",
+                "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_genl_nfc_family_id__genlmsghdr_t_NFC_CMD_LLC_GET_PARAMS___nfc_genl_policy_LLC_GET_PARAMS_"
+            },
+            "type": "ptr"
+        },
+        {
+            "name": "len",
+            "offset": false,
+            "size": 8,
+            "sizeof": "buf",
+            "type": "len"
+        },
+        {
+            "name": "f",
+            "size": 8,
+            "type": "flags"
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "nl_family",
+                        "size": 2,
+                        "type": "const",
+                        "value": 16
+                    },
+                    {
+                        "name": "nl_pad",
+                        "size": 2,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "nl_pid",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "nl_groups",
+                        "size": 4,
+                        "type": "flags",
+                        "values": [
+                            0,
+                            1,
+                            2,
+                            4,
+                            8,
+                            16,
+                            32,
+                            64,
+                            128,
+                            256,
+                            512,
+                            1024,
+                            2048,
+                            4096,
+                            8192,
+                            16384,
+                            32768,
+                            65536,
+                            131072,
+                            262144,
+                            524288,
+                            1048576,
+                            2097152,
+                            4194304,
+                            8388608,
+                            16777216,
+                            33554432,
+                            67108864,
+                            134217728,
+                            268435456,
+                            536870912,
+                            1073741824,
+                            2147483648
+                        ]
+                    }
+                ],
+                "size": 12,
+                "type": "struct",
+                "type_name": "sockaddr_nl_t_AIXCC_FUZZ_sockaddr_nl_t_AF_NETLINK__const_0__int32___flags_netlink_group_bitmap__int32__"
+            },
+            "name": "addr",
+            "type": "ptr"
+        },
+        {
+            "name": "addrlen",
+            "offset": false,
+            "size": 8,
+            "sizeof": "addr",
+            "type": "len"
+        }
+    ],
+    "name": "sendto$NFC_CMD_LLC_GET_PARAMS"
+}

@@ -1,0 +1,102 @@
+{
+  "args": [
+    {
+      "name": "func",
+      "size": 8,
+      "type": "const",
+      "value": 17
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "entry_number",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "base_addr",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              4096,
+              1048576,
+              536870912,
+              536872960,
+              536875008,
+              18446744073709551615
+            ]
+          },
+          {
+            "name": "limit",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1024,
+              4096,
+              8192,
+              16384,
+              18446744073709551615
+            ]
+          },
+          {
+            "name": "seg_32bit",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "contents",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "read_exec_only",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "limit_in_pages",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "seg_not_present",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "useable",
+            "size": 0,
+            "type": "int"
+          },
+          {
+            "name": "lm",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "",
+            "size": 3,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 16,
+        "type": "struct",
+        "type_name": "user_desc_AIXCC_FUZZ_user_desc"
+      },
+      "name": "buf",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    }
+  ],
+  "name": "modify_ldt$write2"
+}

@@ -1,0 +1,157 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 39
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "flags",
+                            "values": [
+                                1,
+                                2,
+                                3
+                            ]
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 1
+                        }
+                    ],
+                    "name": "socket$nfc_llcp"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 39
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "flags",
+                            "values": [
+                                1,
+                                2,
+                                3
+                            ]
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 1
+                        }
+                    ],
+                    "name": "socket$nfc_llcp"
+                }
+            ],
+            "resource_type_name": "sock_nfc_llcp",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "family",
+                        "size": 2,
+                        "type": "const",
+                        "value": 39
+                    },
+                    {
+                        "name": "",
+                        "size": 2,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "devidx",
+                        "resource_ctors": [],
+                        "resource_type_name": "nfc_dev_id",
+                        "size": 4,
+                        "type": "resource"
+                    },
+                    {
+                        "name": "target",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "nfc_protocol",
+                        "size": 4,
+                        "type": "flags",
+                        "values": [
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7
+                        ]
+                    },
+                    {
+                        "name": "dsap",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "ssap",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "service_name",
+                        "size": 63,
+                        "type": "buffer"
+                    },
+                    {
+                        "name": "",
+                        "size": 7,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "servlen",
+                        "size": 8,
+                        "type": "int"
+                    }
+                ],
+                "size": 96,
+                "type": "struct",
+                "type_name": "sockaddr_nfc_llcp_AIXCC_FUZZ_sockaddr_nfc_llcp"
+            },
+            "name": "peer",
+            "type": "ptr"
+        },
+        {
+            "elem": {
+                "offset": false,
+                "size": 4,
+                "sizeof": "peer",
+                "type": "len"
+            },
+            "name": "peerlen",
+            "type": "ptr"
+        },
+        {
+            "name": "flags",
+            "size": 8,
+            "type": "flags"
+        }
+    ],
+    "name": "accept4$nfc_llcp"
+}

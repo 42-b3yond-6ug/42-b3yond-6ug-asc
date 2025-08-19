@@ -1,0 +1,55 @@
+{
+  "args": [
+    {
+      "name": "req",
+      "size": 8,
+      "type": "const",
+      "value": 16899
+    },
+    {
+      "name": "pid",
+      "resource_ctors": [],
+      "resource_type_name": "pid",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "ignored",
+      "size": 8,
+      "type": "int"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "signo",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "errno",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "code",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "",
+            "size": 116,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 128,
+        "type": "struct",
+        "type_name": "siginfo_AIXCC_FUZZ_siginfo"
+      },
+      "name": "data",
+      "type": "ptr"
+    }
+  ],
+  "name": "ptrace$setsig"
+}

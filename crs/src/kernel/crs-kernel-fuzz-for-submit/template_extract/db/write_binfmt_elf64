@@ -1,0 +1,242 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "fields": [
+              {
+                "name": "e_ident0",
+                "size": 1,
+                "type": "const",
+                "value": 127
+              },
+              {
+                "name": "e_ident1",
+                "size": 1,
+                "type": "const",
+                "value": 69
+              },
+              {
+                "name": "e_ident2",
+                "size": 1,
+                "type": "const",
+                "value": 76
+              },
+              {
+                "name": "e_ident3",
+                "size": 1,
+                "type": "const",
+                "value": 70
+              },
+              {
+                "name": "e_ident_class",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "e_ident_data",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "e_ident_ver",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "e_ident_osabi",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "e_ident_pad",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "e_type",
+                "size": 2,
+                "type": "flags",
+                "values": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "name": "e_machine",
+                "size": 2,
+                "type": "flags",
+                "values": [
+                  3,
+                  6,
+                  62
+                ]
+              },
+              {
+                "name": "e_version",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "e_entry",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "e_phoff",
+                "offset": false,
+                "size": 8,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "e_shoff",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "e_flags",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "e_ehsize",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "name": "e_phentsize",
+                "size": 2,
+                "type": "const",
+                "value": 56
+              },
+              {
+                "name": "e_phnum",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "name": "e_shentsize",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "name": "e_shnum",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "name": "e_shstrndx",
+                "size": 2,
+                "type": "int"
+              }
+            ],
+            "name": "hdr",
+            "size": 64,
+            "type": "struct",
+            "type_name": "elf_hdr_AIXCC_FUZZ_elf_hdr_int64__ELF64_PHDR_SIZE_"
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "p_type",
+                  "size": 4,
+                  "type": "flags",
+                  "values": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    1610612736,
+                    1685382481,
+                    1879048192
+                  ]
+                },
+                {
+                  "name": "p_flags",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "p_offset",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "p_vaddr",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "p_paddr",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "p_filesz",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "p_memsz",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "p_align",
+                  "size": 8,
+                  "type": "int"
+                }
+              ],
+              "size": 56,
+              "type": "struct",
+              "type_name": "elf64_phdr_AIXCC_FUZZ_elf64_phdr"
+            },
+            "name": "phdr",
+            "type": "array"
+          },
+          {
+            "name": "data",
+            "size": -1,
+            "type": "buffer"
+          },
+          {
+            "elem": {
+              "size": 256,
+              "type": "buffer",
+              "values": [
+                "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+              ]
+            },
+            "name": "pad",
+            "type": "array"
+          }
+        ],
+        "type": "struct",
+        "type_name": "binfmt_elf_AIXCC_FUZZ_binfmt_elf_int64__elf64_phdr__ELF64_PHDR_SIZE_"
+      },
+      "name": "data",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "data",
+      "type": "len"
+    }
+  ],
+  "name": "write$binfmt_elf64"
+}

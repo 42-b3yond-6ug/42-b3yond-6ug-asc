@@ -1,0 +1,68 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1076925456
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "start",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "len",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "flags",
+            "size": 8,
+            "type": "flags"
+          },
+          {
+            "name": "extent_thresh",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "compress_type",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "elem": {
+              "size": 4,
+              "type": "int"
+            },
+            "name": "unused",
+            "type": "array"
+          }
+        ],
+        "size": 48,
+        "type": "struct",
+        "type_name": "btrfs_ioctl_defrag_range_args_AIXCC_FUZZ_btrfs_ioctl_defrag_range_args"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$BTRFS_IOC_DEFRAG_RANGE"
+}

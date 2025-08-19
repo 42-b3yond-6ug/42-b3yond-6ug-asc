@@ -1,0 +1,90 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1082156677
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "version",
+            "size": 4,
+            "type": "const",
+            "value": 1
+          },
+          {
+            "name": "hash_algorithm",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "block_size",
+            "size": 4,
+            "type": "const",
+            "value": 4096
+          },
+          {
+            "name": "salt_size",
+            "offset": false,
+            "size": 4,
+            "sizeof": "salt_ptr",
+            "type": "len"
+          },
+          {
+            "elem": {
+              "size": -1,
+              "type": "buffer"
+            },
+            "name": "salt_ptr",
+            "type": "ptr"
+          },
+          {
+            "name": "sig_size",
+            "offset": false,
+            "size": 4,
+            "sizeof": "sig_ptr",
+            "type": "len"
+          },
+          {
+            "name": "reserved1",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "size": -1,
+              "type": "buffer"
+            },
+            "name": "sig_ptr",
+            "type": "ptr"
+          },
+          {
+            "name": "reserved2",
+            "size": 88,
+            "type": "buffer",
+            "values": [
+              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+            ]
+          }
+        ],
+        "size": 128,
+        "type": "struct",
+        "type_name": "fsverity_enable_arg_AIXCC_FUZZ_fsverity_enable_arg"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$FS_IOC_ENABLE_VERITY"
+}

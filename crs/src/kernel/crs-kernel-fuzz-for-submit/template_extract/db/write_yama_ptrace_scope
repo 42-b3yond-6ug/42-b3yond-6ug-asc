@@ -1,0 +1,102 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 35,
+                "type": "buffer",
+                "values": [
+                  "/proc/sys/kernel/yama/ptrace_scope\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$yama_ptrace_scope"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 35,
+                "type": "buffer",
+                "values": [
+                  "/proc/sys/kernel/yama/ptrace_scope\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$yama_ptrace_scope"
+        }
+      ],
+      "resource_type_name": "fd_yama_ptrace_scope",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "size": 2,
+        "type": "buffer",
+        "values": [
+          "0\u0000",
+          "1\u0000",
+          "2\u0000",
+          "3\u0000"
+        ]
+      },
+      "name": "data",
+      "type": "ptr"
+    },
+    {
+      "name": "count",
+      "offset": false,
+      "size": 8,
+      "sizeof": "data",
+      "type": "len"
+    }
+  ],
+  "name": "write$yama_ptrace_scope"
+}

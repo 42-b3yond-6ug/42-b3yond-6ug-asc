@@ -1,0 +1,135 @@
+{
+  "args": [
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 10
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "prog",
+            "resource_ctors": [],
+            "resource_type_name": "fd_bpf_prog",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "retval",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "insizedata",
+            "offset": false,
+            "size": 4,
+            "sizeof": "indata",
+            "type": "len"
+          },
+          {
+            "name": "outsizedata",
+            "offset": false,
+            "size": 4,
+            "sizeof": "outdata",
+            "type": "len"
+          },
+          {
+            "elem": {
+              "size": -1,
+              "type": "buffer"
+            },
+            "name": "indata",
+            "type": "ptr"
+          },
+          {
+            "elem": {
+              "size": -1,
+              "type": "buffer"
+            },
+            "name": "outdata",
+            "type": "ptr"
+          },
+          {
+            "name": "repeat",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "dur",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "insizectx",
+            "offset": false,
+            "size": 4,
+            "sizeof": "inctx",
+            "type": "len"
+          },
+          {
+            "name": "outsizectx",
+            "offset": false,
+            "size": 4,
+            "sizeof": "outctx",
+            "type": "len"
+          },
+          {
+            "elem": {
+              "size": -1,
+              "type": "buffer"
+            },
+            "name": "inctx",
+            "type": "ptr"
+          },
+          {
+            "elem": {
+              "size": -1,
+              "type": "buffer"
+            },
+            "name": "outctx",
+            "type": "ptr"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "cpu",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "batch_size",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 80,
+        "type": "struct",
+        "type_name": "bpf_test_prog_arg_AIXCC_FUZZ_bpf_test_prog_arg"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "arg",
+      "type": "len"
+    }
+  ],
+  "name": "bpf$BPF_PROG_TEST_RUN"
+}

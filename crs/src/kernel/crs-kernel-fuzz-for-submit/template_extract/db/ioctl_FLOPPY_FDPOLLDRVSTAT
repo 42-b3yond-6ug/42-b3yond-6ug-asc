@@ -1,0 +1,181 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 9,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/fd#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$floppy"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 9,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/fd#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$floppy"
+                }
+            ],
+            "resource_type_name": "fd_floppy",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 2152727059
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "flags",
+                        "size": 8,
+                        "type": "flags",
+                        "values": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6
+                        ]
+                    },
+                    {
+                        "name": "spinup_date",
+                        "size": 8,
+                        "type": "int"
+                    },
+                    {
+                        "name": "select_date",
+                        "size": 8,
+                        "type": "int"
+                    },
+                    {
+                        "name": "first_read_date",
+                        "size": 8,
+                        "type": "int"
+                    },
+                    {
+                        "name": "probed_format",
+                        "size": 2,
+                        "type": "int"
+                    },
+                    {
+                        "name": "track",
+                        "size": 2,
+                        "type": "int"
+                    },
+                    {
+                        "name": "maxblock",
+                        "size": 2,
+                        "type": "int"
+                    },
+                    {
+                        "name": "maxtrack",
+                        "size": 2,
+                        "type": "int"
+                    },
+                    {
+                        "name": "generation",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "keep_data",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "fd_ref",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "fd_device",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "last_checked",
+                        "size": 8,
+                        "type": "int"
+                    },
+                    {
+                        "elem": {
+                            "size": 1,
+                            "type": "int"
+                        },
+                        "name": "dmabuf",
+                        "type": "ptr"
+                    },
+                    {
+                        "name": "bufblocks",
+                        "offset": false,
+                        "size": 4,
+                        "sizeof": "dmabuf",
+                        "type": "len"
+                    },
+                    {
+                        "name": "",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    }
+                ],
+                "size": 80,
+                "type": "struct",
+                "type_name": "floppy_drive_struct_AIXCC_FUZZ_floppy_drive_struct"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$FLOPPY_FDPOLLDRVSTAT"
+}

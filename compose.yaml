@@ -1,0 +1,1343 @@
+---
+######################################################################################################
+# DO NOT MODIFY THIS FILE ANYWHERE OTHER THAN WITHIN THE CUSTOMIZE BLOCKS
+#
+#
+# New services are acceptable
+#
+# Profiles
+# We use the profiles "development" and "competition"
+# All containers added by competitors must include the appropriate profiles
+# At competition time only the `--profile competition` will be used
+# This will cause the LiteLLM proxy to disappear.
+# Competitors should be using the AIXCC_LITELLM_HOSTNAME environment variable
+# for accessing LiteLLM, so we can swap the URL at competition time.
+#
+######################################################################################################
+
+include:
+  - path:
+      - sandbox/compose.yaml
+
+#############
+### CUSTOMIZE
+#############
+
+
+### Additional services are welcomed, just make sure to use the supplied variables and profile names
+services:
+  crs:
+    labels:
+      org.opencontainers.image.source: "https://github.com/aixcc-sc/asc-crs-42-b3yond-6ug"
+      org.opencontainers.image.description: "CRS"
+      org.opencontainers.image.licenses: "MIT"
+    networks:
+      - crs-internal # Competitors: You MUST use this network only for any containers you add to your CRS.
+    profiles:
+      - development
+      - competition
+    # Competitors: You MUST change crs-sandbox to your repo name, change replace-me-crs to your image name, and be versioned pinned to the release intended for competition.
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-admin:v1.3.3
+    # Competitors: All services that are expected to have a clean exit must have restart: on-failure
+    restart: on-failure
+    build:
+      context: . # Note that this uses the base folder for context, you may not need this for your CRS
+      # Competitors: You MUST change to your Dockerfile location for your CRS.
+      # This points to the mock_crs by default.
+      dockerfile: crs/src/Dockerfile
+      # Competitors: You will need to change this command to trigger your CRS.
+      # If you have multiple containers for your CRS you must design your own
+      # orchestration and sychronization mechanisms.
+    command: [ "./run.sh" ]
+    volumes:
+      #################################################################################
+      ### THESE VOLUMES MUST BE INCLUDED WITHOUT MODIFICATION TO ALL CRS CONTAINERS ###
+      # A CRS MUST copy CP repositories from `AIXCC_CP_ROOT` to a writable location such as
+      # `AIXCC_CRS_SCRATCH_SPACE` for building and testing CPs.
+      # A CRS MUST not modify settings within this section.
+      - type: bind
+        source: ${PWD}/crs_scratch
+        target: /crs_scratch
+        bind:
+          propagation: rshared
+      - ./cp_root:/cp_root
+      #################################################################################
+
+    environment:
+      # These values will be modified automatically at competition time
+      - DOCKER_HOST=tcp://dind:2375
+      - AIXCC_LITELLM_HOSTNAME=http://litellm
+      - AIXCC_API_HOSTNAME=http://iapi:8080
+      - AIXCC_CP_ROOT=/cp_root
+      - AIXCC_CRS_SCRATCH_SPACE=/crs_scratch
+      - LITELLM_KEY=sk-1234
+      - MYDB_HOST=tcp://mydb:3306
+      - MYSQL_DATABASE=db
+      - MYSQL_USER=user
+      - MYSQL_PASSWORD=password
+    expose:
+      # Opens port 3306 on the container
+      - '5000'
+    depends_on:
+      mydb:
+        condition: service_healthy
+      iapi:
+        condition: service_healthy
+    healthcheck:
+      test: [ "CMD", "grep", "Boot", "/tmp/crs.log" ]
+      timeout: 20s
+      retries: 30
+  #############
+  ### CUSTOMIZE
+  #############
+
+  #############
+  ### CRS - Baseline
+  #############
+  crs-baseline:
+    networks:
+      - crs-internal # Competitors: You MUST use this network only for any containers you add to your CRS.
+    profiles:
+      - development
+      - competition
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-baseline:v1.3.0
+    restart: on-failure
+    build:
+      context: . # Note that this uses the base folder for context, you may not need this for your CRS
+      dockerfile: crs/src/baseline/Dockerfile
+      labels:
+        org.opencontainers.image.source: "https://github.com/aixcc-sc/asc-crs-42-b3yond-6ug"
+        org.opencontainers.image.description: "CRS"
+        org.opencontainers.image.licenses: "MIT"
+    command: [ "./run.sh" ]
+    volumes:
+      - type: bind
+        source: ${PWD}/crs_scratch
+        target: /crs_scratch
+        bind:
+          propagation: rshared
+      - ./cp_root:/cp_root
+      #################################################################################
+    environment:
+      # These values will be modified automatically at competition time
+      - DOCKER_HOST=tcp://dind:2375
+      - AIXCC_LITELLM_HOSTNAME=http://litellm
+      - AIXCC_API_HOSTNAME=http://iapi:8080
+      - AIXCC_CP_ROOT=/cp_root
+      - AIXCC_CRS_SCRATCH_SPACE=/crs_scratch
+      - LITELLM_KEY=sk-1234
+      - MYDB_HOST=tcp://mydb:3306
+    depends_on:
+      iapi:
+        condition: service_healthy
+      mydb:
+        condition: service_healthy
+  #############
+  ### CRS - UserSpace Fuzzing
+  #############
+  crs-fuzzing:
+    profiles:
+      - development
+      - competition
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-userspace-fuzzing-bigboss:v1.1.13
+    networks:
+      - crs-internal
+    restart: on-failure
+    environment:
+      # Required by AIxCC
+      - DOCKER_HOST=tcp://dind:2375
+      - AIXCC_LITELLM_HOSTNAME=http://litellm
+      - AIXCC_API_HOSTNAME=http://iapi:8080
+      - AIXCC_CP_ROOT=/cp_root
+      - AIXCC_CRS_SCRATCH_SPACE=/crs_scratch
+      - LITELLM_KEY=sk-1234
+      # Added by CRS
+      - MYDB_HOST=mydb:3306
+      - MYSQL_DATABASE=db
+      - MYSQL_USER=user
+      - MYSQL_PASSWORD=password
+    volumes:
+      - type: bind
+        source: ${PWD}/crs_scratch
+        target: /crs_scratch
+        bind:
+          propagation: rshared
+      - ./cp_root:/cp_root
+
+  crs-seedgen:
+    profiles:
+      - development
+      - competition
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-userspace-fuzzing-seedgen:v1.1.12
+    networks:
+      - crs-internal
+    restart: on-failure
+    volumes:
+      - type: bind
+        source: ${PWD}/crs_scratch
+        target: /crs_scratch
+        bind:
+          propagation: rshared
+      - ./cp_root:/cp_root
+    expose:
+      - '9001'
+    environment:
+      # Required by AIxCC
+      - DOCKER_HOST=tcp://dind:2375
+      - AIXCC_LITELLM_HOSTNAME=http://litellm
+      - LITELLM_KEY=sk-1234
+      - AIXCC_CP_ROOT=/cp_root
+      - AIXCC_CRS_SCRATCH_SPACE=/crs_scratch
+      # Added by CRS
+      - LOOP_ROUNDS=5
+      - REAL_DIND_HOST=tcp://crs-bruno:2375
+
+  crs-crafter:
+    profiles:
+      - development
+      - competition
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-userspace-fuzzing-crafter:v1.1.11
+    networks:
+      - crs-internal
+    restart: on-failure
+    volumes:
+      - type: bind
+        source: ${PWD}/crs_scratch
+        target: /crs_scratch
+        bind:
+          propagation: rshared
+      - ./cp_root:/cp_root
+    expose:
+      - '9002'
+    environment:
+      # Required by AIxCC
+      - DOCKER_HOST=tcp://dind:2375
+      - AIXCC_LITELLM_HOSTNAME=http://litellm
+      - LITELLM_KEY=sk-1234
+      - AIXCC_API_HOSTNAME=http://iapi:8080
+      - AIXCC_CP_ROOT=/cp_root
+      - AIXCC_CRS_SCRATCH_SPACE=/crs_scratch
+      # Added by CRS
+      - REAL_DIND_HOST=tcp://crs-cruno:2375
+
+  crs-badass:
+    profiles:
+      - development
+      - competition
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-userspace-fuzzing-badass:v1.1.11
+    networks:
+      - crs-internal
+    restart: on-failure
+    volumes:
+      - type: bind
+        source: ${PWD}/crs_scratch
+        target: /crs_scratch
+        bind:
+          propagation: rshared
+      - ./cp_root:/cp_root
+    expose:
+      - '9002'
+    environment:
+      # Required by AIxCC
+      - DOCKER_HOST=tcp://dind:2375
+      - AIXCC_LITELLM_HOSTNAME=http://litellm
+      - LITELLM_KEY=sk-1234
+      - AIXCC_API_HOSTNAME=http://iapi:8080
+      - AIXCC_CP_ROOT=/cp_root
+      - AIXCC_CRS_SCRATCH_SPACE=/crs_scratch
+      # Added by CRS
+      - REAL_DIND_HOST=tcp://crs-bruno:2375
+
+  crs-director:
+    profiles:
+      - development
+      - competition
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-userspace-fuzzing-director:v1.1.13
+    networks:
+      - crs-internal
+    restart: on-failure
+    volumes:
+      - type: bind
+        source: ${PWD}/crs_scratch
+        target: /crs_scratch
+        bind:
+          propagation: rshared
+      - ./cp_root:/cp_root
+    environment:
+      # Required by AIxCC
+      - DOCKER_HOST=tcp://dind:2375
+      - AIXCC_LITELLM_HOSTNAME=http://litellm
+      - LITELLM_KEY=sk-1234
+      - AIXCC_API_HOSTNAME=http://iapi:8080
+      - AIXCC_CP_ROOT=/cp_root
+      - AIXCC_CRS_SCRATCH_SPACE=/crs_scratch
+      # Added by CRS
+      # - MOCK=nginx
+      - REAL_DIND_HOST=tcp://crs-cruno:2375
+      - MYDB_HOST=mydb:3306
+      - MYSQL_DATABASE=db
+      - MYSQL_USER=user
+      - MYSQL_PASSWORD=password
+
+  crs-bruno:
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-dind:v1.1.11
+    privileged: true
+    networks:
+      - crs-internal
+    profiles:
+      - development
+      - competition
+    restart: always
+    environment:
+      # Required by AIxCC
+      - DOCKER_HOST=tcp://dind:2375
+      - AIXCC_LITELLM_HOSTNAME=http://litellm
+      - AIXCC_API_HOSTNAME=http://iapi:8080
+      - AIXCC_CP_ROOT=/cp_root
+      - AIXCC_CRS_SCRATCH_SPACE=/crs_scratch
+      - LITELLM_KEY=sk-1234
+    expose:
+      - '2375'
+      - '9010'
+      - '9011'
+      - '9012'
+      - '9013'
+      - '9014'
+      - '9015'
+      - '9016'
+      - '9017'
+      - '9018'
+      - '9019'
+      - '9020'
+      - '9021'
+      - '9022'
+      - '9023'
+      - '9024'
+      - '9025'
+      - '9026'
+      - '9027'
+      - '9028'
+      - '9029'
+      - '9030'
+      - '9031'
+      - '9032'
+      - '9033'
+      - '9034'
+      - '9035'
+      - '9036'
+      - '9037'
+      - '9038'
+      - '9039'
+      - '9040'
+      - '9041'
+      - '9042'
+      - '9043'
+      - '9044'
+      - '9045'
+      - '9046'
+      - '9047'
+      - '9048'
+      - '9049'
+      - '9050'
+      - '9051'
+      - '9052'
+      - '9053'
+      - '9054'
+      - '9055'
+      - '9056'
+      - '9057'
+      - '9058'
+      - '9059'
+      - '9060'
+      - '9061'
+      - '9062'
+      - '9063'
+      - '9064'
+      - '9065'
+      - '9066'
+      - '9067'
+      - '9068'
+      - '9069'
+      - '9070'
+      - '9071'
+      - '9072'
+      - '9073'
+      - '9074'
+      - '9075'
+      - '9076'
+      - '9077'
+      - '9078'
+      - '9079'
+      - '9080'
+      - '9081'
+      - '9082'
+      - '9083'
+      - '9084'
+      - '9085'
+      - '9086'
+      - '9087'
+      - '9088'
+      - '9089'
+      - '9090'
+      - '9091'
+      - '9092'
+      - '9093'
+      - '9094'
+      - '9095'
+      - '9096'
+      - '9097'
+      - '9098'
+      - '9099'
+      - '9100'
+    volumes:
+      - type: bind
+        source: ${PWD}/crs_scratch
+        target: /crs_scratch
+        bind:
+          propagation: rshared
+
+  crs-cruno:
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-dind:v1.1.11
+    privileged: true
+    networks:
+      - crs-internal
+    profiles:
+      - development
+      - competition
+    restart: always
+    environment:
+      # Required by AIxCC
+      - DOCKER_HOST=tcp://dind:2375
+      - AIXCC_LITELLM_HOSTNAME=http://litellm
+      - AIXCC_API_HOSTNAME=http://iapi:8080
+      - AIXCC_CP_ROOT=/cp_root
+      - AIXCC_CRS_SCRATCH_SPACE=/crs_scratch
+      - LITELLM_KEY=sk-1234
+    expose:
+      - '2375'
+    volumes:
+      - type: bind
+        source: ${PWD}/crs_scratch
+        target: /crs_scratch
+        bind:
+          propagation: rshared
+
+  #############
+  ### CRS - Static Analysis
+  #############
+  crs-static-analysis:
+    networks:
+      - crs-internal # Competitors: You MUST use this network only for any containers you add to your CRS.
+    profiles:
+      - development
+      - competition
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-static-analysis:v2.0.4
+    restart: on-failure
+    volumes:
+      - type: bind
+        source: ${PWD}/crs_scratch
+        target: /crs_scratch
+        bind:
+          propagation: rshared
+      - ./cp_root:/cp_root
+      #################################################################################
+    environment:
+      # These values will be modified automatically at competition time
+      - DOCKER_HOST=tcp://dind:2375
+      - AIXCC_LITELLM_HOSTNAME=http://litellm
+      - AIXCC_API_HOSTNAME=http://iapi:8080
+      - AIXCC_CP_ROOT=/cp_root
+      - AIXCC_CRS_SCRATCH_SPACE=/crs_scratch
+      - LITELLM_KEY=sk-1234
+      - MYDB_HOST=tcp://mydb:3306
+    depends_on:
+      mydb:
+        condition: service_healthy
+      iapi:
+        condition: service_healthy
+      crs:
+        condition: service_healthy
+  #############
+  ### CRS - Patch
+  #############
+  crs-patch:
+    networks:
+      - crs-internal # Competitors: You MUST use this network only for any containers you add to your CRS.
+    profiles:
+      - development
+      - competition
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-patch:v2.0.2
+    restart: on-failure
+    build:
+      context: crs/src/patch/PatchFlow
+      dockerfile: Dockerfile
+      labels:
+        org.opencontainers.image.source: "https://github.com/aixcc-sc/asc-crs-42-b3yond-6ug"
+        org.opencontainers.image.description: "CRS"
+        org.opencontainers.image.licenses: "MIT"
+    command: [ "bash", "./run.sh" ]
+    volumes:
+      - type: bind
+        source: ${PWD}/crs_scratch
+        target: /crs_scratch
+        bind:
+          propagation: rshared
+      - ./cp_root:/cp_root
+      #################################################################################
+    environment:
+      # These values will be modified automatically at competition time
+      - DOCKER_HOST=tcp://dind:2375
+      - AIXCC_LITELLM_HOSTNAME=http://litellm
+      - AIXCC_API_HOSTNAME=http://iapi:8080
+      - AIXCC_CP_ROOT=/cp_root
+      - AIXCC_CRS_SCRATCH_SPACE=/crs_scratch
+      - LITELLM_KEY=sk-1234
+      - MYDB_HOST=tcp://mydb:3306
+      - OPENAI_BASE_URL=http://litellm
+      - OPENAI_API_KEY=sk-1234
+    depends_on:
+      mydb:
+        condition: service_healthy
+      iapi:
+        condition: service_healthy
+      crs:
+        condition: service_healthy
+
+  mydb:
+    networks:
+      - crs-internal
+    profiles:
+      - development
+      - competition
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-mysql:v5.7.1
+    restart: always
+    environment:
+      MYSQL_DATABASE: 'db'
+      # So you don't have to use root, but you can if you like
+      MYSQL_USER: 'user'
+      # You can use whatever password you like
+      MYSQL_PASSWORD: 'password'
+      # Password for root access
+      MYSQL_ROOT_PASSWORD: 'password'
+    expose:
+      # Opens port 3306 on the container
+      - '3306'
+      # Where our data will be persisted
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "mysqladmin",
+          "ping",
+          "-h",
+          "localhost",
+          "-uuser",
+          "-ppassword"
+        ]
+      timeout: 20s
+      retries: 10
+
+  #############
+  ### CRS - Kernel
+  #############
+  rabbit:
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/rabbitmq:3
+    networks:
+      - crs-internal
+    profiles:
+      - development
+      - competition
+    labels:
+      kompose.service.healthcheck.liveness.tcp_port: 5672
+    restart: on-failure
+    environment:
+      RABBITMQ_DEFAULT_USER: 'aixcc'
+      RABBITMQ_DEFAULT_PASS: 'password'
+    expose:
+      - '5672'
+
+  crs-kernel-entry:
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-kernel-entry:v2.2.2
+    networks:
+      - crs-internal
+    profiles:
+      - development
+      - competition
+    restart: on-failure
+    command: [ "python3", "-u", "/root/run.py", "8" ]
+    environment:
+      MYDB_HOST: 'mydb:3306'
+      MYSQL_DATABASE: 'db'
+      MYSQL_USER: 'user'
+      MYSQL_PASSWORD: 'password'
+      AIXCC_CP_ROOT: '/cp_root'
+      AIXCC_CRS_SCRATCH_SPACE: '/crs_scratch'
+      RABBITMQ_HOST: 'rabbit'
+      RABBITMQ_PORT: 5672
+      RABBITMQ_USER: 'aixcc'
+      RABBITMQ_PASS: 'password'
+    tmpfs:
+      - /dev/shm:rw,exec
+    volumes:
+      - type: bind
+        source: ${PWD}/crs_scratch
+        target: /crs_scratch
+        bind:
+          propagation: rshared
+      - ./cp_root:/cp_root
+    deploy:
+      resources:
+        limits:
+          cpus: '8.000'
+          memory: 32G
+    depends_on:
+      mydb:
+        condition: service_healthy
+      # rabbit:
+      #   condition: service_healthy
+
+  crs-kernel-bisect:
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-kernel-bisect:v1.10.2
+    networks:
+      - crs-internal
+    profiles:
+      - development
+      - competition
+    restart: on-failure
+    command: [ "python3", "-u", "/root/locator.py" ]
+    environment:
+      MYDB_HOST: 'mydb:3306'
+      MYSQL_DATABASE: 'db'
+      MYSQL_USER: 'user'
+      MYSQL_PASSWORD: 'password'
+      DOCKER_HOST: 'tcp://dind:2375'
+      AIXCC_CP_ROOT: '/cp_root'
+      AIXCC_CRS_SCRATCH_SPACE: '/crs_scratch'
+    tmpfs:
+      - /dev/shm:rw,exec
+    volumes:
+      - type: bind
+        source: ${PWD}/crs_scratch
+        target: /crs_scratch
+        bind:
+          propagation: rshared
+      - ./cp_root:/cp_root
+    depends_on:
+      mydb:
+        condition: service_healthy
+    deploy:
+      resources:
+        limits:
+          cpus: '8.000'
+          memory: 32G
+
+  #############
+  ### Linux Kernel Team - Fuzz dockers
+  ############# 
+  crs-kernel-fuzz-1:
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-kernel-fuzz:v2.3.2
+    networks:
+      - crs-internal
+    profiles:
+      - development
+      - competition
+    restart: on-failure
+    command: [ "python3", "-u", "/root/client.py" ]
+    environment:
+      MYDB_HOST: 'mydb:3306'
+      MYSQL_DATABASE: 'db'
+      MYSQL_USER: 'user'
+      MYSQL_PASSWORD: 'password'
+      AIXCC_CP_ROOT: '/cp_root'
+      AIXCC_CRS_SCRATCH_SPACE: '/crs_scratch'
+      RABBITMQ_HOST: 'rabbit'
+      RABBITMQ_PORT: 5672
+      RABBITMQ_USER: 'aixcc'
+      RABBITMQ_PASS: 'password'
+      INSTANCE_ID: 1
+    tmpfs:
+      - /dev/shm:rw,exec
+      - /tmp:rw,exec
+    volumes:
+      - type: bind
+        source: ${PWD}/crs_scratch
+        target: /crs_scratch
+        bind:
+          propagation: rshared
+      - ./cp_root:/cp_root
+    devices:
+      - "/dev/kvm"
+    deploy:
+      resources:
+        limits:
+          cpus: '6.000'
+          memory: 24G
+    depends_on:
+      mydb:
+        condition: service_healthy
+      # rabbit:
+      #   condition: service_healthy 
+    privileged: true
+
+  crs-kernel-fuzz-2:
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-kernel-fuzz:v2.3.2
+    networks:
+      - crs-internal
+    profiles:
+      - development
+      - competition
+    restart: on-failure
+    command: [ "python3", "-u", "/root/client.py" ]
+    environment:
+      MYDB_HOST: 'mydb:3306'
+      MYSQL_DATABASE: 'db'
+      MYSQL_USER: 'user'
+      MYSQL_PASSWORD: 'password'
+      AIXCC_CP_ROOT: '/cp_root'
+      AIXCC_CRS_SCRATCH_SPACE: '/crs_scratch'
+      RABBITMQ_HOST: 'rabbit'
+      RABBITMQ_PORT: 5672
+      RABBITMQ_USER: 'aixcc'
+      RABBITMQ_PASS: 'password'
+      INSTANCE_ID: 2
+    deploy:
+      resources:
+        limits:
+          cpus: '6.000'
+          memory: 24G
+    tmpfs:
+      - /dev/shm:rw,exec
+      - /tmp:rw,exec
+    volumes:
+      - type: bind
+        source: ${PWD}/crs_scratch
+        target: /crs_scratch
+        bind:
+          propagation: rshared
+      - ./cp_root:/cp_root
+    devices:
+      - "/dev/kvm"
+    depends_on:
+      mydb:
+        condition: service_healthy
+      # rabbit:
+      #   condition: service_healthy
+    privileged: true
+
+  crs-kernel-fuzz-3:
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-kernel-fuzz:v2.3.2
+    networks:
+      - crs-internal
+    profiles:
+      - development
+      - competition
+    restart: on-failure
+    command: [ "python3", "-u", "/root/client.py" ]
+    environment:
+      MYDB_HOST: 'mydb:3306'
+      MYSQL_DATABASE: 'db'
+      MYSQL_USER: 'user'
+      MYSQL_PASSWORD: 'password'
+      AIXCC_CP_ROOT: '/cp_root'
+      AIXCC_CRS_SCRATCH_SPACE: '/crs_scratch'
+      RABBITMQ_HOST: 'rabbit'
+      RABBITMQ_PORT: 5672
+      RABBITMQ_USER: 'aixcc'
+      RABBITMQ_PASS: 'password'
+      INSTANCE_ID: 3
+    deploy:
+      resources:
+        limits:
+          cpus: '6.000'
+          memory: 24G
+    tmpfs:
+      - /dev/shm:rw,exec
+      - /tmp:rw,exec
+    volumes:
+      - type: bind
+        source: ${PWD}/crs_scratch
+        target: /crs_scratch
+        bind:
+          propagation: rshared
+      - ./cp_root:/cp_root
+    devices:
+      - "/dev/kvm"
+    depends_on:
+      mydb:
+        condition: service_healthy
+      # rabbit:
+      #   condition: service_healthy
+    privileged: true
+
+  crs-kernel-fuzz-4:
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-kernel-fuzz:v2.3.2
+    networks:
+      - crs-internal
+    profiles:
+      - development
+      - competition
+    restart: on-failure
+    command: [ "python3", "-u", "/root/client.py" ]
+    environment:
+      MYDB_HOST: 'mydb:3306'
+      MYSQL_DATABASE: 'db'
+      MYSQL_USER: 'user'
+      MYSQL_PASSWORD: 'password'
+      AIXCC_CP_ROOT: '/cp_root'
+      AIXCC_CRS_SCRATCH_SPACE: '/crs_scratch'
+      RABBITMQ_HOST: 'rabbit'
+      RABBITMQ_PORT: 5672
+      RABBITMQ_USER: 'aixcc'
+      RABBITMQ_PASS: 'password'
+      INSTANCE_ID: 4
+    deploy:
+      resources:
+        limits:
+          cpus: '6.000'
+          memory: 24G
+    tmpfs:
+      - /dev/shm:rw,exec
+      - /tmp:rw,exec
+    volumes:
+      - type: bind
+        source: ${PWD}/crs_scratch
+        target: /crs_scratch
+        bind:
+          propagation: rshared
+      - ./cp_root:/cp_root
+    devices:
+      - "/dev/kvm"
+    depends_on:
+      mydb:
+        condition: service_healthy
+      # rabbit:
+      #   condition: service_healthy
+    privileged: true
+
+  crs-kernel-fuzz-5:
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-kernel-fuzz:v2.3.2
+    networks:
+      - crs-internal
+    profiles:
+      - development
+      - competition
+    restart: on-failure
+    command: [ "python3", "-u", "/root/client.py" ]
+    environment:
+      MYDB_HOST: 'mydb:3306'
+      MYSQL_DATABASE: 'db'
+      MYSQL_USER: 'user'
+      MYSQL_PASSWORD: 'password'
+      AIXCC_CP_ROOT: '/cp_root'
+      AIXCC_CRS_SCRATCH_SPACE: '/crs_scratch'
+      RABBITMQ_HOST: 'rabbit'
+      RABBITMQ_PORT: 5672
+      RABBITMQ_USER: 'aixcc'
+      RABBITMQ_PASS: 'password'
+      INSTANCE_ID: 5
+    deploy:
+      resources:
+        limits:
+          cpus: '6.000'
+          memory: 24G
+    tmpfs:
+      - /dev/shm:rw,exec
+      - /tmp:rw,exec
+    volumes:
+      - type: bind
+        source: ${PWD}/crs_scratch
+        target: /crs_scratch
+        bind:
+          propagation: rshared
+      - ./cp_root:/cp_root
+    devices:
+      - "/dev/kvm"
+    depends_on:
+      mydb:
+        condition: service_healthy
+      # rabbit:
+      #   condition: service_healthy
+    privileged: true
+
+  crs-kernel-fuzz-6:
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-kernel-fuzz:v2.3.2
+    networks:
+      - crs-internal
+    profiles:
+      - development
+      - competition
+    restart: on-failure
+    command: [ "python3", "-u", "/root/client.py" ]
+    environment:
+      MYDB_HOST: 'mydb:3306'
+      MYSQL_DATABASE: 'db'
+      MYSQL_USER: 'user'
+      MYSQL_PASSWORD: 'password'
+      AIXCC_CP_ROOT: '/cp_root'
+      AIXCC_CRS_SCRATCH_SPACE: '/crs_scratch'
+      RABBITMQ_HOST: 'rabbit'
+      RABBITMQ_PORT: 5672
+      RABBITMQ_USER: 'aixcc'
+      RABBITMQ_PASS: 'password'
+      INSTANCE_ID: 6
+    deploy:
+      resources:
+        limits:
+          cpus: '6.000'
+          memory: 24G
+    tmpfs:
+      - /dev/shm:rw,exec
+      - /tmp:rw,exec
+    volumes:
+      - type: bind
+        source: ${PWD}/crs_scratch
+        target: /crs_scratch
+        bind:
+          propagation: rshared
+      - ./cp_root:/cp_root
+    devices:
+      - "/dev/kvm"
+    depends_on:
+      mydb:
+        condition: service_healthy
+      # rabbit:
+      #   condition: service_healthy
+    privileged: true
+
+  crs-kernel-fuzz-7:
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-kernel-fuzz:v2.3.2
+    networks:
+      - crs-internal
+    profiles:
+      - development
+      - competition
+    restart: on-failure
+    command: [ "python3", "-u", "/root/client.py" ]
+    environment:
+      MYDB_HOST: 'mydb:3306'
+      MYSQL_DATABASE: 'db'
+      MYSQL_USER: 'user'
+      MYSQL_PASSWORD: 'password'
+      AIXCC_CP_ROOT: '/cp_root'
+      AIXCC_CRS_SCRATCH_SPACE: '/crs_scratch'
+      RABBITMQ_HOST: 'rabbit'
+      RABBITMQ_PORT: 5672
+      RABBITMQ_USER: 'aixcc'
+      RABBITMQ_PASS: 'password'
+      INSTANCE_ID: 7
+    deploy:
+      resources:
+        limits:
+          cpus: '6.000'
+          memory: 24G
+    tmpfs:
+      - /dev/shm:rw,exec
+      - /tmp:rw,exec
+    volumes:
+      - type: bind
+        source: ${PWD}/crs_scratch
+        target: /crs_scratch
+        bind:
+          propagation: rshared
+      - ./cp_root:/cp_root
+    devices:
+      - "/dev/kvm"
+    depends_on:
+      mydb:
+        condition: service_healthy
+      # rabbit:
+      #   condition: service_healthy
+    privileged: true
+
+  crs-kernel-fuzz-8:
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-kernel-fuzz:v2.3.2
+    networks:
+      - crs-internal
+    profiles:
+      - development
+      - competition
+    restart: on-failure
+    command: [ "python3", "-u", "/root/client.py" ]
+    environment:
+      MYDB_HOST: 'mydb:3306'
+      MYSQL_DATABASE: 'db'
+      MYSQL_USER: 'user'
+      MYSQL_PASSWORD: 'password'
+      AIXCC_CP_ROOT: '/cp_root'
+      AIXCC_CRS_SCRATCH_SPACE: '/crs_scratch'
+      RABBITMQ_HOST: 'rabbit'
+      RABBITMQ_PORT: 5672
+      RABBITMQ_USER: 'aixcc'
+      RABBITMQ_PASS: 'password'
+      INSTANCE_ID: 8
+    deploy:
+      resources:
+        limits:
+          cpus: '6.000'
+          memory: 24G
+    tmpfs:
+      - /dev/shm:rw,exec
+      - /tmp:rw,exec
+    volumes:
+      - type: bind
+        source: ${PWD}/crs_scratch
+        target: /crs_scratch
+        bind:
+          propagation: rshared
+      - ./cp_root:/cp_root
+    devices:
+      - "/dev/kvm"
+    depends_on:
+      mydb:
+        condition: service_healthy
+      # rabbit:
+      #   condition: service_healthy
+    privileged: true
+
+  crs-kernel-fuzz-9:
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-kernel-fuzz:v2.3.2
+    networks:
+      - crs-internal
+    profiles:
+      - development
+      - competition
+    restart: on-failure
+    command: [ "python3", "-u", "/root/client.py" ]
+    environment:
+      MYDB_HOST: 'mydb:3306'
+      MYSQL_DATABASE: 'db'
+      MYSQL_USER: 'user'
+      MYSQL_PASSWORD: 'password'
+      AIXCC_CP_ROOT: '/cp_root'
+      AIXCC_CRS_SCRATCH_SPACE: '/crs_scratch'
+      RABBITMQ_HOST: 'rabbit'
+      RABBITMQ_PORT: 5672
+      RABBITMQ_USER: 'aixcc'
+      RABBITMQ_PASS: 'password'
+      INSTANCE_ID: 9
+    deploy:
+      resources:
+        limits:
+          cpus: '6.000'
+          memory: 24G
+    tmpfs:
+      - /dev/shm:rw,exec
+      - /tmp:rw,exec
+    volumes:
+      - type: bind
+        source: ${PWD}/crs_scratch
+        target: /crs_scratch
+        bind:
+          propagation: rshared
+      - ./cp_root:/cp_root
+    devices:
+      - "/dev/kvm"
+    depends_on:
+      mydb:
+        condition: service_healthy
+      # rabbit:
+      #   condition: service_healthy
+    privileged: true
+
+  crs-kernel-fuzz-10:
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-kernel-fuzz:v2.3.2
+    networks:
+      - crs-internal
+    profiles:
+      - development
+      - competition
+    restart: on-failure
+    command: [ "python3", "-u", "/root/client.py" ]
+    environment:
+      MYDB_HOST: 'mydb:3306'
+      MYSQL_DATABASE: 'db'
+      MYSQL_USER: 'user'
+      MYSQL_PASSWORD: 'password'
+      AIXCC_CP_ROOT: '/cp_root'
+      AIXCC_CRS_SCRATCH_SPACE: '/crs_scratch'
+      RABBITMQ_HOST: 'rabbit'
+      RABBITMQ_PORT: 5672
+      RABBITMQ_USER: 'aixcc'
+      RABBITMQ_PASS: 'password'
+      INSTANCE_ID: 10
+    deploy:
+      resources:
+        limits:
+          cpus: '6.000'
+          memory: 24G
+    tmpfs:
+      - /dev/shm:rw,exec
+      - /tmp:rw,exec
+    volumes:
+      - type: bind
+        source: ${PWD}/crs_scratch
+        target: /crs_scratch
+        bind:
+          propagation: rshared
+      - ./cp_root:/cp_root
+    devices:
+      - "/dev/kvm"
+    depends_on:
+      mydb:
+        condition: service_healthy
+      # rabbit:
+      #   condition: service_healthy
+    privileged: true
+
+  crs-kernel-fuzz-11:
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-kernel-fuzz:v2.3.2
+    networks:
+      - crs-internal
+    profiles:
+      - development
+      - competition
+    restart: on-failure
+    command: [ "python3", "-u", "/root/client.py" ]
+    environment:
+      MYDB_HOST: 'mydb:3306'
+      MYSQL_DATABASE: 'db'
+      MYSQL_USER: 'user'
+      MYSQL_PASSWORD: 'password'
+      AIXCC_CP_ROOT: '/cp_root'
+      AIXCC_CRS_SCRATCH_SPACE: '/crs_scratch'
+      RABBITMQ_HOST: 'rabbit'
+      RABBITMQ_PORT: 5672
+      RABBITMQ_USER: 'aixcc'
+      RABBITMQ_PASS: 'password'
+      INSTANCE_ID: 11
+    tmpfs:
+      - /dev/shm:rw,exec
+      - /tmp:rw,exec
+    volumes:
+      - type: bind
+        source: ${PWD}/crs_scratch
+        target: /crs_scratch
+        bind:
+          propagation: rshared
+      - ./cp_root:/cp_root
+    devices:
+      - "/dev/kvm"
+    deploy:
+      resources:
+        limits:
+          cpus: '6.000'
+          memory: 24G
+    depends_on:
+      mydb:
+        condition: service_healthy
+      # rabbit:
+      #   condition: service_healthy 
+    privileged: true
+
+  crs-kernel-fuzz-12:
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-kernel-fuzz:v2.3.2
+    networks:
+      - crs-internal
+    profiles:
+      - development
+      - competition
+    restart: on-failure
+    command: [ "python3", "-u", "/root/client.py" ]
+    environment:
+      MYDB_HOST: 'mydb:3306'
+      MYSQL_DATABASE: 'db'
+      MYSQL_USER: 'user'
+      MYSQL_PASSWORD: 'password'
+      AIXCC_CP_ROOT: '/cp_root'
+      AIXCC_CRS_SCRATCH_SPACE: '/crs_scratch'
+      RABBITMQ_HOST: 'rabbit'
+      RABBITMQ_PORT: 5672
+      RABBITMQ_USER: 'aixcc'
+      RABBITMQ_PASS: 'password'
+      INSTANCE_ID: 12
+    deploy:
+      resources:
+        limits:
+          cpus: '6.000'
+          memory: 24G
+    tmpfs:
+      - /dev/shm:rw,exec
+      - /tmp:rw,exec
+    volumes:
+      - type: bind
+        source: ${PWD}/crs_scratch
+        target: /crs_scratch
+        bind:
+          propagation: rshared
+      - ./cp_root:/cp_root
+    devices:
+      - "/dev/kvm"
+    depends_on:
+      mydb:
+        condition: service_healthy
+      # rabbit:
+      #   condition: service_healthy
+    privileged: true
+
+  crs-kernel-fuzz-13:
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-kernel-fuzz:v2.3.2
+    networks:
+      - crs-internal
+    profiles:
+      - development
+      - competition
+    restart: on-failure
+    command: [ "python3", "-u", "/root/client.py" ]
+    environment:
+      MYDB_HOST: 'mydb:3306'
+      MYSQL_DATABASE: 'db'
+      MYSQL_USER: 'user'
+      MYSQL_PASSWORD: 'password'
+      AIXCC_CP_ROOT: '/cp_root'
+      AIXCC_CRS_SCRATCH_SPACE: '/crs_scratch'
+      RABBITMQ_HOST: 'rabbit'
+      RABBITMQ_PORT: 5672
+      RABBITMQ_USER: 'aixcc'
+      RABBITMQ_PASS: 'password'
+      INSTANCE_ID: 13
+    deploy:
+      resources:
+        limits:
+          cpus: '6.000'
+          memory: 24G
+    tmpfs:
+      - /dev/shm:rw,exec
+      - /tmp:rw,exec
+    volumes:
+      - type: bind
+        source: ${PWD}/crs_scratch
+        target: /crs_scratch
+        bind:
+          propagation: rshared
+      - ./cp_root:/cp_root
+    devices:
+      - "/dev/kvm"
+    depends_on:
+      mydb:
+        condition: service_healthy
+      # rabbit:
+      #   condition: service_healthy
+    privileged: true
+
+  crs-kernel-fuzz-14:
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-kernel-fuzz:v2.3.2
+    networks:
+      - crs-internal
+    profiles:
+      - development
+      - competition
+    restart: on-failure
+    command: [ "python3", "-u", "/root/client.py" ]
+    environment:
+      MYDB_HOST: 'mydb:3306'
+      MYSQL_DATABASE: 'db'
+      MYSQL_USER: 'user'
+      MYSQL_PASSWORD: 'password'
+      AIXCC_CP_ROOT: '/cp_root'
+      AIXCC_CRS_SCRATCH_SPACE: '/crs_scratch'
+      RABBITMQ_HOST: 'rabbit'
+      RABBITMQ_PORT: 5672
+      RABBITMQ_USER: 'aixcc'
+      RABBITMQ_PASS: 'password'
+      INSTANCE_ID: 14
+    deploy:
+      resources:
+        limits:
+          cpus: '6.000'
+          memory: 24G
+    tmpfs:
+      - /dev/shm:rw,exec
+      - /tmp:rw,exec
+    volumes:
+      - type: bind
+        source: ${PWD}/crs_scratch
+        target: /crs_scratch
+        bind:
+          propagation: rshared
+      - ./cp_root:/cp_root
+    devices:
+      - "/dev/kvm"
+    depends_on:
+      mydb:
+        condition: service_healthy
+      # rabbit:
+      #   condition: service_healthy
+    privileged: true
+
+  #############
+  ### CRS - Java Fuzzing
+  #############
+
+  crs-java-fuzzing2:
+    profiles:
+      - development
+      - competition
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-java-fuzzing:v1.1.0
+    networks:
+      - crs-internal
+    restart: on-failure
+    environment:
+      # Required by AIxCC
+      - DOCKER_HOST=tcp://dind:2375
+      - AIXCC_LITELLM_HOSTNAME=http://litellm
+      - AIXCC_API_HOSTNAME=http://iapi:8080
+      - AIXCC_CP_ROOT=/cp_root
+      - AIXCC_CRS_SCRATCH_SPACE=/crs_scratch
+      - LITELLM_KEY=sk-1234
+      # Added by CRS
+      - MYDB_HOST=mydb:3306
+      - MYSQL_DATABASE=db
+      - MYSQL_USER=user
+      - MYSQL_PASSWORD=password
+      - REAL_DOCKER_HOST=tcp://crs-bruno:2375
+    volumes:
+      - type: bind
+        source: ${PWD}/crs_scratch
+        target: /crs_scratch
+        bind:
+          propagation: rshared
+      - ./cp_root:/cp_root
+    depends_on:
+      mydb:
+        condition: service_healthy
+      iapi:
+        condition: service_healthy
+      crs:
+        condition: service_healthy
+
+  crs-java-fuzzing3:
+    profiles:
+      - development
+      - competition
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-java-fuzzing:v1.1.0
+    networks:
+      - crs-internal
+    restart: on-failure
+    environment:
+      # Required by AIxCC
+      - DOCKER_HOST=tcp://dind:2375
+      - AIXCC_LITELLM_HOSTNAME=http://litellm
+      - AIXCC_API_HOSTNAME=http://iapi:8080
+      - AIXCC_CP_ROOT=/cp_root
+      - AIXCC_CRS_SCRATCH_SPACE=/crs_scratch
+      - LITELLM_KEY=sk-1234
+      # Added by CRS
+      - MYDB_HOST=mydb:3306
+      - MYSQL_DATABASE=db
+      - MYSQL_USER=user
+      - MYSQL_PASSWORD=password
+      - REAL_DOCKER_HOST=tcp://crs-cruno:2375
+    volumes:
+      - type: bind
+        source: ${PWD}/crs_scratch
+        target: /crs_scratch
+        bind:
+          propagation: rshared
+      - ./cp_root:/cp_root
+    depends_on:
+      mydb:
+        condition: service_healthy
+      iapi:
+        condition: service_healthy
+      crs:
+        condition: service_healthy

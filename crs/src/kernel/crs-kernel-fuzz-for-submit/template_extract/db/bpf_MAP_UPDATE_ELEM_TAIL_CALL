@@ -1,0 +1,82 @@
+{
+  "args": [
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 2
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "fields": [
+              {
+                "name": "in",
+                "resource_ctors": [],
+                "resource_type_name": "tail_call_map_fd",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "out",
+                "resource_ctors": [],
+                "resource_type_name": "tail_call_map",
+                "size": 4,
+                "type": "resource"
+              }
+            ],
+            "name": "map",
+            "size": 4,
+            "type": "struct",
+            "type_name": "tail_call_map_update_AIXCC_FUZZ_tail_call_map_update"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "size": 4,
+              "type": "const",
+              "value": 0
+            },
+            "name": "key",
+            "type": "ptr"
+          },
+          {
+            "elem": {
+              "resource_ctors": [],
+              "resource_type_name": "fd_bpf_prog",
+              "size": 4,
+              "type": "resource"
+            },
+            "name": "val",
+            "type": "ptr"
+          },
+          {
+            "name": "flags",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 32,
+        "type": "struct",
+        "type_name": "bpf_map_update_tail_call_arg_AIXCC_FUZZ_bpf_map_update_tail_call_arg"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "arg",
+      "type": "len"
+    }
+  ],
+  "name": "bpf$MAP_UPDATE_ELEM_TAIL_CALL"
+}

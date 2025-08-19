@@ -1,0 +1,35 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "flags",
+      "values": [
+        18446744071562068736,
+        18446744071562068737,
+        18446744071562068738
+      ]
+    },
+    {
+      "name": "id",
+      "resource_ctors": [],
+      "resource_type_name": "uid",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "addr",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    }
+  ],
+  "name": "quotactl_fd$Q_QUOTAOFF"
+}

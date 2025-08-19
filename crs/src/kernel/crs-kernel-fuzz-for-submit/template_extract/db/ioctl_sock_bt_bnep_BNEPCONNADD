@@ -1,0 +1,97 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fam",
+              "size": 8,
+              "type": "const",
+              "value": 31
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 4
+            }
+          ],
+          "name": "socket$bt_bnep"
+        },
+        {
+          "args": [
+            {
+              "name": "fam",
+              "size": 8,
+              "type": "const",
+              "value": 31
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 4
+            }
+          ],
+          "name": "socket$bt_bnep"
+        }
+      ],
+      "resource_type_name": "sock_bt_bnep",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074021064
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "sock",
+            "resource_ctors": [],
+            "resource_type_name": "sock",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "role",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "device",
+            "size": -1,
+            "type": "buffer"
+          }
+        ],
+        "type": "struct",
+        "type_name": "bnep_connadd_req_AIXCC_FUZZ_bnep_connadd_req"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$sock_bt_bnep_BNEPCONNADD"
+}

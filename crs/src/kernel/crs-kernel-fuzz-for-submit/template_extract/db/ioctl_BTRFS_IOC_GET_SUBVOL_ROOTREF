@@ -1,0 +1,69 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3489698877
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "min_treeid",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "treeid",
+                  "resource_ctors": [],
+                  "resource_type_name": "treeid",
+                  "size": 8,
+                  "type": "resource"
+                },
+                {
+                  "name": "dirid",
+                  "resource_ctors": [],
+                  "resource_type_name": "dirid",
+                  "size": 8,
+                  "type": "resource"
+                }
+              ],
+              "size": 16,
+              "type": "struct",
+              "type_name": "btrfs_ioctl_get_subvol_rootref_args_s1_AIXCC_FUZZ_btrfs_ioctl_get_subvol_rootref_args_s1"
+            },
+            "name": "rootref",
+            "type": "array"
+          },
+          {
+            "name": "num_items",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "align",
+            "size": 7,
+            "type": "buffer"
+          }
+        ],
+        "size": 4096,
+        "type": "struct",
+        "type_name": "btrfs_ioctl_get_subvol_rootref_args_AIXCC_FUZZ_btrfs_ioctl_get_subvol_rootref_args"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$BTRFS_IOC_GET_SUBVOL_ROOTREF"
+}

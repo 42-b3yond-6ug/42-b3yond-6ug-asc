@@ -1,0 +1,587 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 16
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 16
+            }
+          ],
+          "name": "socket$nl_generic"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 16
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 16
+            }
+          ],
+          "name": "socket$nl_generic"
+        }
+      ],
+      "resource_type_name": "sock_nl_generic",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "len",
+            "offset": false,
+            "size": 4,
+            "sizeof": "parent",
+            "type": "len"
+          },
+          {
+            "name": "type",
+            "resource_ctors": [],
+            "resource_type_name": "genl_ethtool_family_id",
+            "size": 2,
+            "type": "resource"
+          },
+          {
+            "name": "flags",
+            "size": 2,
+            "type": "flags",
+            "values": [
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              256,
+              256,
+              512,
+              512,
+              768,
+              1024,
+              1024,
+              2048
+            ]
+          },
+          {
+            "name": "seq",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "pid",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 1,
+                "type": "const",
+                "value": 18
+              },
+              {
+                "name": "version",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "reserved",
+                "size": 2,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "payload",
+            "size": 4,
+            "type": "struct",
+            "type_name": "genlmsghdr_t_AIXCC_FUZZ_genlmsghdr_t_ETHTOOL_MSG_CHANNELS_SET_"
+          },
+          {
+            "elem": {
+              "candidates": [
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 1,
+                      "type": "const",
+                      "value": 1
+                    },
+                    {
+                      "name": "NLA_F_NET_BYTEORDER",
+                      "size": 0,
+                      "type": "const",
+                      "value": 0
+                    },
+                    {
+                      "name": "NLA_F_NESTED",
+                      "size": 1,
+                      "type": "const",
+                      "value": 1
+                    },
+                    {
+                      "elem": {
+                        "candidates": [
+                          {
+                            "fields": [
+                              {
+                                "name": "nla_len",
+                                "offset": true,
+                                "size": 2,
+                                "sizeof": "size",
+                                "type": "len"
+                              },
+                              {
+                                "name": "nla_type",
+                                "size": 2,
+                                "type": "const",
+                                "value": 1
+                              },
+                              {
+                                "name": "payload",
+                                "resource_ctors": [],
+                                "resource_type_name": "ifindex",
+                                "size": 4,
+                                "type": "resource"
+                              },
+                              {
+                                "name": "size",
+                                "size": 0,
+                                "type": "buffer"
+                              }
+                            ],
+                            "name": "ETHTOOL_A_HEADER_DEV_INDEX",
+                            "size": 8,
+                            "type": "struct",
+                            "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_ETHTOOL_A_HEADER_DEV_INDEX__int16___ifindex_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "nla_len",
+                                "offset": true,
+                                "size": 2,
+                                "sizeof": "size",
+                                "type": "len"
+                              },
+                              {
+                                "name": "nla_type",
+                                "size": 2,
+                                "type": "const",
+                                "value": 2
+                              },
+                              {
+                                "name": "payload",
+                                "size": 16,
+                                "type": "buffer",
+                                "values": [
+                                  "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "lo\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "tunl0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "gre0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "gretap0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "ip_vti0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "ip6_vti0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "sit0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "ip6tnl0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "ip6gre0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "ip6gretap0\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "bond0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "dummy0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "nr0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "rose0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "erspan0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "vlan0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "bridge0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "vcan0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "team0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "syz_tun\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "veth0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "veth1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "veth0_to_bridge\u0000",
+                                  "veth1_to_bridge\u0000",
+                                  "veth0_to_bond\u0000\u0000\u0000",
+                                  "veth1_to_bond\u0000\u0000\u0000",
+                                  "veth0_to_team\u0000\u0000\u0000",
+                                  "veth1_to_team\u0000\u0000\u0000",
+                                  "bridge_slave_0\u0000\u0000",
+                                  "bridge_slave_1\u0000\u0000",
+                                  "bond_slave_0\u0000\u0000\u0000\u0000",
+                                  "bond_slave_1\u0000\u0000\u0000\u0000",
+                                  "team_slave_0\u0000\u0000\u0000\u0000",
+                                  "team_slave_1\u0000\u0000\u0000\u0000",
+                                  "syzkaller0\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "syzkaller1\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "veth0_to_hsr\u0000\u0000\u0000\u0000",
+                                  "veth1_to_hsr\u0000\u0000\u0000\u0000",
+                                  "hsr0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "ip6erspan0\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "vxcan1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "caif0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "batadv0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "veth0_to_batadv\u0000",
+                                  "veth1_to_batadv\u0000",
+                                  "batadv_slave_0\u0000\u0000",
+                                  "batadv_slave_1\u0000\u0000",
+                                  "netdevsim0\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "netpci0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "nicvf0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "xfrm0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "veth0_virt_wifi\u0000",
+                                  "veth1_virt_wifi\u0000",
+                                  "virt_wifi0\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "veth0_vlan\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "veth1_vlan\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "vlan0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "vlan1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "macvlan0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "macvlan1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "ipvlan0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "ipvlan1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "veth0_macvtap\u0000\u0000\u0000",
+                                  "veth1_macvtap\u0000\u0000\u0000",
+                                  "macvtap0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "macsec0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "geneve0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "geneve1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "wg0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "wg1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "wg2\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "wlan0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "wlan1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "dvmrp0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "dvmrp1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "pimreg\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "pimreg0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "pimreg1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "pim6reg\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "pim6reg0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                  "pim6reg1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                ]
+                              },
+                              {
+                                "name": "size",
+                                "size": 0,
+                                "type": "buffer"
+                              }
+                            ],
+                            "name": "ETHTOOL_A_HEADER_DEV_NAME",
+                            "size": 20,
+                            "type": "struct",
+                            "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_ETHTOOL_A_HEADER_DEV_NAME__int16___devname_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "nla_len",
+                                "offset": true,
+                                "size": 2,
+                                "sizeof": "size",
+                                "type": "len"
+                              },
+                              {
+                                "name": "nla_type",
+                                "size": 2,
+                                "type": "const",
+                                "value": 3
+                              },
+                              {
+                                "name": "payload",
+                                "size": 4,
+                                "type": "flags"
+                              },
+                              {
+                                "name": "size",
+                                "size": 0,
+                                "type": "buffer"
+                              }
+                            ],
+                            "name": "ETHTOOL_A_HEADER_FLAGS",
+                            "size": 8,
+                            "type": "struct",
+                            "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_ETHTOOL_A_HEADER_FLAGS__int16___flags_ethnl_flags__int32__"
+                          }
+                        ],
+                        "type": "union",
+                        "type_name": "ethnl_header_policy_AIXCC_FUZZ_ethnl_header_policy"
+                      },
+                      "name": "payload",
+                      "type": "array"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "ETHTOOL_A_CHANNELS_HEADER",
+                  "type": "struct",
+                  "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_ETHTOOL_A_CHANNELS_HEADER__int16_14___0__1__array_ethnl_header_policy__"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 6
+                    },
+                    {
+                      "name": "payload",
+                      "size": 4,
+                      "type": "int"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "ETHTOOL_A_CHANNELS_RX_COUNT",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_ETHTOOL_A_CHANNELS_RX_COUNT__int16___int32_"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 7
+                    },
+                    {
+                      "name": "payload",
+                      "size": 4,
+                      "type": "int"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "ETHTOOL_A_CHANNELS_TX_COUNT",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_ETHTOOL_A_CHANNELS_TX_COUNT__int16___int32_"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 8
+                    },
+                    {
+                      "name": "payload",
+                      "size": 4,
+                      "type": "int"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "ETHTOOL_A_CHANNELS_OTHER_COUNT",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_ETHTOOL_A_CHANNELS_OTHER_COUNT__int16___int32_"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 9
+                    },
+                    {
+                      "name": "payload",
+                      "size": 4,
+                      "type": "int"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "ETHTOOL_A_CHANNELS_COMBINED_COUNT",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_ETHTOOL_A_CHANNELS_COMBINED_COUNT__int16___int32_"
+                }
+              ],
+              "type": "union",
+              "type_name": "ethnl_channels_set_policy_AIXCC_FUZZ_ethnl_channels_set_policy"
+            },
+            "name": "attrs",
+            "type": "array"
+          }
+        ],
+        "type": "struct",
+        "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_genl_ethtool_family_id__genlmsghdr_t_ETHTOOL_MSG_CHANNELS_SET___ethnl_channels_set_policy_"
+      },
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    },
+    {
+      "name": "f",
+      "size": 8,
+      "type": "flags"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "nl_family",
+            "size": 2,
+            "type": "const",
+            "value": 16
+          },
+          {
+            "name": "nl_pad",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "nl_pid",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "nl_groups",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              64,
+              128,
+              256,
+              512,
+              1024,
+              2048,
+              4096,
+              8192,
+              16384,
+              32768,
+              65536,
+              131072,
+              262144,
+              524288,
+              1048576,
+              2097152,
+              4194304,
+              8388608,
+              16777216,
+              33554432,
+              67108864,
+              134217728,
+              268435456,
+              536870912,
+              1073741824,
+              2147483648
+            ]
+          }
+        ],
+        "size": 12,
+        "type": "struct",
+        "type_name": "sockaddr_nl_t_AIXCC_FUZZ_sockaddr_nl_t_AF_NETLINK__const_0__int32___flags_netlink_group_bitmap__int32__"
+      },
+      "name": "addr",
+      "type": "ptr"
+    },
+    {
+      "name": "addrlen",
+      "offset": false,
+      "size": 8,
+      "sizeof": "addr",
+      "type": "len"
+    }
+  ],
+  "name": "sendto$ETHTOOL_MSG_CHANNELS_SET"
+}

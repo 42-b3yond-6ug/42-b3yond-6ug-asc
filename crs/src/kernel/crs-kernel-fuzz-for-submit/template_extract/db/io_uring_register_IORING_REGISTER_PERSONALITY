@@ -1,0 +1,30 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_io_uring",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "opcode",
+      "size": 8,
+      "type": "const",
+      "value": 9
+    },
+    {
+      "name": "arg",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "name": "nr_args",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    }
+  ],
+  "name": "io_uring_register$IORING_REGISTER_PERSONALITY"
+}

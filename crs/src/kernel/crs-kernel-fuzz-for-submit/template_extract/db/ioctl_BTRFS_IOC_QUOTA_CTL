@@ -1,0 +1,44 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3222311976
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "cmd",
+            "size": 8,
+            "type": "flags",
+            "values": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "name": "status",
+            "size": 8,
+            "type": "int"
+          }
+        ],
+        "size": 16,
+        "type": "struct",
+        "type_name": "btrfs_ioctl_quota_ctl_args_AIXCC_FUZZ_btrfs_ioctl_quota_ctl_args"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$BTRFS_IOC_QUOTA_CTL"
+}

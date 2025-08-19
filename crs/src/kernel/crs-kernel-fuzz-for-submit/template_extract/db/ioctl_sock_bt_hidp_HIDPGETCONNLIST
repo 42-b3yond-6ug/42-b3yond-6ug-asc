@@ -1,0 +1,184 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fam",
+              "size": 8,
+              "type": "const",
+              "value": 31
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 6
+            }
+          ],
+          "name": "socket$bt_hidp"
+        },
+        {
+          "args": [
+            {
+              "name": "fam",
+              "size": 8,
+              "type": "const",
+              "value": 31
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 6
+            }
+          ],
+          "name": "socket$bt_hidp"
+        }
+      ],
+      "resource_type_name": "sock_bt_hidp",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 2147764434
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "cnum",
+            "offset": false,
+            "size": 4,
+            "sizeof": "ci",
+            "type": "len"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "elem": {
+                "fields": [
+                  {
+                    "candidates": [
+                      {
+                        "name": "any",
+                        "size": 6,
+                        "type": "buffer",
+                        "values": [
+                          "\u0000\u0000\u0000\u0000\u0000\u0000"
+                        ]
+                      },
+                      {
+                        "name": "none",
+                        "size": 6,
+                        "type": "buffer",
+                        "values": [
+                          "\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd"
+                        ]
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "b",
+                            "size": 5,
+                            "type": "buffer",
+                            "values": [
+                              "\ufffd\ufffd\ufffd\ufffd\ufffd"
+                            ]
+                          },
+                          {
+                            "name": "a",
+                            "size": 1,
+                            "type": "int"
+                          }
+                        ],
+                        "name": "fixed",
+                        "size": 6,
+                        "type": "struct",
+                        "type_name": "bdaddr_fixed_AIXCC_FUZZ_bdaddr_fixed"
+                      }
+                    ],
+                    "name": "addr",
+                    "size": 6,
+                    "type": "union",
+                    "type_name": "bdaddr_t_AIXCC_FUZZ_bdaddr_t"
+                  },
+                  {
+                    "name": "",
+                    "size": 2,
+                    "type": "const",
+                    "value": 0
+                  },
+                  {
+                    "name": "flags",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "state",
+                    "size": 2,
+                    "type": "int"
+                  },
+                  {
+                    "name": "vendor",
+                    "size": 2,
+                    "type": "int"
+                  },
+                  {
+                    "name": "product",
+                    "size": 2,
+                    "type": "int"
+                  },
+                  {
+                    "name": "ver",
+                    "size": 2,
+                    "type": "int"
+                  },
+                  {
+                    "name": "name",
+                    "size": 128,
+                    "type": "buffer"
+                  }
+                ],
+                "size": 148,
+                "type": "struct",
+                "type_name": "hidp_conninfo_AIXCC_FUZZ_hidp_conninfo"
+              },
+              "type": "array"
+            },
+            "name": "ci",
+            "type": "ptr"
+          }
+        ],
+        "size": 16,
+        "type": "struct",
+        "type_name": "hidp_connlist_req_AIXCC_FUZZ_hidp_connlist_req"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$sock_bt_hidp_HIDPGETCONNLIST"
+}

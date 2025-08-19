@@ -1,0 +1,19 @@
+{
+  "args": [
+    {
+      "name": "option",
+      "size": 8,
+      "type": "const",
+      "value": 1
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer"
+      },
+      "name": "fsname",
+      "type": "ptr"
+    }
+  ],
+  "name": "sysfs$1"
+}

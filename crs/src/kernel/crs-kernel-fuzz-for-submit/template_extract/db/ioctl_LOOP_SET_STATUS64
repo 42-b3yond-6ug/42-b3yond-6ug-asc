@@ -1,0 +1,170 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 11,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/loop#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$loop"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 11,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/loop#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$loop"
+                }
+            ],
+            "resource_type_name": "fd_loop",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 19460
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "lo_device",
+                        "size": 8,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "lo_inode",
+                        "size": 8,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "lo_rdevice",
+                        "size": 8,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "lo_offset",
+                        "size": 8,
+                        "type": "int"
+                    },
+                    {
+                        "name": "lo_sizelimit",
+                        "size": 8,
+                        "type": "int"
+                    },
+                    {
+                        "name": "lo_number",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "lo_enc_type",
+                        "size": 4,
+                        "type": "flags",
+                        "values": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            9,
+                            10,
+                            18
+                        ]
+                    },
+                    {
+                        "name": "lo_enc_key_size",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "lo_flags",
+                        "size": 4,
+                        "type": "flags"
+                    },
+                    {
+                        "name": "lo_file_name",
+                        "size": 64,
+                        "type": "buffer"
+                    },
+                    {
+                        "name": "lo_crypt_name",
+                        "size": 64,
+                        "type": "buffer"
+                    },
+                    {
+                        "name": "lo_enc_key",
+                        "size": 32,
+                        "type": "buffer"
+                    },
+                    {
+                        "elem": {
+                            "size": 8,
+                            "type": "int"
+                        },
+                        "name": "lo_init",
+                        "type": "array"
+                    }
+                ],
+                "size": 232,
+                "type": "struct",
+                "type_name": "loop_info64_AIXCC_FUZZ_loop_info64"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$LOOP_SET_STATUS64"
+}

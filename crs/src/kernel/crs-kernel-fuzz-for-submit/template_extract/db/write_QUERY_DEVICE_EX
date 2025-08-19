@@ -1,0 +1,499 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/uverbs0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uverbs0"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/uverbs0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uverbs0"
+        }
+      ],
+      "resource_type_name": "fd_rdma",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "command",
+            "size": 4,
+            "type": "const",
+            "value": 2147483649
+          },
+          {
+            "name": "in_words",
+            "size": 2,
+            "type": "const",
+            "value": 1
+          },
+          {
+            "name": "out_words",
+            "offset": false,
+            "size": 2,
+            "sizeof": "response",
+            "type": "len"
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "fw_ver",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "node_guid",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "sys_image_guid",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "max_mr_size",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "page_size_cap",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "vendor_id",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "vendor_part_id",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "hw_ver",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_qp",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_qp_wr",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "device_cap_flags",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_sge",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_sge_rd",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_cq",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_cqe",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_mr",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_qp_rd_atom",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_ee_rd_atom",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_res_rd_atom",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_qp_init_rd_atom",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_ee_init_rd_atom",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "atomic_cap",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_ee",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_rdd",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_mw",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_raw_ipv6_qp",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_raw_ethy_qp",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_mcast_grp",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_mcast_qp_attach",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_total_mcast_qp_attach",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_ah",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_fmr",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_map_per_fmr",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_srq",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_srq_wr",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_srq_sge",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_pkeys",
+                  "size": 2,
+                  "type": "int"
+                },
+                {
+                  "name": "local_ca_ack_delay",
+                  "size": 1,
+                  "type": "int"
+                },
+                {
+                  "name": "phys_port_cnt",
+                  "size": 1,
+                  "type": "int"
+                },
+                {
+                  "name": "reserved",
+                  "size": 4,
+                  "type": "const",
+                  "value": 0
+                },
+                {
+                  "name": "comp_mask",
+                  "size": 4,
+                  "type": "const",
+                  "value": 0
+                },
+                {
+                  "name": "response_length",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "",
+                  "size": 4,
+                  "type": "const",
+                  "value": 0
+                },
+                {
+                  "name": "general_caps",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "rc_odp_caps",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "uc_odp_caps",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "ud_odp_caps",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "reserved_odp",
+                  "size": 4,
+                  "type": "const",
+                  "value": 0
+                },
+                {
+                  "name": "timestamp_mask",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "hca_core_clock",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "device_cap_flags_ex",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "supported_qpts",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_rwq_indirection_tables",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_rwq_indirection_table_size",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "reserved_rss",
+                  "size": 4,
+                  "type": "const",
+                  "value": 0
+                },
+                {
+                  "name": "max_wq_type_rq",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "raw_packet_caps",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_rndv_hdr_size",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_num_tags",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "flags",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_ops",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_sge_tm",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "reserved_tm",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_cq_moderation_count",
+                  "size": 2,
+                  "type": "int"
+                },
+                {
+                  "name": "max_cq_moderation_period",
+                  "size": 2,
+                  "type": "int"
+                },
+                {
+                  "name": "reserved_cq_mod",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "max_dm_size",
+                  "size": 8,
+                  "type": "int"
+                }
+              ],
+              "size": 296,
+              "type": "struct",
+              "type_name": "query_device_resp_ex_AIXCC_FUZZ_query_device_resp_ex"
+            },
+            "name": "response",
+            "type": "ptr"
+          },
+          {
+            "name": "provider_in_words",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "provider_out_words",
+            "size": 2,
+            "type": "const",
+            "value": 8
+          },
+          {
+            "name": "reserved",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "comp_mask",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "reserved1",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 32,
+        "type": "struct",
+        "type_name": "query_device_cmd_ex_AIXCC_FUZZ_query_device_cmd_ex"
+      },
+      "name": "buf",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    }
+  ],
+  "name": "write$QUERY_DEVICE_EX"
+}

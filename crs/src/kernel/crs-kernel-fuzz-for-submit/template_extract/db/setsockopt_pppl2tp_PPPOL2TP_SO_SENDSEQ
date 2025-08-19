@@ -1,0 +1,83 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 24
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 1
+            }
+          ],
+          "name": "socket$pppl2tp"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 24
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 1
+            }
+          ],
+          "name": "socket$pppl2tp"
+        }
+      ],
+      "resource_type_name": "sock_pppl2tp",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "level",
+      "size": 4,
+      "type": "const",
+      "value": 273
+    },
+    {
+      "name": "optname",
+      "size": 4,
+      "type": "const",
+      "value": 3
+    },
+    {
+      "name": "optval",
+      "size": 4,
+      "type": "int"
+    },
+    {
+      "name": "optlen",
+      "offset": false,
+      "size": 8,
+      "sizeof": "optval",
+      "type": "len"
+    }
+  ],
+  "name": "setsockopt$pppl2tp_PPPOL2TP_SO_SENDSEQ"
+}

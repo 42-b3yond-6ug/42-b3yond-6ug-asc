@@ -1,0 +1,83 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 10
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 2
+            }
+          ],
+          "name": "socket$igmp6"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 10
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 2
+            }
+          ],
+          "name": "socket$igmp6"
+        }
+      ],
+      "resource_type_name": "sock_igmp6",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "level",
+      "size": 4,
+      "type": "const",
+      "value": 41
+    },
+    {
+      "name": "opt",
+      "size": 4,
+      "type": "const",
+      "value": 201
+    },
+    {
+      "name": "val",
+      "size": 4,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "name": "len",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    }
+  ],
+  "name": "setsockopt$MRT6_DONE"
+}

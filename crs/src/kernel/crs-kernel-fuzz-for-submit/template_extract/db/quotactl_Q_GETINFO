@@ -1,0 +1,154 @@
+{
+  "args": [
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "flags",
+      "values": [
+        18446744071562069248,
+        18446744071562069249,
+        18446744071562069250
+      ]
+    },
+    {
+      "elem": {
+        "candidates": [
+          {
+            "name": "filename",
+            "size": -1,
+            "type": "buffer"
+          },
+          {
+            "fields": [
+              {
+                "name": "prefix",
+                "size": 8,
+                "type": "buffer",
+                "values": [
+                  "/dev/nbd"
+                ]
+              },
+              {
+                "name": "id",
+                "size": 1,
+                "type": "proc"
+              },
+              {
+                "name": "z",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "nbd",
+            "size": 10,
+            "type": "struct",
+            "type_name": "nbd_filename_AIXCC_FUZZ_nbd_filename"
+          },
+          {
+            "fields": [
+              {
+                "name": "prefix",
+                "size": 9,
+                "type": "buffer",
+                "values": [
+                  "/dev/loop"
+                ]
+              },
+              {
+                "name": "id",
+                "size": 1,
+                "type": "proc"
+              },
+              {
+                "name": "z",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "loop",
+            "size": 11,
+            "type": "struct",
+            "type_name": "loop_filename_AIXCC_FUZZ_loop_filename"
+          },
+          {
+            "name": "nullb",
+            "size": 12,
+            "type": "buffer",
+            "values": [
+              "/dev/nullb0\u0000"
+            ]
+          },
+          {
+            "name": "md0",
+            "size": 9,
+            "type": "buffer",
+            "values": [
+              "/dev/md0\u0000"
+            ]
+          },
+          {
+            "name": "sg0",
+            "size": 9,
+            "type": "buffer",
+            "values": [
+              "/dev/sg0\u0000"
+            ]
+          },
+          {
+            "name": "sr0",
+            "size": 9,
+            "type": "buffer",
+            "values": [
+              "/dev/sr0\u0000"
+            ]
+          }
+        ],
+        "type": "union",
+        "type_name": "blockdev_filename_AIXCC_FUZZ_blockdev_filename"
+      },
+      "name": "special",
+      "type": "ptr"
+    },
+    {
+      "name": "id",
+      "resource_ctors": [],
+      "resource_type_name": "uid",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "dqi_bgrace",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "dqi_igrace",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "dqi_flags",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "dqi_valid",
+            "size": 4,
+            "type": "flags"
+          }
+        ],
+        "size": 24,
+        "type": "struct",
+        "type_name": "if_dqinfo_AIXCC_FUZZ_if_dqinfo"
+      },
+      "name": "addr",
+      "type": "ptr"
+    }
+  ],
+  "name": "quotactl$Q_GETINFO"
+}

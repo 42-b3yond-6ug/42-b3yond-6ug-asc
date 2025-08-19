@@ -1,0 +1,16 @@
+{
+  "args": [
+    {
+      "name": "option",
+      "size": 8,
+      "type": "const",
+      "value": 4
+    },
+    {
+      "name": "arg",
+      "size": 8,
+      "type": "flags"
+    }
+  ],
+  "name": "prctl$PR_SET_DUMPABLE"
+}

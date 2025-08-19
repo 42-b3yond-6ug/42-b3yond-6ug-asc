@@ -1,0 +1,94 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmvm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1075883685
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "addrlo",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              4,
+              4096,
+              8192,
+              12288,
+              16384,
+              20480,
+              24576,
+              53248,
+              61440,
+              65536,
+              1048576
+            ]
+          },
+          {
+            "name": "addrhi",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              4,
+              4096,
+              8192,
+              12288,
+              16384,
+              20480,
+              24576,
+              53248,
+              61440,
+              65536,
+              1048576
+            ]
+          },
+          {
+            "name": "data",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "devid",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "pad",
+            "size": 12,
+            "type": "buffer",
+            "values": [
+              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+            ]
+          }
+        ],
+        "size": 32,
+        "type": "struct",
+        "type_name": "kvm_msi_AIXCC_FUZZ_kvm_msi"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_SIGNAL_MSI"
+}

@@ -1,0 +1,132 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 32,
+                "type": "buffer",
+                "values": [
+                  "/sys/kernel/debug/damon/schemes\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "flags"
+            }
+          ],
+          "name": "openat$damon_schemes"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 32,
+                "type": "buffer",
+                "values": [
+                  "/sys/kernel/debug/damon/schemes\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "flags"
+            }
+          ],
+          "name": "openat$damon_schemes"
+        }
+      ],
+      "resource_type_name": "fd_damon_schemes",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "min_size",
+            "size": 20,
+            "type": "int"
+          },
+          {
+            "name": "max_size",
+            "size": 20,
+            "type": "int"
+          },
+          {
+            "name": "min_acc",
+            "size": 1,
+            "type": "const",
+            "value": 32
+          },
+          {
+            "name": "max_acc",
+            "size": 1,
+            "type": "const",
+            "value": 32
+          },
+          {
+            "name": "min_age",
+            "size": 20,
+            "type": "int"
+          },
+          {
+            "name": "max_age",
+            "size": 20,
+            "type": "int"
+          },
+          {
+            "name": "action",
+            "size": 20,
+            "type": "int"
+          }
+        ],
+        "size": 102,
+        "type": "struct",
+        "type_name": "damon_schemes_AIXCC_FUZZ_damon_schemes"
+      },
+      "name": "buf",
+      "type": "ptr"
+    },
+    {
+      "name": "count",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    }
+  ],
+  "name": "write$damon_schemes"
+}

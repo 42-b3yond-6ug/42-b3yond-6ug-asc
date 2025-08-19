@@ -1,0 +1,1402 @@
+syntax = "proto2";
+
+import "google/protobuf/descriptor.proto";
+
+// Extend the google.protobuf.FieldOptions
+extend google.protobuf.FieldOptions {
+	optional string const_string = 50001;  
+	optional bytes const_bytes = 50002;
+	optional int32 data_size = 50003;
+	optional int32 min_size = 50004;
+	optional int32 max_size = 50005;
+	optional string size_of = 50006;
+	optional int64 min_val = 50007;
+	optional int64 max_val = 50008;
+	optional string offset_of = 50009;
+	optional string count_of = 50010;
+	optional uint64 alignment = 50011;
+	optional int32 min_arr_size = 50012;
+	optional int32 max_arr_size = 50013;
+	optional int32 big_endian = 60001;
+}
+
+extend google.protobuf.EnumValueOptions {
+	optional uint64 const_int = 50001;
+}
+
+extend google.protobuf.MessageOptions {
+    optional uint64 alignments = 50001;
+	optional uint64 struct_size = 50002;
+}
+enum NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_SOCK__int16_14___0__1__array_tipc_nl_sock_policy__ {
+	VAL_NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_SOCK__int16_14___0__1__array_tipc_nl_sock_policy__ = 1 [(const_int) = 0];
+}
+message nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_ID__int16___array_int8__ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_ID__int16___array_int8__ nla_type = 2 [(data_size) = 2, (alignment) = 2];
+	required bytes payload = 3;
+	required bytes size = 4 [(data_size) = 0, (alignment) = 1];
+}
+enum MAX_PACKET_AIXCC_FUZZ_tipc_link_config_reset_msg_AIXCC_FUZZ_tipc_link_config_reset_msg {
+	VAL_MAX_PACKET_AIXCC_FUZZ_tipc_link_config_reset_msg_AIXCC_FUZZ_tipc_link_config_reset_msg = 1 [(const_int) = 3500];
+}
+enum A0_AIXCC_FUZZ_ipv6_addr_loopback_AIXCC_FUZZ_ipv6_addr_loopback {
+	VAL_A0_AIXCC_FUZZ_ipv6_addr_loopback_AIXCC_FUZZ_ipv6_addr_loopback = 1 [(const_int) = 0];
+}
+enum A3_AIXCC_FUZZ_ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_const_0xaa__int8__ {
+	VAL_A3_AIXCC_FUZZ_ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_const_0xaa__int8__ = 1 [(const_int) = 170];
+}
+enum A1_AIXCC_FUZZ_ipv6_addr_initdev_AIXCC_FUZZ_ipv6_addr_initdev {
+	VAL_A1_AIXCC_FUZZ_ipv6_addr_initdev_AIXCC_FUZZ_ipv6_addr_initdev = 1 [(const_int) = 136];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_UDP_REMOTE__int16___sockaddr_tipc_udp_ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_UDP_REMOTE__int16___sockaddr_tipc_udp_ = 1 [(const_int) = 2];
+}
+message nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_SOCK_REF__int16___int32_ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_SOCK_REF__int16___int32_ nla_type = 2 [(data_size) = 2, (alignment) = 2];
+	required int64 payload = 3 [(data_size) = 4, (alignment) = 4];
+	required bytes size = 4 [(data_size) = 0, (alignment) = 1];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_CON_NODE__int16___int32_ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_CON_NODE__int16___int32_ = 1 [(const_int) = 2];
+}
+message nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MEDIA__int16_14___0__1__array_tipc_nl_media_policy__ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MEDIA__int16_14___0__1__array_tipc_nl_media_policy__ nla_type = 2 [(data_size) = 163854, (alignment) = 2];
+	required NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MEDIA__int16_14___0__1__array_tipc_nl_media_policy__ NLA_F_NET_BYTEORDER = 3 [(data_size) = 163841, (alignment) = 2];
+	required NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MEDIA__int16_14___0__1__array_tipc_nl_media_policy__ NLA_F_NESTED = 4 [(data_size) = 163841, (alignment) = 2];
+	repeated tipc_nl_media_policy_AIXCC_FUZZ_tipc_nl_media_policy payload = 5;
+	required bytes size = 6 [(data_size) = 0, (alignment) = 1];
+}
+enum LINK_TOLERANCE_AIXCC_FUZZ_tipc_link_config_reset_msg_AIXCC_FUZZ_tipc_link_config_reset_msg {
+	VAL_LINK_TOLERANCE_AIXCC_FUZZ_tipc_link_config_reset_msg_AIXCC_FUZZ_tipc_link_config_reset_msg = 1 [(const_int) = 0];
+}
+enum NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_BEARER_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ {
+	VAL_NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_BEARER_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ = 1 [(const_int) = 0];
+}
+enum CTRLLEN_AIXCC_FUZZ_msghdr_netlink_AIXCC_FUZZ_msghdr_netlink_netlink_msg_t_genl_tipc2_family_id__genlmsghdr_t_TIPC_NL_BEARER_ENABLE___tipc_nl_policy__ {
+	VAL_CTRLLEN_AIXCC_FUZZ_msghdr_netlink_AIXCC_FUZZ_msghdr_netlink_netlink_msg_t_genl_tipc2_family_id__genlmsghdr_t_TIPC_NL_BEARER_ENABLE___tipc_nl_policy__ = 1 [(const_int) = 0];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_SOCK_HAS_PUBL__int16___void_ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_SOCK_HAS_PUBL__int16___void_ = 1 [(const_int) = 4];
+}
+enum A1_AIXCC_FUZZ_ipv4_addr_initdev_AIXCC_FUZZ_ipv4_addr_initdev {
+	VAL_A1_AIXCC_FUZZ_ipv4_addr_initdev_AIXCC_FUZZ_ipv4_addr_initdev = 1 [(const_int) = 30];
+}
+enum NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MEDIA_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ {
+	VAL_NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MEDIA_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ = 1 [(const_int) = 1];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_KEY__int16___tipc_aead_key_ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_KEY__int16___tipc_aead_key_ = 1 [(const_int) = 4];
+}
+enum ORIG_NODE_AIXCC_FUZZ_tipc_link_config_state_msg_AIXCC_FUZZ_tipc_link_config_state_msg {
+	VAL_ORIG_NODE_AIXCC_FUZZ_tipc_link_config_state_msg_AIXCC_FUZZ_tipc_link_config_state_msg = 1 [(const_int) = 287454020];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_BEARER_DOMAIN__int16___int32_ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_BEARER_DOMAIN__int16___int32_ = 1 [(const_int) = 3];
+}
+enum A2_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_170__int8__ {
+	VAL_A2_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_170__int8__ = 1 [(const_int) = 20];
+}
+message nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_MON_ACTIVATION_THRESHOLD__int16___int32_ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_MON_ACTIVATION_THRESHOLD__int16___int32_ nla_type = 2 [(data_size) = 2, (alignment) = 2];
+	required int64 payload = 3 [(data_size) = 4, (alignment) = 4];
+	required bytes size = 4 [(data_size) = 0, (alignment) = 1];
+}
+enum BROADCAST_ACK_NO_AIXCC_FUZZ_tipc_link_config_hdr_state_AIXCC_FUZZ_tipc_link_config_hdr_state {
+	VAL_BROADCAST_ACK_NO_AIXCC_FUZZ_tipc_link_config_hdr_state_AIXCC_FUZZ_tipc_link_config_hdr_state = 1 [(const_int) = 0];
+}
+enum A0_AIXCC_FUZZ_ipv6_addr_multicast2_AIXCC_FUZZ_ipv6_addr_multicast2 {
+	VAL_A0_AIXCC_FUZZ_ipv6_addr_multicast2_AIXCC_FUZZ_ipv6_addr_multicast2 = 1 [(const_int) = 255];
+}
+enum NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_SOCK_CON__int16_14___0__1__array_tipc_nl_sock_con_policy__ {
+	VAL_NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_SOCK_CON__int16_14___0__1__array_tipc_nl_sock_con_policy__ = 1 [(const_int) = 1];
+}
+enum A1_AIXCC_FUZZ_ipv6_addr_multicast2_AIXCC_FUZZ_ipv6_addr_multicast2 {
+	VAL_A1_AIXCC_FUZZ_ipv6_addr_multicast2_AIXCC_FUZZ_ipv6_addr_multicast2 = 1 [(const_int) = 2];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_NODE__int16_14___0__1__array_tipc_nl_node_policy__ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_NODE__int16_14___0__1__array_tipc_nl_node_policy__ = 1 [(const_int) = 6];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NET_ID__int16___int32_ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NET_ID__int16___int32_ = 1 [(const_int) = 1];
+}
+message tipc_aead_key_udp_AIXCC_FUZZ_tipc_aead_key_udp {
+	option (alignments) = 4;
+	required bytes alg_name = 1 [(const_bytes) = "\x67\x63\x6d\x28\x61\x65\x73\x29\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00", (alignment) = 1];
+	required int64 keylen = 2 [(data_size) = 4, (size_of) = "key", (big_endian) = 1, (alignment) = 4];
+	required bytes key = 3 [(min_size) = 20, (max_size) = 1200, (alignment) = 1];
+}
+enum netlink_group_bitmap {
+	VAL_netlink_group_bitmap_1 = 1 [(const_int) = 0];
+	VAL_netlink_group_bitmap_2 = 2 [(const_int) = 1];
+	VAL_netlink_group_bitmap_3 = 3 [(const_int) = 2];
+	VAL_netlink_group_bitmap_4 = 4 [(const_int) = 4];
+	VAL_netlink_group_bitmap_5 = 5 [(const_int) = 8];
+	VAL_netlink_group_bitmap_6 = 6 [(const_int) = 16];
+	VAL_netlink_group_bitmap_7 = 7 [(const_int) = 32];
+	VAL_netlink_group_bitmap_8 = 8 [(const_int) = 64];
+	VAL_netlink_group_bitmap_9 = 9 [(const_int) = 128];
+	VAL_netlink_group_bitmap_10 = 10 [(const_int) = 256];
+	VAL_netlink_group_bitmap_11 = 11 [(const_int) = 512];
+	VAL_netlink_group_bitmap_12 = 12 [(const_int) = 1024];
+	VAL_netlink_group_bitmap_13 = 13 [(const_int) = 2048];
+	VAL_netlink_group_bitmap_14 = 14 [(const_int) = 4096];
+	VAL_netlink_group_bitmap_15 = 15 [(const_int) = 8192];
+	VAL_netlink_group_bitmap_16 = 16 [(const_int) = 16384];
+	VAL_netlink_group_bitmap_17 = 17 [(const_int) = 32768];
+	VAL_netlink_group_bitmap_18 = 18 [(const_int) = 65536];
+	VAL_netlink_group_bitmap_19 = 19 [(const_int) = 131072];
+	VAL_netlink_group_bitmap_20 = 20 [(const_int) = 262144];
+	VAL_netlink_group_bitmap_21 = 21 [(const_int) = 524288];
+	VAL_netlink_group_bitmap_22 = 22 [(const_int) = 1048576];
+	VAL_netlink_group_bitmap_23 = 23 [(const_int) = 2097152];
+	VAL_netlink_group_bitmap_24 = 24 [(const_int) = 4194304];
+	VAL_netlink_group_bitmap_25 = 25 [(const_int) = 8388608];
+	VAL_netlink_group_bitmap_26 = 26 [(const_int) = 16777216];
+	VAL_netlink_group_bitmap_27 = 27 [(const_int) = 33554432];
+	VAL_netlink_group_bitmap_28 = 28 [(const_int) = 67108864];
+	VAL_netlink_group_bitmap_29 = 29 [(const_int) = 134217728];
+	VAL_netlink_group_bitmap_30 = 30 [(const_int) = 268435456];
+	VAL_netlink_group_bitmap_31 = 31 [(const_int) = 536870912];
+	VAL_netlink_group_bitmap_32 = 32 [(const_int) = 1073741824];
+	VAL_netlink_group_bitmap_33 = 33 [(const_int) = 2147483648];
+}
+enum MULTICAST2_AIXCC_FUZZ_ipv4_addr_AIXCC_FUZZ_ipv4_addr {
+	VAL_MULTICAST2_AIXCC_FUZZ_ipv4_addr_AIXCC_FUZZ_ipv4_addr = 1 [(const_int) = 3758096386];
+}
+message udp_AIXCC_FUZZ_tipc_bearer_name_AIXCC_FUZZ_tipc_bearer_name {
+	oneof udp_AIXCC_FUZZ_tipc_bearer_name_AIXCC_FUZZ_tipc_bearer_name_VAL {
+		bytes VAL_string_1 = 1 [(const_bytes) = "\x75\x64\x70\x3a\x73\x79\x7a\x30\x00"];
+		bytes VAL_string_2 = 2 [(const_bytes) = "\x75\x64\x70\x3a\x73\x79\x7a\x31\x00"];
+		bytes VAL_string_3 = 3 [(const_bytes) = "\x75\x64\x70\x3a\x73\x79\x7a\x32\x00"];
+	}
+}
+message nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_CON_NODE__int16___int32_ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_CON_NODE__int16___int32_ nla_type = 2 [(data_size) = 2, (alignment) = 2];
+	required int64 payload = 3 [(data_size) = 4, (alignment) = 4];
+	required bytes size = 4 [(data_size) = 0, (alignment) = 1];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_MEDIA_NAME__int16___string_tipc_media__ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_MEDIA_NAME__int16___string_tipc_media__ = 1 [(const_int) = 1];
+}
+message tipc_link_config_state_msg_AIXCC_FUZZ_tipc_link_config_state_msg {
+	required ORIG_NODE_AIXCC_FUZZ_tipc_link_config_state_msg_AIXCC_FUZZ_tipc_link_config_state_msg orig_node = 1 [(data_size) = 4, (big_endian) = 1, (alignment) = 4];
+	required DEST_NODE_AIXCC_FUZZ_tipc_link_config_state_msg_AIXCC_FUZZ_tipc_link_config_state_msg dest_node = 2 [(data_size) = 4, (big_endian) = 1, (alignment) = 4];
+	required int64 timestamp = 3 [(data_size) = 4, (big_endian) = 1, (alignment) = 4];
+	required MAX_PACKET_AIXCC_FUZZ_tipc_link_config_state_msg_AIXCC_FUZZ_tipc_link_config_state_msg max_packet = 4 [(data_size) = 2, (big_endian) = 1, (alignment) = 2];
+	required LINK_TOLERANCE_AIXCC_FUZZ_tipc_link_config_state_msg_AIXCC_FUZZ_tipc_link_config_state_msg link_tolerance = 5 [(data_size) = 2, (big_endian) = 1, (alignment) = 2];
+	required bytes bearer_instance = 6 [(const_bytes) = "\x00\x00\x00\x00", (alignment) = 1];
+}
+message nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_UP__int16___void_ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_UP__int16___void_ nla_type = 2 [(data_size) = 2, (alignment) = 2];
+	required bytes payload = 3 [(data_size) = 0, (alignment) = 1];
+	required bytes size = 4 [(data_size) = 0, (alignment) = 1];
+}
+message tipc_msg_AIXCC_FUZZ_tipc_msg_tipc_link_config_hdr_state__tipc_link_config_state_msg_ {
+	required tipc_link_config_hdr_state_AIXCC_FUZZ_tipc_link_config_hdr_state header = 1 [(alignment) = 1];
+	required tipc_link_config_state_msg_AIXCC_FUZZ_tipc_link_config_state_msg payload = 2 [(alignment) = 1];
+}
+enum A0_AIXCC_FUZZ_ipv6_addr_initdev_AIXCC_FUZZ_ipv6_addr_initdev {
+	VAL_A0_AIXCC_FUZZ_ipv6_addr_initdev_AIXCC_FUZZ_ipv6_addr_initdev = 1 [(const_int) = 254];
+}
+message nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_CON_FLAG__int16___int32_ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_CON_FLAG__int16___int32_ nla_type = 2 [(data_size) = 2, (alignment) = 2];
+	required int64 payload = 3 [(data_size) = 4, (alignment) = 4];
+	required bytes size = 4 [(data_size) = 0, (alignment) = 1];
+}
+enum A1_AIXCC_FUZZ_ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_1_ {
+	VAL_A1_AIXCC_FUZZ_ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_1_ = 1 [(const_int) = 1];
+}
+enum NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_NET__int16_14___0__1__array_tipc_nl_net_policy__ {
+	VAL_NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_NET__int16_14___0__1__array_tipc_nl_net_policy__ = 1 [(const_int) = 0];
+}
+message tipc_msg_AIXCC_FUZZ_tipc_msg_tipc_msg_crypto_hdr__tipc_aead_key_udp_ {
+	option (alignments) = 4;
+	required tipc_msg_crypto_hdr_AIXCC_FUZZ_tipc_msg_crypto_hdr header = 1 [(alignment) = 1];
+	required tipc_aead_key_udp_AIXCC_FUZZ_tipc_aead_key_udp payload = 2 [(alignment) = 4];
+}
+message sockaddr_nl_t_AIXCC_FUZZ_sockaddr_nl_t_AF_NETLINK__const_0__int32___flags_netlink_group_bitmap__int32__ {
+	option (alignments) = 4;
+	required NL_FAMILY_AIXCC_FUZZ_sockaddr_nl_t_AIXCC_FUZZ_sockaddr_nl_t_AF_NETLINK__const_0__int32___flags_netlink_group_bitmap__int32__ nl_family = 1 [(data_size) = 2, (alignment) = 2];
+	required NL_PAD_AIXCC_FUZZ_sockaddr_nl_t_AIXCC_FUZZ_sockaddr_nl_t_AF_NETLINK__const_0__int32___flags_netlink_group_bitmap__int32__ nl_pad = 2 [(data_size) = 2, (alignment) = 2];
+	required NL_PID_AIXCC_FUZZ_sockaddr_nl_t_AIXCC_FUZZ_sockaddr_nl_t_AF_NETLINK__const_0__int32___flags_netlink_group_bitmap__int32__ nl_pid = 3 [(data_size) = 4, (alignment) = 4];
+	required netlink_group_bitmap nl_groups = 4 [(data_size) = 4, (alignment) = 4];
+}
+enum NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_BEARER__int16_14___0__1__array_tipc_nl_bearer_policy__ {
+	VAL_NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_BEARER__int16_14___0__1__array_tipc_nl_bearer_policy__ = 1 [(const_int) = 1];
+}
+enum NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MEDIA_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ {
+	VAL_NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MEDIA_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ = 1 [(const_int) = 0];
+}
+enum VERSION_AIXCC_FUZZ_genlmsghdr_t_AIXCC_FUZZ_genlmsghdr_t_TIPC_NL_BEARER_ENABLE_ {
+	VAL_VERSION_AIXCC_FUZZ_genlmsghdr_t_AIXCC_FUZZ_genlmsghdr_t_TIPC_NL_BEARER_ENABLE_ = 1 [(const_int) = 0];
+}
+enum A0_AIXCC_FUZZ_ipv4_addr_initdev_AIXCC_FUZZ_ipv4_addr_initdev {
+	VAL_A0_AIXCC_FUZZ_ipv4_addr_initdev_AIXCC_FUZZ_ipv4_addr_initdev = 1 [(const_int) = 172];
+}
+enum SIZE_AIXCC_FUZZ_tipc_msg_config_AIXCC_FUZZ_tipc_msg_config {
+	VAL_SIZE_AIXCC_FUZZ_tipc_msg_config_AIXCC_FUZZ_tipc_msg_config = 1 [(const_int) = 24];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PROP_WIN__int16___int32_ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PROP_WIN__int16___int32_ = 1 [(const_int) = 3];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PUBL_UPPER__int16___int32_ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PUBL_UPPER__int16___int32_ = 1 [(const_int) = 3];
+}
+message nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_REKEYING__int16___int32_ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_REKEYING__int16___int32_ nla_type = 2 [(data_size) = 2, (alignment) = 2];
+	required int64 payload = 3 [(data_size) = 4, (alignment) = 4];
+	required bytes size = 4 [(data_size) = 0, (alignment) = 1];
+}
+enum MEDIA_ID_AIXCC_FUZZ_tipc_msg_config_AIXCC_FUZZ_tipc_msg_config {
+	VAL_MEDIA_ID_AIXCC_FUZZ_tipc_msg_config_AIXCC_FUZZ_tipc_msg_config = 1 [(const_int) = 3];
+}
+enum A1_AIXCC_FUZZ_ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_const_0xaa__int8__ {
+	VAL_A1_AIXCC_FUZZ_ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_const_0xaa__int8__ = 1 [(const_int) = 128];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_LINK_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_LINK_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ = 1 [(const_int) = 7];
+}
+message netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_genl_tipc2_family_id__genlmsghdr_t_TIPC_NL_BEARER_ENABLE___tipc_nl_policy_ {
+	option (alignments) = 4;
+	required int64 len = 1 [(data_size) = 4, (size_of) = "parent", (alignment) = 4];
+	required int32 type = 2 [(data_size) = 2];
+	required netlink_msg_flags flags = 3 [(data_size) = 2, (alignment) = 2];
+	required int64 seq = 4 [(min_val) = 7388453, (max_val) = 7388461, (data_size) = 4, (alignment) = 4];
+	required int64 pid = 5 [(min_val) = 635427835, (max_val) = 635427839, (data_size) = 4, (alignment) = 4];
+	required genlmsghdr_t_AIXCC_FUZZ_genlmsghdr_t_TIPC_NL_BEARER_ENABLE_ payload = 6 [(alignment) = 4];
+	repeated tipc_nl_policy_AIXCC_FUZZ_tipc_nl_policy attrs = 7;
+}
+message ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_const_0xbb__int8__ {
+	option (alignments) = 4;
+	required A0_AIXCC_FUZZ_ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_const_0xbb__int8__ a0 = 1 [(data_size) = 1, (alignment) = 1];
+	required A1_AIXCC_FUZZ_ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_const_0xbb__int8__ a1 = 2 [(data_size) = 1, (alignment) = 1];
+	required bytes a2 = 3 [(const_bytes) = "\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00", (alignment) = 1];
+	required A3_AIXCC_FUZZ_ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_const_0xbb__int8__ a3 = 4 [(data_size) = 1, (alignment) = 1];
+}
+message tipc_nl_policy_AIXCC_FUZZ_tipc_nl_policy {
+	oneof tipc_nl_policy_AIXCC_FUZZ_ {
+		nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_BEARER__int16_14___0__1__array_tipc_nl_bearer_policy__ TIPC_NLA_BEARER = 1 [(alignment) = 4];
+		nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_SOCK__int16_14___0__1__array_tipc_nl_sock_policy__ TIPC_NLA_SOCK = 2 [(alignment) = 4];
+		nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_LINK__int16_14___0__1__array_tipc_nl_link_policy__ TIPC_NLA_LINK = 3 [(alignment) = 4];
+		nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MEDIA__int16_14___0__1__array_tipc_nl_media_policy__ TIPC_NLA_MEDIA = 4 [(alignment) = 4];
+		nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_NODE__int16_14___0__1__array_tipc_nl_node_policy__ TIPC_NLA_NODE = 5 [(alignment) = 4];
+		nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_NET__int16_14___0__1__array_tipc_nl_net_policy__ TIPC_NLA_NET = 6 [(alignment) = 4];
+		nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MON__int16_14___0__1__array_tipc_nl_monitor_policy__ TIPC_NLA_MON = 7 [(alignment) = 4];
+		nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_PUBL__int16_14___0__1__array_tipc_nl_publ_policy__ TIPC_NLA_PUBL = 8 [(alignment) = 4];
+	}
+}
+enum NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_SOCK__int16_14___0__1__array_tipc_nl_sock_policy__ {
+	VAL_NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_SOCK__int16_14___0__1__array_tipc_nl_sock_policy__ = 1 [(const_int) = 1];
+}
+enum NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_PUBL__int16_14___0__1__array_tipc_nl_publ_policy__ {
+	VAL_NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_PUBL__int16_14___0__1__array_tipc_nl_publ_policy__ = 1 [(const_int) = 0];
+}
+enum FAMILY_AIXCC_FUZZ_sockaddr_in6_AIXCC_FUZZ_sockaddr_in6 {
+	VAL_FAMILY_AIXCC_FUZZ_sockaddr_in6_AIXCC_FUZZ_sockaddr_in6 = 1 [(const_int) = 10];
+}
+message nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_LINK_NAME__int16___string_tipc_links__ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_LINK_NAME__int16___string_tipc_links__ nla_type = 2 [(data_size) = 2, (alignment) = 2];
+	required payload_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_LINK_NAME__int16___string_tipc_links__ payload = 3;
+	required bytes size = 4 [(data_size) = 0, (alignment) = 1];
+}
+message msghdr_netlink_AIXCC_FUZZ_msghdr_netlink_netlink_msg_t_genl_tipc2_family_id__genlmsghdr_t_TIPC_NL_BEARER_ENABLE___tipc_nl_policy__ {
+	option (alignments) = 8;
+	required int64 addr = 1;
+	required int64 addrlen = 2 [(data_size) = 4, (size_of) = "addr", (alignment) = 4];
+	required PAD_4_AIXCC_FUZZ_msghdr_netlink_AIXCC_FUZZ_msghdr_netlink_netlink_msg_t_genl_tipc2_family_id__genlmsghdr_t_TIPC_NL_BEARER_ENABLE___tipc_nl_policy__ pad_4 = 3 [(data_size) = 4, (alignment) = 0];
+	required int64 vec = 4;
+	required VLEN_AIXCC_FUZZ_msghdr_netlink_AIXCC_FUZZ_msghdr_netlink_netlink_msg_t_genl_tipc2_family_id__genlmsghdr_t_TIPC_NL_BEARER_ENABLE___tipc_nl_policy__ vlen = 5 [(data_size) = 8, (alignment) = 8];
+	required CTRL_AIXCC_FUZZ_msghdr_netlink_AIXCC_FUZZ_msghdr_netlink_netlink_msg_t_genl_tipc2_family_id__genlmsghdr_t_TIPC_NL_BEARER_ENABLE___tipc_nl_policy__ ctrl = 6 [(data_size) = 8, (alignment) = 8];
+	required CTRLLEN_AIXCC_FUZZ_msghdr_netlink_AIXCC_FUZZ_msghdr_netlink_netlink_msg_t_genl_tipc2_family_id__genlmsghdr_t_TIPC_NL_BEARER_ENABLE___tipc_nl_policy__ ctrllen = 7 [(data_size) = 8, (alignment) = 8];
+	required int64 f = 8 [(data_size) = 4, (alignment) = 4];
+	required PAD_10_AIXCC_FUZZ_msghdr_netlink_AIXCC_FUZZ_msghdr_netlink_netlink_msg_t_genl_tipc2_family_id__genlmsghdr_t_TIPC_NL_BEARER_ENABLE___tipc_nl_policy__ pad_10 = 9 [(data_size) = 4, (alignment) = 0];
+}
+enum NODE_ID_AIXCC_FUZZ_tipc_msg_config_AIXCC_FUZZ_tipc_msg_config {
+	VAL_NODE_ID_AIXCC_FUZZ_tipc_msg_config_AIXCC_FUZZ_tipc_msg_config = 1 [(const_int) = 287454020];
+}
+message media_AIXCC_FUZZ_tipc_bearer_name_l2_AIXCC_FUZZ_tipc_bearer_name_l2 {
+	oneof media_AIXCC_FUZZ_tipc_bearer_name_l2_AIXCC_FUZZ_tipc_bearer_name_l2_VAL {
+		bytes VAL_stringnoz_1 = 1 [(const_bytes) = "\x65\x74\x68"];
+		bytes VAL_stringnoz_2 = 2 [(const_bytes) = "\x69\x62"];
+	}
+}
+enum A2_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_187__int8__ {
+	VAL_A2_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_187__int8__ = 1 [(const_int) = 20];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PUBL_LOWER__int16___int32_ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PUBL_LOWER__int16___int32_ = 1 [(const_int) = 2];
+}
+message ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_187__int8__ {
+	required A0_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_187__int8__ a0 = 1 [(data_size) = 1, (alignment) = 1];
+	required A1_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_187__int8__ a1 = 2 [(data_size) = 1, (alignment) = 1];
+	required A2_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_187__int8__ a2 = 3 [(data_size) = 1, (alignment) = 1];
+	required A3_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_187__int8__ a3 = 4 [(data_size) = 1, (alignment) = 1];
+}
+enum NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MEDIA__int16_14___0__1__array_tipc_nl_media_policy__ {
+	VAL_NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MEDIA__int16_14___0__1__array_tipc_nl_media_policy__ = 1 [(const_int) = 0];
+}
+enum PAD_10_AIXCC_FUZZ_msghdr_netlink_AIXCC_FUZZ_msghdr_netlink_netlink_msg_t_genl_tipc2_family_id__genlmsghdr_t_TIPC_NL_BEARER_ENABLE___tipc_nl_policy__ {
+	VAL_PAD_10_AIXCC_FUZZ_msghdr_netlink_AIXCC_FUZZ_msghdr_netlink_netlink_msg_t_genl_tipc2_family_id__genlmsghdr_t_TIPC_NL_BEARER_ENABLE___tipc_nl_policy__ = 1 [(const_int) = 0];
+}
+message tipc_msg_crypto_hdr_AIXCC_FUZZ_tipc_msg_crypto_hdr {
+	required W0_AIXCC_FUZZ_tipc_msg_crypto_hdr_AIXCC_FUZZ_tipc_msg_crypto_hdr w0 = 1 [(data_size) = 2, (big_endian) = 1, (alignment) = 2];
+	required int64 size = 2 [(min_val) = 24, (max_val) = 1200, (data_size) = 2, (big_endian) = 1, (alignment) = 2];
+	required W1_AIXCC_FUZZ_tipc_msg_crypto_hdr_AIXCC_FUZZ_tipc_msg_crypto_hdr w1 = 3 [(data_size) = 4, (big_endian) = 1, (alignment) = 4];
+	required int64 seqno = 4 [(data_size) = 4, (big_endian) = 1, (alignment) = 4];
+	required NODE_ID_AIXCC_FUZZ_tipc_msg_crypto_hdr_AIXCC_FUZZ_tipc_msg_crypto_hdr node_id = 5 [(data_size) = 4, (big_endian) = 1, (alignment) = 4];
+	required W4_AIXCC_FUZZ_tipc_msg_crypto_hdr_AIXCC_FUZZ_tipc_msg_crypto_hdr w4 = 6 [(data_size) = 4, (big_endian) = 1, (alignment) = 4];
+	required W5_AIXCC_FUZZ_tipc_msg_crypto_hdr_AIXCC_FUZZ_tipc_msg_crypto_hdr w5 = 7 [(data_size) = 4, (big_endian) = 1, (alignment) = 4];
+}
+enum A0_AIXCC_FUZZ_ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_2_ {
+	VAL_A0_AIXCC_FUZZ_ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_2_ = 1 [(const_int) = 252];
+}
+message nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MON__int16_14___0__1__array_tipc_nl_monitor_policy__ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MON__int16_14___0__1__array_tipc_nl_monitor_policy__ nla_type = 2 [(data_size) = 163854, (alignment) = 2];
+	required NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MON__int16_14___0__1__array_tipc_nl_monitor_policy__ NLA_F_NET_BYTEORDER = 3 [(data_size) = 163841, (alignment) = 2];
+	required NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MON__int16_14___0__1__array_tipc_nl_monitor_policy__ NLA_F_NESTED = 4 [(data_size) = 163841, (alignment) = 2];
+	repeated tipc_nl_monitor_policy_AIXCC_FUZZ_tipc_nl_monitor_policy payload = 5;
+	required bytes size = 6 [(data_size) = 0, (alignment) = 1];
+}
+enum NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_SOCK_CON__int16_14___0__1__array_tipc_nl_sock_con_policy__ {
+	VAL_NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_SOCK_CON__int16_14___0__1__array_tipc_nl_sock_con_policy__ = 1 [(const_int) = 0];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NET_NODEID__int16___int64_ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NET_NODEID__int16___int64_ = 1 [(const_int) = 3];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MON__int16_14___0__1__array_tipc_nl_monitor_policy__ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MON__int16_14___0__1__array_tipc_nl_monitor_policy__ = 1 [(const_int) = 9];
+}
+enum CTRL_AIXCC_FUZZ_msghdr_netlink_AIXCC_FUZZ_msghdr_netlink_netlink_msg_t_genl_tipc2_family_id__genlmsghdr_t_TIPC_NL_BEARER_ENABLE___tipc_nl_policy__ {
+	VAL_CTRL_AIXCC_FUZZ_msghdr_netlink_AIXCC_FUZZ_msghdr_netlink_netlink_msg_t_genl_tipc2_family_id__genlmsghdr_t_TIPC_NL_BEARER_ENABLE___tipc_nl_policy__ = 1 [(const_int) = 0];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_BEARER_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_BEARER_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ = 1 [(const_int) = 2];
+}
+enum MSG_TYPE_SEQ_GAP_AIXCC_FUZZ_tipc_link_config_hdr_reset_AIXCC_FUZZ_tipc_link_config_hdr_reset {
+	VAL_MSG_TYPE_SEQ_GAP_AIXCC_FUZZ_tipc_link_config_hdr_reset_AIXCC_FUZZ_tipc_link_config_hdr_reset = 1 [(const_int) = 8192];
+}
+enum FLAGS_AIXCC_FUZZ_tipc_link_config_hdr_reset_AIXCC_FUZZ_tipc_link_config_hdr_reset {
+	VAL_FLAGS_AIXCC_FUZZ_tipc_link_config_hdr_reset_AIXCC_FUZZ_tipc_link_config_hdr_reset = 1 [(const_int) = 0];
+}
+message nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_UDP_REMOTE__int16___sockaddr_tipc_udp_ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_UDP_REMOTE__int16___sockaddr_tipc_udp_ nla_type = 2 [(data_size) = 2, (alignment) = 2];
+	required sockaddr_tipc_udp_AIXCC_FUZZ_sockaddr_tipc_udp payload = 3 [(alignment) = 4];
+	required bytes size = 4 [(data_size) = 0, (alignment) = 1];
+}
+enum NETWORK_IDENTITY_AIXCC_FUZZ_tipc_msg_config_AIXCC_FUZZ_tipc_msg_config {
+	VAL_NETWORK_IDENTITY_AIXCC_FUZZ_tipc_msg_config_AIXCC_FUZZ_tipc_msg_config = 1 [(const_int) = 4711];
+}
+message ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_1_ {
+	option (alignments) = 4;
+	required A0_AIXCC_FUZZ_ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_1_ a0 = 1 [(data_size) = 1, (alignment) = 1];
+	required A1_AIXCC_FUZZ_ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_1_ a1 = 2 [(data_size) = 1, (alignment) = 1];
+	required bytes a2 = 3 [(const_bytes) = "\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00", (alignment) = 1];
+	required int64 a3 = 4 [(min_val) = 0, (max_val) = 1, (data_size) = 1, (alignment) = 1];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_SOCK_CON__int16_14___0__1__array_tipc_nl_sock_con_policy__ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_SOCK_CON__int16_14___0__1__array_tipc_nl_sock_con_policy__ = 1 [(const_int) = 3];
+}
+message nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_BEARER_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_BEARER_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ nla_type = 2 [(data_size) = 163854, (alignment) = 2];
+	required NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_BEARER_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ NLA_F_NET_BYTEORDER = 3 [(data_size) = 163841, (alignment) = 2];
+	required NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_BEARER_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ NLA_F_NESTED = 4 [(data_size) = 163841, (alignment) = 2];
+	repeated tipc_nl_prop_policy_AIXCC_FUZZ_tipc_nl_prop_policy payload = 5;
+	required bytes size = 6 [(data_size) = 0, (alignment) = 1];
+}
+enum A0_AIXCC_FUZZ_ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_0_ {
+	VAL_A0_AIXCC_FUZZ_ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_0_ = 1 [(const_int) = 252];
+}
+message sockaddr_in6_AIXCC_FUZZ_sockaddr_in6 {
+	option (alignments) = 4;
+	required FAMILY_AIXCC_FUZZ_sockaddr_in6_AIXCC_FUZZ_sockaddr_in6 family = 1 [(data_size) = 2, (alignment) = 2];
+	required int64 port = 2 [(min_val) = 20000, (max_val) = 20004, (data_size) = 2, (big_endian) = 1, (alignment) = 2];
+	required int64 flow = 3 [(data_size) = 4, (big_endian) = 1, (alignment) = 4];
+	required ipv6_addr_AIXCC_FUZZ_ipv6_addr addr = 4 [(alignment) = 4];
+	required int64 scope = 5 [(data_size) = 4, (alignment) = 4];
+}
+message nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_SOCK_HAS_PUBL__int16___void_ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_SOCK_HAS_PUBL__int16___void_ nla_type = 2 [(data_size) = 2, (alignment) = 2];
+	required bytes payload = 3 [(data_size) = 0, (alignment) = 1];
+	required bytes size = 4 [(data_size) = 0, (alignment) = 1];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MEDIA__int16_14___0__1__array_tipc_nl_media_policy__ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MEDIA__int16_14___0__1__array_tipc_nl_media_policy__ = 1 [(const_int) = 5];
+}
+message nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_NODE__int16_14___0__1__array_tipc_nl_node_policy__ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_NODE__int16_14___0__1__array_tipc_nl_node_policy__ nla_type = 2 [(data_size) = 163854, (alignment) = 2];
+	required NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_NODE__int16_14___0__1__array_tipc_nl_node_policy__ NLA_F_NET_BYTEORDER = 3 [(data_size) = 163841, (alignment) = 2];
+	required NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_NODE__int16_14___0__1__array_tipc_nl_node_policy__ NLA_F_NESTED = 4 [(data_size) = 163841, (alignment) = 2];
+	repeated tipc_nl_node_policy_AIXCC_FUZZ_tipc_nl_node_policy payload = 5;
+	required bytes size = 6 [(data_size) = 0, (alignment) = 1];
+}
+message nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_PUBL__int16_14___0__1__array_tipc_nl_publ_policy__ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_PUBL__int16_14___0__1__array_tipc_nl_publ_policy__ nla_type = 2 [(data_size) = 163854, (alignment) = 2];
+	required NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_PUBL__int16_14___0__1__array_tipc_nl_publ_policy__ NLA_F_NET_BYTEORDER = 3 [(data_size) = 163841, (alignment) = 2];
+	required NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_PUBL__int16_14___0__1__array_tipc_nl_publ_policy__ NLA_F_NESTED = 4 [(data_size) = 163841, (alignment) = 2];
+	repeated tipc_nl_publ_policy_AIXCC_FUZZ_tipc_nl_publ_policy payload = 5;
+	required bytes size = 6 [(data_size) = 0, (alignment) = 1];
+}
+enum LINK_LEVEL_ACK_NO_AIXCC_FUZZ_tipc_link_config_hdr_reset_AIXCC_FUZZ_tipc_link_config_hdr_reset {
+	VAL_LINK_LEVEL_ACK_NO_AIXCC_FUZZ_tipc_link_config_hdr_reset_AIXCC_FUZZ_tipc_link_config_hdr_reset = 1 [(const_int) = 0];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_UDP_LOCAL__int16___sockaddr_tipc_udp_ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_UDP_LOCAL__int16___sockaddr_tipc_udp_ = 1 [(const_int) = 1];
+}
+message nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_SOCK_CON__int16_14___0__1__array_tipc_nl_sock_con_policy__ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_SOCK_CON__int16_14___0__1__array_tipc_nl_sock_con_policy__ nla_type = 2 [(data_size) = 163854, (alignment) = 2];
+	required NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_SOCK_CON__int16_14___0__1__array_tipc_nl_sock_con_policy__ NLA_F_NET_BYTEORDER = 3 [(data_size) = 163841, (alignment) = 2];
+	required NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_SOCK_CON__int16_14___0__1__array_tipc_nl_sock_con_policy__ NLA_F_NESTED = 4 [(data_size) = 163841, (alignment) = 2];
+	repeated tipc_nl_sock_con_policy_AIXCC_FUZZ_tipc_nl_sock_con_policy payload = 5;
+	required bytes size = 6 [(data_size) = 0, (alignment) = 1];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_NET__int16_14___0__1__array_tipc_nl_net_policy__ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_NET__int16_14___0__1__array_tipc_nl_net_policy__ = 1 [(const_int) = 7];
+}
+message nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_MON_REF__int16___int32_ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_MON_REF__int16___int32_ nla_type = 2 [(data_size) = 2, (alignment) = 2];
+	required int64 payload = 3 [(data_size) = 4, (alignment) = 4];
+	required bytes size = 4 [(data_size) = 0, (alignment) = 1];
+}
+message tipc_nl_publ_policy_AIXCC_FUZZ_tipc_nl_publ_policy {
+	oneof tipc_nl_publ_policy_AIXCC_FUZZ_ {
+		nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PUBL_TYPE__int16___int32_ TIPC_NLA_PUBL_TYPE = 1 [(alignment) = 4];
+		nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PUBL_LOWER__int16___int32_ TIPC_NLA_PUBL_LOWER = 2 [(alignment) = 4];
+		nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PUBL_UPPER__int16___int32_ TIPC_NLA_PUBL_UPPER = 3 [(alignment) = 4];
+	}
+}
+message tipc_nl_prop_policy_AIXCC_FUZZ_tipc_nl_prop_policy {
+	oneof tipc_nl_prop_policy_AIXCC_FUZZ_ {
+		nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PROP_PRIO__int16___int32_0_TIPC_MEDIA_LINK_PRI__ TIPC_NLA_PROP_PRIO = 1 [(alignment) = 4];
+		nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PROP_TOL__int16___int32_ TIPC_NLA_PROP_TOL = 2 [(alignment) = 4];
+		nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PROP_WIN__int16___int32_ TIPC_NLA_PROP_WIN = 3 [(alignment) = 4];
+		nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PROP_MTU__int16___int32_ TIPC_NLA_PROP_MTU = 4 [(alignment) = 4];
+	}
+}
+message ipv6_addr_multicast2_AIXCC_FUZZ_ipv6_addr_multicast2 {
+	option (alignments) = 4;
+	required A0_AIXCC_FUZZ_ipv6_addr_multicast2_AIXCC_FUZZ_ipv6_addr_multicast2 a0 = 1 [(data_size) = 1, (alignment) = 1];
+	required A1_AIXCC_FUZZ_ipv6_addr_multicast2_AIXCC_FUZZ_ipv6_addr_multicast2 a1 = 2 [(data_size) = 1, (alignment) = 1];
+	required bytes a2 = 3 [(const_bytes) = "\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00", (alignment) = 1];
+	required A3_AIXCC_FUZZ_ipv6_addr_multicast2_AIXCC_FUZZ_ipv6_addr_multicast2 a3 = 4 [(data_size) = 1, (alignment) = 1];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_BEARER_UDP_OPTS__int16___tipc_nl_udp_policy_ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_BEARER_UDP_OPTS__int16___tipc_nl_udp_policy_ = 1 [(const_int) = 4];
+}
+message ipv6_addr_ipv4_AIXCC_FUZZ_ipv6_addr_ipv4 {
+	option (alignments) = 4;
+	required bytes a0 = 1 [(const_bytes) = "\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00", (alignment) = 1];
+	required bytes a1 = 2 [(const_bytes) = "\xfffd\xfffd", (alignment) = 1];
+	required ipv4_addr_AIXCC_FUZZ_ipv4_addr a3 = 3 [(alignment) = 4];
+}
+message nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_MEDIA_NAME__int16___string_tipc_media__ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_MEDIA_NAME__int16___string_tipc_media__ nla_type = 2 [(data_size) = 2, (alignment) = 2];
+	required payload_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_MEDIA_NAME__int16___string_tipc_media__ payload = 3;
+	required bytes size = 4 [(data_size) = 0, (alignment) = 1];
+}
+enum NEXT_SENT_PACKET_AIXCC_FUZZ_tipc_link_config_hdr_state_AIXCC_FUZZ_tipc_link_config_hdr_state {
+	VAL_NEXT_SENT_PACKET_AIXCC_FUZZ_tipc_link_config_hdr_state_AIXCC_FUZZ_tipc_link_config_hdr_state = 1 [(const_int) = 1];
+}
+enum DEST_NODE_AIXCC_FUZZ_tipc_link_config_state_msg_AIXCC_FUZZ_tipc_link_config_state_msg {
+	VAL_DEST_NODE_AIXCC_FUZZ_tipc_link_config_state_msg_AIXCC_FUZZ_tipc_link_config_state_msg = 1 [(const_int) = 2130706433];
+}
+enum PAD_4_AIXCC_FUZZ_msghdr_netlink_AIXCC_FUZZ_msghdr_netlink_netlink_msg_t_genl_tipc2_family_id__genlmsghdr_t_TIPC_NL_BEARER_ENABLE___tipc_nl_policy__ {
+	VAL_PAD_4_AIXCC_FUZZ_msghdr_netlink_AIXCC_FUZZ_msghdr_netlink_netlink_msg_t_genl_tipc2_family_id__genlmsghdr_t_TIPC_NL_BEARER_ENABLE___tipc_nl_policy__ = 1 [(const_int) = 0];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_BEARER__int16_14___0__1__array_tipc_nl_bearer_policy__ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_BEARER__int16_14___0__1__array_tipc_nl_bearer_policy__ = 1 [(const_int) = 1];
+}
+enum A0_AIXCC_FUZZ_ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_const_0xbb__int8__ {
+	VAL_A0_AIXCC_FUZZ_ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_const_0xbb__int8__ = 1 [(const_int) = 254];
+}
+message nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_LINK__int16_14___0__1__array_tipc_nl_link_policy__ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_LINK__int16_14___0__1__array_tipc_nl_link_policy__ nla_type = 2 [(data_size) = 163854, (alignment) = 2];
+	required NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_LINK__int16_14___0__1__array_tipc_nl_link_policy__ NLA_F_NET_BYTEORDER = 3 [(data_size) = 163841, (alignment) = 2];
+	required NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_LINK__int16_14___0__1__array_tipc_nl_link_policy__ NLA_F_NESTED = 4 [(data_size) = 163841, (alignment) = 2];
+	repeated tipc_nl_link_policy_AIXCC_FUZZ_tipc_nl_link_policy payload = 5;
+	required bytes size = 6 [(data_size) = 0, (alignment) = 1];
+}
+enum DEST_DOMAIN_AIXCC_FUZZ_tipc_msg_config_AIXCC_FUZZ_tipc_msg_config {
+	VAL_DEST_DOMAIN_AIXCC_FUZZ_tipc_msg_config_AIXCC_FUZZ_tipc_msg_config = 1 [(const_int) = 0];
+}
+message tipc_bearer_name_l2_AIXCC_FUZZ_tipc_bearer_name_l2 {
+	required media_AIXCC_FUZZ_tipc_bearer_name_l2_AIXCC_FUZZ_tipc_bearer_name_l2 media = 1;
+	required COLON_AIXCC_FUZZ_tipc_bearer_name_l2_AIXCC_FUZZ_tipc_bearer_name_l2 colon = 2 [(data_size) = 1, (alignment) = 1];
+	required dev_AIXCC_FUZZ_tipc_bearer_name_l2_AIXCC_FUZZ_tipc_bearer_name_l2 dev = 3;
+}
+enum SESS_NO_AIXCC_FUZZ_tipc_link_config_hdr_state_AIXCC_FUZZ_tipc_link_config_hdr_state {
+	VAL_SESS_NO_AIXCC_FUZZ_tipc_link_config_hdr_state_AIXCC_FUZZ_tipc_link_config_hdr_state = 1 [(const_int) = 50388];
+}
+message tipc_msg_config_AIXCC_FUZZ_tipc_msg_config {
+	required W0_AIXCC_FUZZ_tipc_msg_config_AIXCC_FUZZ_tipc_msg_config w0 = 1 [(data_size) = 2, (big_endian) = 1, (alignment) = 2];
+	required SIZE_AIXCC_FUZZ_tipc_msg_config_AIXCC_FUZZ_tipc_msg_config size = 2 [(data_size) = 2, (big_endian) = 1, (alignment) = 2];
+	required int64 msg_type = 3 [(data_size) = 294915, (big_endian) = 1, (alignment) = 4];
+	required int64 minor_protocol_type = 4 [(data_size) = 294925, (big_endian) = 1, (alignment) = 4];
+	required NODE_SIGNATURE_AIXCC_FUZZ_tipc_msg_config_AIXCC_FUZZ_tipc_msg_config node_signature = 5 [(data_size) = 294928, (big_endian) = 1, (alignment) = 4];
+	required DEST_DOMAIN_AIXCC_FUZZ_tipc_msg_config_AIXCC_FUZZ_tipc_msg_config dest_domain = 6 [(data_size) = 4, (big_endian) = 1, (alignment) = 4];
+	required NODE_ID_AIXCC_FUZZ_tipc_msg_config_AIXCC_FUZZ_tipc_msg_config node_id = 7 [(data_size) = 4, (big_endian) = 1, (alignment) = 4];
+	required NETWORK_IDENTITY_AIXCC_FUZZ_tipc_msg_config_AIXCC_FUZZ_tipc_msg_config network_identity = 8 [(data_size) = 4, (big_endian) = 1, (alignment) = 4];
+	required MEDIA_ID_AIXCC_FUZZ_tipc_msg_config_AIXCC_FUZZ_tipc_msg_config media_id = 9 [(data_size) = 4, (big_endian) = 1, (alignment) = 4];
+}
+enum netlink_msg_flags {
+	VAL_netlink_msg_flags_1 = 1 [(const_int) = 1];
+	VAL_netlink_msg_flags_2 = 2 [(const_int) = 2];
+	VAL_netlink_msg_flags_3 = 3 [(const_int) = 4];
+	VAL_netlink_msg_flags_4 = 4 [(const_int) = 8];
+	VAL_netlink_msg_flags_5 = 5 [(const_int) = 16];
+	VAL_netlink_msg_flags_6 = 6 [(const_int) = 32];
+	VAL_netlink_msg_flags_7 = 7 [(const_int) = 256];
+	VAL_netlink_msg_flags_8 = 8 [(const_int) = 256];
+	VAL_netlink_msg_flags_9 = 9 [(const_int) = 512];
+	VAL_netlink_msg_flags_10 = 10 [(const_int) = 512];
+	VAL_netlink_msg_flags_11 = 11 [(const_int) = 768];
+	VAL_netlink_msg_flags_12 = 12 [(const_int) = 1024];
+	VAL_netlink_msg_flags_13 = 13 [(const_int) = 1024];
+	VAL_netlink_msg_flags_14 = 14 [(const_int) = 2048];
+}
+message tipc_bearer_name_AIXCC_FUZZ_tipc_bearer_name {
+	oneof tipc_bearer_name_AIXCC_FUZZ_ {
+		tipc_bearer_name_l2_AIXCC_FUZZ_tipc_bearer_name_l2 l2 = 1 [(alignment) = 1];
+		udp_AIXCC_FUZZ_tipc_bearer_name_AIXCC_FUZZ_tipc_bearer_name udp = 2;
+	}
+}
+enum W0_AIXCC_FUZZ_tipc_link_config_hdr_state_AIXCC_FUZZ_tipc_link_config_hdr_state {
+	VAL_W0_AIXCC_FUZZ_tipc_link_config_hdr_state_AIXCC_FUZZ_tipc_link_config_hdr_state = 1 [(const_int) = 20288];
+}
+enum W0_AIXCC_FUZZ_tipc_msg_config_AIXCC_FUZZ_tipc_msg_config {
+	VAL_W0_AIXCC_FUZZ_tipc_msg_config_AIXCC_FUZZ_tipc_msg_config = 1 [(const_int) = 23248];
+}
+enum SESS_NO_AIXCC_FUZZ_tipc_link_config_hdr_reset_AIXCC_FUZZ_tipc_link_config_hdr_reset {
+	VAL_SESS_NO_AIXCC_FUZZ_tipc_link_config_hdr_reset_AIXCC_FUZZ_tipc_link_config_hdr_reset = 1 [(const_int) = 50388];
+}
+message ipv6_addr_empty_AIXCC_FUZZ_ipv6_addr_empty {
+	option (alignments) = 4;
+	required bytes a0 = 1 [(const_bytes) = "\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00", (alignment) = 1];
+}
+enum A3_AIXCC_FUZZ_ipv6_addr_multicast2_AIXCC_FUZZ_ipv6_addr_multicast2 {
+	VAL_A3_AIXCC_FUZZ_ipv6_addr_multicast2_AIXCC_FUZZ_ipv6_addr_multicast2 = 1 [(const_int) = 1];
+}
+enum FLAGS_AIXCC_FUZZ_tipc_link_config_hdr_state_AIXCC_FUZZ_tipc_link_config_hdr_state {
+	VAL_FLAGS_AIXCC_FUZZ_tipc_link_config_hdr_state_AIXCC_FUZZ_tipc_link_config_hdr_state = 1 [(const_int) = 0];
+}
+enum NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_BEARER_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ {
+	VAL_NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_BEARER_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ = 1 [(const_int) = 1];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PROP_TOL__int16___int32_ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PROP_TOL__int16___int32_ = 1 [(const_int) = 2];
+}
+message nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PROP_MTU__int16___int32_ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PROP_MTU__int16___int32_ nla_type = 2 [(data_size) = 2, (alignment) = 2];
+	required int64 payload = 3 [(data_size) = 4, (alignment) = 4];
+	required bytes size = 4 [(data_size) = 0, (alignment) = 1];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PUBL_TYPE__int16___int32_ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PUBL_TYPE__int16___int32_ = 1 [(const_int) = 1];
+}
+enum NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MON__int16_14___0__1__array_tipc_nl_monitor_policy__ {
+	VAL_NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MON__int16_14___0__1__array_tipc_nl_monitor_policy__ = 1 [(const_int) = 1];
+}
+message nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PUBL_LOWER__int16___int32_ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PUBL_LOWER__int16___int32_ nla_type = 2 [(data_size) = 2, (alignment) = 2];
+	required int64 payload = 3 [(data_size) = 4, (alignment) = 4];
+	required bytes size = 4 [(data_size) = 0, (alignment) = 1];
+}
+enum NODE_SIGNATURE_AIXCC_FUZZ_tipc_msg_config_AIXCC_FUZZ_tipc_msg_config {
+	VAL_NODE_SIGNATURE_AIXCC_FUZZ_tipc_msg_config_AIXCC_FUZZ_tipc_msg_config = 1 [(const_int) = 0];
+}
+enum NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_BEARER__int16_14___0__1__array_tipc_nl_bearer_policy__ {
+	VAL_NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_BEARER__int16_14___0__1__array_tipc_nl_bearer_policy__ = 1 [(const_int) = 0];
+}
+enum A0_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_netdev_addr_id_ {
+	VAL_A0_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_netdev_addr_id_ = 1 [(const_int) = 172];
+}
+message ipv4_addr_initdev_AIXCC_FUZZ_ipv4_addr_initdev {
+	required A0_AIXCC_FUZZ_ipv4_addr_initdev_AIXCC_FUZZ_ipv4_addr_initdev a0 = 1 [(data_size) = 1, (alignment) = 1];
+	required A1_AIXCC_FUZZ_ipv4_addr_initdev_AIXCC_FUZZ_ipv4_addr_initdev a1 = 2 [(data_size) = 1, (alignment) = 1];
+	required int64 a2 = 3 [(min_val) = 0, (max_val) = 1, (data_size) = 1, (alignment) = 1];
+	required int64 a3 = 4 [(data_size) = 1, (alignment) = 1];
+}
+enum MULTICAST1_AIXCC_FUZZ_ipv4_addr_AIXCC_FUZZ_ipv4_addr {
+	VAL_MULTICAST1_AIXCC_FUZZ_ipv4_addr_AIXCC_FUZZ_ipv4_addr = 1 [(const_int) = 3758096385];
+}
+message payload_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_LINK_NAME__int16___string_tipc_links__ {
+	oneof payload_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_LINK_NAME__int16___string_tipc_links___VAL {
+		bytes VAL_string_1 = 1 [(const_bytes) = "\x62\x72\x6f\x61\x64\x63\x61\x73\x74\x2d\x6c\x69\x6e\x6b\x00"];
+		bytes VAL_string_2 = 2 [(const_bytes) = "\x73\x79\x7a\x30\x00"];
+		bytes VAL_string_3 = 3 [(const_bytes) = "\x73\x79\x7a\x31\x00"];
+	}
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_ID__int16___array_int8__ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_ID__int16___array_int8__ = 1 [(const_int) = 3];
+}
+enum DEST_NODE_AIXCC_FUZZ_tipc_link_config_reset_msg_AIXCC_FUZZ_tipc_link_config_reset_msg {
+	VAL_DEST_NODE_AIXCC_FUZZ_tipc_link_config_reset_msg_AIXCC_FUZZ_tipc_link_config_reset_msg = 1 [(const_int) = 2130706433];
+}
+enum A0_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_170__int8__ {
+	VAL_A0_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_170__int8__ = 1 [(const_int) = 172];
+}
+enum A1_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_170__int8__ {
+	VAL_A1_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_170__int8__ = 1 [(const_int) = 20];
+}
+message genlmsghdr_t_AIXCC_FUZZ_genlmsghdr_t_TIPC_NL_BEARER_ENABLE_ {
+	option (alignments) = 4;
+	required CMD_AIXCC_FUZZ_genlmsghdr_t_AIXCC_FUZZ_genlmsghdr_t_TIPC_NL_BEARER_ENABLE_ cmd = 1 [(data_size) = 1, (alignment) = 1];
+	required VERSION_AIXCC_FUZZ_genlmsghdr_t_AIXCC_FUZZ_genlmsghdr_t_TIPC_NL_BEARER_ENABLE_ version = 2 [(data_size) = 1, (alignment) = 1];
+	required RESERVED_AIXCC_FUZZ_genlmsghdr_t_AIXCC_FUZZ_genlmsghdr_t_TIPC_NL_BEARER_ENABLE_ reserved = 3 [(data_size) = 2, (alignment) = 2];
+}
+message nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_BEARER_DOMAIN__int16___int32_ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_BEARER_DOMAIN__int16___int32_ nla_type = 2 [(data_size) = 2, (alignment) = 2];
+	required int64 payload = 3 [(data_size) = 4, (alignment) = 4];
+	required bytes size = 4 [(data_size) = 0, (alignment) = 1];
+}
+message tipc_nl_bearer_policy_AIXCC_FUZZ_tipc_nl_bearer_policy {
+	oneof tipc_nl_bearer_policy_AIXCC_FUZZ_ {
+		nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_BEARER_NAME__int16___tipc_bearer_name_ TIPC_NLA_BEARER_NAME = 1 [(alignment) = 4];
+		nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_BEARER_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ TIPC_NLA_BEARER_PROP = 2 [(alignment) = 4];
+		nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_BEARER_DOMAIN__int16___int32_ TIPC_NLA_BEARER_DOMAIN = 3 [(alignment) = 4];
+		nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_BEARER_UDP_OPTS__int16___tipc_nl_udp_policy_ TIPC_NLA_BEARER_UDP_OPTS = 4 [(alignment) = 4];
+	}
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MEDIA_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MEDIA_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ = 1 [(const_int) = 2];
+}
+enum NEXT_SENT_BROADCAST_AIXCC_FUZZ_tipc_link_config_hdr_reset_AIXCC_FUZZ_tipc_link_config_hdr_reset {
+	VAL_NEXT_SENT_BROADCAST_AIXCC_FUZZ_tipc_link_config_hdr_reset_AIXCC_FUZZ_tipc_link_config_hdr_reset = 1 [(const_int) = 0];
+}
+message sockaddr_in_AIXCC_FUZZ_sockaddr_in {
+	option (alignments) = 4;
+	required FAMILY_AIXCC_FUZZ_sockaddr_in_AIXCC_FUZZ_sockaddr_in family = 1 [(data_size) = 2, (alignment) = 2];
+	required int64 port = 2 [(min_val) = 20000, (max_val) = 20004, (data_size) = 2, (big_endian) = 1, (alignment) = 2];
+	required ipv4_addr_AIXCC_FUZZ_ipv4_addr addr = 3 [(alignment) = 4];
+	required PAD_5_AIXCC_FUZZ_sockaddr_in_AIXCC_FUZZ_sockaddr_in pad_5 = 4 [(data_size) = 8, (alignment) = 0];
+}
+message nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_UDP_LOCAL__int16___sockaddr_tipc_udp_ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_UDP_LOCAL__int16___sockaddr_tipc_udp_ nla_type = 2 [(data_size) = 2, (alignment) = 2];
+	required sockaddr_tipc_udp_AIXCC_FUZZ_sockaddr_tipc_udp payload = 3 [(alignment) = 4];
+	required bytes size = 4 [(data_size) = 0, (alignment) = 1];
+}
+enum NODE_ID_AIXCC_FUZZ_tipc_link_config_hdr_state_AIXCC_FUZZ_tipc_link_config_hdr_state {
+	VAL_NODE_ID_AIXCC_FUZZ_tipc_link_config_hdr_state_AIXCC_FUZZ_tipc_link_config_hdr_state = 1 [(const_int) = 287454020];
+}
+message nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PROP_TOL__int16___int32_ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PROP_TOL__int16___int32_ nla_type = 2 [(data_size) = 2, (alignment) = 2];
+	required int64 payload = 3 [(data_size) = 4, (alignment) = 4];
+	required bytes size = 4 [(data_size) = 0, (alignment) = 1];
+}
+enum A3_AIXCC_FUZZ_ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_const_0xbb__int8__ {
+	VAL_A3_AIXCC_FUZZ_ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_const_0xbb__int8__ = 1 [(const_int) = 187];
+}
+message nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_ADDR__int16___int32_ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_ADDR__int16___int32_ nla_type = 2 [(data_size) = 2, (alignment) = 2];
+	required int64 payload = 3 [(data_size) = 4, (alignment) = 4];
+	required bytes size = 4 [(data_size) = 0, (alignment) = 1];
+}
+message nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_NET__int16_14___0__1__array_tipc_nl_net_policy__ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_NET__int16_14___0__1__array_tipc_nl_net_policy__ nla_type = 2 [(data_size) = 163854, (alignment) = 2];
+	required NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_NET__int16_14___0__1__array_tipc_nl_net_policy__ NLA_F_NET_BYTEORDER = 3 [(data_size) = 163841, (alignment) = 2];
+	required NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_NET__int16_14___0__1__array_tipc_nl_net_policy__ NLA_F_NESTED = 4 [(data_size) = 163841, (alignment) = 2];
+	repeated tipc_nl_net_policy_AIXCC_FUZZ_tipc_nl_net_policy payload = 5;
+	required bytes size = 6 [(data_size) = 0, (alignment) = 1];
+}
+enum A1_AIXCC_FUZZ_ipv6_addr_loopback_AIXCC_FUZZ_ipv6_addr_loopback {
+	VAL_A1_AIXCC_FUZZ_ipv6_addr_loopback_AIXCC_FUZZ_ipv6_addr_loopback = 1 [(const_int) = 1];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_LINK__int16_14___0__1__array_tipc_nl_link_policy__ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_LINK__int16_14___0__1__array_tipc_nl_link_policy__ = 1 [(const_int) = 4];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_KEY_MASTER__int16___void_ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_KEY_MASTER__int16___void_ = 1 [(const_int) = 5];
+}
+enum MSG_TYPE_SEQ_GAP_AIXCC_FUZZ_tipc_link_config_hdr_state_AIXCC_FUZZ_tipc_link_config_hdr_state {
+	VAL_MSG_TYPE_SEQ_GAP_AIXCC_FUZZ_tipc_link_config_hdr_state_AIXCC_FUZZ_tipc_link_config_hdr_state = 1 [(const_int) = 0];
+}
+enum NODE_ID_AIXCC_FUZZ_tipc_link_config_hdr_reset_AIXCC_FUZZ_tipc_link_config_hdr_reset {
+	VAL_NODE_ID_AIXCC_FUZZ_tipc_link_config_hdr_reset_AIXCC_FUZZ_tipc_link_config_hdr_reset = 1 [(const_int) = 287454020];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_BEARER_NAME__int16___tipc_bearer_name_ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_BEARER_NAME__int16___tipc_bearer_name_ = 1 [(const_int) = 1];
+}
+message ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_netdev_addr_id_ {
+	option (alignments) = 4;
+	required A0_AIXCC_FUZZ_ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_netdev_addr_id_ a0 = 1 [(data_size) = 1, (alignment) = 1];
+	required A1_AIXCC_FUZZ_ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_netdev_addr_id_ a1 = 2 [(data_size) = 1, (alignment) = 1];
+	required bytes a2 = 3 [(const_bytes) = "\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00", (alignment) = 1];
+	required int64 a3 = 4 [(min_val) = 10, (max_val) = 68, (data_size) = 1, (alignment) = 1];
+}
+enum NEXT_SENT_PACKET_AIXCC_FUZZ_tipc_link_config_hdr_reset_AIXCC_FUZZ_tipc_link_config_hdr_reset {
+	VAL_NEXT_SENT_PACKET_AIXCC_FUZZ_tipc_link_config_hdr_reset_AIXCC_FUZZ_tipc_link_config_hdr_reset = 1 [(const_int) = 1];
+}
+enum COLON_AIXCC_FUZZ_tipc_bearer_name_l2_AIXCC_FUZZ_tipc_bearer_name_l2 {
+	VAL_COLON_AIXCC_FUZZ_tipc_bearer_name_l2_AIXCC_FUZZ_tipc_bearer_name_l2 = 1 [(const_int) = 58];
+}
+enum A1_AIXCC_FUZZ_ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_const_0xbb__int8__ {
+	VAL_A1_AIXCC_FUZZ_ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_const_0xbb__int8__ = 1 [(const_int) = 128];
+}
+message tipc_link_config_hdr_reset_AIXCC_FUZZ_tipc_link_config_hdr_reset {
+	required W0_AIXCC_FUZZ_tipc_link_config_hdr_reset_AIXCC_FUZZ_tipc_link_config_hdr_reset w0 = 1 [(data_size) = 2, (big_endian) = 1, (alignment) = 2];
+	required int64 size = 2 [(data_size) = 2, (size_of) = "tipc_msg", (big_endian) = 1, (alignment) = 2];
+	required MSG_TYPE_SEQ_GAP_AIXCC_FUZZ_tipc_link_config_hdr_reset_AIXCC_FUZZ_tipc_link_config_hdr_reset msg_type_seq_gap = 3 [(data_size) = 2, (big_endian) = 1, (alignment) = 2];
+	required BROADCAST_ACK_NO_AIXCC_FUZZ_tipc_link_config_hdr_reset_AIXCC_FUZZ_tipc_link_config_hdr_reset broadcast_ack_no = 4 [(data_size) = 2, (big_endian) = 1, (alignment) = 2];
+	required LINK_LEVEL_ACK_NO_AIXCC_FUZZ_tipc_link_config_hdr_reset_AIXCC_FUZZ_tipc_link_config_hdr_reset link_level_ack_no = 5 [(data_size) = 2, (big_endian) = 1, (alignment) = 2];
+	required int64 seqno = 6 [(data_size) = 2, (big_endian) = 1, (alignment) = 2];
+	required NODE_ID_AIXCC_FUZZ_tipc_link_config_hdr_reset_AIXCC_FUZZ_tipc_link_config_hdr_reset node_id = 7 [(data_size) = 4, (big_endian) = 1, (alignment) = 4];
+	required NEXT_SENT_BROADCAST_AIXCC_FUZZ_tipc_link_config_hdr_reset_AIXCC_FUZZ_tipc_link_config_hdr_reset next_sent_broadcast = 8 [(data_size) = 2, (big_endian) = 1, (alignment) = 2];
+	required NEXT_SENT_PACKET_AIXCC_FUZZ_tipc_link_config_hdr_reset_AIXCC_FUZZ_tipc_link_config_hdr_reset next_sent_packet = 9 [(data_size) = 2, (big_endian) = 1, (alignment) = 2];
+	required SESS_NO_AIXCC_FUZZ_tipc_link_config_hdr_reset_AIXCC_FUZZ_tipc_link_config_hdr_reset sess_no = 10 [(data_size) = 2, (big_endian) = 1, (alignment) = 2];
+	required FLAGS_AIXCC_FUZZ_tipc_link_config_hdr_reset_AIXCC_FUZZ_tipc_link_config_hdr_reset flags = 11 [(data_size) = 2, (big_endian) = 1, (alignment) = 2];
+}
+message ipv4_addr_AIXCC_FUZZ_ipv4_addr {
+	oneof ipv4_addr_AIXCC_FUZZ_ {
+		int64 rand_addr = 1 [(min_val) = 1677787392, (max_val) = 1677787394, (data_size) = 4, (big_endian) = 1, (alignment) = 4];
+		EMPTY_AIXCC_FUZZ_ipv4_addr_AIXCC_FUZZ_ipv4_addr empty = 2 [(data_size) = 4, (big_endian) = 1, (alignment) = 4];
+		ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_170__int8__ local = 3 [(alignment) = 1];
+		ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_187__int8__ remote = 4 [(alignment) = 1];
+		ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_netdev_addr_id_ dev = 5 [(alignment) = 1];
+		ipv4_addr_initdev_AIXCC_FUZZ_ipv4_addr_initdev initdev = 6 [(alignment) = 1];
+		LOOPBACK_AIXCC_FUZZ_ipv4_addr_AIXCC_FUZZ_ipv4_addr loopback = 7 [(data_size) = 4, (big_endian) = 1, (alignment) = 4];
+		MULTICAST1_AIXCC_FUZZ_ipv4_addr_AIXCC_FUZZ_ipv4_addr multicast1 = 8 [(data_size) = 4, (big_endian) = 1, (alignment) = 4];
+		MULTICAST2_AIXCC_FUZZ_ipv4_addr_AIXCC_FUZZ_ipv4_addr multicast2 = 9 [(data_size) = 4, (big_endian) = 1, (alignment) = 4];
+		BROADCAST_AIXCC_FUZZ_ipv4_addr_AIXCC_FUZZ_ipv4_addr broadcast = 10 [(data_size) = 4, (big_endian) = 1, (alignment) = 4];
+		int64 private = 11 [(min_val) = 167837952, (max_val) = 167837954, (data_size) = 4, (big_endian) = 1, (alignment) = 4];
+	}
+}
+enum A1_AIXCC_FUZZ_ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_2_ {
+	VAL_A1_AIXCC_FUZZ_ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_2_ = 1 [(const_int) = 2];
+}
+message nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MEDIA_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MEDIA_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ nla_type = 2 [(data_size) = 163854, (alignment) = 2];
+	required NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MEDIA_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ NLA_F_NET_BYTEORDER = 3 [(data_size) = 163841, (alignment) = 2];
+	required NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MEDIA_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ NLA_F_NESTED = 4 [(data_size) = 163841, (alignment) = 2];
+	repeated tipc_nl_prop_policy_AIXCC_FUZZ_tipc_nl_prop_policy payload = 5;
+	required bytes size = 6 [(data_size) = 0, (alignment) = 1];
+}
+enum NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_NODE__int16_14___0__1__array_tipc_nl_node_policy__ {
+	VAL_NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_NODE__int16_14___0__1__array_tipc_nl_node_policy__ = 1 [(const_int) = 1];
+}
+message tipc_nl_node_policy_AIXCC_FUZZ_tipc_nl_node_policy {
+	oneof tipc_nl_node_policy_AIXCC_FUZZ_ {
+		nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_ADDR__int16___int32_ TIPC_NLA_NODE_ADDR = 1 [(alignment) = 4];
+		nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_UP__int16___void_ TIPC_NLA_NODE_UP = 2 [(alignment) = 4];
+		nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_ID__int16___array_int8__ TIPC_NLA_NODE_ID = 3 [(alignment) = 4];
+		nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_KEY__int16___tipc_aead_key_ TIPC_NLA_NODE_KEY = 4 [(alignment) = 4];
+		nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_KEY_MASTER__int16___void_ TIPC_NLA_NODE_KEY_MASTER = 5 [(alignment) = 4];
+		nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_REKEYING__int16___int32_ TIPC_NLA_NODE_REKEYING = 6 [(alignment) = 4];
+	}
+}
+message tipc_nl_net_policy_AIXCC_FUZZ_tipc_nl_net_policy {
+	oneof tipc_nl_net_policy_AIXCC_FUZZ_ {
+		nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NET_ID__int16___int32_ TIPC_NLA_NET_ID = 1 [(alignment) = 4];
+		nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NET_ADDR__int16___int32_ TIPC_NLA_NET_ADDR = 2 [(alignment) = 4];
+		nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NET_NODEID__int16___int64_ TIPC_NLA_NET_NODEID = 3 [(alignment) = 4];
+		nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NET_NODEID_W1__int16___int64_ TIPC_NLA_NET_NODEID_W1 = 4 [(alignment) = 4];
+	}
+}
+message nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PROP_WIN__int16___int32_ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PROP_WIN__int16___int32_ nla_type = 2 [(data_size) = 2, (alignment) = 2];
+	required int64 payload = 3 [(data_size) = 4, (alignment) = 4];
+	required bytes size = 4 [(data_size) = 0, (alignment) = 1];
+}
+enum A3_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_187__int8__ {
+	VAL_A3_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_187__int8__ = 1 [(const_int) = 187];
+}
+enum A1_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_netdev_addr_id_ {
+	VAL_A1_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_netdev_addr_id_ = 1 [(const_int) = 20];
+}
+enum LOOPBACK_AIXCC_FUZZ_ipv4_addr_AIXCC_FUZZ_ipv4_addr {
+	VAL_LOOPBACK_AIXCC_FUZZ_ipv4_addr_AIXCC_FUZZ_ipv4_addr = 1 [(const_int) = 2130706433];
+}
+enum A3_AIXCC_FUZZ_ipv6_addr_multicast1_AIXCC_FUZZ_ipv6_addr_multicast1 {
+	VAL_A3_AIXCC_FUZZ_ipv6_addr_multicast1_AIXCC_FUZZ_ipv6_addr_multicast1 = 1 [(const_int) = 1];
+}
+enum RESERVED_AIXCC_FUZZ_genlmsghdr_t_AIXCC_FUZZ_genlmsghdr_t_TIPC_NL_BEARER_ENABLE_ {
+	VAL_RESERVED_AIXCC_FUZZ_genlmsghdr_t_AIXCC_FUZZ_genlmsghdr_t_TIPC_NL_BEARER_ENABLE_ = 1 [(const_int) = 0];
+}
+message dev_AIXCC_FUZZ_tipc_bearer_name_l2_AIXCC_FUZZ_tipc_bearer_name_l2 {
+	oneof dev_AIXCC_FUZZ_tipc_bearer_name_l2_AIXCC_FUZZ_tipc_bearer_name_l2_VAL {
+		bytes VAL_string_1 = 1 [(const_bytes) = "\x00"];
+		bytes VAL_string_2 = 2 [(const_bytes) = "\x6c\x6f\x00"];
+		bytes VAL_string_3 = 3 [(const_bytes) = "\x74\x75\x6e\x6c\x30\x00"];
+		bytes VAL_string_4 = 4 [(const_bytes) = "\x67\x72\x65\x30\x00"];
+		bytes VAL_string_5 = 5 [(const_bytes) = "\x67\x72\x65\x74\x61\x70\x30\x00"];
+		bytes VAL_string_6 = 6 [(const_bytes) = "\x69\x70\x5f\x76\x74\x69\x30\x00"];
+		bytes VAL_string_7 = 7 [(const_bytes) = "\x69\x70\x36\x5f\x76\x74\x69\x30\x00"];
+		bytes VAL_string_8 = 8 [(const_bytes) = "\x73\x69\x74\x30\x00"];
+		bytes VAL_string_9 = 9 [(const_bytes) = "\x69\x70\x36\x74\x6e\x6c\x30\x00"];
+		bytes VAL_string_10 = 10 [(const_bytes) = "\x69\x70\x36\x67\x72\x65\x30\x00"];
+		bytes VAL_string_11 = 11 [(const_bytes) = "\x69\x70\x36\x67\x72\x65\x74\x61\x70\x30\x00"];
+		bytes VAL_string_12 = 12 [(const_bytes) = "\x62\x6f\x6e\x64\x30\x00"];
+		bytes VAL_string_13 = 13 [(const_bytes) = "\x64\x75\x6d\x6d\x79\x30\x00"];
+		bytes VAL_string_14 = 14 [(const_bytes) = "\x6e\x72\x30\x00"];
+		bytes VAL_string_15 = 15 [(const_bytes) = "\x72\x6f\x73\x65\x30\x00"];
+		bytes VAL_string_16 = 16 [(const_bytes) = "\x65\x72\x73\x70\x61\x6e\x30\x00"];
+		bytes VAL_string_17 = 17 [(const_bytes) = "\x76\x6c\x61\x6e\x30\x00"];
+		bytes VAL_string_18 = 18 [(const_bytes) = "\x62\x72\x69\x64\x67\x65\x30\x00"];
+		bytes VAL_string_19 = 19 [(const_bytes) = "\x76\x63\x61\x6e\x30\x00"];
+		bytes VAL_string_20 = 20 [(const_bytes) = "\x74\x65\x61\x6d\x30\x00"];
+		bytes VAL_string_21 = 21 [(const_bytes) = "\x73\x79\x7a\x5f\x74\x75\x6e\x00"];
+		bytes VAL_string_22 = 22 [(const_bytes) = "\x76\x65\x74\x68\x30\x00"];
+		bytes VAL_string_23 = 23 [(const_bytes) = "\x76\x65\x74\x68\x31\x00"];
+		bytes VAL_string_24 = 24 [(const_bytes) = "\x76\x65\x74\x68\x30\x5f\x74\x6f\x5f\x62\x72\x69\x64\x67\x65\x00"];
+		bytes VAL_string_25 = 25 [(const_bytes) = "\x76\x65\x74\x68\x31\x5f\x74\x6f\x5f\x62\x72\x69\x64\x67\x65\x00"];
+		bytes VAL_string_26 = 26 [(const_bytes) = "\x76\x65\x74\x68\x30\x5f\x74\x6f\x5f\x62\x6f\x6e\x64\x00"];
+		bytes VAL_string_27 = 27 [(const_bytes) = "\x76\x65\x74\x68\x31\x5f\x74\x6f\x5f\x62\x6f\x6e\x64\x00"];
+		bytes VAL_string_28 = 28 [(const_bytes) = "\x76\x65\x74\x68\x30\x5f\x74\x6f\x5f\x74\x65\x61\x6d\x00"];
+		bytes VAL_string_29 = 29 [(const_bytes) = "\x76\x65\x74\x68\x31\x5f\x74\x6f\x5f\x74\x65\x61\x6d\x00"];
+		bytes VAL_string_30 = 30 [(const_bytes) = "\x62\x72\x69\x64\x67\x65\x5f\x73\x6c\x61\x76\x65\x5f\x30\x00"];
+		bytes VAL_string_31 = 31 [(const_bytes) = "\x62\x72\x69\x64\x67\x65\x5f\x73\x6c\x61\x76\x65\x5f\x31\x00"];
+		bytes VAL_string_32 = 32 [(const_bytes) = "\x62\x6f\x6e\x64\x5f\x73\x6c\x61\x76\x65\x5f\x30\x00"];
+		bytes VAL_string_33 = 33 [(const_bytes) = "\x62\x6f\x6e\x64\x5f\x73\x6c\x61\x76\x65\x5f\x31\x00"];
+		bytes VAL_string_34 = 34 [(const_bytes) = "\x74\x65\x61\x6d\x5f\x73\x6c\x61\x76\x65\x5f\x30\x00"];
+		bytes VAL_string_35 = 35 [(const_bytes) = "\x74\x65\x61\x6d\x5f\x73\x6c\x61\x76\x65\x5f\x31\x00"];
+		bytes VAL_string_36 = 36 [(const_bytes) = "\x73\x79\x7a\x6b\x61\x6c\x6c\x65\x72\x30\x00"];
+		bytes VAL_string_37 = 37 [(const_bytes) = "\x73\x79\x7a\x6b\x61\x6c\x6c\x65\x72\x31\x00"];
+		bytes VAL_string_38 = 38 [(const_bytes) = "\x76\x65\x74\x68\x30\x5f\x74\x6f\x5f\x68\x73\x72\x00"];
+		bytes VAL_string_39 = 39 [(const_bytes) = "\x76\x65\x74\x68\x31\x5f\x74\x6f\x5f\x68\x73\x72\x00"];
+		bytes VAL_string_40 = 40 [(const_bytes) = "\x68\x73\x72\x30\x00"];
+		bytes VAL_string_41 = 41 [(const_bytes) = "\x69\x70\x36\x65\x72\x73\x70\x61\x6e\x30\x00"];
+		bytes VAL_string_42 = 42 [(const_bytes) = "\x76\x78\x63\x61\x6e\x31\x00"];
+		bytes VAL_string_43 = 43 [(const_bytes) = "\x63\x61\x69\x66\x30\x00"];
+		bytes VAL_string_44 = 44 [(const_bytes) = "\x62\x61\x74\x61\x64\x76\x30\x00"];
+		bytes VAL_string_45 = 45 [(const_bytes) = "\x76\x65\x74\x68\x30\x5f\x74\x6f\x5f\x62\x61\x74\x61\x64\x76\x00"];
+		bytes VAL_string_46 = 46 [(const_bytes) = "\x76\x65\x74\x68\x31\x5f\x74\x6f\x5f\x62\x61\x74\x61\x64\x76\x00"];
+		bytes VAL_string_47 = 47 [(const_bytes) = "\x62\x61\x74\x61\x64\x76\x5f\x73\x6c\x61\x76\x65\x5f\x30\x00"];
+		bytes VAL_string_48 = 48 [(const_bytes) = "\x62\x61\x74\x61\x64\x76\x5f\x73\x6c\x61\x76\x65\x5f\x31\x00"];
+		bytes VAL_string_49 = 49 [(const_bytes) = "\x6e\x65\x74\x64\x65\x76\x73\x69\x6d\x30\x00"];
+		bytes VAL_string_50 = 50 [(const_bytes) = "\x6e\x65\x74\x70\x63\x69\x30\x00"];
+		bytes VAL_string_51 = 51 [(const_bytes) = "\x6e\x69\x63\x76\x66\x30\x00"];
+		bytes VAL_string_52 = 52 [(const_bytes) = "\x78\x66\x72\x6d\x30\x00"];
+		bytes VAL_string_53 = 53 [(const_bytes) = "\x76\x65\x74\x68\x30\x5f\x76\x69\x72\x74\x5f\x77\x69\x66\x69\x00"];
+		bytes VAL_string_54 = 54 [(const_bytes) = "\x76\x65\x74\x68\x31\x5f\x76\x69\x72\x74\x5f\x77\x69\x66\x69\x00"];
+		bytes VAL_string_55 = 55 [(const_bytes) = "\x76\x69\x72\x74\x5f\x77\x69\x66\x69\x30\x00"];
+		bytes VAL_string_56 = 56 [(const_bytes) = "\x76\x65\x74\x68\x30\x5f\x76\x6c\x61\x6e\x00"];
+		bytes VAL_string_57 = 57 [(const_bytes) = "\x76\x65\x74\x68\x31\x5f\x76\x6c\x61\x6e\x00"];
+		bytes VAL_string_58 = 58 [(const_bytes) = "\x76\x6c\x61\x6e\x30\x00"];
+		bytes VAL_string_59 = 59 [(const_bytes) = "\x76\x6c\x61\x6e\x31\x00"];
+		bytes VAL_string_60 = 60 [(const_bytes) = "\x6d\x61\x63\x76\x6c\x61\x6e\x30\x00"];
+		bytes VAL_string_61 = 61 [(const_bytes) = "\x6d\x61\x63\x76\x6c\x61\x6e\x31\x00"];
+		bytes VAL_string_62 = 62 [(const_bytes) = "\x69\x70\x76\x6c\x61\x6e\x30\x00"];
+		bytes VAL_string_63 = 63 [(const_bytes) = "\x69\x70\x76\x6c\x61\x6e\x31\x00"];
+		bytes VAL_string_64 = 64 [(const_bytes) = "\x76\x65\x74\x68\x30\x5f\x6d\x61\x63\x76\x74\x61\x70\x00"];
+		bytes VAL_string_65 = 65 [(const_bytes) = "\x76\x65\x74\x68\x31\x5f\x6d\x61\x63\x76\x74\x61\x70\x00"];
+		bytes VAL_string_66 = 66 [(const_bytes) = "\x6d\x61\x63\x76\x74\x61\x70\x30\x00"];
+		bytes VAL_string_67 = 67 [(const_bytes) = "\x6d\x61\x63\x73\x65\x63\x30\x00"];
+		bytes VAL_string_68 = 68 [(const_bytes) = "\x67\x65\x6e\x65\x76\x65\x30\x00"];
+		bytes VAL_string_69 = 69 [(const_bytes) = "\x67\x65\x6e\x65\x76\x65\x31\x00"];
+		bytes VAL_string_70 = 70 [(const_bytes) = "\x77\x67\x30\x00"];
+		bytes VAL_string_71 = 71 [(const_bytes) = "\x77\x67\x31\x00"];
+		bytes VAL_string_72 = 72 [(const_bytes) = "\x77\x67\x32\x00"];
+		bytes VAL_string_73 = 73 [(const_bytes) = "\x77\x6c\x61\x6e\x30\x00"];
+		bytes VAL_string_74 = 74 [(const_bytes) = "\x77\x6c\x61\x6e\x31\x00"];
+		bytes VAL_string_75 = 75 [(const_bytes) = "\x64\x76\x6d\x72\x70\x30\x00"];
+		bytes VAL_string_76 = 76 [(const_bytes) = "\x64\x76\x6d\x72\x70\x31\x00"];
+		bytes VAL_string_77 = 77 [(const_bytes) = "\x70\x69\x6d\x72\x65\x67\x00"];
+		bytes VAL_string_78 = 78 [(const_bytes) = "\x70\x69\x6d\x72\x65\x67\x30\x00"];
+		bytes VAL_string_79 = 79 [(const_bytes) = "\x70\x69\x6d\x72\x65\x67\x31\x00"];
+		bytes VAL_string_80 = 80 [(const_bytes) = "\x70\x69\x6d\x36\x72\x65\x67\x00"];
+		bytes VAL_string_81 = 81 [(const_bytes) = "\x70\x69\x6d\x36\x72\x65\x67\x30\x00"];
+		bytes VAL_string_82 = 82 [(const_bytes) = "\x70\x69\x6d\x36\x72\x65\x67\x31\x00"];
+	}
+}
+message ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_netdev_addr_id_ {
+	required A0_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_netdev_addr_id_ a0 = 1 [(data_size) = 1, (alignment) = 1];
+	required A1_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_netdev_addr_id_ a1 = 2 [(data_size) = 1, (alignment) = 1];
+	required A2_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_netdev_addr_id_ a2 = 3 [(data_size) = 1, (alignment) = 1];
+	required int64 a3 = 4 [(min_val) = 10, (max_val) = 68, (data_size) = 1, (alignment) = 1];
+}
+message rand_addr_AIXCC_FUZZ_ipv6_addr_AIXCC_FUZZ_ipv6_addr {
+	oneof rand_addr_AIXCC_FUZZ_ipv6_addr_AIXCC_FUZZ_ipv6_addr_VAL {
+		bytes VAL_stringnoz_1 = 1 [(const_bytes) = "\x20\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00"];
+		bytes VAL_stringnoz_2 = 2 [(const_bytes) = "\x20\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x01"];
+		bytes VAL_stringnoz_3 = 3 [(const_bytes) = "\x20\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x02"];
+	}
+}
+message ipv6_addr_AIXCC_FUZZ_ipv6_addr {
+	oneof ipv6_addr_AIXCC_FUZZ_ {
+		rand_addr_AIXCC_FUZZ_ipv6_addr_AIXCC_FUZZ_ipv6_addr rand_addr = 1;
+		ipv6_addr_empty_AIXCC_FUZZ_ipv6_addr_empty empty = 2 [(alignment) = 4];
+		ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_const_0xaa__int8__ local = 3 [(alignment) = 4];
+		ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_const_0xbb__int8__ remote = 4 [(alignment) = 4];
+		ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_netdev_addr_id_ dev = 5 [(alignment) = 4];
+		ipv6_addr_initdev_AIXCC_FUZZ_ipv6_addr_initdev initdev = 6 [(alignment) = 4];
+		ipv6_addr_loopback_AIXCC_FUZZ_ipv6_addr_loopback loopback = 7 [(alignment) = 4];
+		ipv6_addr_ipv4_AIXCC_FUZZ_ipv6_addr_ipv4 ipv4 = 8 [(alignment) = 4];
+		ipv6_addr_multicast1_AIXCC_FUZZ_ipv6_addr_multicast1 mcast1 = 9 [(alignment) = 4];
+		ipv6_addr_multicast2_AIXCC_FUZZ_ipv6_addr_multicast2 mcast2 = 10 [(alignment) = 4];
+		ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_0_ private0 = 11 [(alignment) = 4];
+		ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_1_ private1 = 12 [(alignment) = 4];
+		ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_2_ private2 = 13 [(alignment) = 4];
+	}
+}
+message nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_BEARER__int16_14___0__1__array_tipc_nl_bearer_policy__ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_BEARER__int16_14___0__1__array_tipc_nl_bearer_policy__ nla_type = 2 [(data_size) = 163854, (alignment) = 2];
+	required NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_BEARER__int16_14___0__1__array_tipc_nl_bearer_policy__ NLA_F_NET_BYTEORDER = 3 [(data_size) = 163841, (alignment) = 2];
+	required NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_BEARER__int16_14___0__1__array_tipc_nl_bearer_policy__ NLA_F_NESTED = 4 [(data_size) = 163841, (alignment) = 2];
+	repeated tipc_nl_bearer_policy_AIXCC_FUZZ_tipc_nl_bearer_policy payload = 5;
+	required bytes size = 6 [(data_size) = 0, (alignment) = 1];
+}
+message nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NET_ID__int16___int32_ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NET_ID__int16___int32_ nla_type = 2 [(data_size) = 2, (alignment) = 2];
+	required int64 payload = 3 [(data_size) = 4, (alignment) = 4];
+	required bytes size = 4 [(data_size) = 0, (alignment) = 1];
+}
+message nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NET_NODEID__int16___int64_ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NET_NODEID__int16___int64_ nla_type = 2 [(data_size) = 2, (alignment) = 2];
+	required int64 payload = 3 [(data_size) = 8, (alignment) = 8];
+	required bytes size = 4 [(data_size) = 0, (alignment) = 1];
+}
+message tipc_link_config_reset_msg_AIXCC_FUZZ_tipc_link_config_reset_msg {
+	required ORIG_NODE_AIXCC_FUZZ_tipc_link_config_reset_msg_AIXCC_FUZZ_tipc_link_config_reset_msg orig_node = 1 [(data_size) = 4, (big_endian) = 1, (alignment) = 4];
+	required DEST_NODE_AIXCC_FUZZ_tipc_link_config_reset_msg_AIXCC_FUZZ_tipc_link_config_reset_msg dest_node = 2 [(data_size) = 4, (big_endian) = 1, (alignment) = 4];
+	required int64 timestamp = 3 [(data_size) = 4, (big_endian) = 1, (alignment) = 4];
+	required MAX_PACKET_AIXCC_FUZZ_tipc_link_config_reset_msg_AIXCC_FUZZ_tipc_link_config_reset_msg max_packet = 4 [(data_size) = 2, (big_endian) = 1, (alignment) = 2];
+	required LINK_TOLERANCE_AIXCC_FUZZ_tipc_link_config_reset_msg_AIXCC_FUZZ_tipc_link_config_reset_msg link_tolerance = 5 [(data_size) = 2, (big_endian) = 1, (alignment) = 2];
+	required bearer_instance_AIXCC_FUZZ_tipc_link_config_reset_msg_AIXCC_FUZZ_tipc_link_config_reset_msg bearer_instance = 6;
+}
+message nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PROP_PRIO__int16___int32_0_TIPC_MEDIA_LINK_PRI__ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PROP_PRIO__int16___int32_0_TIPC_MEDIA_LINK_PRI__ nla_type = 2 [(data_size) = 2, (alignment) = 2];
+	required int64 payload = 3 [(min_val) = 0, (max_val) = 32, (data_size) = 4, (alignment) = 4];
+	required bytes size = 4 [(data_size) = 0, (alignment) = 1];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_PUBL__int16_14___0__1__array_tipc_nl_publ_policy__ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_PUBL__int16_14___0__1__array_tipc_nl_publ_policy__ = 1 [(const_int) = 3];
+}
+enum A1_AIXCC_FUZZ_ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_0_ {
+	VAL_A1_AIXCC_FUZZ_ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_0_ = 1 [(const_int) = 0];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_CON_FLAG__int16___int32_ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_CON_FLAG__int16___int32_ = 1 [(const_int) = 1];
+}
+message payload_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_MEDIA_NAME__int16___string_tipc_media__ {
+	oneof payload_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_MEDIA_NAME__int16___string_tipc_media___VAL {
+		bytes VAL_string_1 = 1 [(const_bytes) = "\x65\x74\x68\x00"];
+		bytes VAL_string_2 = 2 [(const_bytes) = "\x69\x62\x00"];
+		bytes VAL_string_3 = 3 [(const_bytes) = "\x75\x64\x70\x00"];
+	}
+}
+message nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_KEY_MASTER__int16___void_ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_KEY_MASTER__int16___void_ nla_type = 2 [(data_size) = 2, (alignment) = 2];
+	required bytes payload = 3 [(data_size) = 0, (alignment) = 1];
+	required bytes size = 4 [(data_size) = 0, (alignment) = 1];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_MON_ACTIVATION_THRESHOLD__int16___int32_ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_MON_ACTIVATION_THRESHOLD__int16___int32_ = 1 [(const_int) = 1];
+}
+enum NODE_ID_AIXCC_FUZZ_tipc_msg_crypto_hdr_AIXCC_FUZZ_tipc_msg_crypto_hdr {
+	VAL_NODE_ID_AIXCC_FUZZ_tipc_msg_crypto_hdr_AIXCC_FUZZ_tipc_msg_crypto_hdr = 1 [(const_int) = 287454020];
+}
+enum FAMILY_AIXCC_FUZZ_sockaddr_in_AIXCC_FUZZ_sockaddr_in {
+	VAL_FAMILY_AIXCC_FUZZ_sockaddr_in_AIXCC_FUZZ_sockaddr_in = 1 [(const_int) = 2];
+}
+enum A2_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_netdev_addr_id_ {
+	VAL_A2_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_netdev_addr_id_ = 1 [(const_int) = 20];
+}
+message ipv6_addr_multicast1_AIXCC_FUZZ_ipv6_addr_multicast1 {
+	option (alignments) = 4;
+	required A0_AIXCC_FUZZ_ipv6_addr_multicast1_AIXCC_FUZZ_ipv6_addr_multicast1 a0 = 1 [(data_size) = 1, (alignment) = 1];
+	required A1_AIXCC_FUZZ_ipv6_addr_multicast1_AIXCC_FUZZ_ipv6_addr_multicast1 a1 = 2 [(data_size) = 1, (alignment) = 1];
+	required bytes a2 = 3 [(const_bytes) = "\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00", (alignment) = 1];
+	required A3_AIXCC_FUZZ_ipv6_addr_multicast1_AIXCC_FUZZ_ipv6_addr_multicast1 a3 = 4 [(data_size) = 1, (alignment) = 1];
+}
+enum MAX_PACKET_AIXCC_FUZZ_tipc_link_config_state_msg_AIXCC_FUZZ_tipc_link_config_state_msg {
+	VAL_MAX_PACKET_AIXCC_FUZZ_tipc_link_config_state_msg_AIXCC_FUZZ_tipc_link_config_state_msg = 1 [(const_int) = 0];
+}
+enum A1_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_187__int8__ {
+	VAL_A1_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_187__int8__ = 1 [(const_int) = 20];
+}
+message ipv6_addr_loopback_AIXCC_FUZZ_ipv6_addr_loopback {
+	option (alignments) = 4;
+	required A0_AIXCC_FUZZ_ipv6_addr_loopback_AIXCC_FUZZ_ipv6_addr_loopback a0 = 1 [(data_size) = 8, (big_endian) = 1, (alignment) = 8];
+	required A1_AIXCC_FUZZ_ipv6_addr_loopback_AIXCC_FUZZ_ipv6_addr_loopback a1 = 2 [(data_size) = 8, (big_endian) = 1, (alignment) = 8];
+}
+message tipc_nl_udp_policy_AIXCC_FUZZ_tipc_nl_udp_policy {
+	required nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_UDP_LOCAL__int16___sockaddr_tipc_udp_ TIPC_NLA_UDP_LOCAL = 1 [(alignment) = 4];
+	required nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_UDP_REMOTE__int16___sockaddr_tipc_udp_ TIPC_NLA_UDP_REMOTE = 2 [(alignment) = 4];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_LINK_NAME__int16___string_tipc_links__ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_LINK_NAME__int16___string_tipc_links__ = 1 [(const_int) = 1];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_UP__int16___void_ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_UP__int16___void_ = 1 [(const_int) = 2];
+}
+message nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NET_ADDR__int16___int32_ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NET_ADDR__int16___int32_ nla_type = 2 [(data_size) = 2, (alignment) = 2];
+	required int64 payload = 3 [(data_size) = 4, (alignment) = 4];
+	required bytes size = 4 [(data_size) = 0, (alignment) = 1];
+}
+enum NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_PUBL__int16_14___0__1__array_tipc_nl_publ_policy__ {
+	VAL_NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_PUBL__int16_14___0__1__array_tipc_nl_publ_policy__ = 1 [(const_int) = 1];
+}
+enum A0_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_187__int8__ {
+	VAL_A0_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_187__int8__ = 1 [(const_int) = 172];
+}
+enum A0_AIXCC_FUZZ_ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_1_ {
+	VAL_A0_AIXCC_FUZZ_ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_1_ = 1 [(const_int) = 252];
+}
+message iovec_AIXCC_FUZZ_iovec_in__netlink_msg_t_genl_tipc2_family_id__genlmsghdr_t_TIPC_NL_BEARER_ENABLE___tipc_nl_policy__ {
+	option (alignments) = 8;
+	required int64 addr = 1;
+	required int64 len = 2 [(data_size) = 8, (size_of) = "addr", (alignment) = 8];
+}
+enum VLEN_AIXCC_FUZZ_msghdr_netlink_AIXCC_FUZZ_msghdr_netlink_netlink_msg_t_genl_tipc2_family_id__genlmsghdr_t_TIPC_NL_BEARER_ENABLE___tipc_nl_policy__ {
+	VAL_VLEN_AIXCC_FUZZ_msghdr_netlink_AIXCC_FUZZ_msghdr_netlink_netlink_msg_t_genl_tipc2_family_id__genlmsghdr_t_TIPC_NL_BEARER_ENABLE___tipc_nl_policy__ = 1 [(const_int) = 1];
+}
+enum W5_AIXCC_FUZZ_tipc_msg_crypto_hdr_AIXCC_FUZZ_tipc_msg_crypto_hdr {
+	VAL_W5_AIXCC_FUZZ_tipc_msg_crypto_hdr_AIXCC_FUZZ_tipc_msg_crypto_hdr = 1 [(const_int) = 0];
+}
+message sockaddr_tipc_udp_AIXCC_FUZZ_sockaddr_tipc_udp {
+	oneof sockaddr_tipc_udp_AIXCC_FUZZ_ {
+		sockaddr_in_AIXCC_FUZZ_sockaddr_in in = 1 [(alignment) = 4];
+		sockaddr_in6_AIXCC_FUZZ_sockaddr_in6 in6 = 2 [(alignment) = 4];
+	}
+}
+enum NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_LINK_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ {
+	VAL_NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_LINK_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ = 1 [(const_int) = 1];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NET_ADDR__int16___int32_ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NET_ADDR__int16___int32_ = 1 [(const_int) = 2];
+}
+message nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PUBL_TYPE__int16___int32_ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PUBL_TYPE__int16___int32_ nla_type = 2 [(data_size) = 2, (alignment) = 2];
+	required int64 payload = 3 [(data_size) = 4, (alignment) = 4];
+	required bytes size = 4 [(data_size) = 0, (alignment) = 1];
+}
+enum NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MEDIA__int16_14___0__1__array_tipc_nl_media_policy__ {
+	VAL_NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MEDIA__int16_14___0__1__array_tipc_nl_media_policy__ = 1 [(const_int) = 1];
+}
+message tipc_nl_media_policy_AIXCC_FUZZ_tipc_nl_media_policy {
+	oneof tipc_nl_media_policy_AIXCC_FUZZ_ {
+		nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_MEDIA_NAME__int16___string_tipc_media__ TIPC_NLA_MEDIA_NAME = 1 [(alignment) = 4];
+		nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MEDIA_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ TIPC_NLA_MEDIA_PROP = 2 [(alignment) = 4];
+	}
+}
+message nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NET_NODEID_W1__int16___int64_ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NET_NODEID_W1__int16___int64_ nla_type = 2 [(data_size) = 2, (alignment) = 2];
+	required int64 payload = 3 [(data_size) = 8, (alignment) = 8];
+	required bytes size = 4 [(data_size) = 0, (alignment) = 1];
+}
+enum W1_AIXCC_FUZZ_tipc_msg_crypto_hdr_AIXCC_FUZZ_tipc_msg_crypto_hdr {
+	VAL_W1_AIXCC_FUZZ_tipc_msg_crypto_hdr_AIXCC_FUZZ_tipc_msg_crypto_hdr = 1 [(const_int) = 0];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_MON_REF__int16___int32_ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_MON_REF__int16___int32_ = 1 [(const_int) = 2];
+}
+message tipc_nl_sock_policy_AIXCC_FUZZ_tipc_nl_sock_policy {
+	oneof tipc_nl_sock_policy_AIXCC_FUZZ_ {
+		nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_SOCK_ADDR__int16___int32_ TIPC_NLA_SOCK_ADDR = 1 [(alignment) = 4];
+		nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_SOCK_REF__int16___int32_ TIPC_NLA_SOCK_REF = 2 [(alignment) = 4];
+		nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_SOCK_HAS_PUBL__int16___void_ TIPC_NLA_SOCK_HAS_PUBL = 3 [(alignment) = 4];
+		nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_SOCK_CON__int16_14___0__1__array_tipc_nl_sock_con_policy__ TIPC_NLA_SOCK_CON = 4 [(alignment) = 4];
+	}
+}
+enum NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_NET__int16_14___0__1__array_tipc_nl_net_policy__ {
+	VAL_NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_NET__int16_14___0__1__array_tipc_nl_net_policy__ = 1 [(const_int) = 1];
+}
+enum LINK_TOLERANCE_AIXCC_FUZZ_tipc_link_config_state_msg_AIXCC_FUZZ_tipc_link_config_state_msg {
+	VAL_LINK_TOLERANCE_AIXCC_FUZZ_tipc_link_config_state_msg_AIXCC_FUZZ_tipc_link_config_state_msg = 1 [(const_int) = 0];
+}
+enum W4_AIXCC_FUZZ_tipc_msg_crypto_hdr_AIXCC_FUZZ_tipc_msg_crypto_hdr {
+	VAL_W4_AIXCC_FUZZ_tipc_msg_crypto_hdr_AIXCC_FUZZ_tipc_msg_crypto_hdr = 1 [(const_int) = 0];
+}
+enum BROADCAST_ACK_NO_AIXCC_FUZZ_tipc_link_config_hdr_reset_AIXCC_FUZZ_tipc_link_config_hdr_reset {
+	VAL_BROADCAST_ACK_NO_AIXCC_FUZZ_tipc_link_config_hdr_reset_AIXCC_FUZZ_tipc_link_config_hdr_reset = 1 [(const_int) = 0];
+}
+enum A1_AIXCC_FUZZ_ipv6_addr_multicast1_AIXCC_FUZZ_ipv6_addr_multicast1 {
+	VAL_A1_AIXCC_FUZZ_ipv6_addr_multicast1_AIXCC_FUZZ_ipv6_addr_multicast1 = 1 [(const_int) = 1];
+}
+enum A0_AIXCC_FUZZ_ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_netdev_addr_id_ {
+	VAL_A0_AIXCC_FUZZ_ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_netdev_addr_id_ = 1 [(const_int) = 254];
+}
+enum A0_AIXCC_FUZZ_ipv6_addr_multicast1_AIXCC_FUZZ_ipv6_addr_multicast1 {
+	VAL_A0_AIXCC_FUZZ_ipv6_addr_multicast1_AIXCC_FUZZ_ipv6_addr_multicast1 = 1 [(const_int) = 255];
+}
+enum NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_LINK__int16_14___0__1__array_tipc_nl_link_policy__ {
+	VAL_NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_LINK__int16_14___0__1__array_tipc_nl_link_policy__ = 1 [(const_int) = 0];
+}
+enum NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_LINK_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ {
+	VAL_NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_LINK_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ = 1 [(const_int) = 0];
+}
+message nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_LINK_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_LINK_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ nla_type = 2 [(data_size) = 163854, (alignment) = 2];
+	required NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_LINK_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ NLA_F_NET_BYTEORDER = 3 [(data_size) = 163841, (alignment) = 2];
+	required NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_LINK_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ NLA_F_NESTED = 4 [(data_size) = 163841, (alignment) = 2];
+	repeated tipc_nl_prop_policy_AIXCC_FUZZ_tipc_nl_prop_policy payload = 5;
+	required bytes size = 6 [(data_size) = 0, (alignment) = 1];
+}
+message tipc_aead_key_AIXCC_FUZZ_tipc_aead_key {
+	option (alignments) = 4;
+	required bytes alg_name = 1 [(const_bytes) = "\x67\x63\x6d\x28\x61\x65\x73\x29\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00", (alignment) = 1];
+	required int64 keylen = 2 [(data_size) = 4, (size_of) = "key", (alignment) = 4];
+	required bytes key = 3 [(min_size) = 20, (max_size) = 36, (alignment) = 1];
+}
+enum NL_PID_AIXCC_FUZZ_sockaddr_nl_t_AIXCC_FUZZ_sockaddr_nl_t_AF_NETLINK__const_0__int32___flags_netlink_group_bitmap__int32__ {
+	VAL_NL_PID_AIXCC_FUZZ_sockaddr_nl_t_AIXCC_FUZZ_sockaddr_nl_t_AF_NETLINK__const_0__int32___flags_netlink_group_bitmap__int32__ = 1 [(const_int) = 0];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PROP_MTU__int16___int32_ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PROP_MTU__int16___int32_ = 1 [(const_int) = 4];
+}
+enum LINK_LEVEL_ACK_NO_AIXCC_FUZZ_tipc_link_config_hdr_state_AIXCC_FUZZ_tipc_link_config_hdr_state {
+	VAL_LINK_LEVEL_ACK_NO_AIXCC_FUZZ_tipc_link_config_hdr_state_AIXCC_FUZZ_tipc_link_config_hdr_state = 1 [(const_int) = 0];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_SOCK__int16_14___0__1__array_tipc_nl_sock_policy__ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_SOCK__int16_14___0__1__array_tipc_nl_sock_policy__ = 1 [(const_int) = 2];
+}
+message tipc_nl_sock_con_policy_AIXCC_FUZZ_tipc_nl_sock_con_policy {
+	oneof tipc_nl_sock_con_policy_AIXCC_FUZZ_ {
+		nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_CON_NODE__int16___int32_ TIPC_NLA_CON_NODE = 1 [(alignment) = 4];
+		nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_CON_FLAG__int16___int32_ TIPC_NLA_CON_FLAG = 2 [(alignment) = 4];
+	}
+}
+enum W0_AIXCC_FUZZ_tipc_msg_crypto_hdr_AIXCC_FUZZ_tipc_msg_crypto_hdr {
+	VAL_W0_AIXCC_FUZZ_tipc_msg_crypto_hdr_AIXCC_FUZZ_tipc_msg_crypto_hdr = 1 [(const_int) = 23744];
+}
+message bearer_instance_AIXCC_FUZZ_tipc_link_config_reset_msg_AIXCC_FUZZ_tipc_link_config_reset_msg {
+	oneof bearer_instance_AIXCC_FUZZ_tipc_link_config_reset_msg_AIXCC_FUZZ_tipc_link_config_reset_msg_VAL {
+		bytes VAL_string_1 = 1 [(const_bytes) = "\x73\x79\x7a\x32\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00"];
+		bytes VAL_string_2 = 2 [(const_bytes) = "\x73\x79\x7a\x30\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00"];
+		bytes VAL_string_3 = 3 [(const_bytes) = "\x73\x79\x7a\x31\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00"];
+	}
+}
+message ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_170__int8__ {
+	required A0_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_170__int8__ a0 = 1 [(data_size) = 1, (alignment) = 1];
+	required A1_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_170__int8__ a1 = 2 [(data_size) = 1, (alignment) = 1];
+	required A2_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_170__int8__ a2 = 3 [(data_size) = 1, (alignment) = 1];
+	required A3_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_170__int8__ a3 = 4 [(data_size) = 1, (alignment) = 1];
+}
+enum A3_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_170__int8__ {
+	VAL_A3_AIXCC_FUZZ_ipv4_addr_t_AIXCC_FUZZ_ipv4_addr_t_const_170__int8__ = 1 [(const_int) = 170];
+}
+enum PAD_5_AIXCC_FUZZ_sockaddr_in_AIXCC_FUZZ_sockaddr_in {
+	VAL_PAD_5_AIXCC_FUZZ_sockaddr_in_AIXCC_FUZZ_sockaddr_in = 1 [(const_int) = 0];
+}
+message ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_0_ {
+	option (alignments) = 4;
+	required A0_AIXCC_FUZZ_ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_0_ a0 = 1 [(data_size) = 1, (alignment) = 1];
+	required A1_AIXCC_FUZZ_ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_0_ a1 = 2 [(data_size) = 1, (alignment) = 1];
+	required bytes a2 = 3 [(const_bytes) = "\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00", (alignment) = 1];
+	required int64 a3 = 4 [(min_val) = 0, (max_val) = 1, (data_size) = 1, (alignment) = 1];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_REKEYING__int16___int32_ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_REKEYING__int16___int32_ = 1 [(const_int) = 6];
+}
+message nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PUBL_UPPER__int16___int32_ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PUBL_UPPER__int16___int32_ nla_type = 2 [(data_size) = 2, (alignment) = 2];
+	required int64 payload = 3 [(data_size) = 4, (alignment) = 4];
+	required bytes size = 4 [(data_size) = 0, (alignment) = 1];
+}
+message tipc_link_config_hdr_state_AIXCC_FUZZ_tipc_link_config_hdr_state {
+	required W0_AIXCC_FUZZ_tipc_link_config_hdr_state_AIXCC_FUZZ_tipc_link_config_hdr_state w0 = 1 [(data_size) = 2, (big_endian) = 1, (alignment) = 2];
+	required int64 size = 2 [(data_size) = 2, (size_of) = "tipc_msg", (big_endian) = 1, (alignment) = 2];
+	required MSG_TYPE_SEQ_GAP_AIXCC_FUZZ_tipc_link_config_hdr_state_AIXCC_FUZZ_tipc_link_config_hdr_state msg_type_seq_gap = 3 [(data_size) = 2, (big_endian) = 1, (alignment) = 2];
+	required BROADCAST_ACK_NO_AIXCC_FUZZ_tipc_link_config_hdr_state_AIXCC_FUZZ_tipc_link_config_hdr_state broadcast_ack_no = 4 [(data_size) = 2, (big_endian) = 1, (alignment) = 2];
+	required LINK_LEVEL_ACK_NO_AIXCC_FUZZ_tipc_link_config_hdr_state_AIXCC_FUZZ_tipc_link_config_hdr_state link_level_ack_no = 5 [(data_size) = 2, (big_endian) = 1, (alignment) = 2];
+	required int64 seqno = 6 [(data_size) = 2, (big_endian) = 1, (alignment) = 2];
+	required NODE_ID_AIXCC_FUZZ_tipc_link_config_hdr_state_AIXCC_FUZZ_tipc_link_config_hdr_state node_id = 7 [(data_size) = 4, (big_endian) = 1, (alignment) = 4];
+	required NEXT_SENT_BROADCAST_AIXCC_FUZZ_tipc_link_config_hdr_state_AIXCC_FUZZ_tipc_link_config_hdr_state next_sent_broadcast = 8 [(data_size) = 2, (big_endian) = 1, (alignment) = 2];
+	required NEXT_SENT_PACKET_AIXCC_FUZZ_tipc_link_config_hdr_state_AIXCC_FUZZ_tipc_link_config_hdr_state next_sent_packet = 9 [(data_size) = 2, (big_endian) = 1, (alignment) = 2];
+	required SESS_NO_AIXCC_FUZZ_tipc_link_config_hdr_state_AIXCC_FUZZ_tipc_link_config_hdr_state sess_no = 10 [(data_size) = 2, (big_endian) = 1, (alignment) = 2];
+	required FLAGS_AIXCC_FUZZ_tipc_link_config_hdr_state_AIXCC_FUZZ_tipc_link_config_hdr_state flags = 11 [(data_size) = 2, (big_endian) = 1, (alignment) = 2];
+}
+enum NL_FAMILY_AIXCC_FUZZ_sockaddr_nl_t_AIXCC_FUZZ_sockaddr_nl_t_AF_NETLINK__const_0__int32___flags_netlink_group_bitmap__int32__ {
+	VAL_NL_FAMILY_AIXCC_FUZZ_sockaddr_nl_t_AIXCC_FUZZ_sockaddr_nl_t_AF_NETLINK__const_0__int32___flags_netlink_group_bitmap__int32__ = 1 [(const_int) = 16];
+}
+enum NL_PAD_AIXCC_FUZZ_sockaddr_nl_t_AIXCC_FUZZ_sockaddr_nl_t_AF_NETLINK__const_0__int32___flags_netlink_group_bitmap__int32__ {
+	VAL_NL_PAD_AIXCC_FUZZ_sockaddr_nl_t_AIXCC_FUZZ_sockaddr_nl_t_AF_NETLINK__const_0__int32___flags_netlink_group_bitmap__int32__ = 1 [(const_int) = 0];
+}
+message ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_2_ {
+	option (alignments) = 4;
+	required A0_AIXCC_FUZZ_ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_2_ a0 = 1 [(data_size) = 1, (alignment) = 1];
+	required A1_AIXCC_FUZZ_ipv6_addr_private_AIXCC_FUZZ_ipv6_addr_private_2_ a1 = 2 [(data_size) = 1, (alignment) = 1];
+	required bytes a2 = 3 [(const_bytes) = "\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00", (alignment) = 1];
+	required int64 a3 = 4 [(min_val) = 0, (max_val) = 1, (data_size) = 1, (alignment) = 1];
+}
+message nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_BEARER_UDP_OPTS__int16___tipc_nl_udp_policy_ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_BEARER_UDP_OPTS__int16___tipc_nl_udp_policy_ nla_type = 2 [(data_size) = 2, (alignment) = 2];
+	required tipc_nl_udp_policy_AIXCC_FUZZ_tipc_nl_udp_policy payload = 3 [(alignment) = 1];
+	required bytes size = 4 [(data_size) = 0, (alignment) = 1];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NET_NODEID_W1__int16___int64_ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NET_NODEID_W1__int16___int64_ = 1 [(const_int) = 4];
+}
+enum CMD_AIXCC_FUZZ_genlmsghdr_t_AIXCC_FUZZ_genlmsghdr_t_TIPC_NL_BEARER_ENABLE_ {
+	VAL_CMD_AIXCC_FUZZ_genlmsghdr_t_AIXCC_FUZZ_genlmsghdr_t_TIPC_NL_BEARER_ENABLE_ = 1 [(const_int) = 3];
+}
+message nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_BEARER_NAME__int16___tipc_bearer_name_ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_BEARER_NAME__int16___tipc_bearer_name_ nla_type = 2 [(data_size) = 2, (alignment) = 2];
+	required tipc_bearer_name_AIXCC_FUZZ_tipc_bearer_name payload = 3 [(alignment) = 1];
+	required bytes size = 4 [(data_size) = 0, (alignment) = 1];
+}
+enum EMPTY_AIXCC_FUZZ_ipv4_addr_AIXCC_FUZZ_ipv4_addr {
+	VAL_EMPTY_AIXCC_FUZZ_ipv4_addr_AIXCC_FUZZ_ipv4_addr = 1 [(const_int) = 0];
+}
+message tipc_nl_link_policy_AIXCC_FUZZ_tipc_nl_link_policy {
+	oneof tipc_nl_link_policy_AIXCC_FUZZ_ {
+		nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_LINK_NAME__int16___string_tipc_links__ TIPC_NLA_LINK_NAME = 1 [(alignment) = 4];
+		nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_LINK_PROP__int16_14___0__1__array_tipc_nl_prop_policy__ TIPC_NLA_LINK_PROP = 2 [(alignment) = 4];
+	}
+}
+message tipc_nl_monitor_policy_AIXCC_FUZZ_tipc_nl_monitor_policy {
+	oneof tipc_nl_monitor_policy_AIXCC_FUZZ_ {
+		nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_MON_REF__int16___int32_ TIPC_NLA_MON_REF = 1 [(alignment) = 4];
+		nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_MON_ACTIVATION_THRESHOLD__int16___int32_ TIPC_NLA_MON_ACTIVATION_THRESHOLD = 2 [(alignment) = 4];
+	}
+}
+enum NEXT_SENT_BROADCAST_AIXCC_FUZZ_tipc_link_config_hdr_state_AIXCC_FUZZ_tipc_link_config_hdr_state {
+	VAL_NEXT_SENT_BROADCAST_AIXCC_FUZZ_tipc_link_config_hdr_state_AIXCC_FUZZ_tipc_link_config_hdr_state = 1 [(const_int) = 0];
+}
+enum ORIG_NODE_AIXCC_FUZZ_tipc_link_config_reset_msg_AIXCC_FUZZ_tipc_link_config_reset_msg {
+	VAL_ORIG_NODE_AIXCC_FUZZ_tipc_link_config_reset_msg_AIXCC_FUZZ_tipc_link_config_reset_msg = 1 [(const_int) = 287454020];
+}
+message tipc_msg_AIXCC_FUZZ_tipc_msg_tipc_link_config_hdr_reset__tipc_link_config_reset_msg_ {
+	required tipc_link_config_hdr_reset_AIXCC_FUZZ_tipc_link_config_hdr_reset header = 1 [(alignment) = 1];
+	required tipc_link_config_reset_msg_AIXCC_FUZZ_tipc_link_config_reset_msg payload = 2 [(alignment) = 1];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_SOCK_REF__int16___int32_ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_SOCK_REF__int16___int32_ = 1 [(const_int) = 2];
+}
+enum NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_LINK__int16_14___0__1__array_tipc_nl_link_policy__ {
+	VAL_NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_LINK__int16_14___0__1__array_tipc_nl_link_policy__ = 1 [(const_int) = 1];
+}
+enum NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_NODE__int16_14___0__1__array_tipc_nl_node_policy__ {
+	VAL_NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_NODE__int16_14___0__1__array_tipc_nl_node_policy__ = 1 [(const_int) = 0];
+}
+message nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_KEY__int16___tipc_aead_key_ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_KEY__int16___tipc_aead_key_ nla_type = 2 [(data_size) = 2, (alignment) = 2];
+	required tipc_aead_key_AIXCC_FUZZ_tipc_aead_key payload = 3 [(alignment) = 4];
+	required bytes size = 4 [(data_size) = 0, (alignment) = 1];
+}
+message ipv6_addr_initdev_AIXCC_FUZZ_ipv6_addr_initdev {
+	option (alignments) = 4;
+	required A0_AIXCC_FUZZ_ipv6_addr_initdev_AIXCC_FUZZ_ipv6_addr_initdev a0 = 1 [(data_size) = 1, (alignment) = 1];
+	required A1_AIXCC_FUZZ_ipv6_addr_initdev_AIXCC_FUZZ_ipv6_addr_initdev a1 = 2 [(data_size) = 1, (alignment) = 1];
+	required bytes a2 = 3 [(const_bytes) = "\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00", (alignment) = 1];
+	required int64 a3 = 4 [(min_val) = 0, (max_val) = 1, (data_size) = 1, (alignment) = 1];
+	required int64 a4 = 5 [(data_size) = 1, (alignment) = 1];
+}
+message nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_SOCK_ADDR__int16___int32_ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_SOCK_ADDR__int16___int32_ nla_type = 2 [(data_size) = 2, (alignment) = 2];
+	required int64 payload = 3 [(data_size) = 4, (alignment) = 4];
+	required bytes size = 4 [(data_size) = 0, (alignment) = 1];
+}
+enum W0_AIXCC_FUZZ_tipc_link_config_hdr_reset_AIXCC_FUZZ_tipc_link_config_hdr_reset {
+	VAL_W0_AIXCC_FUZZ_tipc_link_config_hdr_reset_AIXCC_FUZZ_tipc_link_config_hdr_reset = 1 [(const_int) = 20288];
+}
+enum A1_AIXCC_FUZZ_ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_netdev_addr_id_ {
+	VAL_A1_AIXCC_FUZZ_ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_netdev_addr_id_ = 1 [(const_int) = 128];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_SOCK_ADDR__int16___int32_ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_SOCK_ADDR__int16___int32_ = 1 [(const_int) = 1];
+}
+message nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_SOCK__int16_14___0__1__array_tipc_nl_sock_policy__ {
+	option (alignments) = 4;
+	required int64 nla_len = 1 [(data_size) = 2, (offset_of) = "size", (alignment) = 2];
+	required NLA_TYPE_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_SOCK__int16_14___0__1__array_tipc_nl_sock_policy__ nla_type = 2 [(data_size) = 163854, (alignment) = 2];
+	required NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_SOCK__int16_14___0__1__array_tipc_nl_sock_policy__ NLA_F_NET_BYTEORDER = 3 [(data_size) = 163841, (alignment) = 2];
+	required NLA_F_NESTED_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_SOCK__int16_14___0__1__array_tipc_nl_sock_policy__ NLA_F_NESTED = 4 [(data_size) = 163841, (alignment) = 2];
+	repeated tipc_nl_sock_policy_AIXCC_FUZZ_tipc_nl_sock_policy payload = 5;
+	required bytes size = 6 [(data_size) = 0, (alignment) = 1];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_ADDR__int16___int32_ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_NODE_ADDR__int16___int32_ = 1 [(const_int) = 1];
+}
+enum NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PROP_PRIO__int16___int32_0_TIPC_MEDIA_LINK_PRI__ {
+	VAL_NLA_TYPE_AIXCC_FUZZ_nlattr_t_AIXCC_FUZZ_nlattr_t_const_TIPC_NLA_PROP_PRIO__int16___int32_0_TIPC_MEDIA_LINK_PRI__ = 1 [(const_int) = 1];
+}
+enum BROADCAST_AIXCC_FUZZ_ipv4_addr_AIXCC_FUZZ_ipv4_addr {
+	VAL_BROADCAST_AIXCC_FUZZ_ipv4_addr_AIXCC_FUZZ_ipv4_addr = 1 [(const_int) = 4294967295];
+}
+enum NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MON__int16_14___0__1__array_tipc_nl_monitor_policy__ {
+	VAL_NLA_F_NET_BYTEORDER_AIXCC_FUZZ_nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_TIPC_NLA_MON__int16_14___0__1__array_tipc_nl_monitor_policy__ = 1 [(const_int) = 0];
+}
+enum A0_AIXCC_FUZZ_ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_const_0xaa__int8__ {
+	VAL_A0_AIXCC_FUZZ_ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_const_0xaa__int8__ = 1 [(const_int) = 254];
+}
+message ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_const_0xaa__int8__ {
+	option (alignments) = 4;
+	required A0_AIXCC_FUZZ_ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_const_0xaa__int8__ a0 = 1 [(data_size) = 1, (alignment) = 1];
+	required A1_AIXCC_FUZZ_ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_const_0xaa__int8__ a1 = 2 [(data_size) = 1, (alignment) = 1];
+	required bytes a2 = 3 [(const_bytes) = "\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00", (alignment) = 1];
+	required A3_AIXCC_FUZZ_ipv6_addr_t_AIXCC_FUZZ_ipv6_addr_t_const_0xaa__int8__ a3 = 4 [(data_size) = 1, (alignment) = 1];
+}

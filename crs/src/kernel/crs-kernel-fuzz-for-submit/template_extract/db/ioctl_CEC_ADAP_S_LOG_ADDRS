@@ -1,0 +1,150 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 10,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/cec#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$cec"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 10,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/cec#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$cec"
+                }
+            ],
+            "resource_type_name": "fd_cec",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 3227279620
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "log_addr",
+                        "size": 4,
+                        "type": "buffer"
+                    },
+                    {
+                        "name": "log_addr_mask",
+                        "size": 2,
+                        "type": "int"
+                    },
+                    {
+                        "name": "cec_version",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "num_log_addrs",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "vendor_id",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "flags",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "osd_name",
+                        "size": 15,
+                        "type": "buffer"
+                    },
+                    {
+                        "name": "primary_device_type",
+                        "size": 4,
+                        "type": "buffer"
+                    },
+                    {
+                        "name": "log_addr_type",
+                        "size": 4,
+                        "type": "buffer"
+                    },
+                    {
+                        "name": "all_device_types",
+                        "size": 4,
+                        "type": "buffer"
+                    },
+                    {
+                        "elem": {
+                            "size": 12,
+                            "type": "buffer"
+                        },
+                        "name": "features",
+                        "type": "array"
+                    },
+                    {
+                        "name": "",
+                        "size": 1,
+                        "type": "const",
+                        "value": 0
+                    }
+                ],
+                "size": 92,
+                "type": "struct",
+                "type_name": "cec_log_addrs_AIXCC_FUZZ_cec_log_addrs"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$CEC_ADAP_S_LOG_ADDRS"
+}

@@ -1,0 +1,70 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "wfd9p",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "size",
+            "offset": false,
+            "size": 4,
+            "sizeof": "parent",
+            "type": "len"
+          },
+          {
+            "name": "type",
+            "size": 1,
+            "type": "const",
+            "value": 101
+          },
+          {
+            "name": "tag",
+            "size": 2,
+            "type": "const",
+            "value": 65535
+          },
+          {
+            "name": "msize",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "version_len",
+            "offset": false,
+            "size": 2,
+            "sizeof": "version",
+            "type": "len"
+          },
+          {
+            "name": "version",
+            "size": -1,
+            "type": "buffer",
+            "values": [
+              "9P2000",
+              "9P2000.u",
+              "9P2000.L"
+            ]
+          }
+        ],
+        "type": "struct",
+        "type_name": "p9_rversion_AIXCC_FUZZ_p9_rversion"
+      },
+      "name": "data",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "data",
+      "type": "len"
+    }
+  ],
+  "name": "write$P9_RVERSION"
+}

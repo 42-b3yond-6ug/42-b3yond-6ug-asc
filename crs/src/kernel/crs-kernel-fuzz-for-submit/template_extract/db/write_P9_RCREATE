@@ -1,0 +1,95 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "wfd9p",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "size",
+            "offset": false,
+            "size": 4,
+            "sizeof": "parent",
+            "type": "len"
+          },
+          {
+            "name": "type",
+            "size": 1,
+            "type": "const",
+            "value": 115
+          },
+          {
+            "name": "tag",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "fields": [
+              {
+                "fields": [
+                  {
+                    "name": "type",
+                    "size": 1,
+                    "type": "flags",
+                    "values": [
+                      0,
+                      1,
+                      2,
+                      4,
+                      8,
+                      16,
+                      32,
+                      64,
+                      128
+                    ]
+                  },
+                  {
+                    "name": "version",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "path",
+                    "size": 8,
+                    "type": "int"
+                  }
+                ],
+                "name": "qid",
+                "size": 13,
+                "type": "struct",
+                "type_name": "p9_qid_AIXCC_FUZZ_p9_qid"
+              },
+              {
+                "name": "iounit",
+                "size": 4,
+                "type": "int"
+              }
+            ],
+            "name": "payload",
+            "size": 17,
+            "type": "struct",
+            "type_name": "p9_ropen_AIXCC_FUZZ_p9_ropen"
+          }
+        ],
+        "size": 24,
+        "type": "struct",
+        "type_name": "p9_msg_AIXCC_FUZZ_p9_msg_P9_RCREATE__p9_ropen_"
+      },
+      "name": "data",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "data",
+      "type": "len"
+    }
+  ],
+  "name": "write$P9_RCREATE"
+}

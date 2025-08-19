@@ -1,0 +1,114 @@
+{
+  "args": [
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "type",
+            "size": 4,
+            "type": "const",
+            "value": 2
+          },
+          {
+            "name": "ksize",
+            "size": 4,
+            "type": "const",
+            "value": 4
+          },
+          {
+            "name": "vsize",
+            "size": 4,
+            "type": "const",
+            "value": 8
+          },
+          {
+            "name": "max",
+            "size": 4,
+            "type": "const",
+            "value": 1
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "const",
+            "value": 128
+          },
+          {
+            "name": "inner",
+            "resource_ctors": [],
+            "resource_type_name": "fd_bpf_map",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "node",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "map_name",
+            "size": 16,
+            "type": "buffer",
+            "values": [
+              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+            ]
+          },
+          {
+            "name": "map_ifindex",
+            "resource_ctors": [],
+            "resource_type_name": "ifindex",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "btf_fd",
+            "resource_ctors": [],
+            "resource_type_name": "fd_btf",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "btf_key_type_id",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "btf_value_type_id",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "btf_vmlinux_type_id",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "map_extra",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 72,
+        "type": "struct",
+        "type_name": "bpf_map_create_arg_t_AIXCC_FUZZ_bpf_map_create_arg_t_const_BPF_MAP_TYPE_ARRAY__int32___const_4__int32___const_8__int32___const_1__int32___const_BPF_F_RDONLY_PROG__int32___const_0__int64__"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "arg",
+      "type": "len"
+    }
+  ],
+  "name": "bpf$MAP_CREATE_CONST_STR"
+}

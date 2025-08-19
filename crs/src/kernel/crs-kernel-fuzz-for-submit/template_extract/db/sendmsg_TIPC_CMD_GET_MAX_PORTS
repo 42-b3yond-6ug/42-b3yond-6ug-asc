@@ -1,0 +1,333 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 16
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 16
+            }
+          ],
+          "name": "socket$nl_generic"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 16
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 16
+            }
+          ],
+          "name": "socket$nl_generic"
+        }
+      ],
+      "resource_type_name": "sock_nl_generic",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "nl_family",
+                  "size": 2,
+                  "type": "const",
+                  "value": 16
+                },
+                {
+                  "name": "nl_pad",
+                  "size": 2,
+                  "type": "const",
+                  "value": 0
+                },
+                {
+                  "name": "nl_pid",
+                  "size": 4,
+                  "type": "const",
+                  "value": 0
+                },
+                {
+                  "name": "nl_groups",
+                  "size": 4,
+                  "type": "flags",
+                  "values": [
+                    0,
+                    1,
+                    2,
+                    4,
+                    8,
+                    16,
+                    32,
+                    64,
+                    128,
+                    256,
+                    512,
+                    1024,
+                    2048,
+                    4096,
+                    8192,
+                    16384,
+                    32768,
+                    65536,
+                    131072,
+                    262144,
+                    524288,
+                    1048576,
+                    2097152,
+                    4194304,
+                    8388608,
+                    16777216,
+                    33554432,
+                    67108864,
+                    134217728,
+                    268435456,
+                    536870912,
+                    1073741824,
+                    2147483648
+                  ]
+                }
+              ],
+              "size": 12,
+              "type": "struct",
+              "type_name": "sockaddr_nl_t_AIXCC_FUZZ_sockaddr_nl_t_AF_NETLINK__const_0__int32___flags_netlink_group_bitmap__int32__"
+            },
+            "name": "addr",
+            "type": "ptr"
+          },
+          {
+            "name": "addrlen",
+            "offset": false,
+            "size": 4,
+            "sizeof": "addr",
+            "type": "len"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "elem": {
+                    "fields": [
+                      {
+                        "name": "len",
+                        "offset": false,
+                        "size": 4,
+                        "sizeof": "parent",
+                        "type": "len"
+                      },
+                      {
+                        "name": "type",
+                        "resource_ctors": [],
+                        "resource_type_name": "genl_tipc_family_id",
+                        "size": 2,
+                        "type": "resource"
+                      },
+                      {
+                        "name": "flags",
+                        "size": 2,
+                        "type": "flags",
+                        "values": [
+                          1,
+                          2,
+                          4,
+                          8,
+                          16,
+                          32,
+                          256,
+                          256,
+                          512,
+                          512,
+                          768,
+                          1024,
+                          1024,
+                          2048
+                        ]
+                      },
+                      {
+                        "name": "seq",
+                        "size": 4,
+                        "type": "int"
+                      },
+                      {
+                        "name": "pid",
+                        "size": 4,
+                        "type": "int"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "fields": [
+                              {
+                                "name": "cmd",
+                                "size": 1,
+                                "type": "const",
+                                "value": 1
+                              },
+                              {
+                                "name": "version",
+                                "size": 1,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "reserved",
+                                "size": 2,
+                                "type": "const",
+                                "value": 0
+                              }
+                            ],
+                            "name": "hdr",
+                            "size": 4,
+                            "type": "struct",
+                            "type_name": "genlmsghdr_t_AIXCC_FUZZ_genlmsghdr_t_TIPC_GENL_CMD_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "dest",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "cmd",
+                                "size": 2,
+                                "type": "const",
+                                "value": 16388
+                              },
+                              {
+                                "name": "reserved",
+                                "size": 2,
+                                "type": "const",
+                                "value": 0
+                              }
+                            ],
+                            "name": "tipc",
+                            "size": 8,
+                            "type": "struct",
+                            "type_name": "tipc_genlmsghdr_AIXCC_FUZZ_tipc_genlmsghdr_TIPC_CMD_GET_MAX_PORTS_"
+                          },
+                          {
+                            "name": "data",
+                            "size": 0,
+                            "type": "buffer"
+                          }
+                        ],
+                        "name": "payload",
+                        "size": 12,
+                        "type": "struct",
+                        "type_name": "tipc_genlmsghdr_t_AIXCC_FUZZ_tipc_genlmsghdr_t_TIPC_CMD_GET_MAX_PORTS__void_"
+                      },
+                      {
+                        "elem": {
+                          "size": 0,
+                          "type": "buffer"
+                        },
+                        "name": "attrs",
+                        "type": "array"
+                      }
+                    ],
+                    "size": 28,
+                    "type": "struct",
+                    "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_genl_tipc_family_id__tipc_genlmsghdr_t_TIPC_CMD_GET_MAX_PORTS__void___void_"
+                  },
+                  "name": "addr",
+                  "type": "ptr"
+                },
+                {
+                  "name": "len",
+                  "offset": false,
+                  "size": 8,
+                  "sizeof": "addr",
+                  "type": "len"
+                }
+              ],
+              "size": 16,
+              "type": "struct",
+              "type_name": "iovec_AIXCC_FUZZ_iovec_in__netlink_msg_t_genl_tipc_family_id__tipc_genlmsghdr_t_TIPC_CMD_GET_MAX_PORTS__void___void__"
+            },
+            "name": "vec",
+            "type": "ptr"
+          },
+          {
+            "name": "vlen",
+            "size": 8,
+            "type": "const",
+            "value": 1
+          },
+          {
+            "name": "ctrl",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "ctrllen",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "f",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 56,
+        "type": "struct",
+        "type_name": "msghdr_netlink_AIXCC_FUZZ_msghdr_netlink_netlink_msg_t_genl_tipc_family_id__tipc_genlmsghdr_t_TIPC_CMD_GET_MAX_PORTS__void___void__"
+      },
+      "name": "msg",
+      "type": "ptr"
+    },
+    {
+      "name": "f",
+      "size": 8,
+      "type": "flags"
+    }
+  ],
+  "name": "sendmsg$TIPC_CMD_GET_MAX_PORTS"
+}

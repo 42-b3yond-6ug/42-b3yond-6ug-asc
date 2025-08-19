@@ -1,0 +1,91 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "flags",
+      "values": [
+        18446744071562069760,
+        18446744071562069761,
+        18446744071562069762
+      ]
+    },
+    {
+      "name": "id",
+      "resource_ctors": [],
+      "resource_type_name": "uid",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "dqb_bhardlimit",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "dqb_bsoftlimit",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "dqb_curspace",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "dqb_ihardlimit",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "dqb_isoftlimit",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "dqb_curinodes",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "dqb_btime",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "dqb_itime",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "dqb_valid",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 72,
+        "type": "struct",
+        "type_name": "if_dqblk_AIXCC_FUZZ_if_dqblk"
+      },
+      "name": "addr",
+      "type": "ptr"
+    }
+  ],
+  "name": "quotactl_fd$Q_GETQUOTA"
+}

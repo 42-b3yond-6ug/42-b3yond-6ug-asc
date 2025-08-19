@@ -1,0 +1,264 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": -1,
+                "type": "buffer",
+                "values": [
+                  "/sys/fs/smackfs/access\u0000",
+                  "/sys/fs/smackfs/access2\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$smackfs_access"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": -1,
+                "type": "buffer",
+                "values": [
+                  "/sys/fs/smackfs/access\u0000",
+                  "/sys/fs/smackfs/access2\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$smackfs_access"
+        }
+      ],
+      "resource_type_name": "fd_smackfs_access",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "subject",
+            "size": -1,
+            "type": "buffer"
+          },
+          {
+            "name": "sp0",
+            "size": 1,
+            "type": "const",
+            "value": 32
+          },
+          {
+            "name": "object",
+            "size": -1,
+            "type": "buffer"
+          },
+          {
+            "name": "sp1",
+            "size": 1,
+            "type": "const",
+            "value": 32
+          },
+          {
+            "name": "access",
+            "size": -1,
+            "type": "buffer",
+            "values": [
+              "",
+              "-",
+              "r",
+              "w",
+              "rw",
+              "x",
+              "rx",
+              "wx",
+              "rwx",
+              "a",
+              "ra",
+              "wa",
+              "rwa",
+              "xa",
+              "rxa",
+              "wxa",
+              "rwxa",
+              "t",
+              "rt",
+              "wt",
+              "rwt",
+              "xt",
+              "rxt",
+              "wxt",
+              "rwxt",
+              "at",
+              "rat",
+              "wat",
+              "rwat",
+              "xat",
+              "rxat",
+              "wxat",
+              "rwxat",
+              "b",
+              "rb",
+              "wb",
+              "rwb",
+              "xb",
+              "rxb",
+              "wxb",
+              "rwxb",
+              "ab",
+              "rab",
+              "wab",
+              "rwab",
+              "xab",
+              "rxab",
+              "wxab",
+              "rwxab",
+              "tb",
+              "rtb",
+              "wtb",
+              "rwtb",
+              "xtb",
+              "rxtb",
+              "wxtb",
+              "rwxtb",
+              "atb",
+              "ratb",
+              "watb",
+              "rwatb",
+              "xatb",
+              "rxatb",
+              "wxatb",
+              "rwxatb",
+              "l",
+              "rl",
+              "wl",
+              "rwl",
+              "xl",
+              "rxl",
+              "wxl",
+              "rwxl",
+              "al",
+              "ral",
+              "wal",
+              "rwal",
+              "xal",
+              "rxal",
+              "wxal",
+              "rwxal",
+              "tl",
+              "rtl",
+              "wtl",
+              "rwtl",
+              "xtl",
+              "rxtl",
+              "wxtl",
+              "rwxtl",
+              "atl",
+              "ratl",
+              "watl",
+              "rwatl",
+              "xatl",
+              "rxatl",
+              "wxatl",
+              "rwxatl",
+              "bl",
+              "rbl",
+              "wbl",
+              "rwbl",
+              "xbl",
+              "rxbl",
+              "wxbl",
+              "rwxbl",
+              "abl",
+              "rabl",
+              "wabl",
+              "rwabl",
+              "xabl",
+              "rxabl",
+              "wxabl",
+              "rwxabl",
+              "tbl",
+              "rtbl",
+              "wtbl",
+              "rwtbl",
+              "xtbl",
+              "rxtbl",
+              "wxtbl",
+              "rwxtbl",
+              "atbl",
+              "ratbl",
+              "watbl",
+              "rwatbl",
+              "xatbl",
+              "rxatbl",
+              "wxatbl",
+              "rwxatbl"
+            ]
+          },
+          {
+            "name": "z",
+            "size": 1,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "type": "struct",
+        "type_name": "smackfs_access_AIXCC_FUZZ_smackfs_access"
+      },
+      "name": "buf",
+      "type": "ptr"
+    },
+    {
+      "name": "count",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    }
+  ],
+  "name": "write$smackfs_access"
+}

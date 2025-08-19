@@ -1,0 +1,160 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 2180551740
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "treeid",
+            "resource_ctors": [],
+            "resource_type_name": "treeid",
+            "size": 8,
+            "type": "resource"
+          },
+          {
+            "name": "name",
+            "size": 256,
+            "type": "buffer"
+          },
+          {
+            "name": "parent_id",
+            "resource_ctors": [],
+            "resource_type_name": "treeid",
+            "size": 8,
+            "type": "resource"
+          },
+          {
+            "name": "dirid",
+            "resource_ctors": [],
+            "resource_type_name": "dirid",
+            "size": 8,
+            "type": "resource"
+          },
+          {
+            "name": "generation",
+            "resource_ctors": [],
+            "resource_type_name": "transid",
+            "size": 8,
+            "type": "resource"
+          },
+          {
+            "name": "flags",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "uuid",
+            "size": 16,
+            "type": "buffer"
+          },
+          {
+            "name": "parent_uuid",
+            "size": 16,
+            "type": "buffer"
+          },
+          {
+            "name": "received_uuid",
+            "size": 16,
+            "type": "buffer"
+          },
+          {
+            "name": "ctransid",
+            "resource_ctors": [],
+            "resource_type_name": "transid",
+            "size": 8,
+            "type": "resource"
+          },
+          {
+            "name": "otransid",
+            "resource_ctors": [],
+            "resource_type_name": "transid",
+            "size": 8,
+            "type": "resource"
+          },
+          {
+            "name": "stransid",
+            "resource_ctors": [],
+            "resource_type_name": "transid",
+            "size": 8,
+            "type": "resource"
+          },
+          {
+            "name": "rtransid",
+            "resource_ctors": [],
+            "resource_type_name": "transid",
+            "size": 8,
+            "type": "resource"
+          },
+          {
+            "fields": [
+              {
+                "name": "sec",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "msec",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "ctime",
+            "size": 16,
+            "type": "struct",
+            "type_name": "btrfs_ioctl_timespec_AIXCC_FUZZ_btrfs_ioctl_timespec"
+          },
+          {
+            "name": "otime",
+            "size": 16,
+            "type": "struct",
+            "type_name": "btrfs_ioctl_timespec_AIXCC_FUZZ_btrfs_ioctl_timespec"
+          },
+          {
+            "name": "stime",
+            "size": 16,
+            "type": "struct",
+            "type_name": "btrfs_ioctl_timespec_AIXCC_FUZZ_btrfs_ioctl_timespec"
+          },
+          {
+            "name": "rtime",
+            "size": 16,
+            "type": "struct",
+            "type_name": "btrfs_ioctl_timespec_AIXCC_FUZZ_btrfs_ioctl_timespec"
+          },
+          {
+            "name": "reserved",
+            "size": 64,
+            "type": "buffer",
+            "values": [
+              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+            ]
+          }
+        ],
+        "size": 504,
+        "type": "struct",
+        "type_name": "btrfs_ioctl_get_subvol_info_args_AIXCC_FUZZ_btrfs_ioctl_get_subvol_info_args"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$BTRFS_IOC_GET_SUBVOL_INFO"
+}

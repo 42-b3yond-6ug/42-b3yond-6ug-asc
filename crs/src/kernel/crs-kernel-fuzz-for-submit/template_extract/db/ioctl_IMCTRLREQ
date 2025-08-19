@@ -1,0 +1,150 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 34
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "flags",
+              "values": [
+                1,
+                2,
+                3,
+                4,
+                16,
+                17,
+                33,
+                34,
+                35,
+                36,
+                37,
+                38
+              ]
+            }
+          ],
+          "name": "socket$isdn"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 34
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "flags",
+              "values": [
+                1,
+                2,
+                3,
+                4,
+                16,
+                17,
+                33,
+                34,
+                35,
+                36,
+                37,
+                38
+              ]
+            }
+          ],
+          "name": "socket$isdn"
+        }
+      ],
+      "resource_type_name": "sock_isdn",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 2147764549
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "op",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              64,
+              128,
+              256,
+              512,
+              1024,
+              2048,
+              8192,
+              8193,
+              16384,
+              16385,
+              16386,
+              16387,
+              16388,
+              16389,
+              16390,
+              16391,
+              16392,
+              16393,
+              16394
+            ]
+          },
+          {
+            "name": "channel",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "p1",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "p2",
+            "size": 4,
+            "type": "int"
+          }
+        ],
+        "size": 16,
+        "type": "struct",
+        "type_name": "mISDN_ctrl_req_AIXCC_FUZZ_mISDN_ctrl_req"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$IMCTRLREQ"
+}

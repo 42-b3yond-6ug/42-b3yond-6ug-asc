@@ -1,0 +1,144 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 13,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/udmabuf\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "const",
+                            "value": 2
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$udambuf"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 13,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/udmabuf\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "const",
+                            "value": 2
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$udambuf"
+                }
+            ],
+            "resource_type_name": "fd_udambuf",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 1075344706
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "memfd",
+                        "resource_ctors": [],
+                        "resource_type_name": "fd_memfd",
+                        "size": 4,
+                        "type": "resource"
+                    },
+                    {
+                        "name": "flags",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "offset",
+                        "size": 8,
+                        "type": "flags",
+                        "values": [
+                            0,
+                            4096,
+                            8192,
+                            16384,
+                            32768,
+                            65536,
+                            16777216,
+                            4294963200,
+                            4294967296,
+                            281474976710656,
+                            18446744073441116160,
+                            18446744073709547520
+                        ]
+                    },
+                    {
+                        "name": "size",
+                        "size": 8,
+                        "type": "flags",
+                        "values": [
+                            0,
+                            4096,
+                            8192,
+                            16384,
+                            32768,
+                            65536,
+                            16777216,
+                            4294963200,
+                            4294967296,
+                            281474976710656,
+                            18446744073441116160,
+                            18446744073709547520
+                        ]
+                    }
+                ],
+                "size": 24,
+                "type": "struct",
+                "type_name": "udmabuf_create_AIXCC_FUZZ_udmabuf_create"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$UDMABUF_CREATE"
+}

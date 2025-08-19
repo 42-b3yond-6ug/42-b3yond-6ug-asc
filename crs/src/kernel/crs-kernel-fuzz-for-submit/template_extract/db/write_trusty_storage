@@ -1,0 +1,822 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 21,
+                "type": "buffer",
+                "values": [
+                  "/dev/trusty-ipc-dev0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                2,
+                2050
+              ]
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$trusty_storage"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 21,
+                "type": "buffer",
+                "values": [
+                  "/dev/trusty-ipc-dev0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                2,
+                2050
+              ]
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$trusty_storage"
+        }
+      ],
+      "resource_type_name": "fd_trusty_storage",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "candidates": [
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "op_id",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "flags",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "size",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "result",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "__reserved",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "fields": [
+                  {
+                    "name": "flags",
+                    "size": 4,
+                    "type": "const",
+                    "value": 0
+                  },
+                  {
+                    "name": "name",
+                    "size": -1,
+                    "type": "buffer"
+                  }
+                ],
+                "name": "payload",
+                "type": "struct",
+                "type_name": "trusty_storage_file_delete_req_AIXCC_FUZZ_trusty_storage_file_delete_req"
+              }
+            ],
+            "name": "delete",
+            "type": "struct",
+            "type_name": "trusty_storage_msg_AIXCC_FUZZ_trusty_storage_msg_TRUSTY_STORAGE_FILE_DELETE__trusty_storage_file_delete_req_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 4
+              },
+              {
+                "name": "op_id",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "flags",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "size",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "result",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "__reserved",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "fields": [
+                  {
+                    "name": "flags",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "name",
+                    "size": -1,
+                    "type": "buffer"
+                  }
+                ],
+                "name": "payload",
+                "type": "struct",
+                "type_name": "trusty_storage_file_open_req_AIXCC_FUZZ_trusty_storage_file_open_req"
+              }
+            ],
+            "name": "open",
+            "type": "struct",
+            "type_name": "trusty_storage_msg_AIXCC_FUZZ_trusty_storage_msg_TRUSTY_STORAGE_FILE_OPEN__trusty_storage_file_open_req_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 6
+              },
+              {
+                "name": "op_id",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "flags",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "size",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "result",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "__reserved",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "fields": [
+                  {
+                    "name": "handle",
+                    "size": 4,
+                    "type": "int"
+                  }
+                ],
+                "name": "payload",
+                "size": 4,
+                "type": "struct",
+                "type_name": "trusty_storage_file_close_req_AIXCC_FUZZ_trusty_storage_file_close_req"
+              }
+            ],
+            "name": "close",
+            "size": 28,
+            "type": "struct",
+            "type_name": "trusty_storage_msg_AIXCC_FUZZ_trusty_storage_msg_TRUSTY_STORAGE_FILE_CLOSE__trusty_storage_file_close_req_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 8
+              },
+              {
+                "name": "op_id",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "flags",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "size",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "result",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "__reserved",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "fields": [
+                  {
+                    "name": "handle",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "size",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "offset",
+                    "size": 8,
+                    "type": "int"
+                  }
+                ],
+                "name": "payload",
+                "size": 16,
+                "type": "struct",
+                "type_name": "trusty_storage_file_read_req_AIXCC_FUZZ_trusty_storage_file_read_req"
+              }
+            ],
+            "name": "read",
+            "size": 40,
+            "type": "struct",
+            "type_name": "trusty_storage_msg_AIXCC_FUZZ_trusty_storage_msg_TRUSTY_STORAGE_FILE_READ__trusty_storage_file_read_req_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 10
+              },
+              {
+                "name": "op_id",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "flags",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "size",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "result",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "__reserved",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "fields": [
+                  {
+                    "name": "offset",
+                    "size": 8,
+                    "type": "int"
+                  },
+                  {
+                    "name": "handle",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "__reserved",
+                    "size": 4,
+                    "type": "const",
+                    "value": 0
+                  },
+                  {
+                    "name": "data",
+                    "size": -1,
+                    "type": "buffer"
+                  }
+                ],
+                "name": "payload",
+                "type": "struct",
+                "type_name": "trusty_storage_file_write_req_AIXCC_FUZZ_trusty_storage_file_write_req"
+              }
+            ],
+            "name": "write",
+            "type": "struct",
+            "type_name": "trusty_storage_msg_AIXCC_FUZZ_trusty_storage_msg_TRUSTY_STORAGE_FILE_WRITE__trusty_storage_file_write_req_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 12
+              },
+              {
+                "name": "op_id",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "flags",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "size",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "result",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "__reserved",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "fields": [
+                  {
+                    "name": "handle",
+                    "size": 4,
+                    "type": "int"
+                  }
+                ],
+                "name": "payload",
+                "size": 4,
+                "type": "struct",
+                "type_name": "trusty_storage_file_get_size_req_AIXCC_FUZZ_trusty_storage_file_get_size_req"
+              }
+            ],
+            "name": "get_size",
+            "size": 28,
+            "type": "struct",
+            "type_name": "trusty_storage_msg_AIXCC_FUZZ_trusty_storage_msg_TRUSTY_STORAGE_FILE_GET_SIZE__trusty_storage_file_get_size_req_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 14
+              },
+              {
+                "name": "op_id",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "flags",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "size",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "result",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "__reserved",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "fields": [
+                  {
+                    "name": "size",
+                    "size": 8,
+                    "type": "int"
+                  },
+                  {
+                    "name": "handle",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "",
+                    "size": 4,
+                    "type": "const",
+                    "value": 0
+                  }
+                ],
+                "name": "payload",
+                "size": 16,
+                "type": "struct",
+                "type_name": "trusty_storage_file_set_size_req_AIXCC_FUZZ_trusty_storage_file_set_size_req"
+              }
+            ],
+            "name": "set_size",
+            "size": 40,
+            "type": "struct",
+            "type_name": "trusty_storage_msg_AIXCC_FUZZ_trusty_storage_msg_TRUSTY_STORAGE_FILE_SET_SIZE__trusty_storage_file_set_size_req_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 16
+              },
+              {
+                "name": "op_id",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "flags",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "size",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "result",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "__reserved",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "fields": [
+                  {
+                    "name": "reliable_write_size",
+                    "offset": false,
+                    "size": 4,
+                    "sizeof": "reliable_write",
+                    "type": "len"
+                  },
+                  {
+                    "name": "write_size",
+                    "offset": false,
+                    "size": 4,
+                    "sizeof": "write",
+                    "type": "len"
+                  },
+                  {
+                    "name": "read_size",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "__reserved",
+                    "size": 4,
+                    "type": "const",
+                    "value": 0
+                  },
+                  {
+                    "elem": {
+                      "size": 512,
+                      "type": "buffer",
+                      "values": [
+                        "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                      ]
+                    },
+                    "name": "reliable_write",
+                    "type": "array"
+                  },
+                  {
+                    "elem": {
+                      "size": 512,
+                      "type": "buffer",
+                      "values": [
+                        "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                      ]
+                    },
+                    "name": "write",
+                    "type": "array"
+                  }
+                ],
+                "name": "payload",
+                "type": "struct",
+                "type_name": "trusty_storage_rpmb_send_req_AIXCC_FUZZ_trusty_storage_rpmb_send_req"
+              }
+            ],
+            "name": "rpmb",
+            "type": "struct",
+            "type_name": "trusty_storage_msg_AIXCC_FUZZ_trusty_storage_msg_TRUSTY_STORAGE_RPMB_SEND__trusty_storage_rpmb_send_req_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 18
+              },
+              {
+                "name": "op_id",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "flags",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "size",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "result",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "__reserved",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "payload",
+                "size": 0,
+                "type": "buffer"
+              }
+            ],
+            "name": "end_trans",
+            "size": 24,
+            "type": "struct",
+            "type_name": "trusty_storage_msg_AIXCC_FUZZ_trusty_storage_msg_TRUSTY_STORAGE_END_TRANSACTION__void_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 20
+              },
+              {
+                "name": "op_id",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "flags",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "size",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "result",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "__reserved",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "fields": [
+                  {
+                    "name": "flags",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "handle",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "old_name_len",
+                    "offset": false,
+                    "size": 4,
+                    "sizeof": "old_new_name",
+                    "type": "len"
+                  },
+                  {
+                    "name": "old_new_name",
+                    "size": -1,
+                    "type": "buffer"
+                  },
+                  {
+                    "name": "new_new_name",
+                    "size": -1,
+                    "type": "buffer"
+                  }
+                ],
+                "name": "payload",
+                "type": "struct",
+                "type_name": "trusty_storage_file_move_req_AIXCC_FUZZ_trusty_storage_file_move_req"
+              }
+            ],
+            "name": "move",
+            "type": "struct",
+            "type_name": "trusty_storage_msg_AIXCC_FUZZ_trusty_storage_msg_TRUSTY_STORAGE_FILE_MOVE__trusty_storage_file_move_req_"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "const",
+                "value": 22
+              },
+              {
+                "name": "op_id",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "flags",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "size",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "result",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "__reserved",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "fields": [
+                  {
+                    "name": "max_count",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "flags",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "name",
+                    "size": -1,
+                    "type": "buffer"
+                  }
+                ],
+                "name": "payload",
+                "type": "struct",
+                "type_name": "trusty_storage_file_list_req_AIXCC_FUZZ_trusty_storage_file_list_req"
+              }
+            ],
+            "name": "list",
+            "type": "struct",
+            "type_name": "trusty_storage_msg_AIXCC_FUZZ_trusty_storage_msg_TRUSTY_STORAGE_FILE_LIST__trusty_storage_file_list_req_"
+          }
+        ],
+        "type": "union",
+        "type_name": "trusty_storage_AIXCC_FUZZ_trusty_storage"
+      },
+      "name": "msg",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "msg",
+      "type": "len"
+    }
+  ],
+  "name": "write$trusty_storage"
+}

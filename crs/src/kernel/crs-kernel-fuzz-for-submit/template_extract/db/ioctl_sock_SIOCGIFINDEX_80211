@@ -1,0 +1,51 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "sock",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 35123
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "ifr_ifrn",
+            "size": 16,
+            "type": "buffer",
+            "values": [
+              "wlan0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+              "wlan1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+            ]
+          },
+          {
+            "name": "elem",
+            "resource_ctors": [],
+            "resource_type_name": "nl80211_ifindex",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "",
+            "size": 20,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 40,
+        "type": "struct",
+        "type_name": "ifreq_dev_t_AIXCC_FUZZ_ifreq_dev_t_nl80211_devnames__nl80211_ifindex_"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$sock_SIOCGIFINDEX_80211"
+}

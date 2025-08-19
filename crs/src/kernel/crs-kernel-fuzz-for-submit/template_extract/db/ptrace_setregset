@@ -1,0 +1,59 @@
+{
+  "args": [
+    {
+      "name": "req",
+      "size": 8,
+      "type": "const",
+      "value": 16901
+    },
+    {
+      "name": "pid",
+      "resource_ctors": [],
+      "resource_type_name": "pid",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "what",
+      "size": 8,
+      "type": "flags",
+      "values": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        512,
+        513,
+        514
+      ]
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "elem": {
+              "size": -1,
+              "type": "buffer"
+            },
+            "name": "addr",
+            "type": "ptr"
+          },
+          {
+            "name": "len",
+            "offset": false,
+            "size": 8,
+            "sizeof": "addr",
+            "type": "len"
+          }
+        ],
+        "size": 16,
+        "type": "struct",
+        "type_name": "iovec_AIXCC_FUZZ_iovec_in__array_int8__"
+      },
+      "name": "data",
+      "type": "ptr"
+    }
+  ],
+  "name": "ptrace$setregset"
+}

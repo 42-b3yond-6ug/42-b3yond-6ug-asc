@@ -1,0 +1,62 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmvm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1076932219
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "clock",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "pad0",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "realtime",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "host_tsc",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "pad",
+            "size": 16,
+            "type": "buffer",
+            "values": [
+              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+            ]
+          }
+        ],
+        "size": 48,
+        "type": "struct",
+        "type_name": "kvm_clock_data_AIXCC_FUZZ_kvm_clock_data"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_SET_CLOCK"
+}

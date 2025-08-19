@@ -1,0 +1,522 @@
+{
+  "args": [
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 2
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "map",
+            "resource_ctors": [],
+            "resource_type_name": "fd_bpf_map",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "size": -1,
+              "type": "buffer"
+            },
+            "name": "key",
+            "type": "ptr"
+          },
+          {
+            "elem": {
+              "candidates": [
+                {
+                  "name": "buf",
+                  "size": -1,
+                  "type": "buffer"
+                },
+                {
+                  "name": "udp",
+                  "resource_ctors": [
+                    {
+                      "args": [
+                        {
+                          "name": "domain",
+                          "size": 8,
+                          "type": "const",
+                          "value": 2
+                        },
+                        {
+                          "name": "type",
+                          "size": 8,
+                          "type": "const",
+                          "value": 2
+                        },
+                        {
+                          "name": "proto",
+                          "size": 4,
+                          "type": "const",
+                          "value": 0
+                        }
+                      ],
+                      "name": "socket$inet_udp"
+                    },
+                    {
+                      "args": [
+                        {
+                          "name": "domain",
+                          "size": 8,
+                          "type": "const",
+                          "value": 2
+                        },
+                        {
+                          "name": "type",
+                          "size": 8,
+                          "type": "const",
+                          "value": 2
+                        },
+                        {
+                          "name": "proto",
+                          "size": 4,
+                          "type": "const",
+                          "value": 0
+                        }
+                      ],
+                      "name": "socket$inet_udp"
+                    },
+                    {
+                      "args": [
+                        {
+                          "name": "domain",
+                          "size": 8,
+                          "type": "const",
+                          "value": 2
+                        },
+                        {
+                          "name": "type",
+                          "size": 8,
+                          "type": "const",
+                          "value": 2
+                        },
+                        {
+                          "name": "proto",
+                          "size": 4,
+                          "type": "const",
+                          "value": 136
+                        }
+                      ],
+                      "name": "socket$inet_udplite"
+                    },
+                    {
+                      "args": [
+                        {
+                          "name": "domain",
+                          "size": 8,
+                          "type": "const",
+                          "value": 2
+                        },
+                        {
+                          "name": "type",
+                          "size": 8,
+                          "type": "const",
+                          "value": 2
+                        },
+                        {
+                          "name": "proto",
+                          "size": 4,
+                          "type": "const",
+                          "value": 136
+                        }
+                      ],
+                      "name": "socket$inet_udplite"
+                    }
+                  ],
+                  "resource_type_name": "sock_udp",
+                  "size": 4,
+                  "type": "resource"
+                },
+                {
+                  "name": "udp6",
+                  "resource_ctors": [
+                    {
+                      "args": [
+                        {
+                          "name": "domain",
+                          "size": 8,
+                          "type": "const",
+                          "value": 10
+                        },
+                        {
+                          "name": "type",
+                          "size": 8,
+                          "type": "const",
+                          "value": 2
+                        },
+                        {
+                          "name": "proto",
+                          "size": 4,
+                          "type": "const",
+                          "value": 0
+                        }
+                      ],
+                      "name": "socket$inet6_udp"
+                    },
+                    {
+                      "args": [
+                        {
+                          "name": "domain",
+                          "size": 8,
+                          "type": "const",
+                          "value": 10
+                        },
+                        {
+                          "name": "type",
+                          "size": 8,
+                          "type": "const",
+                          "value": 2
+                        },
+                        {
+                          "name": "proto",
+                          "size": 4,
+                          "type": "const",
+                          "value": 0
+                        }
+                      ],
+                      "name": "socket$inet6_udp"
+                    },
+                    {
+                      "args": [
+                        {
+                          "name": "domain",
+                          "size": 8,
+                          "type": "const",
+                          "value": 10
+                        },
+                        {
+                          "name": "type",
+                          "size": 8,
+                          "type": "const",
+                          "value": 2
+                        },
+                        {
+                          "name": "proto",
+                          "size": 4,
+                          "type": "const",
+                          "value": 136
+                        }
+                      ],
+                      "name": "socket$inet6_udplite"
+                    },
+                    {
+                      "args": [
+                        {
+                          "name": "domain",
+                          "size": 8,
+                          "type": "const",
+                          "value": 10
+                        },
+                        {
+                          "name": "type",
+                          "size": 8,
+                          "type": "const",
+                          "value": 2
+                        },
+                        {
+                          "name": "proto",
+                          "size": 4,
+                          "type": "const",
+                          "value": 136
+                        }
+                      ],
+                      "name": "socket$inet6_udplite"
+                    }
+                  ],
+                  "resource_type_name": "sock_udp6",
+                  "size": 4,
+                  "type": "resource"
+                },
+                {
+                  "name": "tcp",
+                  "resource_ctors": [
+                    {
+                      "args": [
+                        {
+                          "name": "domain",
+                          "size": 8,
+                          "type": "const",
+                          "value": 2
+                        },
+                        {
+                          "name": "type",
+                          "size": 8,
+                          "type": "const",
+                          "value": 1
+                        },
+                        {
+                          "name": "proto",
+                          "size": 4,
+                          "type": "const",
+                          "value": 262
+                        }
+                      ],
+                      "name": "socket$inet_mptcp"
+                    },
+                    {
+                      "args": [
+                        {
+                          "name": "domain",
+                          "size": 8,
+                          "type": "const",
+                          "value": 2
+                        },
+                        {
+                          "name": "type",
+                          "size": 8,
+                          "type": "const",
+                          "value": 1
+                        },
+                        {
+                          "name": "proto",
+                          "size": 4,
+                          "type": "const",
+                          "value": 262
+                        }
+                      ],
+                      "name": "socket$inet_mptcp"
+                    },
+                    {
+                      "args": [
+                        {
+                          "name": "domain",
+                          "size": 8,
+                          "type": "const",
+                          "value": 43
+                        },
+                        {
+                          "name": "type",
+                          "size": 8,
+                          "type": "const",
+                          "value": 1
+                        },
+                        {
+                          "name": "proto",
+                          "size": 4,
+                          "type": "const",
+                          "value": 0
+                        }
+                      ],
+                      "name": "socket$inet_smc"
+                    },
+                    {
+                      "args": [
+                        {
+                          "name": "domain",
+                          "size": 8,
+                          "type": "const",
+                          "value": 43
+                        },
+                        {
+                          "name": "type",
+                          "size": 8,
+                          "type": "const",
+                          "value": 1
+                        },
+                        {
+                          "name": "proto",
+                          "size": 4,
+                          "type": "const",
+                          "value": 0
+                        }
+                      ],
+                      "name": "socket$inet_smc"
+                    },
+                    {
+                      "args": [
+                        {
+                          "name": "domain",
+                          "size": 8,
+                          "type": "const",
+                          "value": 2
+                        },
+                        {
+                          "name": "type",
+                          "size": 8,
+                          "type": "const",
+                          "value": 1
+                        },
+                        {
+                          "name": "proto",
+                          "size": 4,
+                          "type": "const",
+                          "value": 0
+                        }
+                      ],
+                      "name": "socket$inet_tcp"
+                    },
+                    {
+                      "args": [
+                        {
+                          "name": "domain",
+                          "size": 8,
+                          "type": "const",
+                          "value": 2
+                        },
+                        {
+                          "name": "type",
+                          "size": 8,
+                          "type": "const",
+                          "value": 1
+                        },
+                        {
+                          "name": "proto",
+                          "size": 4,
+                          "type": "const",
+                          "value": 0
+                        }
+                      ],
+                      "name": "socket$inet_tcp"
+                    }
+                  ],
+                  "resource_type_name": "sock_tcp",
+                  "size": 4,
+                  "type": "resource"
+                },
+                {
+                  "name": "tcp6",
+                  "resource_ctors": [
+                    {
+                      "args": [
+                        {
+                          "name": "domain",
+                          "size": 8,
+                          "type": "const",
+                          "value": 10
+                        },
+                        {
+                          "name": "type",
+                          "size": 8,
+                          "type": "const",
+                          "value": 1
+                        },
+                        {
+                          "name": "proto",
+                          "size": 4,
+                          "type": "const",
+                          "value": 262
+                        }
+                      ],
+                      "name": "socket$inet6_mptcp"
+                    },
+                    {
+                      "args": [
+                        {
+                          "name": "domain",
+                          "size": 8,
+                          "type": "const",
+                          "value": 10
+                        },
+                        {
+                          "name": "type",
+                          "size": 8,
+                          "type": "const",
+                          "value": 1
+                        },
+                        {
+                          "name": "proto",
+                          "size": 4,
+                          "type": "const",
+                          "value": 262
+                        }
+                      ],
+                      "name": "socket$inet6_mptcp"
+                    },
+                    {
+                      "args": [
+                        {
+                          "name": "domain",
+                          "size": 8,
+                          "type": "const",
+                          "value": 10
+                        },
+                        {
+                          "name": "type",
+                          "size": 8,
+                          "type": "const",
+                          "value": 1
+                        },
+                        {
+                          "name": "proto",
+                          "size": 4,
+                          "type": "const",
+                          "value": 0
+                        }
+                      ],
+                      "name": "socket$inet6_tcp"
+                    },
+                    {
+                      "args": [
+                        {
+                          "name": "domain",
+                          "size": 8,
+                          "type": "const",
+                          "value": 10
+                        },
+                        {
+                          "name": "type",
+                          "size": 8,
+                          "type": "const",
+                          "value": 1
+                        },
+                        {
+                          "name": "proto",
+                          "size": 4,
+                          "type": "const",
+                          "value": 0
+                        }
+                      ],
+                      "name": "socket$inet6_tcp"
+                    }
+                  ],
+                  "resource_type_name": "sock_tcp6",
+                  "size": 4,
+                  "type": "resource"
+                }
+              ],
+              "type": "union",
+              "type_name": "bpf_map_update_val_AIXCC_FUZZ_bpf_map_update_val"
+            },
+            "name": "val",
+            "type": "ptr"
+          },
+          {
+            "name": "flags",
+            "size": 8,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              4
+            ]
+          }
+        ],
+        "size": 32,
+        "type": "struct",
+        "type_name": "bpf_map_update_arg_AIXCC_FUZZ_bpf_map_update_arg"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "arg",
+      "type": "len"
+    }
+  ],
+  "name": "bpf$MAP_UPDATE_ELEM"
+}

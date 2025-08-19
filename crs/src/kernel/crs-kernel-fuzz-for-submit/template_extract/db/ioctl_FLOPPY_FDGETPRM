@@ -1,0 +1,139 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 9,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/fd#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$floppy"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 9,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/fd#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$floppy"
+                }
+            ],
+            "resource_type_name": "fd_floppy",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 2149581316
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "size",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "sect",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "head",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "track",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "stretch",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "gap",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "rate",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "spec1",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "fmt_gap",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "elem": {
+                            "size": -1,
+                            "type": "buffer"
+                        },
+                        "name": "name",
+                        "type": "ptr"
+                    }
+                ],
+                "size": 32,
+                "type": "struct",
+                "type_name": "floppy_struct_AIXCC_FUZZ_floppy_struct"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$FLOPPY_FDGETPRM"
+}

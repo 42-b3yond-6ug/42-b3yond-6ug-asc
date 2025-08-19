@@ -1,0 +1,41 @@
+{
+  "args": [
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 31
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "start",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "next_id",
+            "resource_ctors": [],
+            "resource_type_name": "bpf_link_id",
+            "size": 4,
+            "type": "resource"
+          }
+        ],
+        "size": 8,
+        "type": "struct",
+        "type_name": "bpf_link_get_next_id_arg_AIXCC_FUZZ_bpf_link_get_next_id_arg"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "arg",
+      "type": "len"
+    }
+  ],
+  "name": "bpf$LINK_GET_NEXT_ID"
+}

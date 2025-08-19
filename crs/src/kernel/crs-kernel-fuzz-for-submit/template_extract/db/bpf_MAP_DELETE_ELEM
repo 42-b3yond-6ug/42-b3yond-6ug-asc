@@ -1,0 +1,62 @@
+{
+  "args": [
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 3
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "map",
+            "resource_ctors": [],
+            "resource_type_name": "fd_bpf_map",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "size": -1,
+              "type": "buffer"
+            },
+            "name": "key",
+            "type": "ptr"
+          },
+          {
+            "name": "value",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "flags",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 32,
+        "type": "struct",
+        "type_name": "bpf_map_delete_arg_AIXCC_FUZZ_bpf_map_delete_arg"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "arg",
+      "type": "len"
+    }
+  ],
+  "name": "bpf$MAP_DELETE_ELEM"
+}

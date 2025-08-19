@@ -1,0 +1,179 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/uverbs0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uverbs0"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/uverbs0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uverbs0"
+        }
+      ],
+      "resource_type_name": "fd_rdma",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "command",
+            "size": 4,
+            "type": "const",
+            "value": 2147483702
+          },
+          {
+            "name": "in_words",
+            "size": 2,
+            "type": "const",
+            "value": 1
+          },
+          {
+            "name": "out_words",
+            "size": 2,
+            "type": "const",
+            "value": 2
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "comp_mask",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "response_length",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "events_reported",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "reserved",
+                  "size": 4,
+                  "type": "const",
+                  "value": 0
+                }
+              ],
+              "size": 16,
+              "type": "struct",
+              "type_name": "destroy_wq_resp_AIXCC_FUZZ_destroy_wq_resp"
+            },
+            "name": "response",
+            "type": "ptr"
+          },
+          {
+            "name": "provider_in_words",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "provider_out_words",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "cmd_hdr_reserved",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "comp_mask",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "wq_handle",
+            "resource_ctors": [],
+            "resource_type_name": "wq_handle",
+            "size": 4,
+            "type": "resource"
+          }
+        ],
+        "size": 32,
+        "type": "struct",
+        "type_name": "destroy_wq_cmd_AIXCC_FUZZ_destroy_wq_cmd"
+      },
+      "name": "buf",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    }
+  ],
+  "name": "write$DESTROY_WQ"
+}

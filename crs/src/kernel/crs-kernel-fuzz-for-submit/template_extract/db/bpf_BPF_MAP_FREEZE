@@ -1,0 +1,28 @@
+{
+  "args": [
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 22
+    },
+    {
+      "elem": {
+        "resource_ctors": [],
+        "resource_type_name": "fd_bpf_map",
+        "size": 4,
+        "type": "resource"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "arg",
+      "type": "len"
+    }
+  ],
+  "name": "bpf$BPF_MAP_FREEZE"
+}

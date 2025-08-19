@@ -1,0 +1,42 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmvm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074310728
+    },
+    {
+      "elem": {
+        "size": 8,
+        "type": "flags",
+        "values": [
+          0,
+          1,
+          2,
+          4,
+          4096,
+          8192,
+          12288,
+          16384,
+          20480,
+          24576,
+          53248,
+          61440,
+          65536,
+          1048576
+        ]
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_SET_IDENTITY_MAP_ADDR"
+}

@@ -1,0 +1,60 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 2184212993
+    },
+    {
+      "elem": {
+        "elem": {
+          "fields": [
+            {
+              "name": "d_ino",
+              "size": 8,
+              "type": "int"
+            },
+            {
+              "name": "d_off",
+              "size": 8,
+              "type": "int"
+            },
+            {
+              "name": "d_reclen",
+              "offset": false,
+              "size": 2,
+              "sizeof": "d_name",
+              "type": "len"
+            },
+            {
+              "name": "d_name",
+              "size": 256,
+              "type": "buffer"
+            },
+            {
+              "name": "",
+              "size": 6,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "size": 280,
+          "type": "struct",
+          "type_name": "__fat_dirent_AIXCC_FUZZ___fat_dirent"
+        },
+        "type": "array"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$VFAT_IOCTL_READDIR_BOTH"
+}

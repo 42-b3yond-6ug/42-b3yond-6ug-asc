@@ -1,0 +1,143 @@
+{
+  "args": [
+    {
+      "name": "semid",
+      "resource_ctors": [],
+      "resource_type_name": "ipc_sem",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "semnum",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 1
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "fields": [
+              {
+                "name": "key",
+                "size": 4,
+                "type": "proc"
+              },
+              {
+                "name": "uid",
+                "resource_ctors": [],
+                "resource_type_name": "uid",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "gid",
+                "resource_ctors": [],
+                "resource_type_name": "gid",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "cuid",
+                "resource_ctors": [],
+                "resource_type_name": "uid",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "cgid",
+                "resource_ctors": [],
+                "resource_type_name": "gid",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "mode",
+                "size": 4,
+                "type": "flags"
+              },
+              {
+                "name": "seq",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "name": "",
+                "size": 2,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "sem_perm",
+            "size": 28,
+            "type": "struct",
+            "type_name": "ipc_perm_AIXCC_FUZZ_ipc_perm"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "sem_otime",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "sem_ctime",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "sem_base",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "sem_pending",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "sem_pending_last",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "undo",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "sem_nsems",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "",
+            "size": 6,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 88,
+        "type": "struct",
+        "type_name": "semid_ds_AIXCC_FUZZ_semid_ds"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "semctl$IPC_SET"
+}

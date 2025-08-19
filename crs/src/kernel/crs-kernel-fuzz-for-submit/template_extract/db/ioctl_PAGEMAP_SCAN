@@ -1,0 +1,117 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_pagemap",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3227543056
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "size",
+            "offset": false,
+            "size": 8,
+            "sizeof": "pagemap_arg",
+            "type": "len"
+          },
+          {
+            "name": "flags",
+            "size": 8,
+            "type": "flags"
+          },
+          {
+            "name": "start",
+            "size": 8,
+            "type": "vma"
+          },
+          {
+            "name": "end",
+            "size": 8,
+            "type": "vma"
+          },
+          {
+            "name": "walk_end",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "elem": {
+              "elem": {
+                "fields": [
+                  {
+                    "name": "start",
+                    "size": 8,
+                    "type": "int"
+                  },
+                  {
+                    "name": "end",
+                    "size": 8,
+                    "type": "int"
+                  },
+                  {
+                    "name": "categories",
+                    "size": 8,
+                    "type": "int"
+                  }
+                ],
+                "size": 24,
+                "type": "struct",
+                "type_name": "page_region_AIXCC_FUZZ_page_region"
+              },
+              "type": "array"
+            },
+            "name": "vec",
+            "type": "ptr"
+          },
+          {
+            "name": "vec_len",
+            "offset": false,
+            "size": 8,
+            "sizeof": "vec",
+            "type": "len"
+          },
+          {
+            "name": "max_pages",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "category_inverted",
+            "size": 8,
+            "type": "flags"
+          },
+          {
+            "name": "category_mask",
+            "size": 8,
+            "type": "flags"
+          },
+          {
+            "name": "category_anyof_mask",
+            "size": 8,
+            "type": "flags"
+          },
+          {
+            "name": "return_mask",
+            "size": 8,
+            "type": "flags"
+          }
+        ],
+        "size": 96,
+        "type": "struct",
+        "type_name": "pagemap_arg_AIXCC_FUZZ_pagemap_arg"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$PAGEMAP_SCAN"
+}

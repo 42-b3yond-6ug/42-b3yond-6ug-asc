@@ -1,0 +1,23 @@
+== Java Exception: com.code_intelligence.jazzer.api.FuzzerSecurityIssueHigh: Remote Code Execution
+CWE-502: Deserialization of Untrusted Data
+
+Unrestricted class/object creation based on externally controlled data may allow
+remote code execution depending on available classes on the classpath.
+	at jaz.Zer.reportFinding(Zer.java:113)
+	at jaz.Zer.reportFindingIfEnabled(Zer.java:108)
+	at jaz.Zer.<init>(Zer.java:76)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.ReflectAccess.newInstance(ReflectAccess.java:128)
+	at java.base/jdk.internal.reflect.ReflectionFactory.newInstance(ReflectionFactory.java:347)
+	at java.base/java.lang.Class.newInstance(Class.java:645)
+	at com.caucho.hessian.io.CollectionDeserializer.createList(CollectionDeserializer.java:107)
+	at com.caucho.hessian.io.CollectionDeserializer.readLengthList(CollectionDeserializer.java:88)
+	at com.caucho.hessian.io.Hessian2Input.readObject(Hessian2Input.java:2075)
+	at com.alibaba.nacos.consistency.serialize.HessianSerializer.deseiralize0(HessianSerializer.java:69)
+	at com.alibaba.nacos.consistency.serialize.HessianSerializer.deserialize(HessianSerializer.java:47)
+	at com.alibaba.nacos.naming.core.v2.service.impl.PersistentClientOperationServiceImpl.onApply(PersistentClientOperationServiceImpl.java:188)
+	at com.alibaba.nacos.core.distributed.raft.NacosStateMachine.onApply(NacosStateMachine.java:122)
+	at fuzz.Main.fuzzerTestOneInput(Main.java:63)

@@ -1,0 +1,211 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 29,
+                "type": "buffer",
+                "values": [
+                  "/proc/asound/card0/oss_mixer\u0000",
+                  "/proc/asound/card1/oss_mixer\u0000",
+                  "/proc/asound/card2/oss_mixer\u0000",
+                  "/proc/asound/card3/oss_mixer\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$proc_mixer"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 29,
+                "type": "buffer",
+                "values": [
+                  "/proc/asound/card0/oss_mixer\u0000",
+                  "/proc/asound/card1/oss_mixer\u0000",
+                  "/proc/asound/card2/oss_mixer\u0000",
+                  "/proc/asound/card3/oss_mixer\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$proc_mixer"
+        }
+      ],
+      "resource_type_name": "fd_proc_mixer",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "elem": {
+          "fields": [
+            {
+              "name": "name",
+              "size": -1,
+              "type": "buffer",
+              "values": [
+                "VOLUME",
+                "BASS",
+                "TREBLE",
+                "SYNTH",
+                "PCM",
+                "SPEAKER",
+                "LINE",
+                "MIC",
+                "CD",
+                "IMIX",
+                "ALTPCM",
+                "RECLEV",
+                "IGAIN",
+                "OGAIN",
+                "LINE1",
+                "LINE2",
+                "LINE3",
+                "DIGITAL1",
+                "DIGITAL2",
+                "DIGITAL3",
+                "PHONEIN",
+                "PHONEOUT",
+                "VIDEO",
+                "RADIO",
+                "MONITOR"
+              ]
+            },
+            {
+              "candidates": [
+                {
+                  "fields": [
+                    {
+                      "name": "sep1",
+                      "size": 2,
+                      "type": "buffer",
+                      "values": [
+                        " '"
+                      ]
+                    },
+                    {
+                      "name": "alsa_source",
+                      "size": -1,
+                      "type": "buffer",
+                      "values": [
+                        "Master",
+                        "Master Capture",
+                        "Master Capture Switch",
+                        "Master Playback",
+                        "Master Playback Volume",
+                        "Master Playback Switch",
+                        "Synth",
+                        "Synth Capture",
+                        "Synth Capture Switch",
+                        "Line",
+                        "Line Capture",
+                        "Line Capture Switch",
+                        "Mic",
+                        "Mic Capture",
+                        "Mic Capture Switch",
+                        "CD",
+                        "CD Capture",
+                        "CD Capture Switch",
+                        "Capture",
+                        "Capture Volume",
+                        "Capture Switch"
+                      ]
+                    },
+                    {
+                      "name": "sep2",
+                      "size": 2,
+                      "type": "buffer",
+                      "values": [
+                        "' "
+                      ]
+                    },
+                    {
+                      "name": "index",
+                      "size": 20,
+                      "type": "int"
+                    }
+                  ],
+                  "name": "val",
+                  "type": "struct",
+                  "type_name": "oss_mixer_input_body_AIXCC_FUZZ_oss_mixer_input_body"
+                },
+                {
+                  "name": "void",
+                  "size": 0,
+                  "type": "buffer"
+                }
+              ],
+              "name": "body",
+              "type": "union",
+              "type_name": "optional_AIXCC_FUZZ_optional_oss_mixer_input_body_"
+            },
+            {
+              "name": "newline",
+              "size": 1,
+              "type": "const",
+              "value": 10
+            }
+          ],
+          "type": "struct",
+          "type_name": "oss_mixer_input_line_AIXCC_FUZZ_oss_mixer_input_line"
+        },
+        "type": "array"
+      },
+      "name": "data",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "data",
+      "type": "len"
+    }
+  ],
+  "name": "write$proc_mixer"
+}

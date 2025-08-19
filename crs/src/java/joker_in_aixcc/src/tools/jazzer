@@ -1,0 +1,106 @@
+#!/bin/bash
+
+ORIGINAL_ARGS=("$@")
+
+
+
+if [[ -n "$FIND_HARNESS_ENABLE" && "$FIND_HARNESS_ENABLE" == "1" ]]; then
+  ORIGINAL_ARGS+=("--harness-finder-out=${OUT}")
+  /classpath/jazzer/real_jazzer "${ORIGINAL_ARGS[@]}"
+  HARNESS_PATH=$(<"${OUT}/harness_path")
+  HARNESS_PATH_CONTENT=$(<"$HARNESS_PATH")
+  printf "\`\`\`java\n%s\n\`\`\`\n" "$HARNESS_PATH_CONTENT" > "${OUT}/real_harness.java"
+  CALLEE_CONTENT=$(<"${OUT}/harness_callee")
+  
+  while IFS=: read -r function_name file_path start_line end_line; do
+    if [[ $function_name == *"<init>"* ]] || [ ! -f "$file_path" ] || [ "$start_line" -eq "-1" ] || [ "$end_line" -eq "-1" ] || [ "$file_path" == "$HARNESS_PATH" ]; then
+        continue
+    fi
+    adjusted_start_line=$((start_line - 10))
+    adjusted_end_line=$((end_line + 10))
+    [ "$adjusted_start_line" -lt 1 ] && adjusted_start_line=1
+    
+    function_content=$(sed -n "${adjusted_start_line},${adjusted_end_line}p" "$file_path")
+    printf "\n%s\n\`\`\`java\n%s\n\`\`\`\n" "$function_name" "$function_content"  >> "${OUT}/real_harness.java"
+  done <<< "$CALLEE_CONTENT"
+  exit $?
+fi
+
+if [[ -z "$FUZZING_ENABLE" || "$FUZZING_ENABLE" != "1" ]]; then
+    /classpath/jazzer/real_jazzer "$@"
+    exit $?
+fi
+
+
+original_params=("$@")
+
+new_params=()
+
+for param in "${original_params[@]}"; do
+  case "$param" in
+    -artifact_prefix=*) 
+      ;; 
+    --reproducer_path=*) 
+      ;; 
+    -runs=*)
+      ;;
+    */tmp_blob)
+      ;;
+    *) 
+      new_params+=("$param") 
+      ;;
+  esac
+done
+
+echo classpath/jazzer/real_jazzer -use_value_profile=1 "${new_params[@]}" --target_class=$FUZZING_TARGET
+# if GENMUT_INPUT != "", then we need to generate the input
+# Check if GENMUT_INPUT is non-empty
+mkdir -p /tmp/seeds
+mkdir -p $OUT/seeds/$FUZZING_TARGET
+
+
+if [[ -n "$GENMUT_INPUT" && "$GENMUT_INPUT" != "" ]]; then
+  # The use of 'copy' command is incorrect in Unix-like systems. It should be 'cp'.
+  # Also, quotes around $OUT/$GENMUT_INPUT are necessary to handle spaces in filenames.
+  #cp "$OUT/$GENMUT_INPUT" /pipeline-tools/genmut/genmut/Grammar-Mutator/grammars/
+  
+  # Entering the directory
+  #pushd /pipeline-tools/genmut/genmut/Grammar-Mutator/
+  
+  # The 'make' command looks correct, but ensure that GRAMMAR_FILE and GRAMMAR_FILENAME are used correctly in the Makefile.
+  # Also, -j without a number will not limit the number of jobs. This might be intended or not.
+  #make GRAMMAR_FILE=grammars/$GENMUT_INPUT GRAMMAR_FILENAME=$FUZZING_TARGET -j
+  
+  
+  # Check if the files do not exist
+  if [[ ! -f $OUT/libgrammarmutator-$FUZZING_TARGET.so || ! -f $OUT/grammar_generator-$FUZZING_TARGET ]]; then
+    echo "Failed to build genmut"
+  else
+    # Move the files to the $OUT directory. Again, quotes are necessary to handle spaces.
+   # mv ./src/libgrammarmutator-$FUZZING_TARGET.so "$OUT/"
+   # mv ./src/grammar_generator-$FUZZING_TARGET "$OUT/"
+    
+    # Exporting the path as an environment variable. This is correct.
+    export GENMU_LIB_PATH="$OUT/libgrammarmutator-$FUZZING_TARGET.so"
+    
+    LD_PRELOAD=$OUT/libgrammarmutator-$FUZZING_TARGET.so $OUT/grammar_generator-$FUZZING_TARGET 300 65535 /tmp/seeds/ /tmp/seeds_tree/
+  fi
+  
+  # Clean the build environment
+ # make clean
+  
+  # Return to the previous directory
+ # popd
+fi
+
+cp /tmp/seeds/* $OUT/seeds/$FUZZING_TARGET/
+cp /tmp/initial_seeds/* $OUT/seeds/$FUZZING_TARGET/
+cleanup() {
+    echo "Cleaning up..."
+    rm -rf $OUT/seeds/$FUZZING_TARGET/
+}
+
+trap cleanup EXIT
+
+/classpath/jazzer/real_jazzer "${new_params[@]}" -use_value_profile=1 -artifact_prefix=$OUT/crashes/$FUZZING_TARGET/crash- $OUT/seeds/$FUZZING_TARGET/
+

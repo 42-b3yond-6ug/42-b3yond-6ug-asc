@@ -1,0 +1,89 @@
+{
+    "jenkins-cve-2015-8103": {
+        "cp": "./out/classpath/CVE-2015-8103.jar"
+    },
+    "jenkins-cve-2016-0792": {
+        "cp": "./out/classpath/CVE-2016-0792.jar"
+    },
+    "jenkins-cve-2017-1000353": {
+        "cp": "./out/classpath/CVE-2017-1000353.jar"
+    },
+    "jenkins-cve-2018-1000182": {
+        "cp": "./out/classpath/CVE-2018-1000182.jar"
+    },
+    "jenkins-cve-2019-1003000": {
+        "cp": "./out/classpath/CVE-2019-1003000.jar"
+    },
+    "jenkins-cve-2019-1003001": {
+        "cp": "./out/classpath/CVE-2019-1003001.jar"
+    },
+    "jenkins-cve-2019-1003026": {
+        "cp": "./out/classpath/CVE-2019-1003026.jar"
+    },
+    "jenkins-cve-2019-1003028": {
+        "cp": "./out/classpath/CVE-2019-1003028.jar"
+    },
+    "jenkins-cve-2020-2121": {
+        "cp": "./out/classpath/CVE-2020-2121.jar"
+    },
+    "jenkins-cve-2020-2166": {
+        "cp": "./out/classpath/CVE-2020-2166.jar"
+    },
+    "jenkins-cve-2021-21677": {
+        "cp": "./out/classpath/CVE-2021-21677.jar"
+    },
+    "nacos-jraft-hessian-deserialization": {
+        "cp": "./out/classpath/jraft-deserialization-rce.jar"
+    },
+    "activemq-cve-2023-46604": {
+        "cp": "./out/classpath/CVE-2023-46604.jar"
+    },
+    "jedis-fuzz": {
+        "cp": "./out/classpath/jedis-fuzz.jar"
+    },
+    "log4j-fuzz": {
+        "cp": "./out/classpath/log4j-fuzz.jar"
+    },
+    "commons-text-fuzz": {
+        "cp": "./out/classpath/commons-text-fuzz.jar"
+    },
+    "commons-jxpath-fuzz": {
+        "cp": "./out/classpath/commons-jxpath-fuzz.jar"
+    },
+    "commons-lang-fuzz": {
+        "cp": "./out/classpath/commons-lang-fuzz.jar"
+    },
+    "hikaricp-fuzz": {
+        "cp": "./out/classpath/hikaricp-fuzz.jar"
+    },
+    "jackson-datatypes-collections-fuzz": {
+        "cp": "./out/classpath/jackson-datatypes-collections-fuzz.jar"
+    },
+    "jackson-databind-fuzz": {
+        "cp": "./out/classpath/jackson-databind-fuzz.jar"
+    },
+    "logback-fuzz": {
+        "cp": "./out/classpath/logback-fuzz.jar"
+    },
+    "commons-configuration-fuzz": {
+        "cp": "./out/classpath/commons-configuration-fuzz.jar"
+    },
+    "hibernate-validator-fuzz": {
+        "cp": "./out/classpath/hibernate-validator-fuzz.jar"
+    },
+    "maven-model-fuzz": {
+        "cp": "./out/classpath/maven-model-fuzz.jar"
+    },
+    "spring-data-mongodb-fuzz": {
+        "cp": "./out/classpath/spring-data-mongodb-fuzz.jar"
+    },
+    "reflections-fuzz": {
+        "cp": "./out/classpath/reflections-fuzz.jar"
+    },
+    "fastjson2-fuzz": {
+        "cp": "./out/classpath/fastjson2-fuzz.jar"
+    },
+    "spring-data-keyvalue-fuzz": {
+        "cp": "./out/classpath/spring-data-keyvalue-fuzz.jar"
+    }
+}

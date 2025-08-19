@@ -1,0 +1,24 @@
+{
+  "args": [
+    {
+      "name": "option",
+      "size": 8,
+      "type": "const",
+      "value": 35
+    },
+    {
+      "name": "opt",
+      "size": 8,
+      "type": "const",
+      "value": 13
+    },
+    {
+      "name": "arg",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    }
+  ],
+  "name": "prctl$PR_SET_MM_EXE_FILE"
+}

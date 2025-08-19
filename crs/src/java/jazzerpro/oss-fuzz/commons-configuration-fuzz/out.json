@@ -1,0 +1,153 @@
+{
+    "<START>": [
+        [
+            "<xml>"
+        ]
+    ],
+    "<xml>": [
+        [
+            "<xml_header>",
+            "<root_element>"
+        ]
+    ],
+    "<xml_header>": [
+        [
+            "<?xml version=\"1.0\" encoding=\"UTF-8\"?>"
+        ]
+    ],
+    "<root_element>": [
+        [
+            "<element>"
+        ],
+        [
+            "<element_with_attributes>"
+        ],
+        [
+            "<empty_element/>"
+        ]
+    ],
+    "<element>": [
+        [
+            "<start_tag>",
+            "<content>",
+            "<end_tag>"
+        ]
+    ],
+    "<element_with_attributes>": [
+        [
+            "<start_tag_with_attributes>",
+            "<content>",
+            "<end_tag>"
+        ]
+    ],
+    "<start_tag>": [
+        [
+            "<name>"
+        ]
+    ],
+    "<start_tag_with_attributes>": [
+        [
+            "<name>",
+            " ",
+            "<attributes>"
+        ]
+    ],
+    "<end_tag>": [
+        [
+            "</",
+            "<name>",
+            ">"
+        ]
+    ],
+    "<attributes>": [
+        [
+            "<attribute_name>",
+            "=\"",
+            "<attribute_value>",
+            "\""
+        ]
+    ],
+    "<attribute_name>": [
+        [
+            "attribute"
+        ]
+    ],
+    "<attribute_value>": [
+        [
+            "value"
+        ],
+        [
+            "true",
+            "false",
+            "1",
+            "0"
+        ]
+    ],
+    "<content>": [
+        [
+            "<data>"
+        ],
+        [
+            "<nested_elements>"
+        ],
+        [
+            "&lt;escaped_value&gt;"
+        ]
+    ],
+    "<data>": [
+        [
+            "Data"
+        ],
+        [
+            "123"
+        ],
+        [
+            "true"
+        ],
+        [
+            "false"
+        ]
+    ],
+    "<nested_elements>": [
+        [
+            "<element>"
+        ],
+        [
+            "<element_with_attributes>"
+        ]
+    ],
+    "<name>": [
+        [
+            "element"
+        ],
+        [
+            "item"
+        ],
+        [
+            "data"
+        ],
+        [
+            "flag"
+        ]
+    ],
+    "<empty_element>": [
+        [
+            "<empty_start_tag/>"
+        ]
+    ],
+    "<empty_start_tag>": [
+        [
+            "<name/>"
+        ],
+        [
+            "<name_with_attributes/>"
+        ]
+    ],
+    "<name_with_attributes>": [
+        [
+            "<name>",
+            " ",
+            "<attributes>"
+        ]
+    ]
+}

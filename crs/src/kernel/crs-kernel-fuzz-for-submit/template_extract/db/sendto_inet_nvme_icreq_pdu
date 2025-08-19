@@ -1,0 +1,114 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "nvme_sock",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "fields": [
+              {
+                "name": "type",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "flags",
+                "size": 1,
+                "type": "flags"
+              },
+              {
+                "name": "hlen",
+                "size": 1,
+                "type": "const",
+                "value": 128
+              },
+              {
+                "name": "pdo",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "plen",
+                "size": 4,
+                "type": "const",
+                "value": 128
+              }
+            ],
+            "name": "hdr",
+            "size": 8,
+            "type": "struct",
+            "type_name": "nvme_tcp_hdr_t_const_plen_AIXCC_FUZZ_nvme_tcp_hdr_t_const_plen_nvme_tcp_icreq__NVME_TCP_ICREQ_PDU_SIZE__NVME_TCP_ICREQ_PDU_SIZE_"
+          },
+          {
+            "name": "pfv",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "hpda",
+            "size": 1,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "digest",
+            "size": 1,
+            "type": "flags"
+          },
+          {
+            "name": "maxr2t",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "rsvd",
+            "size": 112,
+            "type": "buffer",
+            "values": [
+              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+            ]
+          }
+        ],
+        "size": 128,
+        "type": "struct",
+        "type_name": "nvme_tcp_icreq_pdu_AIXCC_FUZZ_nvme_tcp_icreq_pdu"
+      },
+      "name": "pdu",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "pdu",
+      "type": "len"
+    },
+    {
+      "name": "f",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "name": "addr",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "name": "addrlen",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    }
+  ],
+  "name": "sendto$inet_nvme_icreq_pdu"
+}

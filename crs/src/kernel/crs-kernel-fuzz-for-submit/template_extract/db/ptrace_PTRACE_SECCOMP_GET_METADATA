@@ -1,0 +1,47 @@
+{
+  "args": [
+    {
+      "name": "req",
+      "size": 8,
+      "type": "const",
+      "value": 16909
+    },
+    {
+      "name": "pid",
+      "resource_ctors": [],
+      "resource_type_name": "pid",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "addr",
+      "offset": false,
+      "size": 8,
+      "sizeof": "data",
+      "type": "len"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "filter_off",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "flags",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 16,
+        "type": "struct",
+        "type_name": "seccomp_metadata_AIXCC_FUZZ_seccomp_metadata"
+      },
+      "name": "data",
+      "type": "ptr"
+    }
+  ],
+  "name": "ptrace$PTRACE_SECCOMP_GET_METADATA"
+}

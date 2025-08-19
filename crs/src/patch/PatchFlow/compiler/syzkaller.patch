@@ -1,0 +1,199 @@
+diff --git a/pkg/report/linux.go b/pkg/report/linux.go
+index 50877e382..72aa37398 100644
+--- a/pkg/report/linux.go
++++ b/pkg/report/linux.go
+@@ -465,7 +465,7 @@ func symbolizeLine(symbFunc func(bin string, pc uint64) ([]symbolizer.Frame, err
+ 		file := frame.File
+ 		file = strings.TrimPrefix(file, strip)
+ 		file = strings.TrimLeft(file, "./")
+-		info := fmt.Sprintf(" %v:%v", file, frame.Line)
++		info := fmt.Sprintf(" %v:%v:%v", file, frame.Line, frame.Column)
+ 		modified := append([]byte{}, line...)
+ 		modified = replace(modified, match[7], match[7], []byte(info))
+ 		if frame.Inline {
+diff --git a/pkg/symbolizer/symbolizer.go b/pkg/symbolizer/symbolizer.go
+index 02e6b7693..e8ac0668d 100644
+--- a/pkg/symbolizer/symbolizer.go
++++ b/pkg/symbolizer/symbolizer.go
+@@ -28,6 +28,7 @@ type Frame struct {
+ 	Func   string
+ 	File   string
+ 	Line   int
++	Column int
+ 	Inline bool
+ }
+ 
+@@ -68,11 +69,11 @@ func (s *Symbolizer) getSubprocess(bin string) (*subprocess, error) {
+ 	if sub := s.subprocs[bin]; sub != nil {
+ 		return sub, nil
+ 	}
+-	addr2line, err := s.target.Addr2Line()
++	symbolizer, err := s.target.Symbolizer()
+ 	if err != nil {
+ 		return nil, err
+ 	}
+-	cmd := osutil.Command(addr2line, "-afi", "-e", bin)
++	cmd := osutil.Command(symbolizer, "-afi", "-e", bin)
+ 	stdin, err := cmd.StdinPipe()
+ 	if err != nil {
+ 		return nil, err
+@@ -123,7 +124,7 @@ func symbolize(interner *Interner, input *bufio.Writer, scanner *bufio.Scanner,
+ 			}
+ 			frames = append(frames, frames1...)
+ 		}
+-		for i := 0; i < 2; i++ {
++		for i := 0; i < 3; i++ {
+ 			scanner.Scan()
+ 		}
+ 	}()
+@@ -149,7 +150,7 @@ func symbolize(interner *Interner, input *bufio.Writer, scanner *bufio.Scanner,
+ func parse(interner *Interner, s *bufio.Scanner) ([]Frame, error) {
+ 	pc, err := strconv.ParseUint(s.Text(), 0, 64)
+ 	if err != nil {
+-		return nil, fmt.Errorf("failed to parse pc '%v' in addr2line output: %w", s.Text(), err)
++		return nil, fmt.Errorf("failed to parse pc '%v' in symbolizer output: %w", s.Text(), err)
+ 	}
+ 	var frames []Frame
+ 	for {
+@@ -166,20 +167,33 @@ func parse(interner *Interner, s *bufio.Scanner) ([]Frame, error) {
+ 			if err == nil {
+ 				err = io.EOF
+ 			}
+-			return nil, fmt.Errorf("failed to read file:line from addr2line: %w", err)
++			return nil, fmt.Errorf("failed to read file:line from symbolizer: %w", err)
+ 		}
+ 		ln = s.Text()
+-		colon := strings.LastIndexByte(ln, ':')
+-		if colon == -1 {
+-			return nil, fmt.Errorf("failed to parse file:line in addr2line output: %v", ln)
++		if ln == "0xffffffffffffffff" {
++			break
++		}
++		lastColon := strings.LastIndexByte(ln, ':')
++		if lastColon == -1 {
++			return nil, fmt.Errorf("failed to parse file:line:column in symbolizer output: %v", ln)
++		}
++		secondLastColon := strings.LastIndexByte(ln[:lastColon], ':')
++		if secondLastColon == -1 {
++			return nil, fmt.Errorf("failed to parse file:line:column in symbolizer output: %v", ln)
+ 		}
+-		lineEnd := colon + 1
+-		for lineEnd < len(ln) && ln[lineEnd] >= '0' && ln[lineEnd] <= '9' {
+-			lineEnd++
++		file := ln[:secondLastColon]
++		lineStr := ln[secondLastColon+1 : lastColon]
++		columnStr := ln[lastColon+1:]
++		line, err := strconv.Atoi(lineStr)
++		if err != nil {
++			return nil, fmt.Errorf("failed to convert line to integer: %v", err)
++		}
++
++		column, err := strconv.Atoi(columnStr)
++		if err != nil {
++			return nil, fmt.Errorf("failed to convert column to integer: %v", err)
+ 		}
+-		file := ln[:colon]
+-		line, err := strconv.Atoi(ln[colon+1 : lineEnd])
+-		if err != nil || fn == "" || fn == "??" || file == "" || file == "??" || line <= 0 {
++		if fn == "" || fn == "??" || file == "" || file == "??" || line <= 0 {
+ 			continue
+ 		}
+ 		frames = append(frames, Frame{
+@@ -187,6 +201,7 @@ func parse(interner *Interner, s *bufio.Scanner) ([]Frame, error) {
+ 			Func:   interner.Do(fn),
+ 			File:   interner.Do(file),
+ 			Line:   line,
++			Column: column,
+ 			Inline: true,
+ 		})
+ 	}
+diff --git a/sys/targets/targets.go b/sys/targets/targets.go
+index d444f55aa..cf5775e07 100644
+--- a/sys/targets/targets.go
++++ b/sys/targets/targets.go
+@@ -4,7 +4,6 @@
+ package targets
+ 
+ import (
+-	"bytes"
+ 	"encoding/binary"
+ 	"fmt"
+ 	"os"
+@@ -41,7 +40,7 @@ type Target struct {
+ 	NeedSyscallDefine  func(nr uint64) bool
+ 	HostEndian         binary.ByteOrder
+ 	SyscallTrampolines map[string]string
+-	Addr2Line          func() (string, error)
++	Symbolizer         func() (string, error)
+ 
+ 	init      *sync.Once
+ 	initOther *sync.Once
+@@ -769,10 +768,10 @@ func initTarget(target *Target, OS, arch string) {
+ 		target.ExecutorUsesForkServer = false
+ 		target.HostFuzzer = true
+ 	}
+-	target.initAddr2Line()
++	target.initSymbolizer()
+ }
+ 
+-func (target *Target) initAddr2Line() {
++func (target *Target) initSymbolizer() {
+ 	// Initialize addr2line lazily since lots of tests don't need it,
+ 	// but we invoke a number of external binaries during addr2line detection.
+ 	var (
+@@ -780,43 +779,29 @@ func (target *Target) initAddr2Line() {
+ 		bin  string
+ 		err  error
+ 	)
+-	target.Addr2Line = func() (string, error) {
+-		init.Do(func() { bin, err = target.findAddr2Line() })
++	target.Symbolizer = func() (string, error) {
++		init.Do(func() { bin, err = target.findSymbolizer() })
+ 		return bin, err
+ 	}
+ }
+ 
+-func (target *Target) findAddr2Line() (string, error) {
++func (target *Target) findSymbolizer() (string, error) {
+ 	// Try llvm-addr2line first as it's significantly faster on large binaries.
+ 	// But it's unclear if it works for darwin binaries.
+-	if target.OS != Darwin {
+-		if path, err := exec.LookPath("llvm-addr2line"); err == nil {
+-			return path, nil
+-		}
+-	}
+-	bin := "addr2line"
+-	if target.Triple != "" {
+-		bin = target.Triple + "-" + bin
++	if path, err := exec.LookPath("llvm-symbolizer-18"); err == nil {
++		return path, nil
+ 	}
+-	if target.OS != Darwin || target.Arch != AMD64 {
+-		return bin, nil
++	if path, err := exec.LookPath("llvm-symbolizer-17"); err == nil {
++		return path, nil
+ 	}
+-	// A special check for darwin kernel to produce a more useful error.
+-	cmd := exec.Command(bin, "--help")
+-	cmd.Env = append(os.Environ(), "LC_ALL=C")
+-	out, err := cmd.CombinedOutput()
+-	if err != nil {
+-		return "", fmt.Errorf("addr2line execution failed: %w", err)
++	if path, err := exec.LookPath("llvm-symbolizer-16"); err == nil {
++		return path, nil
+ 	}
+-	if !bytes.Contains(out, []byte("supported targets:")) {
+-		return "", fmt.Errorf("addr2line output didn't contain supported targets")
++	if path, err := exec.LookPath("llvm-symbolizer"); err == nil {
++		return path, nil
+ 	}
+-	if !bytes.Contains(out, []byte("mach-o-x86-64")) {
+-		return "", fmt.Errorf("addr2line was built without mach-o-x86-64 support")
+-	}
+-	return bin, nil
++	return "", fmt.Errorf("symbolizer not found")
+ }
+-
+ func (target *Target) Timeouts(slowdown int) Timeouts {
+ 	if slowdown <= 0 {
+ 		panic(fmt.Sprintf("bad slowdown %v", slowdown))

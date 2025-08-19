@@ -1,0 +1,38 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_io_uring",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "opcode",
+      "size": 8,
+      "type": "const",
+      "value": 2
+    },
+    {
+      "elem": {
+        "elem": {
+          "resource_ctors": [],
+          "resource_type_name": "fd",
+          "size": 4,
+          "type": "resource"
+        },
+        "type": "array"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "nr_args",
+      "offset": false,
+      "size": 8,
+      "sizeof": "arg",
+      "type": "len"
+    }
+  ],
+  "name": "io_uring_register$IORING_REGISTER_FILES"
+}

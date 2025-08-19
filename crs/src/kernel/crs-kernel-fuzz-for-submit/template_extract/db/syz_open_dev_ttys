@@ -1,0 +1,22 @@
+{
+  "args": [
+    {
+      "name": "dev",
+      "size": 8,
+      "type": "const",
+      "value": 12
+    },
+    {
+      "name": "major",
+      "size": 8,
+      "type": "const",
+      "value": 2
+    },
+    {
+      "name": "minor",
+      "size": 8,
+      "type": "proc"
+    }
+  ],
+  "name": "syz_open_dev$ttys"
+}

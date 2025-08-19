@@ -1,0 +1,344 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                1,
+                2,
+                5
+              ]
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$unix"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                1,
+                2,
+                5
+              ]
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$unix"
+        }
+      ],
+      "resource_type_name": "sock_unix",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "elem": {
+              "candidates": [
+                {
+                  "fields": [
+                    {
+                      "name": "family",
+                      "size": 2,
+                      "type": "flags",
+                      "values": [
+                        0,
+                        1
+                      ]
+                    },
+                    {
+                      "name": "path",
+                      "size": 108,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "file",
+                  "size": 110,
+                  "type": "struct",
+                  "type_name": "sockaddr_un_file_AIXCC_FUZZ_sockaddr_un_file"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "family",
+                      "size": 2,
+                      "type": "flags",
+                      "values": [
+                        0,
+                        1
+                      ]
+                    },
+                    {
+                      "name": "ind",
+                      "size": 1,
+                      "type": "const",
+                      "value": 0
+                    },
+                    {
+                      "name": "",
+                      "size": 1,
+                      "type": "const",
+                      "value": 0
+                    },
+                    {
+                      "name": "id",
+                      "size": 4,
+                      "type": "int"
+                    }
+                  ],
+                  "name": "abs",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "sockaddr_un_abstract_AIXCC_FUZZ_sockaddr_un_abstract"
+                }
+              ],
+              "size": 110,
+              "type": "union",
+              "type_name": "sockaddr_un_AIXCC_FUZZ_sockaddr_un"
+            },
+            "name": "addr",
+            "type": "ptr"
+          },
+          {
+            "name": "addrlen",
+            "offset": false,
+            "size": 4,
+            "sizeof": "addr",
+            "type": "len"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "elem": {
+                "fields": [
+                  {
+                    "elem": {
+                      "size": -1,
+                      "type": "buffer"
+                    },
+                    "name": "addr",
+                    "type": "ptr"
+                  },
+                  {
+                    "name": "len",
+                    "offset": false,
+                    "size": 8,
+                    "sizeof": "addr",
+                    "type": "len"
+                  }
+                ],
+                "size": 16,
+                "type": "struct",
+                "type_name": "iovec_AIXCC_FUZZ_iovec_out__array_int8__"
+              },
+              "type": "array"
+            },
+            "name": "vec",
+            "type": "ptr"
+          },
+          {
+            "name": "vlen",
+            "offset": false,
+            "size": 8,
+            "sizeof": "vec",
+            "type": "len"
+          },
+          {
+            "elem": {
+              "elem": {
+                "candidates": [
+                  {
+                    "fields": [
+                      {
+                        "fields": [
+                          {
+                            "name": "cmsg_len",
+                            "offset": false,
+                            "size": 8,
+                            "sizeof": "parent",
+                            "type": "len"
+                          },
+                          {
+                            "name": "cmsg_level",
+                            "size": 4,
+                            "type": "const",
+                            "value": 1
+                          },
+                          {
+                            "name": "cmsg_type",
+                            "size": 4,
+                            "type": "const",
+                            "value": 1
+                          },
+                          {
+                            "elem": {
+                              "resource_ctors": [],
+                              "resource_type_name": "fd",
+                              "size": 4,
+                              "type": "resource"
+                            },
+                            "name": "data",
+                            "type": "array"
+                          }
+                        ],
+                        "name": "unaligned",
+                        "type": "struct",
+                        "type_name": "cmsghdr_unaligned_AIXCC_FUZZ_cmsghdr_unaligned_SOL_SOCKET__SCM_RIGHTS__array_fd__"
+                      }
+                    ],
+                    "name": "rights",
+                    "type": "struct",
+                    "type_name": "cmsghdr_t_AIXCC_FUZZ_cmsghdr_t_SOL_SOCKET__SCM_RIGHTS__array_fd__"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "fields": [
+                          {
+                            "name": "cmsg_len",
+                            "offset": false,
+                            "size": 8,
+                            "sizeof": "parent",
+                            "type": "len"
+                          },
+                          {
+                            "name": "cmsg_level",
+                            "size": 4,
+                            "type": "const",
+                            "value": 1
+                          },
+                          {
+                            "name": "cmsg_type",
+                            "size": 4,
+                            "type": "const",
+                            "value": 2
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "pid",
+                                "resource_ctors": [],
+                                "resource_type_name": "pid",
+                                "size": 4,
+                                "type": "resource"
+                              },
+                              {
+                                "name": "uid",
+                                "resource_ctors": [],
+                                "resource_type_name": "uid",
+                                "size": 4,
+                                "type": "resource"
+                              },
+                              {
+                                "name": "gid",
+                                "resource_ctors": [],
+                                "resource_type_name": "gid",
+                                "size": 4,
+                                "type": "resource"
+                              }
+                            ],
+                            "name": "data",
+                            "size": 12,
+                            "type": "struct",
+                            "type_name": "cmsg_un_cred_AIXCC_FUZZ_cmsg_un_cred"
+                          }
+                        ],
+                        "name": "unaligned",
+                        "size": 28,
+                        "type": "struct",
+                        "type_name": "cmsghdr_unaligned_AIXCC_FUZZ_cmsghdr_unaligned_SOL_SOCKET__SCM_CREDENTIALS__cmsg_un_cred_"
+                      },
+                      {
+                        "name": "",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                      }
+                    ],
+                    "name": "cred",
+                    "size": 32,
+                    "type": "struct",
+                    "type_name": "cmsghdr_t_AIXCC_FUZZ_cmsghdr_t_SOL_SOCKET__SCM_CREDENTIALS__cmsg_un_cred_"
+                  }
+                ],
+                "type": "union",
+                "type_name": "cmsghdr_un_AIXCC_FUZZ_cmsghdr_un"
+              },
+              "type": "array"
+            },
+            "name": "ctrl",
+            "type": "ptr"
+          },
+          {
+            "name": "ctrllen",
+            "offset": false,
+            "size": 8,
+            "sizeof": "ctrl",
+            "type": "len"
+          },
+          {
+            "name": "f",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 56,
+        "type": "struct",
+        "type_name": "recv_msghdr_un_AIXCC_FUZZ_recv_msghdr_un"
+      },
+      "name": "msg",
+      "type": "ptr"
+    },
+    {
+      "name": "f",
+      "size": 8,
+      "type": "flags"
+    }
+  ],
+  "name": "recvmsg$unix"
+}

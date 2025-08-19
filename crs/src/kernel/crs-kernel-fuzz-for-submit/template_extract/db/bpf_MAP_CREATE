@@ -1,0 +1,239 @@
+{
+  "args": [
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "elem": {
+        "candidates": [
+          {
+            "fields": [
+              {
+                "name": "type",
+                "size": 4,
+                "type": "flags",
+                "values": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20,
+                  21,
+                  22,
+                  23,
+                  24,
+                  25,
+                  26,
+                  27,
+                  28,
+                  29,
+                  30,
+                  31,
+                  32
+                ]
+              },
+              {
+                "name": "ksize",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "vsize",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "max",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "flags",
+                "size": 4,
+                "type": "flags"
+              },
+              {
+                "name": "inner",
+                "resource_ctors": [],
+                "resource_type_name": "fd_bpf_map",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "node",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "map_name",
+                "size": 16,
+                "type": "buffer",
+                "values": [
+                  "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                ]
+              },
+              {
+                "name": "map_ifindex",
+                "resource_ctors": [],
+                "resource_type_name": "ifindex",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "btf_fd",
+                "resource_ctors": [],
+                "resource_type_name": "fd_btf",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "btf_key_type_id",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "btf_value_type_id",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "btf_vmlinux_type_id",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "map_extra",
+                "size": 8,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "base",
+            "size": 72,
+            "type": "struct",
+            "type_name": "bpf_map_create_arg_t_AIXCC_FUZZ_bpf_map_create_arg_t_flags_bpf_map_type__int32___int32__int32__int32__flags_map_flags__int32___const_0__int64__"
+          },
+          {
+            "fields": [
+              {
+                "name": "type",
+                "size": 4,
+                "type": "const",
+                "value": 30
+              },
+              {
+                "name": "ksize",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "vsize",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "max",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "flags",
+                "size": 4,
+                "type": "flags"
+              },
+              {
+                "name": "inner",
+                "resource_ctors": [],
+                "resource_type_name": "fd_bpf_map",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "node",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "map_name",
+                "size": 16,
+                "type": "buffer",
+                "values": [
+                  "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                ]
+              },
+              {
+                "name": "map_ifindex",
+                "resource_ctors": [],
+                "resource_type_name": "ifindex",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "btf_fd",
+                "resource_ctors": [],
+                "resource_type_name": "fd_btf",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "btf_key_type_id",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "btf_value_type_id",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "btf_vmlinux_type_id",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "map_extra",
+                "size": 8,
+                "type": "int"
+              }
+            ],
+            "name": "bloom_filter",
+            "size": 72,
+            "type": "struct",
+            "type_name": "bpf_map_create_arg_t_AIXCC_FUZZ_bpf_map_create_arg_t_const_BPF_MAP_TYPE_BLOOM_FILTER__int32___int32__int32__int32__flags_map_flags__int32___int64_0_15__"
+          }
+        ],
+        "size": 72,
+        "type": "union",
+        "type_name": "bpf_map_create_arg_AIXCC_FUZZ_bpf_map_create_arg"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "arg",
+      "type": "len"
+    }
+  ],
+  "name": "bpf$MAP_CREATE"
+}

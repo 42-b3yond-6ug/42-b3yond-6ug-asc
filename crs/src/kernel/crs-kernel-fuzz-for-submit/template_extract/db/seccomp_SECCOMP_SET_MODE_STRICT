@@ -1,0 +1,23 @@
+{
+  "args": [
+    {
+      "name": "op",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "name": "arg",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    }
+  ],
+  "name": "seccomp$SECCOMP_SET_MODE_STRICT"
+}

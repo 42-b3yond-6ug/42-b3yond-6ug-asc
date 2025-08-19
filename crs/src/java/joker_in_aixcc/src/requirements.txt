@@ -1,0 +1,7 @@
+python-dotenv==1.0.1
+openai==1.35.7
+watchdog==4.0.0
+docker==7.1.0
+PyYAML==6.0.1
+pymysql
+sqlalchemy==1.4

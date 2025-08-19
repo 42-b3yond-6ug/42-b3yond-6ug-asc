@@ -1,0 +1,28 @@
+{
+  "args": [
+    {
+      "name": "option",
+      "size": 8,
+      "type": "const",
+      "value": 12
+    },
+    {
+      "name": "arg",
+      "size": 8,
+      "type": "flags",
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        128,
+        65536,
+        131072,
+        262144,
+        524288,
+        1048576
+      ]
+    }
+  ],
+  "name": "prctl$PR_SET_FPEXC"
+}

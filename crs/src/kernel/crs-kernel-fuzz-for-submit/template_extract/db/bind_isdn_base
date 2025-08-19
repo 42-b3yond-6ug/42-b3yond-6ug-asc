@@ -1,0 +1,103 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 34
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$isdn_base"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 34
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$isdn_base"
+        }
+      ],
+      "resource_type_name": "sock_isdn_base",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "family",
+            "size": 2,
+            "type": "const",
+            "value": 34
+          },
+          {
+            "name": "dev",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "channel",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "sapi",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "tei",
+            "size": 1,
+            "type": "int"
+          }
+        ],
+        "size": 6,
+        "type": "struct",
+        "type_name": "sockaddr_mISDN_AIXCC_FUZZ_sockaddr_mISDN"
+      },
+      "name": "addr",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "addr",
+      "type": "len"
+    }
+  ],
+  "name": "bind$isdn_base"
+}

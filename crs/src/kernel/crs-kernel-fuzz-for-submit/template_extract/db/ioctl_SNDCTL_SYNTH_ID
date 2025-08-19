@@ -1,0 +1,231 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 15,
+                "type": "buffer",
+                "values": [
+                  "/dev/sequencer\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$sequencer"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 15,
+                "type": "buffer",
+                "values": [
+                  "/dev/sequencer\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$sequencer"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 16,
+                "type": "buffer",
+                "values": [
+                  "/dev/sequencer2\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$sequencer2"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 16,
+                "type": "buffer",
+                "values": [
+                  "/dev/sequencer2\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$sequencer2"
+        }
+      ],
+      "resource_type_name": "fd_seq",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3230421268
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "name",
+            "size": 30,
+            "type": "buffer"
+          },
+          {
+            "name": "",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "device",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "synth_type",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "name": "synth_subtype",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              1025
+            ]
+          },
+          {
+            "name": "perc_mode",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "nr_voices",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "nr_drums",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "instr_bank_size",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "capabilities",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "elem": {
+              "size": 4,
+              "type": "int"
+            },
+            "name": "dummies",
+            "type": "array"
+          }
+        ],
+        "size": 140,
+        "type": "struct",
+        "type_name": "synth_info_AIXCC_FUZZ_synth_info"
+      },
+      "name": "carg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$SNDCTL_SYNTH_ID"
+}

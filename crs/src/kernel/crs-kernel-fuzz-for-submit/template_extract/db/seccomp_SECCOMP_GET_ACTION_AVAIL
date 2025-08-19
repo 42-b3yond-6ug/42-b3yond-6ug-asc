@@ -1,0 +1,25 @@
+{
+  "args": [
+    {
+      "name": "op",
+      "size": 8,
+      "type": "const",
+      "value": 2
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "elem": {
+        "size": 4,
+        "type": "int"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "seccomp$SECCOMP_GET_ACTION_AVAIL"
+}

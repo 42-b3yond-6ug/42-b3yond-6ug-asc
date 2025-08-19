@@ -1,0 +1,74 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "hdr",
+            "size": 3,
+            "type": "buffer",
+            "values": [
+              "#! "
+            ]
+          },
+          {
+            "name": "bin",
+            "size": -1,
+            "type": "buffer"
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "sp",
+                  "size": 1,
+                  "type": "const",
+                  "value": 32
+                },
+                {
+                  "name": "arg",
+                  "size": -1,
+                  "type": "buffer"
+                }
+              ],
+              "type": "struct",
+              "type_name": "binfmt_script_arg_AIXCC_FUZZ_binfmt_script_arg"
+            },
+            "name": "args",
+            "type": "array"
+          },
+          {
+            "name": "nl",
+            "size": 1,
+            "type": "const",
+            "value": 10
+          },
+          {
+            "name": "data",
+            "size": -1,
+            "type": "buffer"
+          }
+        ],
+        "type": "struct",
+        "type_name": "binfmt_script_AIXCC_FUZZ_binfmt_script"
+      },
+      "name": "data",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "data",
+      "type": "len"
+    }
+  ],
+  "name": "write$binfmt_script"
+}

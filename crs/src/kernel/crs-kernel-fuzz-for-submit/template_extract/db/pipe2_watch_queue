@@ -1,0 +1,36 @@
+{
+  "args": [
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "rfd",
+            "resource_ctors": [],
+            "resource_type_name": "fd_watch_queue",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "wfd",
+            "resource_ctors": [],
+            "resource_type_name": "fd",
+            "size": 4,
+            "type": "resource"
+          }
+        ],
+        "size": 8,
+        "type": "struct",
+        "type_name": "pipefd_watch_queue_AIXCC_FUZZ_pipefd_watch_queue"
+      },
+      "name": "pipefd",
+      "type": "ptr"
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "const",
+      "value": 128
+    }
+  ],
+  "name": "pipe2$watch_queue"
+}

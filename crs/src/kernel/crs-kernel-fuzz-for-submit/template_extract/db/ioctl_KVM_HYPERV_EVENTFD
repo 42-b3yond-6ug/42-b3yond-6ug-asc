@@ -1,0 +1,54 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmvm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1075359421
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "conn_id",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "fd",
+            "resource_ctors": [],
+            "resource_type_name": "fd_event",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "padding",
+            "size": 12,
+            "type": "buffer",
+            "values": [
+              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+            ]
+          }
+        ],
+        "size": 24,
+        "type": "struct",
+        "type_name": "kvm_hyperv_eventfd_AIXCC_FUZZ_kvm_hyperv_eventfd"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_HYPERV_EVENTFD"
+}

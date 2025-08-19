@@ -1,0 +1,32 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "size": 8,
+      "type": "const",
+      "value": 18446744073709551516
+    },
+    {
+      "elem": {
+        "size": 36,
+        "type": "buffer",
+        "values": [
+          "/sys/kernel/debug/damon/kdamond_pid\u0000"
+        ]
+      },
+      "name": "file",
+      "type": "ptr"
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "flags"
+    },
+    {
+      "name": "mode",
+      "size": 8,
+      "type": "flags"
+    }
+  ],
+  "name": "openat$damon_kdamond_pid"
+}

@@ -1,0 +1,48 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 2151715885
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "flags",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "progress",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "elem": {
+              "size": 8,
+              "type": "int"
+            },
+            "name": "reserved",
+            "type": "array"
+          }
+        ],
+        "size": 64,
+        "type": "struct",
+        "type_name": "btrfs_ioctl_quota_rescan_args_AIXCC_FUZZ_btrfs_ioctl_quota_rescan_args"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$BTRFS_IOC_QUOTA_RESCAN_STATUS"
+}

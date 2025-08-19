@@ -1,0 +1,28 @@
+{
+    "args": [
+        {
+            "type": "int",
+            "size": 8
+        },
+        {
+            "elem": {
+                "size": 21,
+                "type": "buffer",
+                "values": [
+                    "/dev/bus/usb/00#/00#\u0000"
+                ]
+            },
+            "name": "dev",
+            "type": "ptr"
+        },
+        {
+            "type": "int",
+            "size": 8
+        },
+        {
+            "type": "int",
+            "size": 8
+        }
+    ],
+    "name": "openat$usbfs"
+}

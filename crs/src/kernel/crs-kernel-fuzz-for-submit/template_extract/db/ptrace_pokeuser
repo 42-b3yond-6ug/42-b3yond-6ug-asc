@@ -1,0 +1,28 @@
+{
+  "args": [
+    {
+      "name": "req",
+      "size": 8,
+      "type": "const",
+      "value": 6
+    },
+    {
+      "name": "pid",
+      "resource_ctors": [],
+      "resource_type_name": "pid",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "addr",
+      "size": 8,
+      "type": "int"
+    },
+    {
+      "name": "data",
+      "size": 8,
+      "type": "int"
+    }
+  ],
+  "name": "ptrace$pokeuser"
+}

@@ -1,0 +1,30 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_cgroup",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "size": 5,
+        "type": "buffer",
+        "values": [
+          "syz0\u0000",
+          "syz1\u0000"
+        ]
+      },
+      "name": "path",
+      "type": "ptr"
+    },
+    {
+      "name": "mode",
+      "size": 8,
+      "type": "const",
+      "value": 511
+    }
+  ],
+  "name": "mkdirat$cgroup"
+}

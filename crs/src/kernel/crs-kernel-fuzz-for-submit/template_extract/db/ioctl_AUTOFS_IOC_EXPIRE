@@ -1,0 +1,59 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 2165085029
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "fields": [
+              {
+                "name": "proto_version",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "type",
+                "size": 4,
+                "type": "int"
+              }
+            ],
+            "name": "hdr",
+            "size": 8,
+            "type": "struct",
+            "type_name": "autofs_packet_hdr_AIXCC_FUZZ_autofs_packet_hdr"
+          },
+          {
+            "name": "len",
+            "offset": false,
+            "size": 4,
+            "sizeof": "name",
+            "type": "len"
+          },
+          {
+            "name": "name",
+            "size": 256,
+            "type": "buffer"
+          }
+        ],
+        "size": 268,
+        "type": "struct",
+        "type_name": "autofs_packet_expire_AIXCC_FUZZ_autofs_packet_expire"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$AUTOFS_IOC_EXPIRE"
+}

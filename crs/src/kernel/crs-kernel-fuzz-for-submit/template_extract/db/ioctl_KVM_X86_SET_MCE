@@ -1,0 +1,86 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmcpu",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1077980830
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "status",
+            "size": 8,
+            "type": "flags"
+          },
+          {
+            "name": "addr",
+            "size": 8,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              4,
+              4096,
+              8192,
+              12288,
+              16384,
+              20480,
+              24576,
+              53248,
+              61440,
+              65536,
+              1048576
+            ]
+          },
+          {
+            "name": "misc",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "mcg",
+            "size": 8,
+            "type": "flags"
+          },
+          {
+            "name": "bank",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "pad1",
+            "size": 7,
+            "type": "buffer",
+            "values": [
+              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+            ]
+          },
+          {
+            "name": "pad2",
+            "size": 24,
+            "type": "buffer",
+            "values": [
+              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+            ]
+          }
+        ],
+        "size": 64,
+        "type": "struct",
+        "type_name": "kvm_x86_mce_AIXCC_FUZZ_kvm_x86_mce"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_X86_SET_MCE"
+}

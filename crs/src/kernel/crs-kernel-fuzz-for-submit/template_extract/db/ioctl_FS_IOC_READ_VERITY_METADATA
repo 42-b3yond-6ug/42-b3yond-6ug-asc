@@ -1,0 +1,65 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3223873159
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "metadata_type",
+            "size": 8,
+            "type": "flags",
+            "values": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "name": "offset",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "length",
+            "offset": false,
+            "size": 8,
+            "sizeof": "buf_ptr",
+            "type": "len"
+          },
+          {
+            "elem": {
+              "size": -1,
+              "type": "buffer"
+            },
+            "name": "buf_ptr",
+            "type": "ptr"
+          },
+          {
+            "name": "reserved",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 40,
+        "type": "struct",
+        "type_name": "fsverity_read_metadata_arg_AIXCC_FUZZ_fsverity_read_metadata_arg"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$FS_IOC_READ_VERITY_METADATA"
+}

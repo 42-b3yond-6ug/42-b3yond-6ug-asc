@@ -1,0 +1,121 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 9
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 5
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "socket$x25"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 9
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 5
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "socket$x25"
+                }
+            ],
+            "resource_type_name": "sock_x25",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 35307
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "delay_cumul",
+                        "size": 2,
+                        "type": "int"
+                    },
+                    {
+                        "name": "delay_target",
+                        "size": 2,
+                        "type": "int"
+                    },
+                    {
+                        "name": "delay_max",
+                        "size": 2,
+                        "type": "int"
+                    },
+                    {
+                        "name": "min_throughput",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "expedited",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "calling_len",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "called_len",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "calling_ae",
+                        "size": 20,
+                        "type": "buffer"
+                    },
+                    {
+                        "name": "called_ae",
+                        "size": 20,
+                        "type": "buffer"
+                    }
+                ],
+                "size": 50,
+                "type": "struct",
+                "type_name": "x25_dte_facilities_AIXCC_FUZZ_x25_dte_facilities"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$SIOCX25SDTEFACILITIES"
+}

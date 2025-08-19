@@ -1,0 +1,32 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "size": 8,
+            "type": "const",
+            "value": 18446744073709551516
+        },
+        {
+            "elem": {
+                "size": 13,
+                "type": "buffer",
+                "values": [
+                    "/dev/udmabuf\u0000"
+                ]
+            },
+            "name": "file",
+            "type": "ptr"
+        },
+        {
+            "name": "flags",
+            "size": 8,
+            "type": "const",
+            "value": 2
+        },
+        {
+            "type": "int",
+            "size": 8
+        }
+    ],
+    "name": "openat$udambuf"
+}

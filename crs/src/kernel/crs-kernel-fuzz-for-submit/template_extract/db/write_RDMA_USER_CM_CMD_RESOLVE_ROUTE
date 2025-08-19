@@ -1,0 +1,138 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/rdma_cm\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$rdma_cm"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/rdma_cm\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$rdma_cm"
+        }
+      ],
+      "resource_type_name": "fd_rdma_cm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 4
+          },
+          {
+            "name": "in",
+            "offset": false,
+            "size": 2,
+            "sizeof": "msg",
+            "type": "len"
+          },
+          {
+            "name": "out",
+            "size": 2,
+            "type": "const",
+            "value": 64000
+          },
+          {
+            "fields": [
+              {
+                "name": "id",
+                "resource_ctors": [],
+                "resource_type_name": "rdma_cm_id",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "timeout_ms",
+                "size": 4,
+                "type": "int"
+              }
+            ],
+            "name": "msg",
+            "size": 8,
+            "type": "struct",
+            "type_name": "rdma_ucm_resolve_route_AIXCC_FUZZ_rdma_ucm_resolve_route"
+          }
+        ],
+        "size": 16,
+        "type": "struct",
+        "type_name": "rdma_ucm_cmd_t_AIXCC_FUZZ_rdma_ucm_cmd_t_RDMA_USER_CM_CMD_RESOLVE_ROUTE__rdma_ucm_resolve_route_"
+      },
+      "name": "data",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "data",
+      "type": "len"
+    }
+  ],
+  "name": "write$RDMA_USER_CM_CMD_RESOLVE_ROUTE"
+}

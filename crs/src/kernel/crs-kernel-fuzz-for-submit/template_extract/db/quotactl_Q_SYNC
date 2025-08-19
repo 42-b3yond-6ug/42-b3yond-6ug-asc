@@ -1,0 +1,33 @@
+{
+  "args": [
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "flags",
+      "values": [
+        18446744071562068224,
+        18446744071562068225,
+        18446744071562068226
+      ]
+    },
+    {
+      "name": "special",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "name": "id",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "name": "addr",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    }
+  ],
+  "name": "quotactl$Q_SYNC"
+}

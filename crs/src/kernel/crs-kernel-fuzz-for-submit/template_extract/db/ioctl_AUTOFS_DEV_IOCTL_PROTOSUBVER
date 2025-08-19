@@ -1,0 +1,153 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 12,
+                "type": "buffer",
+                "values": [
+                  "/dev/autofs\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$autofs"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 12,
+                "type": "buffer",
+                "values": [
+                  "/dev/autofs\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$autofs"
+        }
+      ],
+      "resource_type_name": "fd_autofs",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3222836083
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "fields": [
+              {
+                "name": "ver_major",
+                "size": 4,
+                "type": "const",
+                "value": 1
+              },
+              {
+                "name": "ver_minor",
+                "size": 4,
+                "type": "const",
+                "value": 1
+              },
+              {
+                "name": "size",
+                "offset": false,
+                "size": 4,
+                "sizeof": "parent",
+                "type": "len"
+              },
+              {
+                "name": "ioctlfd",
+                "resource_ctors": [],
+                "resource_type_name": "fd",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "sub_version",
+                    "size": 4,
+                    "type": "int"
+                  }
+                ],
+                "name": "content",
+                "size": 4,
+                "type": "struct",
+                "type_name": "args_protosubver_AIXCC_FUZZ_args_protosubver"
+              },
+              {
+                "name": "",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "base",
+            "size": 24,
+            "type": "struct",
+            "type_name": "autofs_dev_ioctl_base_AIXCC_FUZZ_autofs_dev_ioctl_base_args_protosubver_"
+          },
+          {
+            "name": "path",
+            "size": -1,
+            "type": "buffer"
+          }
+        ],
+        "type": "struct",
+        "type_name": "autofs_dev_ioctl_AIXCC_FUZZ_autofs_dev_ioctl_args_protosubver_"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$AUTOFS_DEV_IOCTL_PROTOSUBVER"
+}

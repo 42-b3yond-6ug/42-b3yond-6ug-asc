@@ -1,0 +1,129 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3228603409
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "fields": [
+              {
+                "name": "tree_id",
+                "resource_ctors": [],
+                "resource_type_name": "treeid",
+                "size": 8,
+                "type": "resource"
+              },
+              {
+                "name": "min_objectid",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "max_objectid",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "min_offset",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "max_offset",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "min_transid",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "max_transid",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "min_type",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "max_type",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "nr_items",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "unused",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "unused1",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "unused2",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "unused3",
+                "size": 8,
+                "type": "int"
+              },
+              {
+                "name": "unused4",
+                "size": 8,
+                "type": "int"
+              }
+            ],
+            "name": "key",
+            "size": 104,
+            "type": "struct",
+            "type_name": "btrfs_ioctl_search_key_AIXCC_FUZZ_btrfs_ioctl_search_key"
+          },
+          {
+            "name": "buf_size",
+            "offset": false,
+            "size": 8,
+            "sizeof": "buf",
+            "type": "len"
+          },
+          {
+            "elem": {
+              "size": 8,
+              "type": "const",
+              "value": 0
+            },
+            "name": "buf",
+            "type": "array"
+          }
+        ],
+        "type": "struct",
+        "type_name": "btrfs_ioctl_search_args_v2_AIXCC_FUZZ_btrfs_ioctl_search_args_v2"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$BTRFS_IOC_TREE_SEARCH_V2"
+}

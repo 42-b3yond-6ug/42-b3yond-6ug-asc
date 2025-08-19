@@ -1,0 +1,408 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 17,
+                "type": "buffer",
+                "values": [
+                  "/dev/qat_adf_ctl\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$qat_adf_ctl"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 17,
+                "type": "buffer",
+                "values": [
+                  "/dev/qat_adf_ctl\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$qat_adf_ctl"
+        }
+      ],
+      "resource_type_name": "fd_qat",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074356482
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "fields": [
+              {
+                "elem": {
+                  "fields": [
+                    {
+                      "name": "name",
+                      "size": 64,
+                      "type": "buffer",
+                      "values": [
+                        "GENERAL\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                        "KERNEL\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                        "Accelerator\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                        "Accelerator0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                        "Accelerator1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                      ]
+                    },
+                    {
+                      "fields": [
+                        {
+                          "elem": {
+                            "candidates": [
+                              {
+                                "fields": [
+                                  {
+                                    "candidates": [
+                                      {
+                                        "name": "normal",
+                                        "size": 64,
+                                        "type": "buffer",
+                                        "values": [
+                                          "NumberCyInstances\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                          "NumberDcInstances\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                        ]
+                                      },
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "prefix",
+                                            "size": 2,
+                                            "type": "buffer",
+                                            "values": [
+                                              "Cy",
+                                              "Dc"
+                                            ]
+                                          },
+                                          {
+                                            "name": "number",
+                                            "size": 1,
+                                            "type": "buffer",
+                                            "values": [
+                                              "0",
+                                              "1",
+                                              "2",
+                                              "3",
+                                              "4",
+                                              "5"
+                                            ]
+                                          },
+                                          {
+                                            "name": "postfix",
+                                            "size": 32,
+                                            "type": "buffer",
+                                            "values": [
+                                              "NumConcurrentSymRequests\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                              "NumConcurrentAsymRequests\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                              "NumConcurrentRequests\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                              "RingAsymTx\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                              "RingSymTx\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                              "RingAsymRx\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                              "RingSymRx\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                              "RingTx\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                              "RingRx\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                                              "BankNumber\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                            ]
+                                          },
+                                          {
+                                            "name": "",
+                                            "size": 29,
+                                            "type": "const",
+                                            "value": 0
+                                          }
+                                        ],
+                                        "name": "format",
+                                        "size": 64,
+                                        "type": "struct",
+                                        "type_name": "adf_user_cfg_format_keys_AIXCC_FUZZ_adf_user_cfg_format_keys"
+                                      },
+                                      {
+                                        "fields": [
+                                          {
+                                            "name": "prefix",
+                                            "size": 4,
+                                            "type": "buffer",
+                                            "values": [
+                                              "Bank"
+                                            ]
+                                          },
+                                          {
+                                            "name": "number",
+                                            "size": 1,
+                                            "type": "buffer",
+                                            "values": [
+                                              "0",
+                                              "1",
+                                              "2",
+                                              "3",
+                                              "4",
+                                              "5"
+                                            ]
+                                          },
+                                          {
+                                            "name": "postfix",
+                                            "size": 32,
+                                            "type": "buffer",
+                                            "values": [
+                                              "InterruptCoalescingEnabled\u0000\u0000\u0000\u0000\u0000\u0000",
+                                              "InterruptCoalescingTimerNs\u0000\u0000\u0000\u0000\u0000\u0000",
+                                              "InterruptCoalescingNumResponses\u0000",
+                                              "CoreAffinity\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                            ]
+                                          },
+                                          {
+                                            "name": "",
+                                            "size": 27,
+                                            "type": "const",
+                                            "value": 0
+                                          }
+                                        ],
+                                        "name": "bank",
+                                        "size": 64,
+                                        "type": "struct",
+                                        "type_name": "adf_user_cfg_bank_keys_AIXCC_FUZZ_adf_user_cfg_bank_keys"
+                                      }
+                                    ],
+                                    "name": "key",
+                                    "size": 64,
+                                    "type": "union",
+                                    "type_name": "adf_user_cfg_key_AIXCC_FUZZ_adf_user_cfg_key"
+                                  },
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "val",
+                                        "size": 20,
+                                        "type": "int"
+                                      },
+                                      {
+                                        "name": "null",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 0
+                                      },
+                                      {
+                                        "name": "",
+                                        "size": 43,
+                                        "type": "const",
+                                        "value": 0
+                                      }
+                                    ],
+                                    "name": "val",
+                                    "size": 64,
+                                    "type": "struct",
+                                    "type_name": "adf_user_cfg_val_dec_AIXCC_FUZZ_adf_user_cfg_val_dec"
+                                  },
+                                  {
+                                    "name": "next",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "adf_ptr64_AIXCC_FUZZ_adf_ptr64_adf_user_cfg_key_val_u_"
+                                  },
+                                  {
+                                    "name": "type",
+                                    "size": 4,
+                                    "type": "const",
+                                    "value": 0
+                                  }
+                                ],
+                                "name": "adf_dec",
+                                "size": 140,
+                                "type": "struct",
+                                "type_name": "adf_user_cfg_key_val_AIXCC_FUZZ_adf_user_cfg_key_val_ADF_DEC__adf_user_cfg_val_dec_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "key",
+                                    "size": 64,
+                                    "type": "union",
+                                    "type_name": "adf_user_cfg_key_AIXCC_FUZZ_adf_user_cfg_key"
+                                  },
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "val",
+                                        "size": 18,
+                                        "type": "int"
+                                      },
+                                      {
+                                        "name": "null",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 0
+                                      },
+                                      {
+                                        "name": "",
+                                        "size": 45,
+                                        "type": "const",
+                                        "value": 0
+                                      }
+                                    ],
+                                    "name": "val",
+                                    "size": 64,
+                                    "type": "struct",
+                                    "type_name": "adf_user_cfg_val_hex_AIXCC_FUZZ_adf_user_cfg_val_hex"
+                                  },
+                                  {
+                                    "name": "next",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "adf_ptr64_AIXCC_FUZZ_adf_ptr64_adf_user_cfg_key_val_u_"
+                                  },
+                                  {
+                                    "name": "type",
+                                    "size": 4,
+                                    "type": "const",
+                                    "value": 1
+                                  }
+                                ],
+                                "name": "adf_hex",
+                                "size": 140,
+                                "type": "struct",
+                                "type_name": "adf_user_cfg_key_val_AIXCC_FUZZ_adf_user_cfg_key_val_ADF_HEX__adf_user_cfg_val_hex_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "key",
+                                    "size": 64,
+                                    "type": "union",
+                                    "type_name": "adf_user_cfg_key_AIXCC_FUZZ_adf_user_cfg_key"
+                                  },
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "val",
+                                        "size": 64,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "val",
+                                    "size": 64,
+                                    "type": "struct",
+                                    "type_name": "adf_user_cfg_val_str_AIXCC_FUZZ_adf_user_cfg_val_str"
+                                  },
+                                  {
+                                    "name": "next",
+                                    "size": 8,
+                                    "type": "struct",
+                                    "type_name": "adf_ptr64_AIXCC_FUZZ_adf_ptr64_adf_user_cfg_key_val_u_"
+                                  },
+                                  {
+                                    "name": "type",
+                                    "size": 4,
+                                    "type": "const",
+                                    "value": 2
+                                  }
+                                ],
+                                "name": "adf_str",
+                                "size": 140,
+                                "type": "struct",
+                                "type_name": "adf_user_cfg_key_val_AIXCC_FUZZ_adf_user_cfg_key_val_ADF_STR__adf_user_cfg_val_str_"
+                              }
+                            ],
+                            "size": 140,
+                            "type": "union",
+                            "type_name": "adf_user_cfg_key_val_u_AIXCC_FUZZ_adf_user_cfg_key_val_u"
+                          },
+                          "name": "ptr",
+                          "type": "ptr"
+                        }
+                      ],
+                      "name": "params",
+                      "size": 8,
+                      "type": "struct",
+                      "type_name": "adf_ptr64_AIXCC_FUZZ_adf_ptr64_adf_user_cfg_key_val_u_"
+                    },
+                    {
+                      "name": "next",
+                      "size": 8,
+                      "type": "struct",
+                      "type_name": "adf_ptr64_AIXCC_FUZZ_adf_ptr64_adf_user_cfg_section_"
+                    }
+                  ],
+                  "size": 80,
+                  "type": "struct",
+                  "type_name": "adf_user_cfg_section_AIXCC_FUZZ_adf_user_cfg_section"
+                },
+                "name": "ptr",
+                "type": "ptr"
+              }
+            ],
+            "name": "config_section",
+            "size": 8,
+            "type": "struct",
+            "type_name": "adf_ptr64_AIXCC_FUZZ_adf_ptr64_adf_user_cfg_section_"
+          },
+          {
+            "name": "device_id",
+            "size": 1,
+            "type": "int"
+          }
+        ],
+        "size": 9,
+        "type": "struct",
+        "type_name": "adf_user_cfg_ctl_data_AIXCC_FUZZ_adf_user_cfg_ctl_data"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$IOCTL_START_ACCEL_DEV"
+}

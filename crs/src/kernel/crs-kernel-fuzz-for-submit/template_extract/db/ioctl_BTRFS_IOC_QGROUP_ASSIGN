@@ -1,0 +1,44 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1075352617
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "assign",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "src",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "dst",
+            "size": 8,
+            "type": "int"
+          }
+        ],
+        "size": 24,
+        "type": "struct",
+        "type_name": "btrfs_ioctl_qgroup_assign_args_AIXCC_FUZZ_btrfs_ioctl_qgroup_assign_args"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$BTRFS_IOC_QGROUP_ASSIGN"
+}

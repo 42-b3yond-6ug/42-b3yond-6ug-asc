@@ -1,0 +1,165 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 17,
+                "type": "buffer",
+                "values": [
+                  "/dev/qat_adf_ctl\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$qat_adf_ctl"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 17,
+                "type": "buffer",
+                "values": [
+                  "/dev/qat_adf_ctl\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$qat_adf_ctl"
+        }
+      ],
+      "resource_type_name": "fd_qat",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074028803
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "type",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "name": "accel_id",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "instance_id",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "num_ae",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "num_accel",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "num_logical_accel",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "banks_per_accel",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "state",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "bus",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "dev",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "fun",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "name",
+            "size": 32,
+            "type": "buffer"
+          }
+        ],
+        "size": 52,
+        "type": "struct",
+        "type_name": "adf_dev_status_info_AIXCC_FUZZ_adf_dev_status_info"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$IOCTL_STATUS_ACCEL_DEV"
+}

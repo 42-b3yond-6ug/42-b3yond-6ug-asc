@@ -1,0 +1,185 @@
+{
+  "args": [
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "flags",
+      "values": [
+        18446744071562069760,
+        18446744071562069761,
+        18446744071562069762
+      ]
+    },
+    {
+      "elem": {
+        "candidates": [
+          {
+            "name": "filename",
+            "size": -1,
+            "type": "buffer"
+          },
+          {
+            "fields": [
+              {
+                "name": "prefix",
+                "size": 8,
+                "type": "buffer",
+                "values": [
+                  "/dev/nbd"
+                ]
+              },
+              {
+                "name": "id",
+                "size": 1,
+                "type": "proc"
+              },
+              {
+                "name": "z",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "nbd",
+            "size": 10,
+            "type": "struct",
+            "type_name": "nbd_filename_AIXCC_FUZZ_nbd_filename"
+          },
+          {
+            "fields": [
+              {
+                "name": "prefix",
+                "size": 9,
+                "type": "buffer",
+                "values": [
+                  "/dev/loop"
+                ]
+              },
+              {
+                "name": "id",
+                "size": 1,
+                "type": "proc"
+              },
+              {
+                "name": "z",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "loop",
+            "size": 11,
+            "type": "struct",
+            "type_name": "loop_filename_AIXCC_FUZZ_loop_filename"
+          },
+          {
+            "name": "nullb",
+            "size": 12,
+            "type": "buffer",
+            "values": [
+              "/dev/nullb0\u0000"
+            ]
+          },
+          {
+            "name": "md0",
+            "size": 9,
+            "type": "buffer",
+            "values": [
+              "/dev/md0\u0000"
+            ]
+          },
+          {
+            "name": "sg0",
+            "size": 9,
+            "type": "buffer",
+            "values": [
+              "/dev/sg0\u0000"
+            ]
+          },
+          {
+            "name": "sr0",
+            "size": 9,
+            "type": "buffer",
+            "values": [
+              "/dev/sr0\u0000"
+            ]
+          }
+        ],
+        "type": "union",
+        "type_name": "blockdev_filename_AIXCC_FUZZ_blockdev_filename"
+      },
+      "name": "special",
+      "type": "ptr"
+    },
+    {
+      "name": "id",
+      "resource_ctors": [],
+      "resource_type_name": "uid",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "dqb_bhardlimit",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "dqb_bsoftlimit",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "dqb_curspace",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "dqb_ihardlimit",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "dqb_isoftlimit",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "dqb_curinodes",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "dqb_btime",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "dqb_itime",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "dqb_valid",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 72,
+        "type": "struct",
+        "type_name": "if_dqblk_AIXCC_FUZZ_if_dqblk"
+      },
+      "name": "addr",
+      "type": "ptr"
+    }
+  ],
+  "name": "quotactl$Q_GETQUOTA"
+}

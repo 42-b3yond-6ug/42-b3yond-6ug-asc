@@ -1,0 +1,26 @@
+{
+  "args": [
+    {
+      "name": "fam",
+      "size": 8,
+      "type": "const",
+      "value": 33
+    },
+    {
+      "name": "type",
+      "size": 8,
+      "type": "const",
+      "value": 2
+    },
+    {
+      "name": "proto",
+      "size": 4,
+      "type": "flags",
+      "values": [
+        2,
+        10
+      ]
+    }
+  ],
+  "name": "socket$rxrpc"
+}

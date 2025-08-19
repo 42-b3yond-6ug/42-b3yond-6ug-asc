@@ -1,0 +1,65 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1075876877
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "fields": [
+              {
+                "name": "v",
+                "resource_ctors": [],
+                "resource_type_name": "fd",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "src_fd",
+            "size": 8,
+            "type": "struct",
+            "type_name": "align64_AIXCC_FUZZ_align64_fd_"
+          },
+          {
+            "name": "src_offset",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "src_length",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "dest_offset",
+            "size": 8,
+            "type": "int"
+          }
+        ],
+        "size": 32,
+        "type": "struct",
+        "type_name": "file_clone_range_AIXCC_FUZZ_file_clone_range"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$FICLONERANGE"
+}

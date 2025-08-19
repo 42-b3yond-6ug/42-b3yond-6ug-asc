@@ -1,0 +1,46 @@
+#!/bin/bash
+
+if [ ! -f /pipeline-tools/javac-plugin/DemoJavacPlugin.jar ]; then
+    javac_real "$@"
+    exit $?
+fi
+
+NEW_JAVA_TOOL_OPTIONS="--add-exports=jdk.compiler/com.sun.tools.javac.api=ALL-UNNAMED \
+--add-exports=jdk.compiler/com.sun.tools.javac.code=ALL-UNNAMED \
+--add-exports=jdk.compiler/com.sun.tools.javac.file=ALL-UNNAMED \
+--add-exports=jdk.compiler/com.sun.tools.javac.main=ALL-UNNAMED \
+--add-exports=jdk.compiler/com.sun.tools.javac.model=ALL-UNNAMED \
+--add-exports=jdk.compiler/com.sun.tools.javac.processing=ALL-UNNAMED \
+--add-exports=jdk.compiler/com.sun.tools.javac.tree=ALL-UNNAMED \
+--add-exports=jdk.compiler/com.sun.tools.javac.util=ALL-UNNAMED \
+--add-opens=jdk.compiler/com.sun.tools.javac.comp=ALL-UNNAMED"
+
+if [ -z "$JAVA_TOOL_OPTIONS" ]; then
+    export JAVA_TOOL_OPTIONS="$NEW_JAVA_TOOL_OPTIONS"
+else
+    export JAVA_TOOL_OPTIONS="$JAVA_TOOL_OPTIONS $NEW_JAVA_TOOL_OPTIONS"
+fi
+
+if [ $# -eq 1 ] && [[ "$1" == @* ]]; then
+    file=$(echo "$1" | cut -c 2-)
+    # -cp -classpath --class-path
+    if grep -q -e "\"-cp\"" -e "\"-classpath\"" -e "\"--class-path\"" "$file"; then
+        org_classpath=$(grep -A 1 -e "\"-cp\"" -e "\"-classpath\"" -e "\"--class-path\"" "$file" | tail -n 1)
+        classpath=$(echo "$org_classpath" | sed -E 's/\"/\"\/pipeline-tools\/javac-plugin\/DemoJavacPlugin.jar:/')
+        sed -i -e "s|$org_classpath|$classpath|" "$file"
+    else
+        javac_real -cp /pipeline-tools/javac-plugin/DemoJavacPlugin.jar -Xplugin:DemoJavacPlugin "$@" 
+        exit 0
+    fi
+else
+    if [[ "$@" == *"-cp"* ]] || [[ "$@" == *"-classpath"* ]] || [[ "$@" == *"--class-path"* ]]; then
+        CP=$(echo "$@" | grep -oP '(?<=-cp\s)[^ ]*|(?<=-classpath\s)[^ ]*|(?<=--class-path\s)[^ ]*')
+        set -- $(echo "$@" | sed -E 's/(-cp|-classpath|--class-path) [^ ]*//g')
+        CP="$CP:/pipeline-tools/javac-plugin/DemoJavacPlugin.jar"
+        set -- "$@" -cp "$CP"
+    else
+        set -- "$@" -cp /pipeline-tools/javac-plugin/DemoJavacPlugin.jar
+    fi
+fi
+
+javac_real -Xplugin:DemoJavacPlugin "$@"

@@ -1,0 +1,92 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmvm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1075883590
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "slot",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              509,
+              510,
+              511,
+              10000,
+              65536,
+              65537,
+              65538,
+              65539,
+              65540,
+              66047,
+              66048,
+              66049
+            ]
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "paddr",
+            "size": 8,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              4,
+              4096,
+              8192,
+              12288,
+              16384,
+              20480,
+              24576,
+              53248,
+              61440,
+              65536,
+              1048576
+            ]
+          },
+          {
+            "name": "size",
+            "offset": false,
+            "size": 8,
+            "sizeof": "addr",
+            "type": "len"
+          },
+          {
+            "name": "addr",
+            "size": 8,
+            "type": "vma"
+          }
+        ],
+        "size": 32,
+        "type": "struct",
+        "type_name": "kvm_userspace_memory_region_AIXCC_FUZZ_kvm_userspace_memory_region"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_SET_USER_MEMORY_REGION"
+}

@@ -1,0 +1,97 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 9,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/sg#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$sg"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 9,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/sg#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$sg"
+                }
+            ],
+            "resource_type_name": "fd_sg",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 21381
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "len",
+                        "offset": false,
+                        "size": 4,
+                        "sizeof": "data",
+                        "type": "len"
+                    },
+                    {
+                        "name": "data",
+                        "size": -1,
+                        "type": "buffer"
+                    }
+                ],
+                "type": "struct",
+                "type_name": "scsi_ioctl_probe_host_out_buffer_AIXCC_FUZZ_scsi_ioctl_probe_host_out_buffer"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$SCSI_IOCTL_PROBE_HOST"
+}

@@ -1,0 +1,124 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 10
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 132
+            }
+          ],
+          "name": "socket$inet6_sctp"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 10
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                1,
+                5
+              ]
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 132
+            }
+          ],
+          "name": "socket$inet6_sctp"
+        }
+      ],
+      "resource_type_name": "sock_sctp6",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "level",
+      "size": 4,
+      "type": "const",
+      "value": 132
+    },
+    {
+      "name": "opt",
+      "size": 4,
+      "type": "const",
+      "value": 119
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "srs_assoc_id",
+            "resource_ctors": [],
+            "resource_type_name": "assoc_id",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "srs_flags",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "srs_number_streams",
+            "offset": false,
+            "size": 2,
+            "sizeof": "srs_stream_list",
+            "type": "len"
+          },
+          {
+            "elem": {
+              "size": 2,
+              "type": "int"
+            },
+            "name": "srs_stream_list",
+            "type": "array"
+          }
+        ],
+        "type": "struct",
+        "type_name": "sctp_reset_streams_AIXCC_FUZZ_sctp_reset_streams"
+      },
+      "name": "val",
+      "type": "ptr"
+    },
+    {
+      "elem": {
+        "offset": false,
+        "size": 4,
+        "sizeof": "val",
+        "type": "len"
+      },
+      "name": "len",
+      "type": "ptr"
+    }
+  ],
+  "name": "getsockopt$inet_sctp6_SCTP_RESET_STREAMS"
+}

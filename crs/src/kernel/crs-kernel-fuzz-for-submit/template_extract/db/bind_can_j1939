@@ -1,0 +1,167 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 29
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 7
+            }
+          ],
+          "name": "socket$can_j1939"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 29
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 7
+            }
+          ],
+          "name": "socket$can_j1939"
+        }
+      ],
+      "resource_type_name": "sock_can_j1939",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "can_family",
+            "size": 2,
+            "type": "const",
+            "value": 29
+          },
+          {
+            "name": "",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "can_ifindex",
+            "resource_ctors": [],
+            "resource_type_name": "ifindex_vcan",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "name",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "fields": [
+              {
+                "name": "pgn_ps",
+                "size": 1,
+                "type": "flags",
+                "values": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "name": "pgn_pf",
+                "size": 1,
+                "type": "flags",
+                "values": [
+                  0,
+                  1,
+                  240,
+                  255
+                ]
+              },
+              {
+                "name": "pgn_flags",
+                "size": 1,
+                "type": "flags",
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "name": "pgn_unused",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "pgn",
+            "size": 4,
+            "type": "struct",
+            "type_name": "can_j1939_pgn_AIXCC_FUZZ_can_j1939_pgn"
+          },
+          {
+            "name": "addr",
+            "size": 1,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              253,
+              254,
+              255
+            ]
+          },
+          {
+            "name": "",
+            "size": 3,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 24,
+        "type": "struct",
+        "type_name": "sockaddr_can_j1939_AIXCC_FUZZ_sockaddr_can_j1939"
+      },
+      "name": "addr",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "addr",
+      "type": "len"
+    }
+  ],
+  "name": "bind$can_j1939"
+}

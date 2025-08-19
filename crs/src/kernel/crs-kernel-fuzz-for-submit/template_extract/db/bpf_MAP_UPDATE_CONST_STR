@@ -1,0 +1,91 @@
+{
+  "args": [
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 2
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "fields": [
+              {
+                "name": "in",
+                "resource_ctors": [],
+                "resource_type_name": "fd_bpf_const_str_map",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "out",
+                "resource_ctors": [],
+                "resource_type_name": "fd_bpf_const_str",
+                "size": 4,
+                "type": "resource"
+              }
+            ],
+            "name": "map",
+            "size": 4,
+            "type": "struct",
+            "type_name": "map_bpf_const_str_AIXCC_FUZZ_map_bpf_const_str"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "size": 4,
+              "type": "const",
+              "value": 0
+            },
+            "name": "key",
+            "type": "ptr"
+          },
+          {
+            "elem": {
+              "size": 8,
+              "type": "buffer",
+              "values": [
+                "%-010d \u0000",
+                "%pK    \u0000",
+                "%+9llu \u0000",
+                "%pS    \u0000",
+                "%ps    \u0000",
+                "%pB    \u0000",
+                "%pI4   \u0000",
+                "%pi6   \u0000",
+                "%-5lx  \u0000"
+              ]
+            },
+            "name": "val",
+            "type": "ptr"
+          },
+          {
+            "name": "flags",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 32,
+        "type": "struct",
+        "type_name": "bpf_map_update_const_str_arg_AIXCC_FUZZ_bpf_map_update_const_str_arg"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "arg",
+      "type": "len"
+    }
+  ],
+  "name": "bpf$MAP_UPDATE_CONST_STR"
+}

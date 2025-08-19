@@ -1,0 +1,53 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3489698878
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "dirid",
+            "resource_ctors": [],
+            "resource_type_name": "dirid",
+            "size": 8,
+            "type": "resource"
+          },
+          {
+            "name": "treeid",
+            "resource_ctors": [],
+            "resource_type_name": "treeid",
+            "size": 8,
+            "type": "resource"
+          },
+          {
+            "name": "name",
+            "size": 256,
+            "type": "buffer"
+          },
+          {
+            "name": "path",
+            "size": 3824,
+            "type": "buffer"
+          }
+        ],
+        "size": 4096,
+        "type": "struct",
+        "type_name": "btrfs_ioctl_ino_lookup_user_args_AIXCC_FUZZ_btrfs_ioctl_ino_lookup_user_args"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$BTRFS_IOC_INO_LOOKUP_USER"
+}

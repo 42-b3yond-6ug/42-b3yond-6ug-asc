@@ -1,0 +1,52 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "size": 8,
+      "type": "const",
+      "value": 18446744073709551516
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer"
+      },
+      "name": "file",
+      "type": "ptr"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "flags",
+            "size": 8,
+            "type": "flags"
+          },
+          {
+            "name": "mode",
+            "size": 8,
+            "type": "flags"
+          },
+          {
+            "name": "resolve",
+            "size": 8,
+            "type": "flags"
+          }
+        ],
+        "size": 24,
+        "type": "struct",
+        "type_name": "open_how_AIXCC_FUZZ_open_how"
+      },
+      "name": "how",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "how",
+      "type": "len"
+    }
+  ],
+  "name": "openat2$dir"
+}

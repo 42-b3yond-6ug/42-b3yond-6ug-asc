@@ -1,0 +1,358 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 16
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 4
+            }
+          ],
+          "name": "socket$nl_sock_diag"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 16
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 4
+            }
+          ],
+          "name": "socket$nl_sock_diag"
+        }
+      ],
+      "resource_type_name": "sock_diag",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "len",
+            "offset": false,
+            "size": 4,
+            "sizeof": "parent",
+            "type": "len"
+          },
+          {
+            "name": "type",
+            "size": 2,
+            "type": "const",
+            "value": 18
+          },
+          {
+            "name": "flags",
+            "size": 2,
+            "type": "flags",
+            "values": [
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              256,
+              256,
+              512,
+              512,
+              768,
+              1024,
+              1024,
+              2048
+            ]
+          },
+          {
+            "name": "seq",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "pid",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "fields": [
+              {
+                "name": "idiag_family",
+                "size": 1,
+                "type": "flags",
+                "values": [
+                  1,
+                  2,
+                  3,
+                  5,
+                  6,
+                  8,
+                  9,
+                  10,
+                  11,
+                  15,
+                  16,
+                  17,
+                  21,
+                  24,
+                  26,
+                  29,
+                  30,
+                  31,
+                  33,
+                  34,
+                  35,
+                  37,
+                  38,
+                  39,
+                  40,
+                  41,
+                  42,
+                  43,
+                  44
+                ]
+              },
+              {
+                "name": "idiag_src_len",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "idiag_dst_len",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "idiag_ext",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "idiag_sport",
+                    "size": 2,
+                    "type": "int"
+                  },
+                  {
+                    "name": "idiag_dport",
+                    "size": 2,
+                    "type": "int"
+                  },
+                  {
+                    "elem": {
+                      "size": 4,
+                      "type": "int"
+                    },
+                    "name": "idiag_src",
+                    "type": "array"
+                  },
+                  {
+                    "elem": {
+                      "size": 4,
+                      "type": "int"
+                    },
+                    "name": "idiag_dst",
+                    "type": "array"
+                  },
+                  {
+                    "name": "idiag_if",
+                    "resource_ctors": [],
+                    "resource_type_name": "ifindex",
+                    "size": 4,
+                    "type": "resource"
+                  },
+                  {
+                    "elem": {
+                      "size": 4,
+                      "type": "int"
+                    },
+                    "name": "idiag_cookie",
+                    "type": "array"
+                  }
+                ],
+                "name": "id",
+                "size": 48,
+                "type": "struct",
+                "type_name": "inet_diag_sockid_AIXCC_FUZZ_inet_diag_sockid"
+              },
+              {
+                "name": "idiag_states",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "idiag_dbs",
+                "size": 4,
+                "type": "int"
+              }
+            ],
+            "name": "payload",
+            "size": 60,
+            "type": "struct",
+            "type_name": "inet_diag_req_AIXCC_FUZZ_inet_diag_req"
+          },
+          {
+            "elem": {
+              "candidates": [
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 1
+                    },
+                    {
+                      "name": "payload",
+                      "size": -1,
+                      "type": "buffer"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "INET_DIAG_REQ_BYTECODE",
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_INET_DIAG_REQ_BYTECODE__int16___array_int8__"
+                }
+              ],
+              "type": "union",
+              "type_name": "tcpdiag_policy_AIXCC_FUZZ_tcpdiag_policy"
+            },
+            "name": "attrs",
+            "type": "array"
+          }
+        ],
+        "type": "struct",
+        "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_const_TCPDIAG_GETSOCK__int16___inet_diag_req__tcpdiag_policy_"
+      },
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    },
+    {
+      "name": "f",
+      "size": 8,
+      "type": "flags"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "nl_family",
+            "size": 2,
+            "type": "const",
+            "value": 16
+          },
+          {
+            "name": "nl_pad",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "nl_pid",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "nl_groups",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              64,
+              128,
+              256,
+              512,
+              1024,
+              2048,
+              4096,
+              8192,
+              16384,
+              32768,
+              65536,
+              131072,
+              262144,
+              524288,
+              1048576,
+              2097152,
+              4194304,
+              8388608,
+              16777216,
+              33554432,
+              67108864,
+              134217728,
+              268435456,
+              536870912,
+              1073741824,
+              2147483648
+            ]
+          }
+        ],
+        "size": 12,
+        "type": "struct",
+        "type_name": "sockaddr_nl_t_AIXCC_FUZZ_sockaddr_nl_t_AF_NETLINK__const_0__int32___flags_netlink_group_bitmap__int32__"
+      },
+      "name": "addr",
+      "type": "ptr"
+    },
+    {
+      "name": "addrlen",
+      "offset": false,
+      "size": 8,
+      "sizeof": "addr",
+      "type": "len"
+    }
+  ],
+  "name": "sendto$TCPDIAG_GETSOCK"
+}

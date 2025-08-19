@@ -1,0 +1,84 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "size": 22,
+        "type": "buffer",
+        "values": [
+          "trusted.overlay.upper\u0000"
+        ]
+      },
+      "name": "name",
+      "type": "ptr"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "version",
+            "size": 1,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "magic",
+            "size": 1,
+            "type": "const",
+            "value": 251
+          },
+          {
+            "name": "len",
+            "offset": false,
+            "size": 1,
+            "sizeof": "parent",
+            "type": "len"
+          },
+          {
+            "name": "flags",
+            "size": 1,
+            "type": "flags"
+          },
+          {
+            "name": "type",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "uuid",
+            "size": 16,
+            "type": "buffer"
+          },
+          {
+            "name": "fid",
+            "size": -1,
+            "type": "buffer"
+          }
+        ],
+        "type": "struct",
+        "type_name": "ovl_fb_AIXCC_FUZZ_ovl_fb"
+      },
+      "name": "val",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "val",
+      "type": "len"
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "flags"
+    }
+  ],
+  "name": "fsetxattr$trusted_overlay_upper"
+}

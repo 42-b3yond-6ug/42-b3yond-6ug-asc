@@ -1,0 +1,53 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmdev",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1075359457
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "group",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "attr",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "elem": {
+              "size": 8,
+              "type": "int"
+            },
+            "name": "addr",
+            "type": "ptr"
+          }
+        ],
+        "size": 24,
+        "type": "struct",
+        "type_name": "kvm_device_attr_AIXCC_FUZZ_kvm_device_attr"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_SET_DEVICE_ATTR"
+}

@@ -1,0 +1,34 @@
+{
+  "args": [
+    {
+      "name": "option",
+      "size": 8,
+      "type": "const",
+      "value": 35
+    },
+    {
+      "name": "opt",
+      "size": 8,
+      "type": "flags",
+      "values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "name": "arg",
+      "size": 8,
+      "type": "vma"
+    }
+  ],
+  "name": "prctl$PR_SET_MM"
+}

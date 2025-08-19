@@ -1,0 +1,333 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 262
+            }
+          ],
+          "name": "socket$inet_mptcp"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 262
+            }
+          ],
+          "name": "socket$inet_mptcp"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 43
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$inet_smc"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 43
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$inet_smc"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$inet_tcp"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 1
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "socket$inet_tcp"
+        }
+      ],
+      "resource_type_name": "sock_tcp",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "level",
+      "size": 4,
+      "type": "const",
+      "value": 6
+    },
+    {
+      "name": "optname",
+      "size": 4,
+      "type": "const",
+      "value": 2
+    },
+    {
+      "elem": {
+        "candidates": [
+          {
+            "fields": [
+              {
+                "fields": [
+                  {
+                    "name": "version",
+                    "size": 2,
+                    "type": "flags",
+                    "values": [
+                      771,
+                      772
+                    ]
+                  },
+                  {
+                    "name": "cipher_type",
+                    "size": 2,
+                    "type": "const",
+                    "value": 51
+                  }
+                ],
+                "name": "info",
+                "size": 4,
+                "type": "struct",
+                "type_name": "tls_crypto_info_AIXCC_FUZZ_tls_crypto_info_TLS_CIPHER_AES_GCM_128_"
+              },
+              {
+                "name": "iv",
+                "size": 8,
+                "type": "buffer"
+              },
+              {
+                "name": "key",
+                "size": 16,
+                "type": "buffer"
+              },
+              {
+                "name": "salt",
+                "size": 4,
+                "type": "buffer"
+              },
+              {
+                "name": "rec_seq",
+                "size": 8,
+                "type": "buffer"
+              }
+            ],
+            "name": "gcm_128",
+            "size": 40,
+            "type": "struct",
+            "type_name": "tls12_crypto_info_aes_gcm_128_AIXCC_FUZZ_tls12_crypto_info_aes_gcm_128"
+          },
+          {
+            "fields": [
+              {
+                "fields": [
+                  {
+                    "name": "version",
+                    "size": 2,
+                    "type": "flags",
+                    "values": [
+                      771,
+                      772
+                    ]
+                  },
+                  {
+                    "name": "cipher_type",
+                    "size": 2,
+                    "type": "const",
+                    "value": 52
+                  }
+                ],
+                "name": "info",
+                "size": 4,
+                "type": "struct",
+                "type_name": "tls_crypto_info_AIXCC_FUZZ_tls_crypto_info_TLS_CIPHER_AES_GCM_256_"
+              },
+              {
+                "name": "iv",
+                "size": 8,
+                "type": "buffer"
+              },
+              {
+                "name": "key",
+                "size": 32,
+                "type": "buffer"
+              },
+              {
+                "name": "salt",
+                "size": 4,
+                "type": "buffer"
+              },
+              {
+                "name": "rec_seq",
+                "size": 8,
+                "type": "buffer"
+              }
+            ],
+            "name": "gcm_256",
+            "size": 56,
+            "type": "struct",
+            "type_name": "tls12_crypto_info_aes_gcm_256_AIXCC_FUZZ_tls12_crypto_info_aes_gcm_256"
+          },
+          {
+            "fields": [
+              {
+                "fields": [
+                  {
+                    "name": "version",
+                    "size": 2,
+                    "type": "flags",
+                    "values": [
+                      771,
+                      772
+                    ]
+                  },
+                  {
+                    "name": "cipher_type",
+                    "size": 2,
+                    "type": "const",
+                    "value": 53
+                  }
+                ],
+                "name": "info",
+                "size": 4,
+                "type": "struct",
+                "type_name": "tls_crypto_info_AIXCC_FUZZ_tls_crypto_info_TLS_CIPHER_AES_CCM_128_"
+              },
+              {
+                "name": "iv",
+                "size": 8,
+                "type": "buffer"
+              },
+              {
+                "name": "key",
+                "size": 16,
+                "type": "buffer"
+              },
+              {
+                "name": "salt",
+                "size": 4,
+                "type": "buffer"
+              },
+              {
+                "name": "rec_seq",
+                "size": 8,
+                "type": "buffer"
+              }
+            ],
+            "name": "ccm_128",
+            "size": 40,
+            "type": "struct",
+            "type_name": "tls12_crypto_info_aes_ccm_128_AIXCC_FUZZ_tls12_crypto_info_aes_ccm_128"
+          }
+        ],
+        "type": "union",
+        "type_name": "tls_crypto_info_u_AIXCC_FUZZ_tls_crypto_info_u"
+      },
+      "name": "optval",
+      "type": "ptr"
+    },
+    {
+      "name": "optlen",
+      "offset": false,
+      "size": 8,
+      "sizeof": "optval",
+      "type": "len"
+    }
+  ],
+  "name": "setsockopt$inet_tcp_TLS_RX"
+}

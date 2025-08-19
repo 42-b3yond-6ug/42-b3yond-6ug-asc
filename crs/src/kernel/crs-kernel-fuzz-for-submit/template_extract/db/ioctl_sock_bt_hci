@@ -1,0 +1,95 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "name": "fam",
+                            "size": 8,
+                            "type": "const",
+                            "value": 31
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 1
+                        }
+                    ],
+                    "name": "socket$bt_hci"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fam",
+                            "size": 8,
+                            "type": "const",
+                            "value": 31
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 1
+                        }
+                    ],
+                    "name": "socket$bt_hci"
+                }
+            ],
+            "resource_type_name": "sock_bt_hci",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "flags",
+            "values": [
+                1074022601,
+                1074022602,
+                1074022603,
+                1074022604,
+                1074022620,
+                1074022621,
+                1074022622,
+                1074022623,
+                1074022624,
+                1074022625,
+                1074022626,
+                1074022627,
+                1074022628,
+                1074022630,
+                1074022631,
+                2147764434,
+                2147764435,
+                2147764436,
+                2147764437,
+                2147764439,
+                2147764464
+            ]
+        },
+        {
+            "elem": {
+                "size": -1,
+                "type": "buffer"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$sock_bt_hci"
+}

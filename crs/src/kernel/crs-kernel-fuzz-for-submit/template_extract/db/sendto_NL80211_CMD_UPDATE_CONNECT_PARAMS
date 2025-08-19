@@ -1,0 +1,2456 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 16
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 16
+            }
+          ],
+          "name": "socket$nl_generic"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 16
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 16
+            }
+          ],
+          "name": "socket$nl_generic"
+        }
+      ],
+      "resource_type_name": "sock_nl_generic",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "len",
+            "offset": false,
+            "size": 4,
+            "sizeof": "parent",
+            "type": "len"
+          },
+          {
+            "name": "type",
+            "resource_ctors": [],
+            "resource_type_name": "nl80211_family_id",
+            "size": 2,
+            "type": "resource"
+          },
+          {
+            "name": "flags",
+            "size": 2,
+            "type": "flags",
+            "values": [
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              256,
+              256,
+              512,
+              512,
+              768,
+              1024,
+              1024,
+              2048
+            ]
+          },
+          {
+            "name": "seq",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "pid",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "fields": [
+              {
+                "fields": [
+                  {
+                    "name": "cmd",
+                    "size": 1,
+                    "type": "const",
+                    "value": 122
+                  },
+                  {
+                    "name": "version",
+                    "size": 1,
+                    "type": "const",
+                    "value": 0
+                  },
+                  {
+                    "name": "reserved",
+                    "size": 2,
+                    "type": "const",
+                    "value": 0
+                  }
+                ],
+                "name": "genl_hdr",
+                "size": 4,
+                "type": "struct",
+                "type_name": "genlmsghdr_t_AIXCC_FUZZ_genlmsghdr_t_NL80211_CMD_UPDATE_CONNECT_PARAMS_"
+              },
+              {
+                "fields": [
+                  {
+                    "candidates": [
+                      {
+                        "fields": [
+                          {
+                            "name": "nla_len",
+                            "offset": true,
+                            "size": 2,
+                            "sizeof": "size",
+                            "type": "len"
+                          },
+                          {
+                            "name": "nla_type",
+                            "size": 2,
+                            "type": "const",
+                            "value": 3
+                          },
+                          {
+                            "name": "payload",
+                            "resource_ctors": [],
+                            "resource_type_name": "nl80211_ifindex",
+                            "size": 4,
+                            "type": "resource"
+                          },
+                          {
+                            "name": "size",
+                            "size": 0,
+                            "type": "buffer"
+                          }
+                        ],
+                        "name": "val",
+                        "size": 8,
+                        "type": "struct",
+                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NL80211_ATTR_IFINDEX__int16___nl80211_ifindex_"
+                      },
+                      {
+                        "name": "void",
+                        "size": 0,
+                        "type": "buffer"
+                      }
+                    ],
+                    "name": "NL80211_ATTR_IFINDEX",
+                    "type": "union",
+                    "type_name": "optional_AIXCC_FUZZ_optional_nlattr_NL80211_ATTR_IFINDEX__nl80211_ifindex__"
+                  },
+                  {
+                    "candidates": [
+                      {
+                        "fields": [
+                          {
+                            "name": "nla_len",
+                            "offset": true,
+                            "size": 2,
+                            "sizeof": "size",
+                            "type": "len"
+                          },
+                          {
+                            "name": "nla_type",
+                            "size": 2,
+                            "type": "const",
+                            "value": 153
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "wdev_id",
+                                "size": 4,
+                                "type": "int"
+                              },
+                              {
+                                "name": "wiphy",
+                                "size": 4,
+                                "type": "int"
+                              }
+                            ],
+                            "name": "payload",
+                            "size": 8,
+                            "type": "struct",
+                            "type_name": "nl80211_wdev_AIXCC_FUZZ_nl80211_wdev"
+                          },
+                          {
+                            "name": "size",
+                            "size": 0,
+                            "type": "buffer"
+                          }
+                        ],
+                        "name": "val",
+                        "size": 12,
+                        "type": "struct",
+                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NL80211_ATTR_WDEV__int16___nl80211_wdev_"
+                      },
+                      {
+                        "name": "void",
+                        "size": 0,
+                        "type": "buffer"
+                      }
+                    ],
+                    "name": "NL80211_ATTR_WDEV",
+                    "type": "union",
+                    "type_name": "optional_AIXCC_FUZZ_optional_nlattr_NL80211_ATTR_WDEV__nl80211_wdev__"
+                  }
+                ],
+                "name": "payload",
+                "type": "struct",
+                "type_name": "nl80211_wdev_payload_AIXCC_FUZZ_nl80211_wdev_payload"
+              }
+            ],
+            "name": "payload",
+            "type": "struct",
+            "type_name": "msg_nl80211_payload_AIXCC_FUZZ_msg_nl80211_payload_NL80211_CMD_UPDATE_CONNECT_PARAMS__nl80211_wdev_payload_"
+          },
+          {
+            "elem": {
+              "candidates": [
+                {
+                  "elem": {
+                    "candidates": [
+                      {
+                        "fields": [
+                          {
+                            "name": "nla_len",
+                            "offset": true,
+                            "size": 2,
+                            "sizeof": "size",
+                            "type": "len"
+                          },
+                          {
+                            "name": "nla_type",
+                            "size": 2,
+                            "type": "const",
+                            "value": 249
+                          },
+                          {
+                            "name": "payload",
+                            "size": -1,
+                            "type": "buffer"
+                          },
+                          {
+                            "name": "size",
+                            "size": 0,
+                            "type": "buffer"
+                          }
+                        ],
+                        "name": "NL80211_ATTR_FILS_ERP_USERNAME",
+                        "type": "struct",
+                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NL80211_ATTR_FILS_ERP_USERNAME__int16___array_int8__0_FILS_ERP_MAX_USERNAME_LEN__"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "nla_len",
+                            "offset": true,
+                            "size": 2,
+                            "sizeof": "size",
+                            "type": "len"
+                          },
+                          {
+                            "name": "nla_type",
+                            "size": 2,
+                            "type": "const",
+                            "value": 250
+                          },
+                          {
+                            "name": "payload",
+                            "size": -1,
+                            "type": "buffer"
+                          },
+                          {
+                            "name": "size",
+                            "size": 0,
+                            "type": "buffer"
+                          }
+                        ],
+                        "name": "NL80211_ATTR_FILS_ERP_REALM",
+                        "type": "struct",
+                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NL80211_ATTR_FILS_ERP_REALM__int16___array_int8__"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "nla_len",
+                            "offset": true,
+                            "size": 2,
+                            "sizeof": "size",
+                            "type": "len"
+                          },
+                          {
+                            "name": "nla_type",
+                            "size": 2,
+                            "type": "const",
+                            "value": 251
+                          },
+                          {
+                            "name": "payload",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "size",
+                            "size": 0,
+                            "type": "buffer"
+                          },
+                          {
+                            "name": "",
+                            "size": 2,
+                            "type": "const",
+                            "value": 0
+                          }
+                        ],
+                        "name": "NL80211_ATTR_FILS_ERP_NEXT_SEQ_NUM",
+                        "size": 8,
+                        "type": "struct",
+                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NL80211_ATTR_FILS_ERP_NEXT_SEQ_NUM__int16___int16_"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "nla_len",
+                            "offset": true,
+                            "size": 2,
+                            "sizeof": "size",
+                            "type": "len"
+                          },
+                          {
+                            "name": "nla_type",
+                            "size": 2,
+                            "type": "const",
+                            "value": 252
+                          },
+                          {
+                            "name": "payload",
+                            "size": -1,
+                            "type": "buffer"
+                          },
+                          {
+                            "name": "size",
+                            "size": 0,
+                            "type": "buffer"
+                          }
+                        ],
+                        "name": "NL80211_ATTR_FILS_ERP_RRK",
+                        "type": "struct",
+                        "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NL80211_ATTR_FILS_ERP_RRK__int16___array_int8__"
+                      }
+                    ],
+                    "type": "union",
+                    "type_name": "nl80211_policy_fils_params_AIXCC_FUZZ_nl80211_policy_fils_params"
+                  },
+                  "name": "fils_params",
+                  "type": "array"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 42
+                    },
+                    {
+                      "elem": {
+                        "candidates": [
+                          {
+                            "fields": [
+                              {
+                                "name": "id",
+                                "size": 1,
+                                "type": "const",
+                                "value": 0
+                              },
+                              {
+                                "name": "len",
+                                "offset": false,
+                                "size": 1,
+                                "sizeof": "data",
+                                "type": "len"
+                              },
+                              {
+                                "candidates": [
+                                  {
+                                    "name": "random",
+                                    "size": -1,
+                                    "type": "buffer"
+                                  },
+                                  {
+                                    "name": "default_ibss_ssid",
+                                    "size": 6,
+                                    "type": "buffer",
+                                    "values": [
+                                      "\u0001\u0001\u0001\u0001\u0001\u0001"
+                                    ]
+                                  },
+                                  {
+                                    "name": "default_ap_ssid",
+                                    "size": 6,
+                                    "type": "buffer",
+                                    "values": [
+                                      "\u0002\u0002\u0002\u0002\u0002\u0002"
+                                    ]
+                                  }
+                                ],
+                                "name": "data",
+                                "type": "union",
+                                "type_name": "ieee80211_ssid_AIXCC_FUZZ_ieee80211_ssid"
+                              }
+                            ],
+                            "name": "ssid",
+                            "type": "struct",
+                            "type_name": "ieee80211_generic_ie_AIXCC_FUZZ_ieee80211_generic_ie_const_WLAN_EID_SSID__int8___ieee80211_ssid_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "id",
+                                "size": 1,
+                                "type": "const",
+                                "value": 1
+                              },
+                              {
+                                "name": "len",
+                                "offset": false,
+                                "size": 1,
+                                "sizeof": "data",
+                                "type": "len"
+                              },
+                              {
+                                "elem": {
+                                  "fields": [
+                                    {
+                                      "name": "label",
+                                      "size": 0,
+                                      "type": "flags",
+                                      "values": [
+                                        1,
+                                        2,
+                                        3,
+                                        4,
+                                        5,
+                                        6,
+                                        9,
+                                        11,
+                                        12,
+                                        18,
+                                        22,
+                                        24,
+                                        27,
+                                        36,
+                                        48,
+                                        54,
+                                        72,
+                                        96,
+                                        108
+                                      ]
+                                    },
+                                    {
+                                      "name": "mandatory",
+                                      "size": 1,
+                                      "type": "int"
+                                    }
+                                  ],
+                                  "size": 1,
+                                  "type": "struct",
+                                  "type_name": "ieee80211_rate_AIXCC_FUZZ_ieee80211_rate"
+                                },
+                                "name": "data",
+                                "type": "array"
+                              }
+                            ],
+                            "name": "supported_rates",
+                            "type": "struct",
+                            "type_name": "ieee80211_generic_ie_AIXCC_FUZZ_ieee80211_generic_ie_const_WLAN_EID_SUPP_RATES__int8___array_ieee80211_rate__0_8__"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "id",
+                                "size": 1,
+                                "type": "const",
+                                "value": 3
+                              },
+                              {
+                                "name": "len",
+                                "offset": false,
+                                "size": 1,
+                                "sizeof": "data",
+                                "type": "len"
+                              },
+                              {
+                                "name": "data",
+                                "size": 1,
+                                "type": "flags",
+                                "values": [
+                                  1,
+                                  2,
+                                  3,
+                                  4,
+                                  5,
+                                  6,
+                                  7,
+                                  8,
+                                  9,
+                                  10,
+                                  11,
+                                  12,
+                                  13,
+                                  14,
+                                  36,
+                                  40,
+                                  44,
+                                  48,
+                                  52,
+                                  56,
+                                  60,
+                                  64,
+                                  100,
+                                  104,
+                                  108,
+                                  112,
+                                  116,
+                                  120,
+                                  124,
+                                  128,
+                                  132,
+                                  136,
+                                  140,
+                                  149,
+                                  153,
+                                  157,
+                                  161,
+                                  165,
+                                  169,
+                                  171,
+                                  172,
+                                  173,
+                                  174,
+                                  175,
+                                  176,
+                                  177,
+                                  178,
+                                  179,
+                                  180,
+                                  181,
+                                  182,
+                                  183,
+                                  184,
+                                  185
+                                ]
+                              }
+                            ],
+                            "name": "dsss",
+                            "size": 3,
+                            "type": "struct",
+                            "type_name": "ieee80211_generic_ie_AIXCC_FUZZ_ieee80211_generic_ie_const_WLAN_EID_DS_PARAMS__int8___ieee80211_channel_int8__"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "id",
+                                "size": 1,
+                                "type": "const",
+                                "value": 4
+                              },
+                              {
+                                "name": "len",
+                                "offset": false,
+                                "size": 1,
+                                "sizeof": "data",
+                                "type": "len"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "count",
+                                    "size": 1,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "period",
+                                    "size": 1,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "max_duration",
+                                    "size": 2,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "dur_remaining",
+                                    "size": 2,
+                                    "type": "int"
+                                  }
+                                ],
+                                "name": "data",
+                                "size": 6,
+                                "type": "struct",
+                                "type_name": "ieee80211_ie_cf_payload_AIXCC_FUZZ_ieee80211_ie_cf_payload"
+                              }
+                            ],
+                            "name": "cf",
+                            "size": 8,
+                            "type": "struct",
+                            "type_name": "ieee80211_generic_ie_AIXCC_FUZZ_ieee80211_generic_ie_const_WLAN_EID_CF_PARAMS__int8___ieee80211_ie_cf_payload_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "id",
+                                "size": 1,
+                                "type": "const",
+                                "value": 5
+                              },
+                              {
+                                "name": "len",
+                                "offset": false,
+                                "size": 1,
+                                "sizeof": "data",
+                                "type": "len"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "dtim_count",
+                                    "size": 1,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "dtim_period",
+                                    "size": 1,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "bitmap_control",
+                                    "size": 1,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "partial_bitmap",
+                                    "size": -1,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "data",
+                                "type": "struct",
+                                "type_name": "ieee80211_ie_tim_payload_AIXCC_FUZZ_ieee80211_ie_tim_payload"
+                              }
+                            ],
+                            "name": "tim",
+                            "type": "struct",
+                            "type_name": "ieee80211_generic_ie_AIXCC_FUZZ_ieee80211_generic_ie_const_WLAN_EID_TIM__int8___ieee80211_ie_tim_payload_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "id",
+                                "size": 1,
+                                "type": "const",
+                                "value": 6
+                              },
+                              {
+                                "name": "len",
+                                "offset": false,
+                                "size": 1,
+                                "sizeof": "data",
+                                "type": "len"
+                              },
+                              {
+                                "name": "data",
+                                "size": 2,
+                                "type": "int"
+                              }
+                            ],
+                            "name": "ibss",
+                            "size": 4,
+                            "type": "struct",
+                            "type_name": "ieee80211_generic_ie_AIXCC_FUZZ_ieee80211_generic_ie_const_WLAN_EID_IBSS_PARAMS__int8___int16_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "id",
+                                "size": 1,
+                                "type": "const",
+                                "value": 16
+                              },
+                              {
+                                "name": "len",
+                                "offset": false,
+                                "size": 1,
+                                "sizeof": "data",
+                                "type": "len"
+                              },
+                              {
+                                "name": "data",
+                                "size": 1,
+                                "type": "int"
+                              }
+                            ],
+                            "name": "challenge",
+                            "size": 3,
+                            "type": "struct",
+                            "type_name": "ieee80211_generic_ie_AIXCC_FUZZ_ieee80211_generic_ie_const_WLAN_EID_CHALLENGE__int8___int8_1_253__"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "id",
+                                "size": 1,
+                                "type": "const",
+                                "value": 42
+                              },
+                              {
+                                "name": "len",
+                                "offset": false,
+                                "size": 1,
+                                "sizeof": "data",
+                                "type": "len"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "non_erp_present",
+                                    "size": 0,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "use_protection",
+                                    "size": 0,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "barker_preamble_mode",
+                                    "size": 0,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "reserved",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  }
+                                ],
+                                "name": "data",
+                                "size": 1,
+                                "type": "struct",
+                                "type_name": "ieee80211_ie_erp_payload_AIXCC_FUZZ_ieee80211_ie_erp_payload"
+                              }
+                            ],
+                            "name": "erp",
+                            "size": 3,
+                            "type": "struct",
+                            "type_name": "ieee80211_generic_ie_AIXCC_FUZZ_ieee80211_generic_ie_const_WLAN_EID_ERP_INFO__int8___ieee80211_ie_erp_payload_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "id",
+                                "size": 1,
+                                "type": "const",
+                                "value": 37
+                              },
+                              {
+                                "name": "len",
+                                "offset": false,
+                                "size": 1,
+                                "sizeof": "data",
+                                "type": "len"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "switch_mode",
+                                    "size": 1,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "new_channel",
+                                    "size": 1,
+                                    "type": "flags",
+                                    "values": [
+                                      1,
+                                      2,
+                                      3,
+                                      4,
+                                      5,
+                                      6,
+                                      7,
+                                      8,
+                                      9,
+                                      10,
+                                      11,
+                                      12,
+                                      13,
+                                      14,
+                                      36,
+                                      40,
+                                      44,
+                                      48,
+                                      52,
+                                      56,
+                                      60,
+                                      64,
+                                      100,
+                                      104,
+                                      108,
+                                      112,
+                                      116,
+                                      120,
+                                      124,
+                                      128,
+                                      132,
+                                      136,
+                                      140,
+                                      149,
+                                      153,
+                                      157,
+                                      161,
+                                      165,
+                                      169,
+                                      171,
+                                      172,
+                                      173,
+                                      174,
+                                      175,
+                                      176,
+                                      177,
+                                      178,
+                                      179,
+                                      180,
+                                      181,
+                                      182,
+                                      183,
+                                      184,
+                                      185
+                                    ]
+                                  },
+                                  {
+                                    "name": "switch_count",
+                                    "size": 1,
+                                    "type": "int"
+                                  }
+                                ],
+                                "name": "data",
+                                "size": 3,
+                                "type": "struct",
+                                "type_name": "ieee80211_ie_channel_switch_annce_payload_AIXCC_FUZZ_ieee80211_ie_channel_switch_annce_payload"
+                              }
+                            ],
+                            "name": "channel_switch",
+                            "size": 5,
+                            "type": "struct",
+                            "type_name": "ieee80211_generic_ie_AIXCC_FUZZ_ieee80211_generic_ie_const_WLAN_EID_CHANNEL_SWITCH__int8___ieee80211_ie_channel_switch_annce_payload_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "id",
+                                "size": 1,
+                                "type": "const",
+                                "value": 62
+                              },
+                              {
+                                "name": "len",
+                                "offset": false,
+                                "size": 1,
+                                "sizeof": "data",
+                                "type": "len"
+                              },
+                              {
+                                "name": "data",
+                                "size": 1,
+                                "type": "int"
+                              }
+                            ],
+                            "name": "sec_chan_ofs",
+                            "size": 3,
+                            "type": "struct",
+                            "type_name": "ieee80211_generic_ie_AIXCC_FUZZ_ieee80211_generic_ie_const_WLAN_EID_SECONDARY_CHANNEL_OFFSET__int8___int8_0_3__"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "id",
+                                "size": 1,
+                                "type": "const",
+                                "value": 38
+                              },
+                              {
+                                "name": "len",
+                                "offset": false,
+                                "size": 1,
+                                "sizeof": "data",
+                                "type": "len"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "token",
+                                    "size": 1,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "mode",
+                                    "size": 1,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "type",
+                                    "size": 1,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "req_details",
+                                    "size": -1,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "data",
+                                "type": "struct",
+                                "type_name": "ieee80211_ie_measure_req_payload_AIXCC_FUZZ_ieee80211_ie_measure_req_payload"
+                              }
+                            ],
+                            "name": "measure_req",
+                            "type": "struct",
+                            "type_name": "ieee80211_generic_ie_AIXCC_FUZZ_ieee80211_generic_ie_const_WLAN_EID_MEASURE_REQUEST__int8___ieee80211_ie_measure_req_payload_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "id",
+                                "size": 1,
+                                "type": "const",
+                                "value": 55
+                              },
+                              {
+                                "name": "len",
+                                "offset": false,
+                                "size": 1,
+                                "sizeof": "data",
+                                "type": "len"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "mic_control_reserved",
+                                    "size": 1,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "mic_element_count",
+                                    "offset": false,
+                                    "size": 1,
+                                    "sizeof": "params",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "mic",
+                                    "size": 16,
+                                    "type": "buffer"
+                                  },
+                                  {
+                                    "name": "a_nonce",
+                                    "size": 32,
+                                    "type": "buffer"
+                                  },
+                                  {
+                                    "name": "s_nonce",
+                                    "size": 32,
+                                    "type": "buffer"
+                                  },
+                                  {
+                                    "elem": {
+                                      "fields": [
+                                        {
+                                          "name": "id",
+                                          "size": 1,
+                                          "type": "int"
+                                        },
+                                        {
+                                          "name": "len",
+                                          "offset": false,
+                                          "size": 1,
+                                          "sizeof": "data",
+                                          "type": "len"
+                                        },
+                                        {
+                                          "name": "data",
+                                          "size": -1,
+                                          "type": "buffer"
+                                        }
+                                      ],
+                                      "type": "struct",
+                                      "type_name": "ieee80211_generic_ie_AIXCC_FUZZ_ieee80211_generic_ie_int8_1_4___array_int8__0_40__"
+                                    },
+                                    "name": "params",
+                                    "type": "array"
+                                  }
+                                ],
+                                "name": "data",
+                                "type": "struct",
+                                "type_name": "ieee80211_ie_fast_bss_trans_payload_AIXCC_FUZZ_ieee80211_ie_fast_bss_trans_payload"
+                              }
+                            ],
+                            "name": "fast_bss_trans",
+                            "type": "struct",
+                            "type_name": "ieee80211_generic_ie_AIXCC_FUZZ_ieee80211_generic_ie_const_WLAN_EID_FAST_BSS_TRANSITION__int8___ieee80211_ie_fast_bss_trans_payload_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "id",
+                                "size": 1,
+                                "type": "const",
+                                "value": 60
+                              },
+                              {
+                                "name": "len",
+                                "offset": false,
+                                "size": 1,
+                                "sizeof": "data",
+                                "type": "len"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "switch_mode",
+                                    "size": 1,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "new_class",
+                                    "size": 1,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "new_channel",
+                                    "size": 1,
+                                    "type": "flags",
+                                    "values": [
+                                      1,
+                                      2,
+                                      3,
+                                      4,
+                                      5,
+                                      6,
+                                      7,
+                                      8,
+                                      9,
+                                      10,
+                                      11,
+                                      12,
+                                      13,
+                                      14,
+                                      36,
+                                      40,
+                                      44,
+                                      48,
+                                      52,
+                                      56,
+                                      60,
+                                      64,
+                                      100,
+                                      104,
+                                      108,
+                                      112,
+                                      116,
+                                      120,
+                                      124,
+                                      128,
+                                      132,
+                                      136,
+                                      140,
+                                      149,
+                                      153,
+                                      157,
+                                      161,
+                                      165,
+                                      169,
+                                      171,
+                                      172,
+                                      173,
+                                      174,
+                                      175,
+                                      176,
+                                      177,
+                                      178,
+                                      179,
+                                      180,
+                                      181,
+                                      182,
+                                      183,
+                                      184,
+                                      185
+                                    ]
+                                  },
+                                  {
+                                    "name": "switch_count",
+                                    "size": 1,
+                                    "type": "int"
+                                  }
+                                ],
+                                "name": "data",
+                                "size": 4,
+                                "type": "struct",
+                                "type_name": "ieee80211_ie_ext_channel_switch_annce_payload_AIXCC_FUZZ_ieee80211_ie_ext_channel_switch_annce_payload"
+                              }
+                            ],
+                            "name": "ext_channel_switch",
+                            "size": 6,
+                            "type": "struct",
+                            "type_name": "ieee80211_generic_ie_AIXCC_FUZZ_ieee80211_generic_ie_const_WLAN_EID_EXT_CHANSWITCH_ANN__int8___ieee80211_ie_ext_channel_switch_annce_payload_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "id",
+                                "size": 1,
+                                "type": "const",
+                                "value": 45
+                              },
+                              {
+                                "name": "len",
+                                "offset": false,
+                                "size": 1,
+                                "sizeof": "data",
+                                "type": "len"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "cap_info",
+                                    "size": 2,
+                                    "type": "flags",
+                                    "values": [
+                                      1,
+                                      2,
+                                      2,
+                                      8,
+                                      12,
+                                      16,
+                                      32,
+                                      64,
+                                      128,
+                                      768,
+                                      1024,
+                                      2048,
+                                      4096,
+                                      8192,
+                                      16384,
+                                      32768
+                                    ]
+                                  },
+                                  {
+                                    "name": "a_mpdu_exponent",
+                                    "size": 0,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "a_mpdu_min_spacing",
+                                    "size": 0,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "a_mpdu_reserved",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "rx_bitmask_1",
+                                        "size": 8,
+                                        "type": "int"
+                                      },
+                                      {
+                                        "name": "rx_bitmask_2",
+                                        "size": 1,
+                                        "type": "int"
+                                      },
+                                      {
+                                        "name": "reserved",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 0
+                                      },
+                                      {
+                                        "name": "rx_highest_dr",
+                                        "size": 1,
+                                        "type": "int"
+                                      },
+                                      {
+                                        "name": "reserved_2",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 0
+                                      },
+                                      {
+                                        "name": "tx_set_defined",
+                                        "size": 0,
+                                        "type": "int"
+                                      },
+                                      {
+                                        "name": "tx_rx_not_eq",
+                                        "size": 0,
+                                        "type": "int"
+                                      },
+                                      {
+                                        "name": "max_spac_streams",
+                                        "size": 0,
+                                        "type": "int"
+                                      },
+                                      {
+                                        "name": "uneq_modulation",
+                                        "size": 0,
+                                        "type": "int"
+                                      },
+                                      {
+                                        "name": "reserved_3",
+                                        "size": 4,
+                                        "type": "const",
+                                        "value": 0
+                                      }
+                                    ],
+                                    "name": "mcs",
+                                    "size": 16,
+                                    "type": "struct",
+                                    "type_name": "ieee80211_mcs_info_AIXCC_FUZZ_ieee80211_mcs_info"
+                                  },
+                                  {
+                                    "name": "extended_ht_cap_info",
+                                    "size": 2,
+                                    "type": "flags",
+                                    "values": [
+                                      1,
+                                      1,
+                                      6,
+                                      8,
+                                      768,
+                                      1024,
+                                      2048
+                                    ]
+                                  },
+                                  {
+                                    "name": "tx_BF_cap_info",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "antenna_selection_info",
+                                    "size": 1,
+                                    "type": "int"
+                                  }
+                                ],
+                                "name": "data",
+                                "size": 26,
+                                "type": "struct",
+                                "type_name": "ieee80211_ht_cap_AIXCC_FUZZ_ieee80211_ht_cap"
+                              }
+                            ],
+                            "name": "ht",
+                            "size": 28,
+                            "type": "struct",
+                            "type_name": "ieee80211_generic_ie_AIXCC_FUZZ_ieee80211_generic_ie_const_WLAN_EID_HT_CAPABILITY__int8___ieee80211_ht_cap_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "id",
+                                "size": 1,
+                                "type": "const",
+                                "value": 101
+                              },
+                              {
+                                "name": "len",
+                                "offset": false,
+                                "size": 1,
+                                "sizeof": "data",
+                                "type": "len"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "candidates": [
+                                      {
+                                        "name": "initial",
+                                        "size": 6,
+                                        "type": "buffer",
+                                        "values": [
+                                          "PPPPPP"
+                                        ]
+                                      },
+                                      {
+                                        "candidates": [
+                                          {
+                                            "fields": [
+                                              {
+                                                "name": "byte0",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 8
+                                              },
+                                              {
+                                                "name": "byte1",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 2
+                                              },
+                                              {
+                                                "name": "byte2",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 17
+                                              },
+                                              {
+                                                "name": "byte3",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 0
+                                              },
+                                              {
+                                                "name": "byte4",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 0
+                                              },
+                                              {
+                                                "name": "byte5",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 0
+                                              }
+                                            ],
+                                            "name": "device_a",
+                                            "size": 6,
+                                            "type": "struct",
+                                            "type_name": "ieee80211_fixed_mac_addr_AIXCC_FUZZ_ieee80211_fixed_mac_addr_const_0x0__int8__"
+                                          },
+                                          {
+                                            "fields": [
+                                              {
+                                                "name": "byte0",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 8
+                                              },
+                                              {
+                                                "name": "byte1",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 2
+                                              },
+                                              {
+                                                "name": "byte2",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 17
+                                              },
+                                              {
+                                                "name": "byte3",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 0
+                                              },
+                                              {
+                                                "name": "byte4",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 0
+                                              },
+                                              {
+                                                "name": "byte5",
+                                                "size": 1,
+                                                "type": "const",
+                                                "value": 1
+                                              }
+                                            ],
+                                            "name": "device_b",
+                                            "size": 6,
+                                            "type": "struct",
+                                            "type_name": "ieee80211_fixed_mac_addr_AIXCC_FUZZ_ieee80211_fixed_mac_addr_const_0x1__int8__"
+                                          },
+                                          {
+                                            "name": "broadcast",
+                                            "size": 6,
+                                            "type": "buffer",
+                                            "values": [
+                                              "\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd"
+                                            ]
+                                          }
+                                        ],
+                                        "name": "from_mac",
+                                        "size": 6,
+                                        "type": "union",
+                                        "type_name": "ieee80211_mac_addr_AIXCC_FUZZ_ieee80211_mac_addr"
+                                      },
+                                      {
+                                        "name": "random",
+                                        "size": 6,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "bssid",
+                                    "size": 6,
+                                    "type": "union",
+                                    "type_name": "ieee80211_bssid_AIXCC_FUZZ_ieee80211_bssid"
+                                  },
+                                  {
+                                    "name": "initiator",
+                                    "size": 6,
+                                    "type": "union",
+                                    "type_name": "ieee80211_mac_addr_AIXCC_FUZZ_ieee80211_mac_addr"
+                                  },
+                                  {
+                                    "name": "responder",
+                                    "size": 6,
+                                    "type": "union",
+                                    "type_name": "ieee80211_mac_addr_AIXCC_FUZZ_ieee80211_mac_addr"
+                                  }
+                                ],
+                                "name": "data",
+                                "size": 18,
+                                "type": "struct",
+                                "type_name": "ieee80211_ie_link_id_payload_AIXCC_FUZZ_ieee80211_ie_link_id_payload"
+                              }
+                            ],
+                            "name": "link_id",
+                            "size": 20,
+                            "type": "struct",
+                            "type_name": "ieee80211_generic_ie_AIXCC_FUZZ_ieee80211_generic_ie_const_WLAN_EID_LINK_ID__int8___ieee80211_ie_link_id_payload_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "id",
+                                "size": 1,
+                                "type": "const",
+                                "value": 104
+                              },
+                              {
+                                "name": "len",
+                                "offset": false,
+                                "size": 1,
+                                "sizeof": "data",
+                                "type": "len"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "switch_time",
+                                    "size": 2,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "switch_timeout",
+                                    "size": 2,
+                                    "type": "int"
+                                  }
+                                ],
+                                "name": "data",
+                                "size": 4,
+                                "type": "struct",
+                                "type_name": "ieee80211_ie_channel_switch_timing_payload_AIXCC_FUZZ_ieee80211_ie_channel_switch_timing_payload"
+                              }
+                            ],
+                            "name": "chsw_timing",
+                            "size": 6,
+                            "type": "struct",
+                            "type_name": "ieee80211_generic_ie_AIXCC_FUZZ_ieee80211_generic_ie_const_WLAN_EID_CHAN_SWITCH_TIMING__int8___ieee80211_ie_channel_switch_timing_payload_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "id",
+                                "size": 1,
+                                "type": "const",
+                                "value": 118
+                              },
+                              {
+                                "name": "len",
+                                "offset": false,
+                                "size": 1,
+                                "sizeof": "data",
+                                "type": "len"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "mesh_ttl",
+                                    "size": 1,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "mesh_flags",
+                                    "size": 1,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "mesh_reason",
+                                    "size": 2,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "meash_pre_value",
+                                    "size": 2,
+                                    "type": "int"
+                                  }
+                                ],
+                                "name": "data",
+                                "size": 6,
+                                "type": "struct",
+                                "type_name": "ieee80211_ie_mesh_channel_switch_payload_AIXCC_FUZZ_ieee80211_ie_mesh_channel_switch_payload"
+                              }
+                            ],
+                            "name": "mesh_chsw",
+                            "size": 8,
+                            "type": "struct",
+                            "type_name": "ieee80211_generic_ie_AIXCC_FUZZ_ieee80211_generic_ie_const_WLAN_EID_CHAN_SWITCH_PARAM__int8___ieee80211_ie_mesh_channel_switch_payload_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "id",
+                                "size": 1,
+                                "type": "const",
+                                "value": 189
+                              },
+                              {
+                                "name": "len",
+                                "offset": false,
+                                "size": 1,
+                                "sizeof": "data",
+                                "type": "len"
+                              },
+                              {
+                                "name": "data",
+                                "size": 6,
+                                "type": "union",
+                                "type_name": "ieee80211_mac_addr_AIXCC_FUZZ_ieee80211_mac_addr"
+                              }
+                            ],
+                            "name": "gcr_ga",
+                            "size": 8,
+                            "type": "struct",
+                            "type_name": "ieee80211_generic_ie_AIXCC_FUZZ_ieee80211_generic_ie_const_WLAN_EID_GCR_GROUP_ADDR__int8___ieee80211_mac_addr_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "id",
+                                "size": 1,
+                                "type": "const",
+                                "value": 130
+                              },
+                              {
+                                "name": "len",
+                                "offset": false,
+                                "size": 1,
+                                "sizeof": "data",
+                                "type": "len"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "gate_anncement",
+                                        "size": 0,
+                                        "type": "int"
+                                      },
+                                      {
+                                        "name": "addr_mode",
+                                        "size": 0,
+                                        "type": "int"
+                                      },
+                                      {
+                                        "name": "proactive_prep",
+                                        "size": 0,
+                                        "type": "int"
+                                      },
+                                      {
+                                        "name": "reserved",
+                                        "size": 0,
+                                        "type": "const",
+                                        "value": 0
+                                      },
+                                      {
+                                        "name": "ae",
+                                        "size": 0,
+                                        "type": "int"
+                                      },
+                                      {
+                                        "name": "reserved_2",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 0
+                                      }
+                                    ],
+                                    "name": "flags",
+                                    "size": 1,
+                                    "type": "struct",
+                                    "type_name": "ieee80211_preq_flags_AIXCC_FUZZ_ieee80211_preq_flags"
+                                  },
+                                  {
+                                    "name": "hop_count",
+                                    "size": 1,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "ttl",
+                                    "size": 1,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "discovery_id",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "originator",
+                                    "size": 6,
+                                    "type": "union",
+                                    "type_name": "ieee80211_mac_addr_AIXCC_FUZZ_ieee80211_mac_addr"
+                                  },
+                                  {
+                                    "name": "originator_sn",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "candidates": [
+                                      {
+                                        "name": "value",
+                                        "size": 6,
+                                        "type": "union",
+                                        "type_name": "ieee80211_mac_addr_AIXCC_FUZZ_ieee80211_mac_addr"
+                                      },
+                                      {
+                                        "name": "void",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "originator_ext",
+                                    "type": "union",
+                                    "type_name": "_ieee80211_ie_preq_payload_originator_ext_wrapper_AIXCC_FUZZ__ieee80211_ie_preq_payload_originator_ext_wrapper"
+                                  },
+                                  {
+                                    "name": "lifetime",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "metric",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "target_count",
+                                    "offset": false,
+                                    "size": 1,
+                                    "sizeof": "targets",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "elem": {
+                                      "fields": [
+                                        {
+                                          "fields": [
+                                            {
+                                              "name": "target_only",
+                                              "size": 0,
+                                              "type": "int"
+                                            },
+                                            {
+                                              "name": "reserved",
+                                              "size": 0,
+                                              "type": "const",
+                                              "value": 0
+                                            },
+                                            {
+                                              "name": "usn",
+                                              "size": 0,
+                                              "type": "int"
+                                            },
+                                            {
+                                              "name": "reserved2",
+                                              "size": 1,
+                                              "type": "const",
+                                              "value": 0
+                                            }
+                                          ],
+                                          "name": "flags",
+                                          "size": 1,
+                                          "type": "struct",
+                                          "type_name": "ieee80211_preq_target_flags_AIXCC_FUZZ_ieee80211_preq_target_flags"
+                                        },
+                                        {
+                                          "name": "target_addr",
+                                          "size": 6,
+                                          "type": "union",
+                                          "type_name": "ieee80211_mac_addr_AIXCC_FUZZ_ieee80211_mac_addr"
+                                        },
+                                        {
+                                          "name": "target_sn",
+                                          "size": 4,
+                                          "type": "int"
+                                        }
+                                      ],
+                                      "size": 11,
+                                      "type": "struct",
+                                      "type_name": "ieee80211_preq_target_AIXCC_FUZZ_ieee80211_preq_target"
+                                    },
+                                    "name": "targets",
+                                    "type": "array"
+                                  }
+                                ],
+                                "name": "data",
+                                "type": "struct",
+                                "type_name": "ieee80211_ie_preq_payload_AIXCC_FUZZ_ieee80211_ie_preq_payload"
+                              }
+                            ],
+                            "name": "preq",
+                            "type": "struct",
+                            "type_name": "ieee80211_generic_ie_AIXCC_FUZZ_ieee80211_generic_ie_const_WLAN_EID_PREQ__int8___ieee80211_ie_preq_payload_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "id",
+                                "size": 1,
+                                "type": "const",
+                                "value": 131
+                              },
+                              {
+                                "name": "len",
+                                "offset": false,
+                                "size": 1,
+                                "sizeof": "data",
+                                "type": "len"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "reserved",
+                                        "size": 0,
+                                        "type": "const",
+                                        "value": 0
+                                      },
+                                      {
+                                        "name": "ae",
+                                        "size": 0,
+                                        "type": "int"
+                                      },
+                                      {
+                                        "name": "reserved2",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 0
+                                      }
+                                    ],
+                                    "name": "flags",
+                                    "size": 1,
+                                    "type": "struct",
+                                    "type_name": "ieee80211_ae_flags_AIXCC_FUZZ_ieee80211_ae_flags"
+                                  },
+                                  {
+                                    "name": "hop_count",
+                                    "size": 1,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "ttl",
+                                    "size": 1,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "target_addr",
+                                    "size": 6,
+                                    "type": "union",
+                                    "type_name": "ieee80211_mac_addr_AIXCC_FUZZ_ieee80211_mac_addr"
+                                  },
+                                  {
+                                    "name": "target_sn",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "candidates": [
+                                      {
+                                        "name": "value",
+                                        "size": 6,
+                                        "type": "union",
+                                        "type_name": "ieee80211_mac_addr_AIXCC_FUZZ_ieee80211_mac_addr"
+                                      },
+                                      {
+                                        "name": "void",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "target_ext",
+                                    "type": "union",
+                                    "type_name": "_ieee80211_ie_prep_payload_target_ext_wrapper_AIXCC_FUZZ__ieee80211_ie_prep_payload_target_ext_wrapper"
+                                  },
+                                  {
+                                    "name": "lifetime",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "metric",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "originator",
+                                    "size": 6,
+                                    "type": "union",
+                                    "type_name": "ieee80211_mac_addr_AIXCC_FUZZ_ieee80211_mac_addr"
+                                  },
+                                  {
+                                    "name": "originator_sn",
+                                    "size": 4,
+                                    "type": "int"
+                                  }
+                                ],
+                                "name": "data",
+                                "type": "struct",
+                                "type_name": "ieee80211_ie_prep_payload_AIXCC_FUZZ_ieee80211_ie_prep_payload"
+                              }
+                            ],
+                            "name": "prep",
+                            "type": "struct",
+                            "type_name": "ieee80211_generic_ie_AIXCC_FUZZ_ieee80211_generic_ie_const_WLAN_EID_PREP__int8___ieee80211_ie_prep_payload_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "id",
+                                "size": 1,
+                                "type": "const",
+                                "value": 132
+                              },
+                              {
+                                "name": "len",
+                                "offset": false,
+                                "size": 1,
+                                "sizeof": "data",
+                                "type": "len"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "ttl",
+                                    "size": 1,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "dest_count",
+                                    "offset": false,
+                                    "size": 1,
+                                    "sizeof": "dest_list",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "elem": {
+                                      "fields": [
+                                        {
+                                          "name": "flags",
+                                          "size": 1,
+                                          "type": "struct",
+                                          "type_name": "ieee80211_ae_flags_AIXCC_FUZZ_ieee80211_ae_flags"
+                                        },
+                                        {
+                                          "name": "dest_addr",
+                                          "size": 6,
+                                          "type": "union",
+                                          "type_name": "ieee80211_mac_addr_AIXCC_FUZZ_ieee80211_mac_addr"
+                                        },
+                                        {
+                                          "name": "dest_sn",
+                                          "size": 4,
+                                          "type": "int"
+                                        },
+                                        {
+                                          "candidates": [
+                                            {
+                                              "name": "value",
+                                              "size": 6,
+                                              "type": "union",
+                                              "type_name": "ieee80211_mac_addr_AIXCC_FUZZ_ieee80211_mac_addr"
+                                            },
+                                            {
+                                              "name": "void",
+                                              "size": 0,
+                                              "type": "buffer"
+                                            }
+                                          ],
+                                          "name": "dest_ext",
+                                          "type": "union",
+                                          "type_name": "_ieee80211_ie_perr_dest_dest_ext_wrapper_AIXCC_FUZZ__ieee80211_ie_perr_dest_dest_ext_wrapper"
+                                        },
+                                        {
+                                          "name": "reason",
+                                          "size": 2,
+                                          "type": "int"
+                                        }
+                                      ],
+                                      "type": "struct",
+                                      "type_name": "ieee80211_ie_perr_dest_AIXCC_FUZZ_ieee80211_ie_perr_dest"
+                                    },
+                                    "name": "dest_list",
+                                    "type": "array"
+                                  }
+                                ],
+                                "name": "data",
+                                "type": "struct",
+                                "type_name": "ieee80211_ie_perr_payload_AIXCC_FUZZ_ieee80211_ie_perr_payload"
+                              }
+                            ],
+                            "name": "perr",
+                            "type": "struct",
+                            "type_name": "ieee80211_generic_ie_AIXCC_FUZZ_ieee80211_generic_ie_const_WLAN_EID_PERR__int8___ieee80211_ie_perr_payload_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "id",
+                                "size": 1,
+                                "type": "const",
+                                "value": 126
+                              },
+                              {
+                                "name": "len",
+                                "offset": false,
+                                "size": 1,
+                                "sizeof": "data",
+                                "type": "len"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "fields": [
+                                      {
+                                        "name": "gate_annce",
+                                        "size": 0,
+                                        "type": "int"
+                                      },
+                                      {
+                                        "name": "reserved",
+                                        "size": 1,
+                                        "type": "int"
+                                      }
+                                    ],
+                                    "name": "flags",
+                                    "size": 1,
+                                    "type": "struct",
+                                    "type_name": "ieee80211_rann_flags_AIXCC_FUZZ_ieee80211_rann_flags"
+                                  },
+                                  {
+                                    "name": "hop_count",
+                                    "size": 1,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "ttl",
+                                    "size": 1,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "root_sta",
+                                    "size": 6,
+                                    "type": "union",
+                                    "type_name": "ieee80211_mac_addr_AIXCC_FUZZ_ieee80211_mac_addr"
+                                  },
+                                  {
+                                    "name": "hwmp_seqno",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "interval",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "metric",
+                                    "size": 4,
+                                    "type": "int"
+                                  }
+                                ],
+                                "name": "data",
+                                "size": 21,
+                                "type": "struct",
+                                "type_name": "ieee80211_ie_rann_payload_AIXCC_FUZZ_ieee80211_ie_rann_payload"
+                              }
+                            ],
+                            "name": "rann",
+                            "size": 23,
+                            "type": "struct",
+                            "type_name": "ieee80211_generic_ie_AIXCC_FUZZ_ieee80211_generic_ie_const_WLAN_EID_RANN__int8___ieee80211_ie_rann_payload_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "id",
+                                "size": 1,
+                                "type": "const",
+                                "value": 114
+                              },
+                              {
+                                "name": "len",
+                                "offset": false,
+                                "size": 1,
+                                "sizeof": "data",
+                                "type": "len"
+                              },
+                              {
+                                "candidates": [
+                                  {
+                                    "name": "default",
+                                    "size": 6,
+                                    "type": "buffer",
+                                    "values": [
+                                      "\u0003\u0003\u0003\u0003\u0003\u0003"
+                                    ]
+                                  }
+                                ],
+                                "name": "data",
+                                "type": "union",
+                                "type_name": "ieee80211_mesh_id_AIXCC_FUZZ_ieee80211_mesh_id"
+                              }
+                            ],
+                            "name": "mesh_id",
+                            "type": "struct",
+                            "type_name": "ieee80211_generic_ie_AIXCC_FUZZ_ieee80211_generic_ie_const_WLAN_EID_MESH_ID__int8___ieee80211_mesh_id_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "id",
+                                "size": 1,
+                                "type": "const",
+                                "value": 113
+                              },
+                              {
+                                "name": "len",
+                                "offset": false,
+                                "size": 1,
+                                "sizeof": "data",
+                                "type": "len"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "psel_proto",
+                                    "size": 1,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "psel_metric",
+                                    "size": 1,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "cmode_id",
+                                    "size": 1,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "syncm_id",
+                                    "size": 1,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "auth_proto",
+                                    "size": 1,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "mesh_info",
+                                    "size": 1,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "mesh_cap",
+                                    "size": 1,
+                                    "type": "flags"
+                                  }
+                                ],
+                                "name": "data",
+                                "size": 7,
+                                "type": "struct",
+                                "type_name": "ieee80211_ie_mesh_config_payload_AIXCC_FUZZ_ieee80211_ie_mesh_config_payload"
+                              }
+                            ],
+                            "name": "mesh_config",
+                            "size": 9,
+                            "type": "struct",
+                            "type_name": "ieee80211_generic_ie_AIXCC_FUZZ_ieee80211_generic_ie_const_WLAN_EID_MESH_CONFIG__int8___ieee80211_ie_mesh_config_payload_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "id",
+                                "size": 1,
+                                "type": "const",
+                                "value": 117
+                              },
+                              {
+                                "name": "len",
+                                "offset": false,
+                                "size": 1,
+                                "sizeof": "data",
+                                "type": "len"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "proto_id",
+                                    "size": 2,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "local_link_id",
+                                    "size": 2,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "candidates": [
+                                      {
+                                        "name": "val",
+                                        "size": 2,
+                                        "type": "int"
+                                      },
+                                      {
+                                        "name": "void",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "peer_link_id",
+                                    "type": "union",
+                                    "type_name": "optional_AIXCC_FUZZ_optional_int16_"
+                                  },
+                                  {
+                                    "candidates": [
+                                      {
+                                        "name": "val",
+                                        "size": 2,
+                                        "type": "int"
+                                      },
+                                      {
+                                        "name": "void",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "reason_code",
+                                    "type": "union",
+                                    "type_name": "optional_AIXCC_FUZZ_optional_ieee80211_reason_code_int16__"
+                                  },
+                                  {
+                                    "candidates": [
+                                      {
+                                        "name": "val",
+                                        "size": 16,
+                                        "type": "buffer"
+                                      },
+                                      {
+                                        "name": "void",
+                                        "size": 0,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "pmk",
+                                    "type": "union",
+                                    "type_name": "optional_AIXCC_FUZZ_optional_array_int8__16__"
+                                  }
+                                ],
+                                "name": "data",
+                                "type": "struct",
+                                "type_name": "ieee80211_ie_peering_mgmt_payload_AIXCC_FUZZ_ieee80211_ie_peering_mgmt_payload"
+                              }
+                            ],
+                            "name": "peer_mgmt",
+                            "type": "struct",
+                            "type_name": "ieee80211_generic_ie_AIXCC_FUZZ_ieee80211_generic_ie_const_WLAN_EID_PEER_MGMT__int8___ieee80211_ie_peering_mgmt_payload_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "id",
+                                "size": 1,
+                                "type": "const",
+                                "value": 140
+                              },
+                              {
+                                "name": "len",
+                                "offset": false,
+                                "size": 1,
+                                "sizeof": "data",
+                                "type": "len"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "key_id",
+                                    "size": 2,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "ipn",
+                                    "size": 6,
+                                    "type": "buffer"
+                                  },
+                                  {
+                                    "candidates": [
+                                      {
+                                        "name": "short",
+                                        "size": 8,
+                                        "type": "buffer"
+                                      },
+                                      {
+                                        "name": "long",
+                                        "size": 16,
+                                        "type": "buffer"
+                                      }
+                                    ],
+                                    "name": "mic",
+                                    "type": "union",
+                                    "type_name": "ieee80211_ie_mic_code_AIXCC_FUZZ_ieee80211_ie_mic_code"
+                                  }
+                                ],
+                                "name": "data",
+                                "type": "struct",
+                                "type_name": "ieee80211_ie_mic_payload_AIXCC_FUZZ_ieee80211_ie_mic_payload"
+                              }
+                            ],
+                            "name": "mic",
+                            "type": "struct",
+                            "type_name": "ieee80211_generic_ie_AIXCC_FUZZ_ieee80211_generic_ie_const_WLAN_EID_MIC__int8___ieee80211_ie_mic_payload_"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "id",
+                                "size": 1,
+                                "type": "const",
+                                "value": 221
+                              },
+                              {
+                                "name": "len",
+                                "offset": false,
+                                "size": 1,
+                                "sizeof": "data",
+                                "type": "len"
+                              },
+                              {
+                                "name": "data",
+                                "size": -1,
+                                "type": "buffer"
+                              }
+                            ],
+                            "name": "random_vendor",
+                            "type": "struct",
+                            "type_name": "ieee80211_generic_ie_AIXCC_FUZZ_ieee80211_generic_ie_const_WLAN_EID_VENDOR_SPECIFIC__int8___array_int8__6_255__"
+                          },
+                          {
+                            "fields": [
+                              {
+                                "name": "id",
+                                "size": 1,
+                                "type": "int"
+                              },
+                              {
+                                "name": "len",
+                                "offset": false,
+                                "size": 1,
+                                "sizeof": "data",
+                                "type": "len"
+                              },
+                              {
+                                "name": "data",
+                                "size": -1,
+                                "type": "buffer"
+                              }
+                            ],
+                            "name": "random",
+                            "type": "struct",
+                            "type_name": "ieee80211_generic_ie_AIXCC_FUZZ_ieee80211_generic_ie_int8__array_int8__0_253__"
+                          }
+                        ],
+                        "type": "union",
+                        "type_name": "ieee80211_ie_AIXCC_FUZZ_ieee80211_ie"
+                      },
+                      "name": "payload",
+                      "type": "array"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "NL80211_ATTR_IE",
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_NL80211_ATTR_IE__int16___array_ieee80211_ie__"
+                }
+              ],
+              "type": "union",
+              "type_name": "nl80211_policy_upd_connect_params_AIXCC_FUZZ_nl80211_policy_upd_connect_params"
+            },
+            "name": "attrs",
+            "type": "array"
+          }
+        ],
+        "type": "struct",
+        "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_nl80211_family_id__msg_nl80211_payload_NL80211_CMD_UPDATE_CONNECT_PARAMS__nl80211_wdev_payload___nl80211_policy_upd_connect_params_"
+      },
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    },
+    {
+      "name": "f",
+      "size": 8,
+      "type": "flags"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "nl_family",
+            "size": 2,
+            "type": "const",
+            "value": 16
+          },
+          {
+            "name": "nl_pad",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "nl_pid",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "nl_groups",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              64,
+              128,
+              256,
+              512,
+              1024,
+              2048,
+              4096,
+              8192,
+              16384,
+              32768,
+              65536,
+              131072,
+              262144,
+              524288,
+              1048576,
+              2097152,
+              4194304,
+              8388608,
+              16777216,
+              33554432,
+              67108864,
+              134217728,
+              268435456,
+              536870912,
+              1073741824,
+              2147483648
+            ]
+          }
+        ],
+        "size": 12,
+        "type": "struct",
+        "type_name": "sockaddr_nl_t_AIXCC_FUZZ_sockaddr_nl_t_AF_NETLINK__const_0__int32___flags_netlink_group_bitmap__int32__"
+      },
+      "name": "addr",
+      "type": "ptr"
+    },
+    {
+      "name": "addrlen",
+      "offset": false,
+      "size": 8,
+      "sizeof": "addr",
+      "type": "len"
+    }
+  ],
+  "name": "sendto$NL80211_CMD_UPDATE_CONNECT_PARAMS"
+}

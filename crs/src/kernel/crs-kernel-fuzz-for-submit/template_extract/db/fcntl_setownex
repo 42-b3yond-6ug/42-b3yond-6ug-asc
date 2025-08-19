@@ -1,0 +1,46 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 15
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "type",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "name": "pid",
+            "resource_ctors": [],
+            "resource_type_name": "pid",
+            "size": 4,
+            "type": "resource"
+          }
+        ],
+        "size": 8,
+        "type": "struct",
+        "type_name": "f_owner_ex_AIXCC_FUZZ_f_owner_ex"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "fcntl$setownex"
+}

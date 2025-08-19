@@ -1,0 +1,84 @@
+{
+  "args": [
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 24
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "elem": {
+              "size": -1,
+              "type": "buffer"
+            },
+            "name": "in_batch",
+            "type": "ptr"
+          },
+          {
+            "elem": {
+              "size": -1,
+              "type": "buffer"
+            },
+            "name": "out_batch",
+            "type": "ptr"
+          },
+          {
+            "elem": {
+              "size": -1,
+              "type": "buffer"
+            },
+            "name": "key",
+            "type": "ptr"
+          },
+          {
+            "elem": {
+              "size": -1,
+              "type": "buffer"
+            },
+            "name": "val",
+            "type": "ptr"
+          },
+          {
+            "name": "count",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "map_fd",
+            "resource_ctors": [],
+            "resource_type_name": "fd_bpf_map",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "elem_flags",
+            "size": 8,
+            "type": "flags"
+          },
+          {
+            "name": "flags",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 56,
+        "type": "struct",
+        "type_name": "bpf_map_batch_arg_AIXCC_FUZZ_bpf_map_batch_arg"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "arg",
+      "type": "len"
+    }
+  ],
+  "name": "bpf$MAP_LOOKUP_BATCH"
+}

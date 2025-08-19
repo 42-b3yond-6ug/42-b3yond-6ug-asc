@@ -1,0 +1,47 @@
+{
+  "args": [
+    {
+      "name": "epfd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_epoll",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "op",
+      "size": 8,
+      "type": "const",
+      "value": 3
+    },
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "ev",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "data",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 12,
+        "type": "struct",
+        "type_name": "epoll_event_AIXCC_FUZZ_epoll_event"
+      },
+      "name": "ev",
+      "type": "ptr"
+    }
+  ],
+  "name": "epoll_ctl$EPOLL_CTL_MOD"
+}

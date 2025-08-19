@@ -1,0 +1,200 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/uverbs0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uverbs0"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/uverbs0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uverbs0"
+        }
+      ],
+      "resource_type_name": "fd_rdma",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "command",
+            "size": 4,
+            "type": "const",
+            "value": 2147483666
+          },
+          {
+            "name": "in_words",
+            "size": 2,
+            "type": "const",
+            "value": 4
+          },
+          {
+            "name": "out_words",
+            "size": 2,
+            "type": "const",
+            "value": 2
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "cq_handle",
+                  "resource_ctors": [],
+                  "resource_type_name": "cq_handle",
+                  "size": 4,
+                  "type": "resource"
+                },
+                {
+                  "name": "cqe",
+                  "size": 4,
+                  "type": "int"
+                }
+              ],
+              "size": 8,
+              "type": "struct",
+              "type_name": "create_cq_resp_AIXCC_FUZZ_create_cq_resp"
+            },
+            "name": "response",
+            "type": "ptr"
+          },
+          {
+            "name": "provider_in_words",
+            "size": 2,
+            "type": "const",
+            "value": 5
+          },
+          {
+            "name": "provider_out_words",
+            "size": 2,
+            "type": "const",
+            "value": 1
+          },
+          {
+            "name": "reserved0",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "user_handle",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "cqe",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "comp_vector",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "comp_channel",
+            "size": 4,
+            "type": "const",
+            "value": 4294967295
+          },
+          {
+            "name": "comp_mask",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1
+            ]
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "reserved1",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 56,
+        "type": "struct",
+        "type_name": "create_cq_ex_cmd_AIXCC_FUZZ_create_cq_ex_cmd"
+      },
+      "name": "buf",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    }
+  ],
+  "name": "write$CREATE_CQ_EX"
+}

@@ -1,0 +1,116 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 16,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/snd/hwC#D#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$sndhw"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 16,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/snd/hwC#D#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$sndhw"
+                }
+            ],
+            "resource_type_name": "fd_snd_hw",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 2151696386
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "version",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "id",
+                        "size": 32,
+                        "type": "buffer"
+                    },
+                    {
+                        "name": "num_dsps",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "dsp_loaded",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "chip_ready",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "reserved",
+                        "size": 16,
+                        "type": "buffer"
+                    }
+                ],
+                "size": 64,
+                "type": "struct",
+                "type_name": "snd_hwdep_dsp_status_AIXCC_FUZZ_snd_hwdep_dsp_status"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$SNDRV_HWDEP_IOCTL_DSP_STATUS"
+}

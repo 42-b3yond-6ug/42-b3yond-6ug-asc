@@ -1,0 +1,124 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 16,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/snd/hwC#D#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$sndhw"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 16,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/snd/hwC#D#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$sndhw"
+                }
+            ],
+            "resource_type_name": "fd_snd_hw",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "length",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "version",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "seqnum",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "category",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "command",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "status",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "elem": {
+                            "size": 4,
+                            "type": "int"
+                        },
+                        "name": "params",
+                        "type": "array"
+                    }
+                ],
+                "type": "struct",
+                "type_name": "snd_efw_transaction_AIXCC_FUZZ_snd_efw_transaction"
+            },
+            "name": "buffer",
+            "type": "ptr"
+        },
+        {
+            "name": "count",
+            "offset": false,
+            "size": 8,
+            "sizeof": "buffer",
+            "type": "len"
+        }
+    ],
+    "name": "write$sndhw_fireworks"
+}

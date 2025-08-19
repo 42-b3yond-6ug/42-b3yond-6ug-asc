@@ -1,0 +1,66 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "wfd9p",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "size",
+            "offset": false,
+            "size": 4,
+            "sizeof": "parent",
+            "type": "len"
+          },
+          {
+            "name": "type",
+            "size": 1,
+            "type": "const",
+            "value": 7
+          },
+          {
+            "name": "tag",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "fields": [
+              {
+                "name": "ename_len",
+                "offset": false,
+                "size": 2,
+                "sizeof": "ename",
+                "type": "len"
+              },
+              {
+                "name": "ename",
+                "size": -1,
+                "type": "buffer"
+              }
+            ],
+            "name": "payload",
+            "type": "struct",
+            "type_name": "p9_rerror_AIXCC_FUZZ_p9_rerror"
+          }
+        ],
+        "type": "struct",
+        "type_name": "p9_msg_AIXCC_FUZZ_p9_msg_P9_RLERROR__p9_rerror_"
+      },
+      "name": "data",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "data",
+      "type": "len"
+    }
+  ],
+  "name": "write$P9_RLERROR"
+}

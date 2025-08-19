@@ -1,0 +1,17 @@
+{
+  "args": [
+    {
+      "name": "option",
+      "size": 8,
+      "type": "const",
+      "value": 59
+    },
+    {
+      "name": "mode",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    }
+  ],
+  "name": "prctl$PR_SET_SYSCALL_USER_DISPATCH_OFF"
+}

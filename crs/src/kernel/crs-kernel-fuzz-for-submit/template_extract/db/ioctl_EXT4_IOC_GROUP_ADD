@@ -1,0 +1,71 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1076389384
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "group",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "block_bitmap",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "inode_bitmap",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "inode_table",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "blocks_count",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "reserved_blocks",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "unused",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 40,
+        "type": "struct",
+        "type_name": "ext4_new_group_input_AIXCC_FUZZ_ext4_new_group_input"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$EXT4_IOC_GROUP_ADD"
+}

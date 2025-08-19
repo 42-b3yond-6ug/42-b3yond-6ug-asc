@@ -1,0 +1,90 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 14,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/qrtr-tun\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "flags"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$qrtrtun"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 14,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/qrtr-tun\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "flags"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$qrtrtun"
+                }
+            ],
+            "resource_type_name": "fd_qrtr_tun",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "elem": {
+                "size": -1,
+                "type": "buffer"
+            },
+            "name": "data",
+            "type": "ptr"
+        },
+        {
+            "name": "len",
+            "offset": false,
+            "size": 8,
+            "sizeof": "data",
+            "type": "len"
+        }
+    ],
+    "name": "write$qrtrtun"
+}

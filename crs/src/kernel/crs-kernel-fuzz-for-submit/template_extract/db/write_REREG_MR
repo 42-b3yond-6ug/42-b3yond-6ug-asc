@@ -1,0 +1,200 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/uverbs0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uverbs0"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/uverbs0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uverbs0"
+        }
+      ],
+      "resource_type_name": "fd_rdma",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "command",
+            "size": 4,
+            "type": "const",
+            "value": 11
+          },
+          {
+            "name": "in_words",
+            "size": 2,
+            "type": "const",
+            "value": 14
+          },
+          {
+            "name": "out_words",
+            "size": 2,
+            "type": "const",
+            "value": 2
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "lkey",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "rkey",
+                  "resource_ctors": [],
+                  "resource_type_name": "mr_rkey",
+                  "size": 4,
+                  "type": "resource"
+                }
+              ],
+              "size": 8,
+              "type": "struct",
+              "type_name": "rereg_mr_resp_AIXCC_FUZZ_rereg_mr_resp"
+            },
+            "name": "response",
+            "type": "ptr"
+          },
+          {
+            "name": "mr_handle",
+            "resource_ctors": [],
+            "resource_type_name": "mr_handle",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              1,
+              2,
+              4,
+              7
+            ]
+          },
+          {
+            "elem": {
+              "size": 8,
+              "type": "int"
+            },
+            "name": "start",
+            "type": "ptr"
+          },
+          {
+            "name": "length",
+            "offset": false,
+            "size": 8,
+            "sizeof": "start",
+            "type": "len"
+          },
+          {
+            "elem": {
+              "size": 8,
+              "type": "int"
+            },
+            "name": "hca_va",
+            "type": "ptr"
+          },
+          {
+            "name": "pd_handle",
+            "resource_ctors": [],
+            "resource_type_name": "pd_handle",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "access_flags",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "elem": {
+              "size": 8,
+              "type": "int"
+            },
+            "name": "driver_data",
+            "type": "array"
+          }
+        ],
+        "type": "struct",
+        "type_name": "rereg_mr_cmd_AIXCC_FUZZ_rereg_mr_cmd"
+      },
+      "name": "buf",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    }
+  ],
+  "name": "write$REREG_MR"
+}

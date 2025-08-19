@@ -1,0 +1,23 @@
+{
+  "args": [
+    {
+      "name": "domain",
+      "size": 8,
+      "type": "const",
+      "value": 43
+    },
+    {
+      "name": "type",
+      "size": 8,
+      "type": "const",
+      "value": 1
+    },
+    {
+      "name": "proto",
+      "size": 4,
+      "type": "const",
+      "value": 0
+    }
+  ],
+  "name": "socket$inet_smc"
+}

@@ -1,0 +1,57 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3223385353
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "dst_fd",
+            "resource_ctors": [],
+            "resource_type_name": "fd",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "pos_in",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "pos_out",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "len",
+            "size": 8,
+            "type": "int"
+          }
+        ],
+        "size": 32,
+        "type": "struct",
+        "type_name": "f2fs_move_range_AIXCC_FUZZ_f2fs_move_range"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$F2FS_IOC_MOVE_RANGE"
+}

@@ -1,0 +1,253 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 25,
+                "type": "buffer",
+                "values": [
+                  "/sys/fs/smackfs/ipv6host\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$smackfs_ipv6host"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 25,
+                "type": "buffer",
+                "values": [
+                  "/sys/fs/smackfs/ipv6host\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$smackfs_ipv6host"
+        }
+      ],
+      "resource_type_name": "fd_smackfs_ipv6host",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "candidates": [
+          {
+            "fields": [
+              {
+                "fields": [
+                  {
+                    "name": "d1",
+                    "size": 18,
+                    "type": "int"
+                  },
+                  {
+                    "name": "sp1",
+                    "size": 1,
+                    "type": "const",
+                    "value": 58
+                  },
+                  {
+                    "name": "d2",
+                    "size": 18,
+                    "type": "int"
+                  },
+                  {
+                    "name": "sp2",
+                    "size": 1,
+                    "type": "const",
+                    "value": 58
+                  },
+                  {
+                    "name": "d3",
+                    "size": 18,
+                    "type": "int"
+                  },
+                  {
+                    "name": "sp3",
+                    "size": 1,
+                    "type": "const",
+                    "value": 58
+                  },
+                  {
+                    "name": "d4",
+                    "size": 18,
+                    "type": "int"
+                  },
+                  {
+                    "name": "sp4",
+                    "size": 1,
+                    "type": "const",
+                    "value": 58
+                  },
+                  {
+                    "name": "d5",
+                    "size": 18,
+                    "type": "int"
+                  },
+                  {
+                    "name": "sp5",
+                    "size": 1,
+                    "type": "const",
+                    "value": 58
+                  },
+                  {
+                    "name": "d6",
+                    "size": 18,
+                    "type": "int"
+                  },
+                  {
+                    "name": "sp6",
+                    "size": 1,
+                    "type": "const",
+                    "value": 58
+                  },
+                  {
+                    "name": "d7",
+                    "size": 18,
+                    "type": "int"
+                  },
+                  {
+                    "name": "sp7",
+                    "size": 1,
+                    "type": "const",
+                    "value": 58
+                  },
+                  {
+                    "name": "d8",
+                    "size": 18,
+                    "type": "int"
+                  }
+                ],
+                "name": "ipv6",
+                "size": 151,
+                "type": "struct",
+                "type_name": "smack_ipv6_AIXCC_FUZZ_smack_ipv6"
+              },
+              {
+                "name": "sp",
+                "size": 1,
+                "type": "const",
+                "value": 32
+              },
+              {
+                "name": "label",
+                "size": -1,
+                "type": "buffer"
+              },
+              {
+                "name": "z",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "l1",
+            "type": "struct",
+            "type_name": "smack_ipv6host_wo_mask_AIXCC_FUZZ_smack_ipv6host_wo_mask"
+          },
+          {
+            "fields": [
+              {
+                "name": "ipv6",
+                "size": 151,
+                "type": "struct",
+                "type_name": "smack_ipv6_AIXCC_FUZZ_smack_ipv6"
+              },
+              {
+                "name": "bs",
+                "size": 1,
+                "type": "const",
+                "value": 47
+              },
+              {
+                "name": "mask",
+                "size": 20,
+                "type": "int"
+              },
+              {
+                "name": "sp",
+                "size": 1,
+                "type": "const",
+                "value": 32
+              },
+              {
+                "name": "label",
+                "size": -1,
+                "type": "buffer"
+              },
+              {
+                "name": "z",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "l2",
+            "type": "struct",
+            "type_name": "smack_ipv6host_w_mask_AIXCC_FUZZ_smack_ipv6host_w_mask"
+          }
+        ],
+        "type": "union",
+        "type_name": "smack_ipv6host_AIXCC_FUZZ_smack_ipv6host"
+      },
+      "name": "buf",
+      "type": "ptr"
+    },
+    {
+      "name": "count",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    }
+  ],
+  "name": "write$smackfs_ipv6host"
+}

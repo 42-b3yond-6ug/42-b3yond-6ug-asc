@@ -1,0 +1,52 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "sock",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 35123
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "ifr_ifrn",
+            "size": 16,
+            "type": "buffer",
+            "values": [
+              "wg0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+              "wg1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+              "wg2\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+            ]
+          },
+          {
+            "name": "elem",
+            "resource_ctors": [],
+            "resource_type_name": "wireguard_ifindex",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "",
+            "size": 20,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 40,
+        "type": "struct",
+        "type_name": "ifreq_dev_t_AIXCC_FUZZ_ifreq_dev_t_wireguard_devname__wireguard_ifindex_"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$ifreq_SIOCGIFINDEX_wireguard"
+}

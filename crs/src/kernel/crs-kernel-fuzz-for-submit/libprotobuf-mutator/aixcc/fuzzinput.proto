@@ -1,0 +1,7 @@
+syntax = "proto2";
+
+import "syzkaller.proto";
+
+message FuzzInput {
+    required bytes field_1 = 1;
+}

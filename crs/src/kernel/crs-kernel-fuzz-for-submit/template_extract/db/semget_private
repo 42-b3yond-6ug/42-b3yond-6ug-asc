@@ -1,0 +1,28 @@
+{
+  "args": [
+    {
+      "name": "key",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "name": "nsems",
+      "size": 8,
+      "type": "flags",
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "flags"
+    }
+  ],
+  "name": "semget$private"
+}

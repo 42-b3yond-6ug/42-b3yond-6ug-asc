@@ -1,0 +1,18 @@
+{
+  "args": [
+    {
+      "name": "shmid",
+      "resource_ctors": [],
+      "resource_type_name": "ipc_shm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    }
+  ],
+  "name": "shmctl$IPC_RMID"
+}

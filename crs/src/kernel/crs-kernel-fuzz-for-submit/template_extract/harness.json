@@ -1,0 +1,874 @@
+{
+    "syscall_info": [
+        {
+            "syscall": {
+                "args": [
+                    {
+                        "name": "arrayidx",
+                        "type": "i8*",
+                        "value": "None"
+                    },
+                    {
+                        "name": "st",
+                        "type": "%struct.stat*",
+                        "value": "None"
+                    }
+                ],
+                "name": {
+                    "one_of": [
+                        "stat"
+                    ]
+                },
+                "return": {
+                    "type": "i32",
+                    "value": ""
+                }
+            }
+        },
+        {
+            "syscall": {
+                "args": [
+                    {
+                        "name": "arrayidx6",
+                        "type": "i8*",
+                        "value": "None"
+                    },
+                    {
+                        "name": "const",
+                        "type": "const",
+                        "value": "0"
+                    }
+                ],
+                "name": {
+                    "one_of": [
+                        "open"
+                    ]
+                },
+                "return": {
+                    "type": "i32",
+                    "value": "fd"
+                }
+            }
+        },
+        {
+            "syscall": {
+                "args": [
+                    {
+                        "name": "fd",
+                        "type": "i32",
+                        "value": "open-.*-\\[0\\]"
+                    },
+                    {
+                        "name": "blob",
+                        "type": "i8*",
+                        "value": "malloc-.*"
+                    },
+                    {
+                        "name": "st_size16",
+                        "type": "i64",
+                        "value": "None"
+                    }
+                ],
+                "name": {
+                    "one_of": [
+                        "read"
+                    ]
+                },
+                "return": {
+                    "type": "i64",
+                    "value": ""
+                }
+            }
+        },
+        {
+            "syscall": {
+                "args": [
+                    {
+                        "name": "const",
+                        "type": "const",
+                        "value": "2"
+                    },
+                    {
+                        "name": "const",
+                        "type": "const",
+                        "value": "2"
+                    },
+                    {
+                        "name": "const",
+                        "type": "const",
+                        "value": "17"
+                    }
+                ],
+                "name": {
+                    "one_of": [
+                        "socket"
+                    ]
+                },
+                "return": {
+                    "type": "i32",
+                    "value": "g_sockfd"
+                }
+            }
+        },
+        {
+            "syscall": {
+                "args": [
+                    {
+                        "name": "const",
+                        "type": "const",
+                        "value": "6118"
+                    }
+                ],
+                "name": {
+                    "one_of": [
+                        "htons"
+                    ]
+                },
+                "return": {
+                    "type": "i16",
+                    "value": ""
+                }
+            }
+        },
+        {
+            "syscall": {
+                "args": [
+                    {
+                        "name": ".str.1",
+                        "type": "string",
+                        "value": "127.0.0.1\u0000"
+                    },
+                    {
+                        "name": "g_sockaddr",
+                        "type": "const",
+                        "value": "None"
+                    }
+                ],
+                "name": {
+                    "one_of": [
+                        "inet_aton"
+                    ]
+                },
+                "return": {
+                    "type": "i32",
+                    "value": ""
+                }
+            }
+        },
+        {
+            "loop_item": [
+                {
+                    "one_of_item": [
+                        {
+                            "syscall": {
+                                "args": [
+                                    {
+                                        "name": "g_sockfd",
+                                        "type": "i32",
+                                        "value": "socket-\\[2\\]-\\[2\\]-\\[17\\]"
+                                    },
+                                    {
+                                        "name": "buf.addr",
+                                        "type": "i8*",
+                                        "value": "None"
+                                    },
+                                    {
+                                        "name": "sz.addr",
+                                        "type": "i64",
+                                        "value": "None"
+                                    },
+                                    {
+                                        "name": "flags.addr",
+                                        "type": "i32",
+                                        "value": "None"
+                                    },
+                                    {
+                                        "name": "g_sockaddr",
+                                        "type": "const",
+                                        "value": "None"
+                                    },
+                                    {
+                                        "name": "const",
+                                        "type": "const",
+                                        "value": "16"
+                                    }
+                                ],
+                                "name": {
+                                    "one_of": [
+                                        "sendmsg"
+                                    ]
+                                },
+                                "return": {
+                                    "type": "i64",
+                                    "value": ""
+                                }
+                            }
+                        },
+                        {
+                            "syscall": {
+                                "args": [
+                                    {
+                                        "name": "const",
+                                        "type": "const",
+                                        "value": "null"
+                                    }
+                                ],
+                                "name": {
+                                    "one_of": [
+                                        "time"
+                                    ]
+                                },
+                                "return": {
+                                    "type": "i64",
+                                    "value": ""
+                                }
+                            }
+                        },
+                        {
+                            "syscall": {
+                                "args": [],
+                                "name": {
+                                    "one_of": [
+                                        "getpid"
+                                    ]
+                                },
+                                "return": {
+                                    "type": "i32",
+                                    "value": "nlmsg_pid"
+                                }
+                            }
+                        },
+                        {
+                            "syscall": {
+                                "args": [
+                                    {
+                                        "name": "const",
+                                        "type": "const",
+                                        "value": "16"
+                                    },
+                                    {
+                                        "name": "const",
+                                        "type": "const",
+                                        "value": "3"
+                                    },
+                                    {
+                                        "name": "protocol.addr",
+                                        "type": "i32",
+                                        "value": "None"
+                                    }
+                                ],
+                                "name": {
+                                    "one_of": [
+                                        "socket"
+                                    ]
+                                },
+                                "return": {
+                                    "type": "i32",
+                                    "value": "sock_fd"
+                                }
+                            }
+                        },
+                        {
+                            "syscall": {
+                                "args": [
+                                    {
+                                        "name": "sock_fd",
+                                        "type": "i32",
+                                        "value": "socket-\\[16\\]-\\[3\\]-.*"
+                                    },
+                                    {
+                                        "name": "sa",
+                                        "type": "%struct.sockaddr*",
+                                        "value": "None"
+                                    },
+                                    {
+                                        "name": "const",
+                                        "type": "const",
+                                        "value": "12"
+                                    }
+                                ],
+                                "name": {
+                                    "one_of": [
+                                        "bind$netlink"
+                                    ]
+                                },
+                                "return": {
+                                    "type": "i32",
+                                    "value": ""
+                                }
+                            }
+                        },
+                        {
+                            "syscall": {
+                                "args": [
+                                    {
+                                        "name": "sock_fd",
+                                        "type": "i32",
+                                        "value": "socket-\\[16\\]-\\[3\\]-.*"
+                                    },
+                                    {
+                                        "name": "pkt_full",
+                                        "type": "i8*",
+                                        "value": "malloc-.*"
+                                    },
+                                    {
+                                        "name": "pkt_full_len",
+                                        "type": "i64",
+                                        "value": "None"
+                                    },
+                                    {
+                                        "name": "const",
+                                        "type": "const",
+                                        "value": "0"
+                                    },
+                                    {
+                                        "name": "sa",
+                                        "type": "%struct.sockaddr*",
+                                        "value": "None"
+                                    },
+                                    {
+                                        "name": "const",
+                                        "type": "const",
+                                        "value": "12"
+                                    }
+                                ],
+                                "name": {
+                                    "one_of": [
+                                        "sendmsg$AUDIT_ADD_RULE",
+                                        "sendmsg$AUDIT_DEL_RULE",
+                                        "sendmsg$AUDIT_GET",
+                                        "sendmsg$AUDIT_GET_FEATURE",
+                                        "sendmsg$AUDIT_LIST_RULES",
+                                        "sendmsg$AUDIT_MAKE_EQUIV",
+                                        "sendmsg$AUDIT_SET",
+                                        "sendmsg$AUDIT_SET_FEATURE",
+                                        "sendmsg$AUDIT_SIGNAL_INFO",
+                                        "sendmsg$AUDIT_TRIM",
+                                        "sendmsg$AUDIT_TTY_GET",
+                                        "sendmsg$AUDIT_TTY_SET",
+                                        "sendmsg$AUDIT_USER",
+                                        "sendmsg$AUDIT_USER_AVC",
+                                        "sendmsg$AUDIT_USER_TTY",
+                                        "sendmsg$BATADV_CMD_GET_BLA_BACKBONE",
+                                        "sendmsg$BATADV_CMD_GET_BLA_CLAIM",
+                                        "sendmsg$BATADV_CMD_GET_DAT_CACHE",
+                                        "sendmsg$BATADV_CMD_GET_GATEWAYS",
+                                        "sendmsg$BATADV_CMD_GET_HARDIF",
+                                        "sendmsg$BATADV_CMD_GET_MCAST_FLAGS",
+                                        "sendmsg$BATADV_CMD_GET_MESH",
+                                        "sendmsg$BATADV_CMD_GET_NEIGHBORS",
+                                        "sendmsg$BATADV_CMD_GET_ORIGINATORS",
+                                        "sendmsg$BATADV_CMD_GET_ROUTING_ALGOS",
+                                        "sendmsg$BATADV_CMD_GET_TRANSTABLE_GLOBAL",
+                                        "sendmsg$BATADV_CMD_GET_TRANSTABLE_LOCAL",
+                                        "sendmsg$BATADV_CMD_GET_VLAN",
+                                        "sendmsg$BATADV_CMD_SET_HARDIF",
+                                        "sendmsg$BATADV_CMD_SET_MESH",
+                                        "sendmsg$BATADV_CMD_SET_VLAN",
+                                        "sendmsg$BATADV_CMD_TP_METER",
+                                        "sendmsg$BATADV_CMD_TP_METER_CANCEL",
+                                        "sendmsg$DCCPDIAG_GETSOCK",
+                                        "sendmsg$DEVLINK_CMD_GET",
+                                        "sendmsg$DEVLINK_CMD_PORT_GET",
+                                        "sendmsg$DEVLINK_CMD_PORT_SET",
+                                        "sendmsg$DEVLINK_CMD_PORT_SPLIT",
+                                        "sendmsg$DEVLINK_CMD_PORT_UNSPLIT",
+                                        "sendmsg$DEVLINK_CMD_RATE_DEL",
+                                        "sendmsg$DEVLINK_CMD_RATE_GET",
+                                        "sendmsg$DEVLINK_CMD_RATE_NEW",
+                                        "sendmsg$DEVLINK_CMD_RATE_SET",
+                                        "sendmsg$DEVLINK_CMD_RELOAD",
+                                        "sendmsg$DEVLINK_CMD_SB_GET",
+                                        "sendmsg$DEVLINK_CMD_SB_OCC_MAX_CLEAR",
+                                        "sendmsg$DEVLINK_CMD_SB_OCC_SNAPSHOT",
+                                        "sendmsg$DEVLINK_CMD_SB_POOL_GET",
+                                        "sendmsg$DEVLINK_CMD_SB_POOL_SET",
+                                        "sendmsg$DEVLINK_CMD_SB_PORT_POOL_GET",
+                                        "sendmsg$DEVLINK_CMD_SB_PORT_POOL_SET",
+                                        "sendmsg$DEVLINK_CMD_SB_TC_POOL_BIND_GET",
+                                        "sendmsg$DEVLINK_CMD_SB_TC_POOL_BIND_SET",
+                                        "sendmsg$DEVLINK_CMD_TRAP_GET",
+                                        "sendmsg$DEVLINK_CMD_TRAP_GROUP_GET",
+                                        "sendmsg$DEVLINK_CMD_TRAP_GROUP_SET",
+                                        "sendmsg$DEVLINK_CMD_TRAP_POLICER_GET",
+                                        "sendmsg$DEVLINK_CMD_TRAP_POLICER_SET",
+                                        "sendmsg$DEVLINK_CMD_TRAP_SET",
+                                        "sendmsg$ETHTOOL_MSG_CHANNELS_GET",
+                                        "sendmsg$ETHTOOL_MSG_CHANNELS_SET",
+                                        "sendmsg$ETHTOOL_MSG_COALESCE_GET",
+                                        "sendmsg$ETHTOOL_MSG_COALESCE_SET",
+                                        "sendmsg$ETHTOOL_MSG_DEBUG_GET",
+                                        "sendmsg$ETHTOOL_MSG_DEBUG_SET",
+                                        "sendmsg$ETHTOOL_MSG_EEE_GET",
+                                        "sendmsg$ETHTOOL_MSG_EEE_SET",
+                                        "sendmsg$ETHTOOL_MSG_FEATURES_GET",
+                                        "sendmsg$ETHTOOL_MSG_FEATURES_SET",
+                                        "sendmsg$ETHTOOL_MSG_LINKINFO_GET",
+                                        "sendmsg$ETHTOOL_MSG_LINKINFO_SET",
+                                        "sendmsg$ETHTOOL_MSG_LINKMODES_GET",
+                                        "sendmsg$ETHTOOL_MSG_LINKMODES_SET",
+                                        "sendmsg$ETHTOOL_MSG_LINKSTATE_GET",
+                                        "sendmsg$ETHTOOL_MSG_PAUSE_GET",
+                                        "sendmsg$ETHTOOL_MSG_PAUSE_SET",
+                                        "sendmsg$ETHTOOL_MSG_PRIVFLAGS_GET",
+                                        "sendmsg$ETHTOOL_MSG_PRIVFLAGS_SET",
+                                        "sendmsg$ETHTOOL_MSG_RINGS_GET",
+                                        "sendmsg$ETHTOOL_MSG_RINGS_SET",
+                                        "sendmsg$ETHTOOL_MSG_STRSET_GET",
+                                        "sendmsg$ETHTOOL_MSG_TSINFO_GET",
+                                        "sendmsg$ETHTOOL_MSG_WOL_GET",
+                                        "sendmsg$ETHTOOL_MSG_WOL_SET",
+                                        "sendmsg$FOU_CMD_ADD",
+                                        "sendmsg$FOU_CMD_DEL",
+                                        "sendmsg$FOU_CMD_GET",
+                                        "sendmsg$GTP_CMD_DELPDP",
+                                        "sendmsg$GTP_CMD_GETPDP",
+                                        "sendmsg$GTP_CMD_NEWPDP",
+                                        "sendmsg$IEEE802154_ADD_IFACE",
+                                        "sendmsg$IEEE802154_ASSOCIATE_REQ",
+                                        "sendmsg$IEEE802154_ASSOCIATE_RESP",
+                                        "sendmsg$IEEE802154_DISASSOCIATE_REQ",
+                                        "sendmsg$IEEE802154_LIST_IFACE",
+                                        "sendmsg$IEEE802154_LIST_PHY",
+                                        "sendmsg$IEEE802154_LLSEC_ADD_DEV",
+                                        "sendmsg$IEEE802154_LLSEC_ADD_DEVKEY",
+                                        "sendmsg$IEEE802154_LLSEC_ADD_KEY",
+                                        "sendmsg$IEEE802154_LLSEC_ADD_SECLEVEL",
+                                        "sendmsg$IEEE802154_LLSEC_DEL_DEV",
+                                        "sendmsg$IEEE802154_LLSEC_DEL_DEVKEY",
+                                        "sendmsg$IEEE802154_LLSEC_DEL_KEY",
+                                        "sendmsg$IEEE802154_LLSEC_DEL_SECLEVEL",
+                                        "sendmsg$IEEE802154_LLSEC_GETPARAMS",
+                                        "sendmsg$IEEE802154_LLSEC_LIST_DEV",
+                                        "sendmsg$IEEE802154_LLSEC_LIST_DEVKEY",
+                                        "sendmsg$IEEE802154_LLSEC_LIST_KEY",
+                                        "sendmsg$IEEE802154_LLSEC_LIST_SECLEVEL",
+                                        "sendmsg$IEEE802154_LLSEC_SETPARAMS",
+                                        "sendmsg$IEEE802154_SCAN_REQ",
+                                        "sendmsg$IEEE802154_SET_MACPARAMS",
+                                        "sendmsg$IEEE802154_START_REQ",
+                                        "sendmsg$IPCTNL_MSG_CT_DELETE",
+                                        "sendmsg$IPCTNL_MSG_CT_GET",
+                                        "sendmsg$IPCTNL_MSG_CT_GET_CTRZERO",
+                                        "sendmsg$IPCTNL_MSG_CT_GET_DYING",
+                                        "sendmsg$IPCTNL_MSG_CT_GET_STATS",
+                                        "sendmsg$IPCTNL_MSG_CT_GET_STATS_CPU",
+                                        "sendmsg$IPCTNL_MSG_CT_GET_UNCONFIRMED",
+                                        "sendmsg$IPCTNL_MSG_CT_NEW",
+                                        "sendmsg$IPCTNL_MSG_EXP_DELETE",
+                                        "sendmsg$IPCTNL_MSG_EXP_GET",
+                                        "sendmsg$IPCTNL_MSG_EXP_GET_STATS_CPU",
+                                        "sendmsg$IPCTNL_MSG_EXP_NEW",
+                                        "sendmsg$IPCTNL_MSG_TIMEOUT_DEFAULT_GET",
+                                        "sendmsg$IPCTNL_MSG_TIMEOUT_DEFAULT_SET",
+                                        "sendmsg$IPCTNL_MSG_TIMEOUT_DELETE",
+                                        "sendmsg$IPCTNL_MSG_TIMEOUT_GET",
+                                        "sendmsg$IPCTNL_MSG_TIMEOUT_NEW",
+                                        "sendmsg$IPSET_CMD_ADD",
+                                        "sendmsg$IPSET_CMD_CREATE",
+                                        "sendmsg$IPSET_CMD_DEL",
+                                        "sendmsg$IPSET_CMD_DESTROY",
+                                        "sendmsg$IPSET_CMD_FLUSH",
+                                        "sendmsg$IPSET_CMD_GET_BYINDEX",
+                                        "sendmsg$IPSET_CMD_GET_BYNAME",
+                                        "sendmsg$IPSET_CMD_HEADER",
+                                        "sendmsg$IPSET_CMD_LIST",
+                                        "sendmsg$IPSET_CMD_PROTOCOL",
+                                        "sendmsg$IPSET_CMD_RENAME",
+                                        "sendmsg$IPSET_CMD_SAVE",
+                                        "sendmsg$IPSET_CMD_SWAP",
+                                        "sendmsg$IPSET_CMD_TEST",
+                                        "sendmsg$IPSET_CMD_TYPE",
+                                        "sendmsg$IPVS_CMD_DEL_DAEMON",
+                                        "sendmsg$IPVS_CMD_DEL_DEST",
+                                        "sendmsg$IPVS_CMD_DEL_SERVICE",
+                                        "sendmsg$IPVS_CMD_FLUSH",
+                                        "sendmsg$IPVS_CMD_GET_CONFIG",
+                                        "sendmsg$IPVS_CMD_GET_DAEMON",
+                                        "sendmsg$IPVS_CMD_GET_DEST",
+                                        "sendmsg$IPVS_CMD_GET_INFO",
+                                        "sendmsg$IPVS_CMD_GET_SERVICE",
+                                        "sendmsg$IPVS_CMD_NEW_DAEMON",
+                                        "sendmsg$IPVS_CMD_NEW_DEST",
+                                        "sendmsg$IPVS_CMD_NEW_SERVICE",
+                                        "sendmsg$IPVS_CMD_SET_CONFIG",
+                                        "sendmsg$IPVS_CMD_SET_DEST",
+                                        "sendmsg$IPVS_CMD_SET_INFO",
+                                        "sendmsg$IPVS_CMD_SET_SERVICE",
+                                        "sendmsg$IPVS_CMD_ZERO",
+                                        "sendmsg$L2TP_CMD_NOOP",
+                                        "sendmsg$L2TP_CMD_SESSION_CREATE",
+                                        "sendmsg$L2TP_CMD_SESSION_DELETE",
+                                        "sendmsg$L2TP_CMD_SESSION_GET",
+                                        "sendmsg$L2TP_CMD_SESSION_MODIFY",
+                                        "sendmsg$L2TP_CMD_TUNNEL_CREATE",
+                                        "sendmsg$L2TP_CMD_TUNNEL_DELETE",
+                                        "sendmsg$L2TP_CMD_TUNNEL_GET",
+                                        "sendmsg$L2TP_CMD_TUNNEL_MODIFY",
+                                        "sendmsg$MPTCP_PM_CMD_ADD_ADDR",
+                                        "sendmsg$MPTCP_PM_CMD_ANNOUNCE",
+                                        "sendmsg$MPTCP_PM_CMD_DEL_ADDR",
+                                        "sendmsg$MPTCP_PM_CMD_FLUSH_ADDRS",
+                                        "sendmsg$MPTCP_PM_CMD_GET_ADDR",
+                                        "sendmsg$MPTCP_PM_CMD_GET_LIMITS",
+                                        "sendmsg$MPTCP_PM_CMD_REMOVE",
+                                        "sendmsg$MPTCP_PM_CMD_SET_FLAGS",
+                                        "sendmsg$MPTCP_PM_CMD_SET_LIMITS",
+                                        "sendmsg$MPTCP_PM_CMD_SUBFLOW_CREATE",
+                                        "sendmsg$MPTCP_PM_CMD_SUBFLOW_DESTROY",
+                                        "sendmsg$NBD_CMD_CONNECT",
+                                        "sendmsg$NBD_CMD_DISCONNECT",
+                                        "sendmsg$NBD_CMD_RECONFIGURE",
+                                        "sendmsg$NBD_CMD_STATUS",
+                                        "sendmsg$NET_DM_CMD_START",
+                                        "sendmsg$NET_DM_CMD_STOP",
+                                        "sendmsg$NFC_CMD_ACTIVATE_TARGET",
+                                        "sendmsg$NFC_CMD_DEACTIVATE_TARGET",
+                                        "sendmsg$NFC_CMD_DEP_LINK_DOWN",
+                                        "sendmsg$NFC_CMD_DEP_LINK_UP",
+                                        "sendmsg$NFC_CMD_DEV_DOWN",
+                                        "sendmsg$NFC_CMD_DEV_UP",
+                                        "sendmsg$NFC_CMD_DISABLE_SE",
+                                        "sendmsg$NFC_CMD_ENABLE_SE",
+                                        "sendmsg$NFC_CMD_FW_DOWNLOAD",
+                                        "sendmsg$NFC_CMD_GET_DEVICE",
+                                        "sendmsg$NFC_CMD_GET_SE",
+                                        "sendmsg$NFC_CMD_GET_TARGET",
+                                        "sendmsg$NFC_CMD_LLC_GET_PARAMS",
+                                        "sendmsg$NFC_CMD_LLC_SDREQ",
+                                        "sendmsg$NFC_CMD_LLC_SET_PARAMS",
+                                        "sendmsg$NFC_CMD_SE_IO",
+                                        "sendmsg$NFC_CMD_START_POLL",
+                                        "sendmsg$NFC_CMD_VENDOR",
+                                        "sendmsg$NFNL_MSG_ACCT_DEL",
+                                        "sendmsg$NFNL_MSG_ACCT_GET",
+                                        "sendmsg$NFNL_MSG_ACCT_GET_CTRZERO",
+                                        "sendmsg$NFNL_MSG_ACCT_NEW",
+                                        "sendmsg$NFNL_MSG_COMPAT_GET",
+                                        "sendmsg$NFNL_MSG_CTHELPER_DEL",
+                                        "sendmsg$NFNL_MSG_CTHELPER_GET",
+                                        "sendmsg$NFNL_MSG_CTHELPER_NEW",
+                                        "sendmsg$NFQNL_MSG_CONFIG",
+                                        "sendmsg$NFQNL_MSG_VERDICT",
+                                        "sendmsg$NFQNL_MSG_VERDICT_BATCH",
+                                        "sendmsg$NFT_BATCH",
+                                        "sendmsg$NFT_MSG_GETCHAIN",
+                                        "sendmsg$NFT_MSG_GETFLOWTABLE",
+                                        "sendmsg$NFT_MSG_GETGEN",
+                                        "sendmsg$NFT_MSG_GETOBJ",
+                                        "sendmsg$NFT_MSG_GETOBJ_RESET",
+                                        "sendmsg$NFT_MSG_GETRULE",
+                                        "sendmsg$NFT_MSG_GETSET",
+                                        "sendmsg$NFT_MSG_GETSETELEM",
+                                        "sendmsg$NFT_MSG_GETTABLE",
+                                        "sendmsg$NFULNL_MSG_CONFIG",
+                                        "sendmsg$NL80211_CMD_ABORT_SCAN",
+                                        "sendmsg$NL80211_CMD_ADD_NAN_FUNCTION",
+                                        "sendmsg$NL80211_CMD_ADD_TX_TS",
+                                        "sendmsg$NL80211_CMD_ASSOCIATE",
+                                        "sendmsg$NL80211_CMD_AUTHENTICATE",
+                                        "sendmsg$NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL",
+                                        "sendmsg$NL80211_CMD_CHANGE_NAN_CONFIG",
+                                        "sendmsg$NL80211_CMD_CHANNEL_SWITCH",
+                                        "sendmsg$NL80211_CMD_CONNECT",
+                                        "sendmsg$NL80211_CMD_CONTROL_PORT_FRAME",
+                                        "sendmsg$NL80211_CMD_CRIT_PROTOCOL_START",
+                                        "sendmsg$NL80211_CMD_CRIT_PROTOCOL_STOP",
+                                        "sendmsg$NL80211_CMD_DEAUTHENTICATE",
+                                        "sendmsg$NL80211_CMD_DEL_INTERFACE",
+                                        "sendmsg$NL80211_CMD_DEL_KEY",
+                                        "sendmsg$NL80211_CMD_DEL_MPATH",
+                                        "sendmsg$NL80211_CMD_DEL_NAN_FUNCTION",
+                                        "sendmsg$NL80211_CMD_DEL_PMK",
+                                        "sendmsg$NL80211_CMD_DEL_PMKSA",
+                                        "sendmsg$NL80211_CMD_DEL_STATION",
+                                        "sendmsg$NL80211_CMD_DEL_TX_TS",
+                                        "sendmsg$NL80211_CMD_DISASSOCIATE",
+                                        "sendmsg$NL80211_CMD_DISCONNECT",
+                                        "sendmsg$NL80211_CMD_EXTERNAL_AUTH",
+                                        "sendmsg$NL80211_CMD_FLUSH_PMKSA",
+                                        "sendmsg$NL80211_CMD_FRAME",
+                                        "sendmsg$NL80211_CMD_FRAME_WAIT_CANCEL",
+                                        "sendmsg$NL80211_CMD_GET_COALESCE",
+                                        "sendmsg$NL80211_CMD_GET_FTM_RESPONDER_STATS",
+                                        "sendmsg$NL80211_CMD_GET_INTERFACE",
+                                        "sendmsg$NL80211_CMD_GET_KEY",
+                                        "sendmsg$NL80211_CMD_GET_MESH_CONFIG",
+                                        "sendmsg$NL80211_CMD_GET_MPATH",
+                                        "sendmsg$NL80211_CMD_GET_MPP",
+                                        "sendmsg$NL80211_CMD_GET_POWER_SAVE",
+                                        "sendmsg$NL80211_CMD_GET_PROTOCOL_FEATURES",
+                                        "sendmsg$NL80211_CMD_GET_REG",
+                                        "sendmsg$NL80211_CMD_GET_SCAN",
+                                        "sendmsg$NL80211_CMD_GET_STATION",
+                                        "sendmsg$NL80211_CMD_GET_SURVEY",
+                                        "sendmsg$NL80211_CMD_GET_WIPHY",
+                                        "sendmsg$NL80211_CMD_GET_WOWLAN",
+                                        "sendmsg$NL80211_CMD_JOIN_IBSS",
+                                        "sendmsg$NL80211_CMD_JOIN_MESH",
+                                        "sendmsg$NL80211_CMD_JOIN_OCB",
+                                        "sendmsg$NL80211_CMD_LEAVE_IBSS",
+                                        "sendmsg$NL80211_CMD_LEAVE_MESH",
+                                        "sendmsg$NL80211_CMD_LEAVE_OCB",
+                                        "sendmsg$NL80211_CMD_NEW_INTERFACE",
+                                        "sendmsg$NL80211_CMD_NEW_KEY",
+                                        "sendmsg$NL80211_CMD_NEW_MPATH",
+                                        "sendmsg$NL80211_CMD_NEW_STATION",
+                                        "sendmsg$NL80211_CMD_NOTIFY_RADAR",
+                                        "sendmsg$NL80211_CMD_PEER_MEASUREMENT_START",
+                                        "sendmsg$NL80211_CMD_PROBE_CLIENT",
+                                        "sendmsg$NL80211_CMD_PROBE_MESH_LINK",
+                                        "sendmsg$NL80211_CMD_RADAR_DETECT",
+                                        "sendmsg$NL80211_CMD_REGISTER_BEACONS",
+                                        "sendmsg$NL80211_CMD_REGISTER_FRAME",
+                                        "sendmsg$NL80211_CMD_RELOAD_REGDB",
+                                        "sendmsg$NL80211_CMD_REMAIN_ON_CHANNEL",
+                                        "sendmsg$NL80211_CMD_REQ_SET_REG",
+                                        "sendmsg$NL80211_CMD_SET_BEACON",
+                                        "sendmsg$NL80211_CMD_SET_BSS",
+                                        "sendmsg$NL80211_CMD_SET_CHANNEL",
+                                        "sendmsg$NL80211_CMD_SET_COALESCE",
+                                        "sendmsg$NL80211_CMD_SET_CQM",
+                                        "sendmsg$NL80211_CMD_SET_INTERFACE",
+                                        "sendmsg$NL80211_CMD_SET_KEY",
+                                        "sendmsg$NL80211_CMD_SET_MAC_ACL",
+                                        "sendmsg$NL80211_CMD_SET_MCAST_RATE",
+                                        "sendmsg$NL80211_CMD_SET_MESH_CONFIG",
+                                        "sendmsg$NL80211_CMD_SET_MPATH",
+                                        "sendmsg$NL80211_CMD_SET_MULTICAST_TO_UNICAST",
+                                        "sendmsg$NL80211_CMD_SET_NOACK_MAP",
+                                        "sendmsg$NL80211_CMD_SET_PMK",
+                                        "sendmsg$NL80211_CMD_SET_PMKSA",
+                                        "sendmsg$NL80211_CMD_SET_POWER_SAVE",
+                                        "sendmsg$NL80211_CMD_SET_QOS_MAP",
+                                        "sendmsg$NL80211_CMD_SET_REG",
+                                        "sendmsg$NL80211_CMD_SET_REKEY_OFFLOAD",
+                                        "sendmsg$NL80211_CMD_SET_STATION",
+                                        "sendmsg$NL80211_CMD_SET_TID_CONFIG",
+                                        "sendmsg$NL80211_CMD_SET_TX_BITRATE_MASK",
+                                        "sendmsg$NL80211_CMD_SET_WDS_PEER",
+                                        "sendmsg$NL80211_CMD_SET_WIPHY",
+                                        "sendmsg$NL80211_CMD_SET_WIPHY_NETNS",
+                                        "sendmsg$NL80211_CMD_SET_WOWLAN",
+                                        "sendmsg$NL80211_CMD_START_AP",
+                                        "sendmsg$NL80211_CMD_START_NAN",
+                                        "sendmsg$NL80211_CMD_START_P2P_DEVICE",
+                                        "sendmsg$NL80211_CMD_START_SCHED_SCAN",
+                                        "sendmsg$NL80211_CMD_STOP_AP",
+                                        "sendmsg$NL80211_CMD_STOP_NAN",
+                                        "sendmsg$NL80211_CMD_STOP_P2P_DEVICE",
+                                        "sendmsg$NL80211_CMD_STOP_SCHED_SCAN",
+                                        "sendmsg$NL80211_CMD_TDLS_CANCEL_CHANNEL_SWITCH",
+                                        "sendmsg$NL80211_CMD_TDLS_CHANNEL_SWITCH",
+                                        "sendmsg$NL80211_CMD_TDLS_MGMT",
+                                        "sendmsg$NL80211_CMD_TDLS_OPER",
+                                        "sendmsg$NL80211_CMD_TESTMODE",
+                                        "sendmsg$NL80211_CMD_TRIGGER_SCAN",
+                                        "sendmsg$NL80211_CMD_UNEXPECTED_FRAME",
+                                        "sendmsg$NL80211_CMD_UPDATE_CONNECT_PARAMS",
+                                        "sendmsg$NL80211_CMD_UPDATE_FT_IES",
+                                        "sendmsg$NL80211_CMD_UPDATE_OWE_INFO",
+                                        "sendmsg$NL80211_CMD_VENDOR",
+                                        "sendmsg$NL802154_CMD_DEL_SEC_DEV",
+                                        "sendmsg$NL802154_CMD_DEL_SEC_DEVKEY",
+                                        "sendmsg$NL802154_CMD_DEL_SEC_KEY",
+                                        "sendmsg$NL802154_CMD_DEL_SEC_LEVEL",
+                                        "sendmsg$NL802154_CMD_GET_INTERFACE",
+                                        "sendmsg$NL802154_CMD_GET_SEC_DEV",
+                                        "sendmsg$NL802154_CMD_GET_SEC_DEVKEY",
+                                        "sendmsg$NL802154_CMD_GET_SEC_KEY",
+                                        "sendmsg$NL802154_CMD_GET_SEC_LEVEL",
+                                        "sendmsg$NL802154_CMD_GET_WPAN_PHY",
+                                        "sendmsg$NL802154_CMD_NEW_INTERFACE",
+                                        "sendmsg$NL802154_CMD_NEW_SEC_DEV",
+                                        "sendmsg$NL802154_CMD_NEW_SEC_DEVKEY",
+                                        "sendmsg$NL802154_CMD_NEW_SEC_KEY",
+                                        "sendmsg$NL802154_CMD_NEW_SEC_LEVEL",
+                                        "sendmsg$NL802154_CMD_SET_ACKREQ_DEFAULT",
+                                        "sendmsg$NL802154_CMD_SET_BACKOFF_EXPONENT",
+                                        "sendmsg$NL802154_CMD_SET_CCA_ED_LEVEL",
+                                        "sendmsg$NL802154_CMD_SET_CCA_MODE",
+                                        "sendmsg$NL802154_CMD_SET_CHANNEL",
+                                        "sendmsg$NL802154_CMD_SET_LBT_MODE",
+                                        "sendmsg$NL802154_CMD_SET_MAX_CSMA_BACKOFFS",
+                                        "sendmsg$NL802154_CMD_SET_MAX_FRAME_RETRIES",
+                                        "sendmsg$NL802154_CMD_SET_PAN_ID",
+                                        "sendmsg$NL802154_CMD_SET_SEC_PARAMS",
+                                        "sendmsg$NL802154_CMD_SET_SHORT_ADDR",
+                                        "sendmsg$NL802154_CMD_SET_TX_POWER",
+                                        "sendmsg$NL802154_CMD_SET_WPAN_PHY_NETNS",
+                                        "sendmsg$NLBL_CALIPSO_C_ADD",
+                                        "sendmsg$NLBL_CALIPSO_C_LIST",
+                                        "sendmsg$NLBL_CALIPSO_C_LISTALL",
+                                        "sendmsg$NLBL_CALIPSO_C_REMOVE",
+                                        "sendmsg$NLBL_CIPSOV4_C_ADD",
+                                        "sendmsg$NLBL_CIPSOV4_C_LIST",
+                                        "sendmsg$NLBL_CIPSOV4_C_LISTALL",
+                                        "sendmsg$NLBL_CIPSOV4_C_REMOVE",
+                                        "sendmsg$NLBL_MGMT_C_ADD",
+                                        "sendmsg$NLBL_MGMT_C_ADDDEF",
+                                        "sendmsg$NLBL_MGMT_C_LISTALL",
+                                        "sendmsg$NLBL_MGMT_C_LISTDEF",
+                                        "sendmsg$NLBL_MGMT_C_PROTOCOLS",
+                                        "sendmsg$NLBL_MGMT_C_REMOVE",
+                                        "sendmsg$NLBL_MGMT_C_REMOVEDEF",
+                                        "sendmsg$NLBL_MGMT_C_VERSION",
+                                        "sendmsg$NLBL_UNLABEL_C_ACCEPT",
+                                        "sendmsg$NLBL_UNLABEL_C_LIST",
+                                        "sendmsg$NLBL_UNLABEL_C_STATICADD",
+                                        "sendmsg$NLBL_UNLABEL_C_STATICADDDEF",
+                                        "sendmsg$NLBL_UNLABEL_C_STATICLIST",
+                                        "sendmsg$NLBL_UNLABEL_C_STATICLISTDEF",
+                                        "sendmsg$NLBL_UNLABEL_C_STATICREMOVE",
+                                        "sendmsg$NLBL_UNLABEL_C_STATICREMOVEDEF",
+                                        "sendmsg$OSF_MSG_ADD",
+                                        "sendmsg$OSF_MSG_REMOVE",
+                                        "sendmsg$RDMA_NLDEV_CMD_DELLINK",
+                                        "sendmsg$RDMA_NLDEV_CMD_GET",
+                                        "sendmsg$RDMA_NLDEV_CMD_GET_CHARDEV",
+                                        "sendmsg$RDMA_NLDEV_CMD_NEWLINK",
+                                        "sendmsg$RDMA_NLDEV_CMD_PORT_GET",
+                                        "sendmsg$RDMA_NLDEV_CMD_RES_CM_ID_GET",
+                                        "sendmsg$RDMA_NLDEV_CMD_RES_CQ_GET",
+                                        "sendmsg$RDMA_NLDEV_CMD_RES_GET",
+                                        "sendmsg$RDMA_NLDEV_CMD_RES_MR_GET",
+                                        "sendmsg$RDMA_NLDEV_CMD_RES_PD_GET",
+                                        "sendmsg$RDMA_NLDEV_CMD_RES_QP_GET",
+                                        "sendmsg$RDMA_NLDEV_CMD_SET",
+                                        "sendmsg$RDMA_NLDEV_CMD_STAT_DEL",
+                                        "sendmsg$RDMA_NLDEV_CMD_STAT_GET",
+                                        "sendmsg$RDMA_NLDEV_CMD_STAT_SET",
+                                        "sendmsg$RDMA_NLDEV_CMD_SYS_GET",
+                                        "sendmsg$RDMA_NLDEV_CMD_SYS_SET",
+                                        "sendmsg$SEG6_CMD_DUMPHMAC",
+                                        "sendmsg$SEG6_CMD_GET_TUNSRC",
+                                        "sendmsg$SEG6_CMD_SETHMAC",
+                                        "sendmsg$SEG6_CMD_SET_TUNSRC",
+                                        "sendmsg$SMC_PNETID_ADD",
+                                        "sendmsg$SMC_PNETID_DEL",
+                                        "sendmsg$SMC_PNETID_FLUSH",
+                                        "sendmsg$SMC_PNETID_GET",
+                                        "sendmsg$SOCK_DESTROY",
+                                        "sendmsg$SOCK_DIAG_BY_FAMILY",
+                                        "sendmsg$TCPDIAG_GETSOCK",
+                                        "sendmsg$TEAM_CMD_NOOP",
+                                        "sendmsg$TEAM_CMD_OPTIONS_GET",
+                                        "sendmsg$TEAM_CMD_OPTIONS_SET",
+                                        "sendmsg$TEAM_CMD_PORT_LIST_GET",
+                                        "sendmsg$TIPC_CMD_DISABLE_BEARER",
+                                        "sendmsg$TIPC_CMD_ENABLE_BEARER",
+                                        "sendmsg$TIPC_CMD_GET_BEARER_NAMES",
+                                        "sendmsg$TIPC_CMD_GET_LINKS",
+                                        "sendmsg$TIPC_CMD_GET_MAX_PORTS",
+                                        "sendmsg$TIPC_CMD_GET_MEDIA_NAMES",
+                                        "sendmsg$TIPC_CMD_GET_NETID",
+                                        "sendmsg$TIPC_CMD_GET_NODES",
+                                        "sendmsg$TIPC_CMD_GET_REMOTE_MNG",
+                                        "sendmsg$TIPC_CMD_RESET_LINK_STATS",
+                                        "sendmsg$TIPC_CMD_SET_LINK_PRI",
+                                        "sendmsg$TIPC_CMD_SET_LINK_TOL",
+                                        "sendmsg$TIPC_CMD_SET_LINK_WINDOW",
+                                        "sendmsg$TIPC_CMD_SET_NETID",
+                                        "sendmsg$TIPC_CMD_SET_NODE_ADDR",
+                                        "sendmsg$TIPC_CMD_SHOW_LINK_STATS",
+                                        "sendmsg$TIPC_CMD_SHOW_NAME_TABLE",
+                                        "sendmsg$TIPC_CMD_SHOW_PORTS",
+                                        "sendmsg$TIPC_CMD_SHOW_STATS",
+                                        "sendmsg$TIPC_NL_BEARER_ADD",
+                                        "sendmsg$TIPC_NL_BEARER_DISABLE",
+                                        "sendmsg$TIPC_NL_BEARER_ENABLE",
+                                        "sendmsg$TIPC_NL_BEARER_GET",
+                                        "sendmsg$TIPC_NL_BEARER_SET",
+                                        "sendmsg$TIPC_NL_KEY_FLUSH",
+                                        "sendmsg$TIPC_NL_KEY_SET",
+                                        "sendmsg$TIPC_NL_LINK_GET",
+                                        "sendmsg$TIPC_NL_LINK_RESET_STATS",
+                                        "sendmsg$TIPC_NL_LINK_SET",
+                                        "sendmsg$TIPC_NL_MEDIA_GET",
+                                        "sendmsg$TIPC_NL_MEDIA_SET",
+                                        "sendmsg$TIPC_NL_MON_GET",
+                                        "sendmsg$TIPC_NL_MON_PEER_GET",
+                                        "sendmsg$TIPC_NL_MON_SET",
+                                        "sendmsg$TIPC_NL_NAME_TABLE_GET",
+                                        "sendmsg$TIPC_NL_NET_GET",
+                                        "sendmsg$TIPC_NL_NET_SET",
+                                        "sendmsg$TIPC_NL_NODE_GET",
+                                        "sendmsg$TIPC_NL_PEER_REMOVE",
+                                        "sendmsg$TIPC_NL_PUBL_GET",
+                                        "sendmsg$TIPC_NL_SOCK_GET",
+                                        "sendmsg$TIPC_NL_UDP_GET_REMOTEIP",
+                                        "sendmsg$WG_CMD_GET_DEVICE",
+                                        "sendmsg$WG_CMD_SET_DEVICE",
+                                        "sendmsg$netlink",
+                                        "sendmsg$nl_crypto",
+                                        "sendmsg$nl_generic",
+                                        "sendmsg$nl_netfilter",
+                                        "sendmsg$nl_route",
+                                        "sendmsg$nl_route_sched",
+                                        "sendmsg$nl_route_sched_retired",
+                                        "sendmsg$nl_xfrm"
+                                    ]
+                                },
+                                "return": {
+                                    "type": "i64",
+                                    "value": "r"
+                                }
+                            }
+                        },
+                        {
+                            "syscall": {
+                                "args": [
+                                    {
+                                        "name": "sock_fd",
+                                        "type": "i32",
+                                        "value": "socket-\\[16\\]-\\[3\\]-.*"
+                                    },
+                                    {
+                                        "name": "m",
+                                        "type": "%struct.msghdr*",
+                                        "value": "None"
+                                    },
+                                    {
+                                        "name": "const",
+                                        "type": "const",
+                                        "value": "0"
+                                    }
+                                ],
+                                "name": {
+                                    "one_of": [
+                                        "recvmsg"
+                                    ]
+                                },
+                                "return": {
+                                    "type": "i64",
+                                    "value": "nread"
+                                }
+                            }
+                        },
+                        {
+                            "syscall": {
+                                "args": [
+                                    {
+                                        "name": "const",
+                                        "type": "const",
+                                        "value": "2"
+                                    }
+                                ],
+                                "name": {
+                                    "one_of": [
+                                        "sleep"
+                                    ]
+                                },
+                                "return": {
+                                    "type": "i32",
+                                    "value": ""
+                                }
+                            }
+                        }
+                    ]
+                }
+            ],
+            "loop_max_count": -1
+        }
+    ]
+}

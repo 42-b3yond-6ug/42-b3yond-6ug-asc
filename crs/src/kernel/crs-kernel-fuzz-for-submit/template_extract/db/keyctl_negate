@@ -1,0 +1,30 @@
+{
+  "args": [
+    {
+      "name": "code",
+      "size": 8,
+      "type": "const",
+      "value": 13
+    },
+    {
+      "name": "key",
+      "resource_ctors": [],
+      "resource_type_name": "key",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "timeout",
+      "size": 8,
+      "type": "int"
+    },
+    {
+      "name": "keyring",
+      "resource_ctors": [],
+      "resource_type_name": "keyring",
+      "size": 4,
+      "type": "resource"
+    }
+  ],
+  "name": "keyctl$negate"
+}

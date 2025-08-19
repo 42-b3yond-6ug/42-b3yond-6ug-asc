@@ -1,0 +1,28 @@
+{
+    "args": [
+        {
+            "name": "fam",
+            "size": 8,
+            "type": "const",
+            "value": 31
+        },
+        {
+            "name": "type",
+            "size": 8,
+            "type": "flags",
+            "values": [
+                1,
+                2,
+                3,
+                5
+            ]
+        },
+        {
+            "name": "proto",
+            "size": 8,
+            "type": "const",
+            "value": 0
+        }
+    ],
+    "name": "socket$bt_l2cap"
+}

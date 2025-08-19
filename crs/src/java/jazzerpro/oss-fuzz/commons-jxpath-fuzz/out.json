@@ -1,0 +1,170 @@
+{
+    "<START>": [
+        [
+            "<XML_DOC>",
+            "<XPATH_QUERY>"
+        ]
+    ],
+    "<XML_DOC>": [
+        [
+            "<XML_VERSION>",
+            "<XML_TAG>"
+        ]
+    ],
+    "<XML_VERSION>": [
+        [
+            "<?xml version=\"1.0\"?>"
+        ]
+    ],
+    "<XML_TAG>": [
+        [
+            "<SINGLE_TAG>"
+        ],
+        [
+            "<OPEN_TAG>",
+            "<INNER_CONTENT>",
+            "<CLOSE_TAG>"
+        ]
+    ],
+    "<SINGLE_TAG>": [
+        [
+            "<START_TAG>",
+            "<ATTRIBUTES>",
+            "/>"
+        ]
+    ],
+    "<OPEN_TAG>": [
+        [
+            "<START_TAG>",
+            "<ATTRIBUTES>",
+            ">"
+        ]
+    ],
+    "<CLOSE_TAG>": [
+        [
+            "</",
+            "<TAG_NAME>",
+            ">"
+        ]
+    ],
+    "<INNER_CONTENT>": [
+        [
+            "<TEXT>"
+        ],
+        [
+            "<XML_TAG>",
+            "<INNER_CONTENT>"
+        ]
+    ],
+    "<TEXT>": [
+        [
+            "Sample Text"
+        ]
+    ],
+    "<START_TAG>": [
+        [
+            "<SPACE>",
+            "<TAG_NAME>"
+        ]
+    ],
+    "<TAG_NAME>": [
+        [
+            "element"
+        ],
+        [
+            "data"
+        ],
+        [
+            "name"
+        ]
+    ],
+    "<ATTRIBUTES>": [
+        [
+            "<SPACE>",
+            "<ATTRIBUTE_NAME>",
+            "=\"",
+            "<ATTRIBUTE_VALUE>",
+            "\"",
+            "<ATTRIBUTES>"
+        ]
+    ],
+    "<ATTRIBUTE_NAME>": [
+        [
+            "id"
+        ],
+        [
+            "class"
+        ],
+        [
+            "style"
+        ]
+    ],
+    "<ATTRIBUTE_VALUE>": [
+        [
+            "value1"
+        ],
+        [
+            "value2"
+        ],
+        [
+            "\\u0000"
+        ]
+    ],
+    "<SPACE>": [
+        [
+            " "
+        ],
+        [
+            "\t"
+        ]
+    ],
+    "<XPATH_QUERY>": [
+        [
+            "/"
+        ],
+        [
+            "/",
+            "<TAG_NAME>"
+        ],
+        [
+            "//",
+            "<TAG_NAME>"
+        ],
+        [
+            "/*"
+        ],
+        [
+            "/",
+            "<TAG_NAME>",
+            "[@",
+            "<ATTRIBUTE_NAME>",
+            "=\"",
+            "<ATTRIBUTE_VALUE>",
+            "\"]"
+        ]
+    ],
+    "<VALIDATING>": [
+        [
+            "1"
+        ],
+        [
+            "0"
+        ]
+    ],
+    "<NAMESPACE_AWARE>": [
+        [
+            "1"
+        ],
+        [
+            "0"
+        ]
+    ],
+    "<EXPAND_ENTITY_REFERENCES>": [
+        [
+            "1"
+        ],
+        [
+            "0"
+        ]
+    ]
+}

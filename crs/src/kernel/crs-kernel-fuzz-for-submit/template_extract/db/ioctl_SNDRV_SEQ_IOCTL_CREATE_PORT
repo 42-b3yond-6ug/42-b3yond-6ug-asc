@@ -1,0 +1,184 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 13,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/snd/seq\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "flags"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$sndseq"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 13,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/snd/seq\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "flags"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$sndseq"
+                }
+            ],
+            "resource_type_name": "fd_sndseq",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 3232256800
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "fields": [
+                            {
+                                "name": "client",
+                                "size": 1,
+                                "type": "int"
+                            },
+                            {
+                                "name": "port",
+                                "size": 1,
+                                "type": "int"
+                            }
+                        ],
+                        "name": "addr",
+                        "size": 2,
+                        "type": "struct",
+                        "type_name": "snd_seq_addr_AIXCC_FUZZ_snd_seq_addr"
+                    },
+                    {
+                        "name": "name",
+                        "size": 64,
+                        "type": "buffer",
+                        "values": [
+                            "port0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+                            "port1\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                        ]
+                    },
+                    {
+                        "name": "",
+                        "size": 2,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "capability",
+                        "size": 4,
+                        "type": "flags"
+                    },
+                    {
+                        "name": "type",
+                        "size": 4,
+                        "type": "flags"
+                    },
+                    {
+                        "name": "midi_channels",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "midi_voices",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "synth_voices",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "read_use",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "write_use",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "kernel",
+                        "size": 8,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "name": "flags",
+                        "size": 4,
+                        "type": "flags"
+                    },
+                    {
+                        "name": "time_queue",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "pad",
+                        "size": 59,
+                        "type": "buffer",
+                        "values": [
+                            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                        ]
+                    }
+                ],
+                "size": 168,
+                "type": "struct",
+                "type_name": "snd_seq_port_info_AIXCC_FUZZ_snd_seq_port_info"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$SNDRV_SEQ_IOCTL_CREATE_PORT"
+}

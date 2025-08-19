@@ -1,0 +1,35 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_io_uring",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "opcode",
+      "size": 8,
+      "type": "const",
+      "value": 19
+    },
+    {
+      "elem": {
+        "elem": {
+          "size": 4,
+          "type": "int"
+        },
+        "type": "array"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "nr_args",
+      "size": 8,
+      "type": "const",
+      "value": 2
+    }
+  ],
+  "name": "io_uring_register$IORING_REGISTER_IOWQ_MAX_WORKERS"
+}

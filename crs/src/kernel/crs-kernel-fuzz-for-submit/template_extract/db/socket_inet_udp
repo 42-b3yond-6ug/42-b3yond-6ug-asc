@@ -1,0 +1,23 @@
+{
+  "args": [
+    {
+      "name": "domain",
+      "size": 8,
+      "type": "const",
+      "value": 2
+    },
+    {
+      "name": "type",
+      "size": 8,
+      "type": "const",
+      "value": 2
+    },
+    {
+      "name": "proto",
+      "size": 4,
+      "type": "const",
+      "value": 0
+    }
+  ],
+  "name": "socket$inet_udp"
+}

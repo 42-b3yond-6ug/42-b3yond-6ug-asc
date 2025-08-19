@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package crafter;
+
+service Crafter {
+    rpc Craft(CraftRequest) returns (CraftResponse) {}
+}
+
+message CraftRequest {
+    string cp = 1;
+}
+
+message HarnessResult {
+    string harness_binary = 1;
+    map<string, string> fuzzing_artifact_root = 2;
+}
+
+message CraftResponse {
+    repeated HarnessResult harness_results = 1;
+}

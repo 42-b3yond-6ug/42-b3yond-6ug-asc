@@ -1,0 +1,212 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_usbip_server",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "candidates": [
+          {
+            "fields": [
+              {
+                "fields": [
+                  {
+                    "name": "command",
+                    "size": 4,
+                    "type": "const",
+                    "value": 3
+                  },
+                  {
+                    "name": "seqnum",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "devid",
+                    "size": 4,
+                    "type": "const",
+                    "value": 0
+                  },
+                  {
+                    "name": "direction",
+                    "size": 4,
+                    "type": "flags",
+                    "values": [
+                      0,
+                      1
+                    ]
+                  },
+                  {
+                    "name": "ep",
+                    "size": 4,
+                    "type": "int"
+                  }
+                ],
+                "name": "base_submit",
+                "size": 20,
+                "type": "struct",
+                "type_name": "usbip_header_basic_AIXCC_FUZZ_usbip_header_basic_USBIP_RET_SUBMIT_"
+              },
+              {
+                "name": "status",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "actual_length",
+                "offset": false,
+                "size": 4,
+                "sizeof": "xbuff",
+                "type": "len"
+              },
+              {
+                "name": "start_frame",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "number_of_packets",
+                "offset": false,
+                "size": 4,
+                "sizeof": "iso",
+                "type": "len"
+              },
+              {
+                "name": "error_count",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "padding",
+                "size": 8,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "xbuff",
+                "size": -1,
+                "type": "buffer"
+              },
+              {
+                "elem": {
+                  "fields": [
+                    {
+                      "name": "offset",
+                      "size": 4,
+                      "type": "int"
+                    },
+                    {
+                      "name": "length",
+                      "size": 4,
+                      "type": "int"
+                    },
+                    {
+                      "name": "actual_length",
+                      "size": 4,
+                      "type": "int"
+                    },
+                    {
+                      "name": "status",
+                      "size": 4,
+                      "type": "int"
+                    }
+                  ],
+                  "size": 16,
+                  "type": "struct",
+                  "type_name": "usbip_iso_packet_descriptor_AIXCC_FUZZ_usbip_iso_packet_descriptor"
+                },
+                "name": "iso",
+                "type": "array"
+              }
+            ],
+            "name": "ret_submit",
+            "type": "struct",
+            "type_name": "usbip_packet_ret_submit_AIXCC_FUZZ_usbip_packet_ret_submit"
+          },
+          {
+            "fields": [
+              {
+                "fields": [
+                  {
+                    "name": "command",
+                    "size": 4,
+                    "type": "const",
+                    "value": 4
+                  },
+                  {
+                    "name": "seqnum",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "devid",
+                    "size": 4,
+                    "type": "const",
+                    "value": 0
+                  },
+                  {
+                    "name": "direction",
+                    "size": 4,
+                    "type": "flags",
+                    "values": [
+                      0,
+                      1
+                    ]
+                  },
+                  {
+                    "name": "ep",
+                    "size": 4,
+                    "type": "int"
+                  }
+                ],
+                "name": "base_unlink",
+                "size": 20,
+                "type": "struct",
+                "type_name": "usbip_header_basic_AIXCC_FUZZ_usbip_header_basic_USBIP_RET_UNLINK_"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "status",
+                    "size": 4,
+                    "type": "int"
+                  }
+                ],
+                "name": "ret_unlink",
+                "size": 4,
+                "type": "struct",
+                "type_name": "usbip_header_ret_unlink_AIXCC_FUZZ_usbip_header_ret_unlink"
+              },
+              {
+                "name": "",
+                "size": 24,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "ret_unlink",
+            "size": 48,
+            "type": "struct",
+            "type_name": "usbip_packet_ret_unlink_AIXCC_FUZZ_usbip_packet_ret_unlink"
+          }
+        ],
+        "type": "union",
+        "type_name": "usbip_packet_AIXCC_FUZZ_usbip_packet"
+      },
+      "name": "buffer",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buffer",
+      "type": "len"
+    }
+  ],
+  "name": "write$usbip_server"
+}

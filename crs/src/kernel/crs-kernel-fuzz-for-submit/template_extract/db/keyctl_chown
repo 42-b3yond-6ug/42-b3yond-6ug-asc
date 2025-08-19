@@ -1,0 +1,32 @@
+{
+  "args": [
+    {
+      "name": "code",
+      "size": 8,
+      "type": "const",
+      "value": 4
+    },
+    {
+      "name": "key",
+      "resource_ctors": [],
+      "resource_type_name": "key",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "uid",
+      "resource_ctors": [],
+      "resource_type_name": "uid",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "gid",
+      "resource_ctors": [],
+      "resource_type_name": "gid",
+      "size": 4,
+      "type": "resource"
+    }
+  ],
+  "name": "keyctl$chown"
+}

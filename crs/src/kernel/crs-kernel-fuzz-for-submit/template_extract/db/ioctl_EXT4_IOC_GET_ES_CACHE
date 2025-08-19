@@ -1,0 +1,108 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3223348778
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "start",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "len",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "mapped",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "count",
+            "offset": false,
+            "size": 4,
+            "sizeof": "extent",
+            "type": "len"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "fe_logical",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "fe_physical",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "fe_length",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "fe_reserved64",
+                  "size": 16,
+                  "type": "buffer",
+                  "values": [
+                    "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                  ]
+                },
+                {
+                  "name": "fe_flags",
+                  "size": 4,
+                  "type": "flags"
+                },
+                {
+                  "name": "fe_reserved",
+                  "size": 12,
+                  "type": "buffer",
+                  "values": [
+                    "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                  ]
+                }
+              ],
+              "size": 56,
+              "type": "struct",
+              "type_name": "fiemap_extent_AIXCC_FUZZ_fiemap_extent"
+            },
+            "name": "extent",
+            "type": "array"
+          }
+        ],
+        "type": "struct",
+        "type_name": "fiemap_AIXCC_FUZZ_fiemap"
+      },
+      "name": "args",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$EXT4_IOC_GET_ES_CACHE"
+}

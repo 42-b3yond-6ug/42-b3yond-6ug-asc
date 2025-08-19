@@ -1,0 +1,95 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fam",
+              "size": 8,
+              "type": "const",
+              "value": 31
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                1,
+                3
+              ]
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 3
+            }
+          ],
+          "name": "socket$bt_rfcomm"
+        },
+        {
+          "args": [
+            {
+              "name": "fam",
+              "size": 8,
+              "type": "const",
+              "value": 31
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                1,
+                3
+              ]
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 3
+            }
+          ],
+          "name": "socket$bt_rfcomm"
+        }
+      ],
+      "resource_type_name": "sock_bt_rfcomm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "level",
+      "size": 4,
+      "type": "const",
+      "value": 18
+    },
+    {
+      "name": "opt",
+      "size": 4,
+      "type": "const",
+      "value": 2
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "elem": {
+        "offset": false,
+        "size": 4,
+        "sizeof": "arg",
+        "type": "len"
+      },
+      "name": "arglen",
+      "type": "ptr"
+    }
+  ],
+  "name": "getsockopt$bt_rfcomm_RFCOMM_CONNINFO"
+}

@@ -1,0 +1,52 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmcpu",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1080602275
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "cap",
+            "size": 4,
+            "type": "const",
+            "value": 199
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "args",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "",
+            "size": 88,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 104,
+        "type": "struct",
+        "type_name": "kvm_enable_cap_AIXCC_FUZZ_kvm_enable_cap_KVM_CAP_HYPERV_ENFORCE_CPUID__bool64_"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_CAP_HYPERV_ENFORCE_CPUID"
+}

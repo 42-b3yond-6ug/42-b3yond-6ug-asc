@@ -1,0 +1,244 @@
+{
+    "<START>": [
+        [
+            "<CACHE>"
+        ],
+        [
+            "<IMMLISTCONT>"
+        ],
+        [
+            "<IMMMAPCONT>"
+        ],
+        [
+            "<HASHCODE>"
+        ],
+        [
+            "<HOSTANDPORT>"
+        ],
+        [
+            "<ARRAYLISTMULTIMAPCONT>"
+        ],
+        [
+            "<RANGE>"
+        ],
+        [
+            "<INTERNETDOMAINNAME>"
+        ],
+        [
+            "<IMMSET_INT>"
+        ],
+        [
+            "<IMMSET_STRING>"
+        ],
+        [
+            "<IMMLIST_INT>"
+        ],
+        [
+            "<IMMLIST_STRING>"
+        ],
+        [
+            "<IMMSORTEDSET_INT>"
+        ],
+        [
+            "<IMMSORTEDSET_STRING>"
+        ],
+        [
+            "<IMMMAP_STRING_STRING>"
+        ],
+        [
+            "<IMMSORTEDMAP_STRING_STRING>"
+        ],
+        [
+            "<IMMBIMAP_STRING_STRING>"
+        ],
+        [
+            "<ARRAYLISTMULTIMAP_STRING_STRING>"
+        ],
+        [
+            "<TREEMULTIMAP_STRING_STRING>"
+        ],
+        [
+            "<MULTIMAP_STRING_STRING>"
+        ],
+        [
+            "<HASHMULTIMAP_STRING_STRING>"
+        ],
+        [
+            "<IMMMULTIMAP_STRING_STRING>"
+        ],
+        [
+            "<MULTISET_STRING>"
+        ],
+        [
+            "<SORTEDMULTISET_STRING>"
+        ],
+        [
+            "<LINKEDHASHMULTISET_STRING>"
+        ],
+        [
+            "<HASHMULTISET_STRING>"
+        ],
+        [
+            "<TREEMULTISET_STRING>"
+        ],
+        [
+            "<IMMMULTISET_STRING>"
+        ],
+        [
+            "<IMMSORTEDMULTISET_STRING>"
+        ],
+        [
+            "<RANGESET>"
+        ]
+    ],
+    "<CACHE>": [
+        [
+            "{\"key\":\"value\"}"
+        ]
+    ],
+    "<IMMLISTCONT>": [
+        [
+            "{\"lists\":[[\"item1\"],[\"item2\"]]}"
+        ]
+    ],
+    "<IMMMAPCONT>": [
+        [
+            "{\"maps\":{\"key1\":{\"innerKey1\":\"innerValue1\"},\"key2\":{\"innerKey2\":\"innerValue2\"}}}"
+        ]
+    ],
+    "<HASHCODE>": [
+        [
+            "{\"hash\":\"1a2b3c\"}"
+        ]
+    ],
+    "<HOSTANDPORT>": [
+        [
+            "{\"host\":\"localhost\",\"port\":8080}"
+        ]
+    ],
+    "<ARRAYLISTMULTIMAPCONT>": [
+        [
+            "{\"object\":{\"@type\":\"type\",\"key\":[\"value1\",\"value2\"]}}"
+        ]
+    ],
+    "<RANGE>": [
+        [
+            "{\"lower\":1,\"upper\":5}"
+        ]
+    ],
+    "<INTERNETDOMAINNAME>": [
+        [
+            "{\"domainName\":\"example.com\"}"
+        ]
+    ],
+    "<IMMSET_INT>": [
+        [
+            "[1, 2, 3]"
+        ]
+    ],
+    "<IMMSET_STRING>": [
+        [
+            "[\"A\", \"B\", \"C\"]"
+        ]
+    ],
+    "<IMMLIST_INT>": [
+        [
+            "[4, 5, 6]"
+        ]
+    ],
+    "<IMMLIST_STRING>": [
+        [
+            "[\"D\", \"E\", \"F\"]"
+        ]
+    ],
+    "<IMMSORTEDSET_INT>": [
+        [
+            "{\"elements\":[7, 8, 9]}"
+        ]
+    ],
+    "<IMMSORTEDSET_STRING>": [
+        [
+            "{\"elements\":[\"G\", \"H\", \"I\"]}"
+        ]
+    ],
+    "<IMMMAP_STRING_STRING>": [
+        [
+            "{\"elementMap\":{\"key1\":\"value1\",\"key2\":\"value2\"}}"
+        ]
+    ],
+    "<IMMSORTEDMAP_STRING_STRING>": [
+        [
+            "{\"sortedMap\":{\"akey\":\"avalue\",\"bkey\":\"bvalue\"}}"
+        ]
+    ],
+    "<IMMBIMAP_STRING_STRING>": [
+        [
+            "{\"biMap\":{\"leftKey\":\"leftValue\",\"rightKey\":\"rightValue\"}}"
+        ]
+    ],
+    "<ARRAYLISTMULTIMAP_STRING_STRING>": [
+        [
+            "{\"multimap\":{\"key1\":[\"val1\",\"val2\"],\"key2\":[\"val3\",\"val4\"]}}"
+        ]
+    ],
+    "<TREEMULTIMAP_STRING_STRING>": [
+        [
+            "{\"treeMultimap\":{\"key1\":[\"val1\",\"val2\"],\"key2\":[\"val3\",\"val4\"]}}"
+        ]
+    ],
+    "<MULTIMAP_STRING_STRING>": [
+        [
+            "{\"multimap\":{\"key1\":[\"val1\",\"val2\"],\"key2\":[\"val3\",\"val4\"]}}"
+        ]
+    ],
+    "<HASHMULTIMAP_STRING_STRING>": [
+        [
+            "{\"hashMultimap\":{\"key1\":[\"val1\",\"val2\"],\"key2\":[\"val3\",\"val4\"]}}"
+        ]
+    ],
+    "<IMMMULTIMAP_STRING_STRING>": [
+        [
+            "{\"immMultimap\":{\"key1\":[\"val1\",\"val2\"],\"key2\":[\"val3\",\"val4\"]}}"
+        ]
+    ],
+    "<MULTISET_STRING>": [
+        [
+            "{\"multiset\":[\"val1\",\"val1\",\"val2\"]}"
+        ]
+    ],
+    "<SORTEDMULTISET_STRING>": [
+        [
+            "{\"sortedMultiset\":[\"val1\",\"val1\",\"val2\"]}"
+        ]
+    ],
+    "<LINKEDHASHMULTISET_STRING>": [
+        [
+            "{\"linkedHashMultiset\":[\"val1\",\"val1\",\"val2\"]}"
+        ]
+    ],
+    "<HASHMULTISET_STRING>": [
+        [
+            "{\"hashMultiset\":[\"val1\",\"val1\",\"val2\"]}"
+        ]
+    ],
+    "<TREEMULTISET_STRING>": [
+        [
+            "{\"treeMultiset\":[\"val1\",\"val1\",\"val2\"]}"
+        ]
+    ],
+    "<IMMMULTISET_STRING>": [
+        [
+            "{\"immMultiset\":[\"val1\",\"val1\",\"val2\"]}"
+        ]
+    ],
+    "<IMMSORTEDMULTISET_STRING>": [
+        [
+            "{\"immSortedMultiset\":[\"val1\",\"val1\",\"val2\"]}"
+        ]
+    ],
+    "<RANGESET>": [
+        [
+            "{\"rangeSet\":[{\"start\":1,\"end\":10},{\"start\":20,\"end\":30}]}"
+        ]
+    ]
+}

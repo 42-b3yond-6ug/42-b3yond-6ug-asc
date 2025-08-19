@@ -1,0 +1,144 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 11,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/i2c-#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$I2C"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 11,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/i2c-#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$I2C"
+                }
+            ],
+            "resource_type_name": "fd_i2c",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 1799
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "elem": {
+                            "elem": {
+                                "fields": [
+                                    {
+                                        "name": "addr",
+                                        "size": 2,
+                                        "type": "int"
+                                    },
+                                    {
+                                        "name": "flags",
+                                        "size": 2,
+                                        "type": "flags"
+                                    },
+                                    {
+                                        "name": "len",
+                                        "offset": false,
+                                        "size": 2,
+                                        "sizeof": "buf",
+                                        "type": "len"
+                                    },
+                                    {
+                                        "name": "",
+                                        "size": 2,
+                                        "type": "const",
+                                        "value": 0
+                                    },
+                                    {
+                                        "elem": {
+                                            "size": -1,
+                                            "type": "buffer"
+                                        },
+                                        "name": "buf",
+                                        "type": "ptr"
+                                    }
+                                ],
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "i2c_msg_AIXCC_FUZZ_i2c_msg"
+                            },
+                            "type": "array"
+                        },
+                        "name": "msgs",
+                        "type": "ptr"
+                    },
+                    {
+                        "name": "nmsgs",
+                        "offset": false,
+                        "size": 4,
+                        "sizeof": "msgs",
+                        "type": "len"
+                    },
+                    {
+                        "name": "",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    }
+                ],
+                "size": 16,
+                "type": "struct",
+                "type_name": "i2c_rdwr_ioctl_data_AIXCC_FUZZ_i2c_rdwr_ioctl_data"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$I2C_RDWR"
+}

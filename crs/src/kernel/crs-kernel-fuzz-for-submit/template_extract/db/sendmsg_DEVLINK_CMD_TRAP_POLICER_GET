@@ -1,0 +1,528 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 16
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 16
+            }
+          ],
+          "name": "socket$nl_generic"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 16
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 16
+            }
+          ],
+          "name": "socket$nl_generic"
+        }
+      ],
+      "resource_type_name": "sock_nl_generic",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "nl_family",
+                  "size": 2,
+                  "type": "const",
+                  "value": 16
+                },
+                {
+                  "name": "nl_pad",
+                  "size": 2,
+                  "type": "const",
+                  "value": 0
+                },
+                {
+                  "name": "nl_pid",
+                  "size": 4,
+                  "type": "const",
+                  "value": 0
+                },
+                {
+                  "name": "nl_groups",
+                  "size": 4,
+                  "type": "flags",
+                  "values": [
+                    0,
+                    1,
+                    2,
+                    4,
+                    8,
+                    16,
+                    32,
+                    64,
+                    128,
+                    256,
+                    512,
+                    1024,
+                    2048,
+                    4096,
+                    8192,
+                    16384,
+                    32768,
+                    65536,
+                    131072,
+                    262144,
+                    524288,
+                    1048576,
+                    2097152,
+                    4194304,
+                    8388608,
+                    16777216,
+                    33554432,
+                    67108864,
+                    134217728,
+                    268435456,
+                    536870912,
+                    1073741824,
+                    2147483648
+                  ]
+                }
+              ],
+              "size": 12,
+              "type": "struct",
+              "type_name": "sockaddr_nl_t_AIXCC_FUZZ_sockaddr_nl_t_AF_NETLINK__const_0__int32___flags_netlink_group_bitmap__int32__"
+            },
+            "name": "addr",
+            "type": "ptr"
+          },
+          {
+            "name": "addrlen",
+            "offset": false,
+            "size": 4,
+            "sizeof": "addr",
+            "type": "len"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "elem": {
+                    "fields": [
+                      {
+                        "name": "len",
+                        "offset": false,
+                        "size": 4,
+                        "sizeof": "parent",
+                        "type": "len"
+                      },
+                      {
+                        "name": "type",
+                        "resource_ctors": [],
+                        "resource_type_name": "genl_devlink_family_id",
+                        "size": 2,
+                        "type": "resource"
+                      },
+                      {
+                        "name": "flags",
+                        "size": 2,
+                        "type": "flags",
+                        "values": [
+                          1,
+                          2,
+                          4,
+                          8,
+                          16,
+                          32,
+                          256,
+                          256,
+                          512,
+                          512,
+                          768,
+                          1024,
+                          1024,
+                          2048
+                        ]
+                      },
+                      {
+                        "name": "seq",
+                        "size": 4,
+                        "type": "int"
+                      },
+                      {
+                        "name": "pid",
+                        "size": 4,
+                        "type": "int"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "cmd",
+                            "size": 1,
+                            "type": "const",
+                            "value": 69
+                          },
+                          {
+                            "name": "version",
+                            "size": 1,
+                            "type": "const",
+                            "value": 0
+                          },
+                          {
+                            "name": "reserved",
+                            "size": 2,
+                            "type": "const",
+                            "value": 0
+                          }
+                        ],
+                        "name": "payload",
+                        "size": 4,
+                        "type": "struct",
+                        "type_name": "genlmsghdr_t_AIXCC_FUZZ_genlmsghdr_t_DEVLINK_CMD_TRAP_POLICER_GET_"
+                      },
+                      {
+                        "elem": {
+                          "fields": [
+                            {
+                              "candidates": [
+                                {
+                                  "fields": [
+                                    {
+                                      "fields": [
+                                        {
+                                          "name": "nla_len",
+                                          "offset": true,
+                                          "size": 2,
+                                          "sizeof": "size",
+                                          "type": "len"
+                                        },
+                                        {
+                                          "name": "nla_type",
+                                          "size": 2,
+                                          "type": "const",
+                                          "value": 1
+                                        },
+                                        {
+                                          "name": "payload",
+                                          "size": 10,
+                                          "type": "buffer",
+                                          "values": [
+                                            "netdevsim\u0000"
+                                          ]
+                                        },
+                                        {
+                                          "name": "size",
+                                          "size": 0,
+                                          "type": "buffer"
+                                        },
+                                        {
+                                          "name": "",
+                                          "size": 2,
+                                          "type": "const",
+                                          "value": 0
+                                        }
+                                      ],
+                                      "name": "DEVLINK_ATTR_BUS_NAME",
+                                      "size": 16,
+                                      "type": "struct",
+                                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_DEVLINK_ATTR_BUS_NAME__int16___string__netdevsim___"
+                                    },
+                                    {
+                                      "fields": [
+                                        {
+                                          "name": "nla_len",
+                                          "offset": true,
+                                          "size": 2,
+                                          "sizeof": "size",
+                                          "type": "len"
+                                        },
+                                        {
+                                          "name": "nla_type",
+                                          "size": 2,
+                                          "type": "const",
+                                          "value": 2
+                                        },
+                                        {
+                                          "fields": [
+                                            {
+                                              "name": "prefix",
+                                              "size": 9,
+                                              "type": "buffer",
+                                              "values": [
+                                                "netdevsim"
+                                              ]
+                                            },
+                                            {
+                                              "name": "id",
+                                              "size": 1,
+                                              "type": "proc"
+                                            },
+                                            {
+                                              "name": "z",
+                                              "size": 1,
+                                              "type": "const",
+                                              "value": 0
+                                            }
+                                          ],
+                                          "name": "payload",
+                                          "size": 11,
+                                          "type": "struct",
+                                          "type_name": "devlink_devname_AIXCC_FUZZ_devlink_devname"
+                                        },
+                                        {
+                                          "name": "size",
+                                          "size": 0,
+                                          "type": "buffer"
+                                        },
+                                        {
+                                          "name": "",
+                                          "size": 1,
+                                          "type": "const",
+                                          "value": 0
+                                        }
+                                      ],
+                                      "name": "DEVLINK_ATTR_DEV_NAME",
+                                      "size": 16,
+                                      "type": "struct",
+                                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_DEVLINK_ATTR_DEV_NAME__int16___devlink_devname_"
+                                    }
+                                  ],
+                                  "name": "nsim",
+                                  "size": 32,
+                                  "type": "struct",
+                                  "type_name": "devlink_nl_policy_nsim_AIXCC_FUZZ_devlink_nl_policy_nsim"
+                                },
+                                {
+                                  "fields": [
+                                    {
+                                      "fields": [
+                                        {
+                                          "name": "nla_len",
+                                          "offset": true,
+                                          "size": 2,
+                                          "sizeof": "size",
+                                          "type": "len"
+                                        },
+                                        {
+                                          "name": "nla_type",
+                                          "size": 2,
+                                          "type": "const",
+                                          "value": 1
+                                        },
+                                        {
+                                          "name": "payload",
+                                          "size": 4,
+                                          "type": "buffer",
+                                          "values": [
+                                            "pci\u0000"
+                                          ]
+                                        },
+                                        {
+                                          "name": "size",
+                                          "size": 0,
+                                          "type": "buffer"
+                                        }
+                                      ],
+                                      "name": "DEVLINK_ATTR_BUS_NAME",
+                                      "size": 8,
+                                      "type": "struct",
+                                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_DEVLINK_ATTR_BUS_NAME__int16___string__pci___"
+                                    },
+                                    {
+                                      "fields": [
+                                        {
+                                          "name": "nla_len",
+                                          "offset": true,
+                                          "size": 2,
+                                          "sizeof": "size",
+                                          "type": "len"
+                                        },
+                                        {
+                                          "name": "nla_type",
+                                          "size": 2,
+                                          "type": "const",
+                                          "value": 2
+                                        },
+                                        {
+                                          "name": "payload",
+                                          "size": 13,
+                                          "type": "buffer",
+                                          "values": [
+                                            "0000:00:10.0\u0000"
+                                          ]
+                                        },
+                                        {
+                                          "name": "size",
+                                          "size": 0,
+                                          "type": "buffer"
+                                        },
+                                        {
+                                          "name": "",
+                                          "size": 3,
+                                          "type": "const",
+                                          "value": 0
+                                        }
+                                      ],
+                                      "name": "DEVLINK_ATTR_DEV_NAME",
+                                      "size": 20,
+                                      "type": "struct",
+                                      "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_DEVLINK_ATTR_DEV_NAME__int16___string__0000_00_10_0___"
+                                    }
+                                  ],
+                                  "name": "pci",
+                                  "size": 28,
+                                  "type": "struct",
+                                  "type_name": "devlink_nl_policy_pci_AIXCC_FUZZ_devlink_nl_policy_pci"
+                                }
+                              ],
+                              "name": "dev_handle",
+                              "type": "union",
+                              "type_name": "devlink_handle_AIXCC_FUZZ_devlink_handle"
+                            },
+                            {
+                              "fields": [
+                                {
+                                  "name": "nla_len",
+                                  "offset": true,
+                                  "size": 2,
+                                  "sizeof": "size",
+                                  "type": "len"
+                                },
+                                {
+                                  "name": "nla_type",
+                                  "size": 2,
+                                  "type": "const",
+                                  "value": 142
+                                },
+                                {
+                                  "name": "payload",
+                                  "size": 4,
+                                  "type": "flags",
+                                  "values": [
+                                    0,
+                                    1,
+                                    2,
+                                    3
+                                  ]
+                                },
+                                {
+                                  "name": "size",
+                                  "size": 0,
+                                  "type": "buffer"
+                                }
+                              ],
+                              "name": "DEVLINK_ATTR_TRAP_POLICER_ID",
+                              "size": 8,
+                              "type": "struct",
+                              "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_DEVLINK_ATTR_TRAP_POLICER_ID__int16___flags_trap_policer_ids__int32__"
+                            }
+                          ],
+                          "type": "struct",
+                          "type_name": "devlink_trap_policer_get_policy_AIXCC_FUZZ_devlink_trap_policer_get_policy"
+                        },
+                        "name": "attrs",
+                        "type": "array"
+                      }
+                    ],
+                    "type": "struct",
+                    "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_genl_devlink_family_id__genlmsghdr_t_DEVLINK_CMD_TRAP_POLICER_GET___devlink_trap_policer_get_policy_"
+                  },
+                  "name": "addr",
+                  "type": "ptr"
+                },
+                {
+                  "name": "len",
+                  "offset": false,
+                  "size": 8,
+                  "sizeof": "addr",
+                  "type": "len"
+                }
+              ],
+              "size": 16,
+              "type": "struct",
+              "type_name": "iovec_AIXCC_FUZZ_iovec_in__netlink_msg_t_genl_devlink_family_id__genlmsghdr_t_DEVLINK_CMD_TRAP_POLICER_GET___devlink_trap_policer_get_policy__"
+            },
+            "name": "vec",
+            "type": "ptr"
+          },
+          {
+            "name": "vlen",
+            "size": 8,
+            "type": "const",
+            "value": 1
+          },
+          {
+            "name": "ctrl",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "ctrllen",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "f",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 56,
+        "type": "struct",
+        "type_name": "msghdr_netlink_AIXCC_FUZZ_msghdr_netlink_netlink_msg_t_genl_devlink_family_id__genlmsghdr_t_DEVLINK_CMD_TRAP_POLICER_GET___devlink_trap_policer_get_policy__"
+      },
+      "name": "msg",
+      "type": "ptr"
+    },
+    {
+      "name": "f",
+      "size": 8,
+      "type": "flags"
+    }
+  ],
+  "name": "sendmsg$DEVLINK_CMD_TRAP_POLICER_GET"
+}

@@ -1,0 +1,180 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/uverbs0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uverbs0"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/uverbs0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uverbs0"
+        }
+      ],
+      "resource_type_name": "fd_rdma",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "command",
+            "size": 4,
+            "type": "const",
+            "value": 36
+          },
+          {
+            "name": "in_words",
+            "size": 2,
+            "type": "const",
+            "value": 7
+          },
+          {
+            "name": "out_words",
+            "size": 2,
+            "type": "const",
+            "value": 1
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "bad_wr",
+                  "size": 4,
+                  "type": "int"
+                }
+              ],
+              "size": 4,
+              "type": "struct",
+              "type_name": "post_srq_recv_resp_AIXCC_FUZZ_post_srq_recv_resp"
+            },
+            "name": "response",
+            "type": "ptr"
+          },
+          {
+            "name": "wr_count",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "sge_count",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "wqe_size",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "wr_id",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "num_sge",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "reserved",
+                  "size": 4,
+                  "type": "const",
+                  "value": 0
+                }
+              ],
+              "size": 16,
+              "type": "struct",
+              "type_name": "kern_recv_wr_AIXCC_FUZZ_kern_recv_wr"
+            },
+            "name": "recv_wr",
+            "type": "array"
+          }
+        ],
+        "type": "struct",
+        "type_name": "post_srq_recv_cmd_AIXCC_FUZZ_post_srq_recv_cmd"
+      },
+      "name": "buf",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    }
+  ],
+  "name": "write$POST_SRQ_RECV"
+}

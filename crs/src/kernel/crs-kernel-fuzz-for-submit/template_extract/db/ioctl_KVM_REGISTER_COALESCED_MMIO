@@ -1,0 +1,61 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmvm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074835047
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "addr",
+            "size": 8,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              4,
+              4096,
+              8192,
+              12288,
+              16384,
+              20480,
+              24576,
+              53248,
+              61440,
+              65536,
+              1048576
+            ]
+          },
+          {
+            "name": "size",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "pad",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 16,
+        "type": "struct",
+        "type_name": "kvm_coalesced_mmio_zone_AIXCC_FUZZ_kvm_coalesced_mmio_zone"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_REGISTER_COALESCED_MMIO"
+}

@@ -1,0 +1,196 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/uverbs0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uverbs0"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/uverbs0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uverbs0"
+        }
+      ],
+      "resource_type_name": "fd_rdma",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3222805249
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "length",
+            "offset": false,
+            "size": 2,
+            "sizeof": "ib_uverbs_destroy_counters_cmd",
+            "type": "len"
+          },
+          {
+            "name": "object_id",
+            "size": 2,
+            "type": "const",
+            "value": 15
+          },
+          {
+            "name": "method_id",
+            "size": 2,
+            "type": "const",
+            "value": 1
+          },
+          {
+            "name": "num_attrs",
+            "size": 2,
+            "type": "const",
+            "value": 1
+          },
+          {
+            "name": "reserved0",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "driver_id",
+            "size": 4,
+            "type": "const",
+            "value": 1
+          },
+          {
+            "name": "reserved1",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "attr_id",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "len",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "flags",
+            "size": 2,
+            "type": "flags"
+          },
+          {
+            "name": "elem_id",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "reserved2",
+            "size": 1,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "reserved3",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "vcontext_handle",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "more_data",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 48,
+        "type": "struct",
+        "type_name": "ib_uverbs_destroy_counters_cmd_AIXCC_FUZZ_ib_uverbs_destroy_counters_cmd"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$DESTROY_COUNTERS"
+}

@@ -1,0 +1,16 @@
+{
+  "args": [
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 20482
+    },
+    {
+      "name": "features",
+      "size": 8,
+      "type": "flags"
+    }
+  ],
+  "name": "arch_prctl$ARCH_SHSTK_DISABLE"
+}

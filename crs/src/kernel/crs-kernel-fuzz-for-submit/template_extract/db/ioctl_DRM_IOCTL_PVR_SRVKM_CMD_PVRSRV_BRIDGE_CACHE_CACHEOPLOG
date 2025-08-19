@@ -1,0 +1,197 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 15,
+                "type": "buffer",
+                "values": [
+                  "/dev/img-rogue\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$img_rogue"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 15,
+                "type": "buffer",
+                "values": [
+                  "/dev/img-rogue\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$img_rogue"
+        }
+      ],
+      "resource_type_name": "fd_rogue",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3223348288
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "bridge_id",
+            "size": 4,
+            "type": "const",
+            "value": 13
+          },
+          {
+            "name": "bridge_func_id",
+            "size": 4,
+            "type": "const",
+            "value": 2
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "hPMR",
+                  "resource_ctors": [],
+                  "resource_type_name": "IMG_HANDLE",
+                  "size": 8,
+                  "type": "resource"
+                },
+                {
+                  "name": "ui64Address",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "uiOffset",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "uiSize",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "i64QueuedTimeUs",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "i64ExecuteTimeUs",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "i32NumRBF",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "iuCacheOp",
+                  "size": 4,
+                  "type": "flags",
+                  "values": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              ],
+              "size": 56,
+              "type": "struct",
+              "type_name": "PVRSRV_BRIDGE_IN_CACHEOPLOG_AIXCC_FUZZ_PVRSRV_BRIDGE_IN_CACHEOPLOG"
+            },
+            "name": "in_data_ptr",
+            "type": "ptr"
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "eError",
+                  "size": 4,
+                  "type": "int"
+                }
+              ],
+              "size": 4,
+              "type": "struct",
+              "type_name": "PVRSRV_BRIDGE_OUT_CACHEOPLOG_AIXCC_FUZZ_PVRSRV_BRIDGE_OUT_CACHEOPLOG"
+            },
+            "name": "out_data_ptr",
+            "type": "ptr"
+          },
+          {
+            "name": "in_data_size",
+            "offset": false,
+            "size": 4,
+            "sizeof": "in_data_ptr",
+            "type": "len"
+          },
+          {
+            "name": "out_data_size",
+            "offset": false,
+            "size": 4,
+            "sizeof": "out_data_ptr",
+            "type": "len"
+          }
+        ],
+        "size": 32,
+        "type": "struct",
+        "type_name": "drm_pvr_srvkm_cmd_AIXCC_FUZZ_drm_pvr_srvkm_cmd_PVRSRV_BRIDGE_CACHE__PVRSRV_BRIDGE_CACHE_CACHEOPLOG__PVRSRV_BRIDGE_IN_CACHEOPLOG__PVRSRV_BRIDGE_OUT_CACHEOPLOG_"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$DRM_IOCTL_PVR_SRVKM_CMD_PVRSRV_BRIDGE_CACHE_CACHEOPLOG"
+}

@@ -1,0 +1,228 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 13,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/usbmon#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$usbmon"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 13,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/usbmon#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$usbmon"
+                }
+            ],
+            "resource_type_name": "fd_usbmon",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 1075352074
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "elem": {
+                            "fields": [
+                                {
+                                    "name": "id",
+                                    "size": 8,
+                                    "type": "int"
+                                },
+                                {
+                                    "name": "type",
+                                    "size": 1,
+                                    "type": "int"
+                                },
+                                {
+                                    "name": "xfer_type",
+                                    "size": 1,
+                                    "type": "int"
+                                },
+                                {
+                                    "name": "epnum",
+                                    "size": 1,
+                                    "type": "int"
+                                },
+                                {
+                                    "name": "devnum",
+                                    "size": 1,
+                                    "type": "int"
+                                },
+                                {
+                                    "name": "busnum",
+                                    "size": 2,
+                                    "type": "int"
+                                },
+                                {
+                                    "name": "flag_setup",
+                                    "size": 1,
+                                    "type": "int"
+                                },
+                                {
+                                    "name": "flag_data",
+                                    "size": 1,
+                                    "type": "int"
+                                },
+                                {
+                                    "name": "ts_sec",
+                                    "size": 8,
+                                    "type": "int"
+                                },
+                                {
+                                    "name": "ts_usec",
+                                    "size": 4,
+                                    "type": "int"
+                                },
+                                {
+                                    "name": "status",
+                                    "size": 4,
+                                    "type": "int"
+                                },
+                                {
+                                    "name": "len_urb",
+                                    "size": 4,
+                                    "type": "int"
+                                },
+                                {
+                                    "name": "len_cap",
+                                    "size": 4,
+                                    "type": "int"
+                                },
+                                {
+                                    "candidates": [
+                                        {
+                                            "name": "setup",
+                                            "size": 8,
+                                            "type": "buffer"
+                                        },
+                                        {
+                                            "fields": [
+                                                {
+                                                    "name": "error_count",
+                                                    "size": 4,
+                                                    "type": "int"
+                                                },
+                                                {
+                                                    "name": "numdesc",
+                                                    "size": 4,
+                                                    "type": "int"
+                                                }
+                                            ],
+                                            "name": "iso",
+                                            "size": 8,
+                                            "type": "struct",
+                                            "type_name": "iso_rec_AIXCC_FUZZ_iso_rec"
+                                        }
+                                    ],
+                                    "name": "s",
+                                    "size": 8,
+                                    "type": "union",
+                                    "type_name": "mon_bin_union_AIXCC_FUZZ_mon_bin_union"
+                                },
+                                {
+                                    "name": "interval",
+                                    "size": 4,
+                                    "type": "int"
+                                },
+                                {
+                                    "name": "start_frame",
+                                    "size": 4,
+                                    "type": "int"
+                                },
+                                {
+                                    "name": "xfer_flags",
+                                    "size": 4,
+                                    "type": "int"
+                                },
+                                {
+                                    "name": "ndesc",
+                                    "size": 4,
+                                    "type": "int"
+                                }
+                            ],
+                            "size": 64,
+                            "type": "struct",
+                            "type_name": "mon_bin_hdr_AIXCC_FUZZ_mon_bin_hdr"
+                        },
+                        "name": "hdr",
+                        "type": "ptr"
+                    },
+                    {
+                        "elem": {
+                            "size": -1,
+                            "type": "buffer"
+                        },
+                        "name": "data",
+                        "type": "ptr"
+                    },
+                    {
+                        "name": "alloc",
+                        "offset": false,
+                        "size": 8,
+                        "sizeof": "data",
+                        "type": "len"
+                    }
+                ],
+                "size": 24,
+                "type": "struct",
+                "type_name": "mon_bin_get_AIXCC_FUZZ_mon_bin_get"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$MON_IOCX_GETX"
+}

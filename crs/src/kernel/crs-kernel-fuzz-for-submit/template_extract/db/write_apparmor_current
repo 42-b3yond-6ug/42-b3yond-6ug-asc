@@ -1,0 +1,223 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/proc/self/attr/current\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$apparmor_task_current"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/proc/self/attr/current\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$apparmor_task_current"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 31,
+                "type": "buffer",
+                "values": [
+                  "/proc/thread-self/attr/current\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$apparmor_thread_current"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 31,
+                "type": "buffer",
+                "values": [
+                  "/proc/thread-self/attr/current\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$apparmor_thread_current"
+        }
+      ],
+      "resource_type_name": "fd_apparmor_current",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "candidates": [
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": -1,
+                "type": "buffer",
+                "values": [
+                  "changehat ",
+                  "permhat "
+                ]
+              },
+              {
+                "name": "token",
+                "size": 18,
+                "type": "int"
+              },
+              {
+                "name": "delim",
+                "size": 1,
+                "type": "const",
+                "value": 94
+              },
+              {
+                "elem": {
+                  "size": -1,
+                  "type": "buffer"
+                },
+                "name": "hats",
+                "type": "array"
+              }
+            ],
+            "name": "hat",
+            "type": "struct",
+            "type_name": "apparmor_current_hat_AIXCC_FUZZ_apparmor_current_hat"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": -1,
+                "type": "buffer",
+                "values": [
+                  "changeprofile ",
+                  "permprofile ",
+                  "stack "
+                ]
+              },
+              {
+                "name": "profile",
+                "size": -1,
+                "type": "buffer"
+              }
+            ],
+            "name": "profile",
+            "type": "struct",
+            "type_name": "apparmor_current_profile_AIXCC_FUZZ_apparmor_current_profile"
+          }
+        ],
+        "type": "union",
+        "type_name": "apparmor_current_attr_AIXCC_FUZZ_apparmor_current_attr"
+      },
+      "name": "data",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "data",
+      "type": "len"
+    }
+  ],
+  "name": "write$apparmor_current"
+}

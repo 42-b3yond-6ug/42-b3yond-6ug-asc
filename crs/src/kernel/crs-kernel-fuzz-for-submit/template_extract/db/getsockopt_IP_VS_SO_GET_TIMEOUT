@@ -1,0 +1,42 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "sock",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "level",
+      "size": 4,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "name": "opt",
+      "size": 4,
+      "type": "const",
+      "value": 1158
+    },
+    {
+      "elem": {
+        "size": 12,
+        "type": "buffer"
+      },
+      "name": "val",
+      "type": "ptr"
+    },
+    {
+      "elem": {
+        "offset": false,
+        "size": 4,
+        "sizeof": "val",
+        "type": "len"
+      },
+      "name": "len",
+      "type": "ptr"
+    }
+  ],
+  "name": "getsockopt$IP_VS_SO_GET_TIMEOUT"
+}

@@ -1,0 +1,41 @@
+{
+  "args": [
+    {
+      "name": "code",
+      "size": 8,
+      "type": "const",
+      "value": 1
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "prefix",
+            "size": 3,
+            "type": "buffer",
+            "values": [
+              "syz"
+            ]
+          },
+          {
+            "name": "id",
+            "size": 1,
+            "type": "proc"
+          },
+          {
+            "name": "z",
+            "size": 1,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 5,
+        "type": "struct",
+        "type_name": "key_desc_AIXCC_FUZZ_key_desc"
+      },
+      "name": "session",
+      "type": "ptr"
+    }
+  ],
+  "name": "keyctl$join"
+}

@@ -1,0 +1,31 @@
+{
+  "args": [
+    {
+      "name": "req",
+      "size": 8,
+      "type": "flags",
+      "values": [
+        16896,
+        16902
+      ]
+    },
+    {
+      "name": "pid",
+      "resource_ctors": [],
+      "resource_type_name": "pid",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "ignored",
+      "size": 8,
+      "type": "int"
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "flags"
+    }
+  ],
+  "name": "ptrace$setopts"
+}

@@ -1,0 +1,36 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074030369
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "incfs_permit_fill",
+            "resource_ctors": [],
+            "resource_type_name": "fd",
+            "size": 4,
+            "type": "resource"
+          }
+        ],
+        "size": 4,
+        "type": "struct",
+        "type_name": "incfs_permit_fill_AIXCC_FUZZ_incfs_permit_fill"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$INCFS_IOC_PERMIT_FILL"
+}

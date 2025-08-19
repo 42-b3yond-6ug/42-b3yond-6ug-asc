@@ -1,0 +1,109 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 13,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/usbmon#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$usbmon"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 13,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/usbmon#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$usbmon"
+                }
+            ],
+            "resource_type_name": "fd_usbmon",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 3222311431
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "elem": {
+                            "elem": {
+                                "size": 4,
+                                "type": "int"
+                            },
+                            "type": "array"
+                        },
+                        "name": "offvec",
+                        "type": "ptr"
+                    },
+                    {
+                        "name": "nfetch",
+                        "offset": false,
+                        "size": 4,
+                        "sizeof": "offvec",
+                        "type": "len"
+                    },
+                    {
+                        "name": "nflush",
+                        "size": 4,
+                        "type": "int"
+                    }
+                ],
+                "size": 16,
+                "type": "struct",
+                "type_name": "mon_bin_mfetch_AIXCC_FUZZ_mon_bin_mfetch"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$MON_IOCX_MFETCH"
+}

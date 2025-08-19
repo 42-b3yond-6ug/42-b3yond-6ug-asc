@@ -1,0 +1,118 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmvm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1081126560
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "count",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "lcount",
+                  "size": 2,
+                  "type": "int"
+                },
+                {
+                  "name": "latched",
+                  "size": 1,
+                  "type": "int"
+                },
+                {
+                  "name": "lstatus",
+                  "size": 1,
+                  "type": "int"
+                },
+                {
+                  "name": "status",
+                  "size": 1,
+                  "type": "int"
+                },
+                {
+                  "name": "rstate",
+                  "size": 1,
+                  "type": "int"
+                },
+                {
+                  "name": "wstate",
+                  "size": 1,
+                  "type": "int"
+                },
+                {
+                  "name": "wlatch",
+                  "size": 1,
+                  "type": "int"
+                },
+                {
+                  "name": "rw",
+                  "size": 1,
+                  "type": "int"
+                },
+                {
+                  "name": "mode",
+                  "size": 1,
+                  "type": "int"
+                },
+                {
+                  "name": "bcd",
+                  "size": 1,
+                  "type": "int"
+                },
+                {
+                  "name": "gate",
+                  "size": 1,
+                  "type": "int"
+                },
+                {
+                  "name": "ltime",
+                  "size": 8,
+                  "type": "int"
+                }
+              ],
+              "size": 24,
+              "type": "struct",
+              "type_name": "kvm_pit_channel_state_AIXCC_FUZZ_kvm_pit_channel_state"
+            },
+            "name": "chans",
+            "type": "array"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "pad",
+            "size": 36,
+            "type": "buffer",
+            "values": [
+              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+            ]
+          }
+        ],
+        "size": 112,
+        "type": "struct",
+        "type_name": "kvm_pit_state2_AIXCC_FUZZ_kvm_pit_state2"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_SET_PIT2"
+}

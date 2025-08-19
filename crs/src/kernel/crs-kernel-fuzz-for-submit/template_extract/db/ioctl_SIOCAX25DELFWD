@@ -1,0 +1,411 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "flags",
+                            "values": [
+                                2,
+                                3,
+                                5
+                            ]
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "flags",
+                            "values": [
+                                1,
+                                6,
+                                7,
+                                8,
+                                195,
+                                196,
+                                202,
+                                203,
+                                204,
+                                205,
+                                206,
+                                207,
+                                240
+                            ]
+                        }
+                    ],
+                    "name": "socket$ax25"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 3
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "flags",
+                            "values": [
+                                2,
+                                3,
+                                5
+                            ]
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "flags",
+                            "values": [
+                                1,
+                                6,
+                                7,
+                                8,
+                                195,
+                                196,
+                                202,
+                                203,
+                                204,
+                                205,
+                                206,
+                                207,
+                                240
+                            ]
+                        }
+                    ],
+                    "name": "socket$ax25"
+                }
+            ],
+            "resource_type_name": "sock_ax25",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 35307
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "candidates": [
+                            {
+                                "fields": [
+                                    {
+                                        "name": "b0",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 204
+                                    },
+                                    {
+                                        "name": "b1",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 204
+                                    },
+                                    {
+                                        "name": "b2",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 204
+                                    },
+                                    {
+                                        "name": "b3",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 204
+                                    },
+                                    {
+                                        "name": "b4",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 204
+                                    },
+                                    {
+                                        "name": "b5",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 204
+                                    },
+                                    {
+                                        "name": "b6",
+                                        "size": 1,
+                                        "type": "proc"
+                                    }
+                                ],
+                                "name": "remote",
+                                "size": 7,
+                                "type": "struct",
+                                "type_name": "ax25_address_remote_AIXCC_FUZZ_ax25_address_remote"
+                            },
+                            {
+                                "fields": [
+                                    {
+                                        "name": "b0",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 162
+                                    },
+                                    {
+                                        "name": "b1",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 166
+                                    },
+                                    {
+                                        "name": "b2",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 168
+                                    },
+                                    {
+                                        "name": "b3",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 64
+                                    },
+                                    {
+                                        "name": "b4",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 64
+                                    },
+                                    {
+                                        "name": "b5",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 64
+                                    },
+                                    {
+                                        "name": "b6",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 0
+                                    }
+                                ],
+                                "name": "bcast",
+                                "size": 7,
+                                "type": "struct",
+                                "type_name": "ax25_address_bcast_AIXCC_FUZZ_ax25_address_bcast"
+                            },
+                            {
+                                "fields": [
+                                    {
+                                        "name": "b0",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 152
+                                    },
+                                    {
+                                        "name": "b1",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 146
+                                    },
+                                    {
+                                        "name": "b2",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 156
+                                    },
+                                    {
+                                        "name": "b3",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 170
+                                    },
+                                    {
+                                        "name": "b4",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 176
+                                    },
+                                    {
+                                        "name": "b5",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 64
+                                    },
+                                    {
+                                        "name": "b6",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 2
+                                    }
+                                ],
+                                "name": "default",
+                                "size": 7,
+                                "type": "struct",
+                                "type_name": "ax25_address_default_AIXCC_FUZZ_ax25_address_default"
+                            },
+                            {
+                                "fields": [
+                                    {
+                                        "name": "b0",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 64
+                                    },
+                                    {
+                                        "name": "b1",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 64
+                                    },
+                                    {
+                                        "name": "b2",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 64
+                                    },
+                                    {
+                                        "name": "b3",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 64
+                                    },
+                                    {
+                                        "name": "b4",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 64
+                                    },
+                                    {
+                                        "name": "b5",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 64
+                                    },
+                                    {
+                                        "name": "b6",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 0
+                                    }
+                                ],
+                                "name": "null",
+                                "size": 7,
+                                "type": "struct",
+                                "type_name": "ax25_address_null_AIXCC_FUZZ_ax25_address_null"
+                            },
+                            {
+                                "fields": [
+                                    {
+                                        "name": "b0",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 187
+                                    },
+                                    {
+                                        "name": "b1",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 187
+                                    },
+                                    {
+                                        "name": "b2",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 187
+                                    },
+                                    {
+                                        "name": "b3",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 187
+                                    },
+                                    {
+                                        "name": "b4",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 187
+                                    },
+                                    {
+                                        "name": "b5",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 0
+                                    },
+                                    {
+                                        "name": "b6",
+                                        "size": 1,
+                                        "type": "proc"
+                                    }
+                                ],
+                                "name": "netrom",
+                                "size": 7,
+                                "type": "struct",
+                                "type_name": "address_netrom_dev_AIXCC_FUZZ_address_netrom_dev"
+                            },
+                            {
+                                "fields": [
+                                    {
+                                        "name": "b0",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 187
+                                    },
+                                    {
+                                        "name": "b1",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 187
+                                    },
+                                    {
+                                        "name": "b2",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 187
+                                    },
+                                    {
+                                        "name": "b3",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 1
+                                    },
+                                    {
+                                        "name": "b4",
+                                        "size": 1,
+                                        "type": "proc"
+                                    }
+                                ],
+                                "name": "rose",
+                                "size": 5,
+                                "type": "struct",
+                                "type_name": "rose_address_dev_AIXCC_FUZZ_rose_address_dev"
+                            }
+                        ],
+                        "name": "port_from",
+                        "size": 7,
+                        "type": "union",
+                        "type_name": "ax25_address_AIXCC_FUZZ_ax25_address"
+                    },
+                    {
+                        "name": "port_to",
+                        "size": 7,
+                        "type": "union",
+                        "type_name": "ax25_address_AIXCC_FUZZ_ax25_address"
+                    }
+                ],
+                "size": 14,
+                "type": "struct",
+                "type_name": "ax25_fwd_struct_AIXCC_FUZZ_ax25_fwd_struct"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$SIOCAX25DELFWD"
+}

@@ -1,0 +1,1089 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 12,
+                "type": "buffer",
+                "values": [
+                  "/dev/binder\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$binder"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 12,
+                "type": "buffer",
+                "values": [
+                  "/dev/binder\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$binder"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": -1,
+                "type": "buffer",
+                "values": [
+                  "./binderfs/binder0\u0000",
+                  "./binderfs/binder1\u0000",
+                  "./binderfs/custom0\u0000",
+                  "./binderfs/custom1\u0000",
+                  "./binderfs2/binder0\u0000",
+                  "./binderfs2/binder1\u0000",
+                  "./binderfs2/custom0\u0000",
+                  "./binderfs2/custom1\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$binderfs"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": -1,
+                "type": "buffer",
+                "values": [
+                  "./binderfs/binder0\u0000",
+                  "./binderfs/binder1\u0000",
+                  "./binderfs/custom0\u0000",
+                  "./binderfs/custom1\u0000",
+                  "./binderfs2/binder0\u0000",
+                  "./binderfs2/binder1\u0000",
+                  "./binderfs2/custom0\u0000",
+                  "./binderfs2/custom1\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$binderfs"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 14,
+                "type": "buffer",
+                "values": [
+                  "/dev/hwbinder\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$hwbinder"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 14,
+                "type": "buffer",
+                "values": [
+                  "/dev/hwbinder\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$hwbinder"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 15,
+                "type": "buffer",
+                "values": [
+                  "/dev/vndbinder\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$vndbinder"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 15,
+                "type": "buffer",
+                "values": [
+                  "/dev/vndbinder\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$vndbinder"
+        }
+      ],
+      "resource_type_name": "fd_binder",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3224396289
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "write_size",
+            "offset": false,
+            "size": 8,
+            "sizeof": "write_buffer",
+            "type": "len"
+          },
+          {
+            "name": "write_consumed",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "elem": {
+                "candidates": [
+                  {
+                    "fields": [
+                      {
+                        "name": "cmd",
+                        "size": 4,
+                        "type": "const",
+                        "value": 1077961472
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "handle",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "pad",
+                            "size": 4,
+                            "type": "const",
+                            "value": 0
+                          },
+                          {
+                            "name": "cookie",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                          },
+                          {
+                            "name": "code",
+                            "size": 4,
+                            "type": "const",
+                            "value": 0
+                          },
+                          {
+                            "name": "flags",
+                            "size": 4,
+                            "type": "flags"
+                          },
+                          {
+                            "name": "sender_pid",
+                            "size": 4,
+                            "type": "const",
+                            "value": 0
+                          },
+                          {
+                            "name": "sender_euid",
+                            "size": 4,
+                            "type": "const",
+                            "value": 0
+                          },
+                          {
+                            "name": "data_size",
+                            "offset": false,
+                            "size": 8,
+                            "sizeof": "buffer",
+                            "type": "len"
+                          },
+                          {
+                            "name": "offsets_size",
+                            "offset": false,
+                            "size": 8,
+                            "sizeof": "offsets",
+                            "type": "len"
+                          },
+                          {
+                            "elem": {
+                              "fields": [
+                                {
+                                  "candidates": [
+                                    {
+                                      "candidates": [
+                                        {
+                                          "fields": [
+                                            {
+                                              "name": "type",
+                                              "size": 4,
+                                              "type": "const",
+                                              "value": 1935813253
+                                            },
+                                            {
+                                              "name": "flags",
+                                              "size": 4,
+                                              "type": "flags"
+                                            },
+                                            {
+                                              "name": "binder",
+                                              "size": 8,
+                                              "type": "int"
+                                            },
+                                            {
+                                              "name": "cookie",
+                                              "size": 8,
+                                              "type": "const",
+                                              "value": 0
+                                            }
+                                          ],
+                                          "name": "binder",
+                                          "size": 24,
+                                          "type": "struct",
+                                          "type_name": "flat_binder_object_t_AIXCC_FUZZ_flat_binder_object_t_BINDER_TYPE_BINDER__binder_node_"
+                                        },
+                                        {
+                                          "fields": [
+                                            {
+                                              "name": "type",
+                                              "size": 4,
+                                              "type": "const",
+                                              "value": 2002922117
+                                            },
+                                            {
+                                              "name": "flags",
+                                              "size": 4,
+                                              "type": "flags"
+                                            },
+                                            {
+                                              "name": "binder",
+                                              "size": 8,
+                                              "type": "int"
+                                            },
+                                            {
+                                              "name": "cookie",
+                                              "size": 8,
+                                              "type": "const",
+                                              "value": 0
+                                            }
+                                          ],
+                                          "name": "weak_binder",
+                                          "size": 24,
+                                          "type": "struct",
+                                          "type_name": "flat_binder_object_t_AIXCC_FUZZ_flat_binder_object_t_BINDER_TYPE_WEAK_BINDER__binder_node_"
+                                        },
+                                        {
+                                          "fields": [
+                                            {
+                                              "name": "type",
+                                              "size": 4,
+                                              "type": "const",
+                                              "value": 1936206469
+                                            },
+                                            {
+                                              "name": "flags",
+                                              "size": 4,
+                                              "type": "flags"
+                                            },
+                                            {
+                                              "name": "binder",
+                                              "size": 4,
+                                              "type": "int"
+                                            },
+                                            {
+                                              "name": "",
+                                              "size": 4,
+                                              "type": "const",
+                                              "value": 0
+                                            },
+                                            {
+                                              "name": "cookie",
+                                              "size": 8,
+                                              "type": "const",
+                                              "value": 0
+                                            }
+                                          ],
+                                          "name": "handle",
+                                          "size": 24,
+                                          "type": "struct",
+                                          "type_name": "flat_binder_object_t_AIXCC_FUZZ_flat_binder_object_t_BINDER_TYPE_HANDLE__binder_handle_"
+                                        },
+                                        {
+                                          "fields": [
+                                            {
+                                              "name": "type",
+                                              "size": 4,
+                                              "type": "const",
+                                              "value": 2003315333
+                                            },
+                                            {
+                                              "name": "flags",
+                                              "size": 4,
+                                              "type": "flags"
+                                            },
+                                            {
+                                              "name": "binder",
+                                              "size": 4,
+                                              "type": "int"
+                                            },
+                                            {
+                                              "name": "",
+                                              "size": 4,
+                                              "type": "const",
+                                              "value": 0
+                                            },
+                                            {
+                                              "name": "cookie",
+                                              "size": 8,
+                                              "type": "const",
+                                              "value": 0
+                                            }
+                                          ],
+                                          "name": "weak_handle",
+                                          "size": 24,
+                                          "type": "struct",
+                                          "type_name": "flat_binder_object_t_AIXCC_FUZZ_flat_binder_object_t_BINDER_TYPE_WEAK_HANDLE__binder_handle_"
+                                        }
+                                      ],
+                                      "name": "flat",
+                                      "size": 24,
+                                      "type": "union",
+                                      "type_name": "flat_binder_object_AIXCC_FUZZ_flat_binder_object"
+                                    },
+                                    {
+                                      "fields": [
+                                        {
+                                          "name": "type",
+                                          "size": 4,
+                                          "type": "const",
+                                          "value": 1717840517
+                                        },
+                                        {
+                                          "name": "pad",
+                                          "size": 4,
+                                          "type": "const",
+                                          "value": 0
+                                        },
+                                        {
+                                          "name": "fd",
+                                          "resource_ctors": [],
+                                          "resource_type_name": "fd",
+                                          "size": 4,
+                                          "type": "resource"
+                                        },
+                                        {
+                                          "name": "pad2",
+                                          "size": 4,
+                                          "type": "const",
+                                          "value": 0
+                                        },
+                                        {
+                                          "name": "cookie",
+                                          "size": 8,
+                                          "type": "const",
+                                          "value": 0
+                                        }
+                                      ],
+                                      "name": "fd",
+                                      "size": 24,
+                                      "type": "struct",
+                                      "type_name": "binder_fd_object_AIXCC_FUZZ_binder_fd_object"
+                                    },
+                                    {
+                                      "fields": [
+                                        {
+                                          "name": "type",
+                                          "size": 4,
+                                          "type": "const",
+                                          "value": 1717854597
+                                        },
+                                        {
+                                          "name": "",
+                                          "size": 4,
+                                          "type": "const",
+                                          "value": 0
+                                        },
+                                        {
+                                          "name": "num_fds",
+                                          "size": 8,
+                                          "type": "int"
+                                        },
+                                        {
+                                          "name": "parnt",
+                                          "size": 8,
+                                          "type": "int"
+                                        },
+                                        {
+                                          "name": "parent_offset",
+                                          "size": 8,
+                                          "type": "int"
+                                        }
+                                      ],
+                                      "name": "fda",
+                                      "size": 32,
+                                      "type": "struct",
+                                      "type_name": "binder_fd_array_object_AIXCC_FUZZ_binder_fd_array_object"
+                                    },
+                                    {
+                                      "fields": [
+                                        {
+                                          "name": "type",
+                                          "size": 4,
+                                          "type": "const",
+                                          "value": 1886661253
+                                        },
+                                        {
+                                          "name": "flags",
+                                          "size": 4,
+                                          "type": "int"
+                                        },
+                                        {
+                                          "elem": {
+                                            "size": -1,
+                                            "type": "buffer"
+                                          },
+                                          "name": "buffer",
+                                          "type": "ptr"
+                                        },
+                                        {
+                                          "name": "length",
+                                          "offset": false,
+                                          "size": 8,
+                                          "sizeof": "buffer",
+                                          "type": "len"
+                                        },
+                                        {
+                                          "name": "parnt",
+                                          "size": 8,
+                                          "type": "int"
+                                        },
+                                        {
+                                          "name": "parent_offset",
+                                          "size": 8,
+                                          "type": "int"
+                                        }
+                                      ],
+                                      "name": "ptr",
+                                      "size": 40,
+                                      "type": "struct",
+                                      "type_name": "binder_buffer_object_AIXCC_FUZZ_binder_buffer_object"
+                                    }
+                                  ],
+                                  "name": "obj0",
+                                  "type": "union",
+                                  "type_name": "binder_object_AIXCC_FUZZ_binder_object"
+                                },
+                                {
+                                  "name": "obj1",
+                                  "type": "union",
+                                  "type_name": "binder_object_AIXCC_FUZZ_binder_object"
+                                },
+                                {
+                                  "name": "obj2",
+                                  "type": "union",
+                                  "type_name": "binder_object_AIXCC_FUZZ_binder_object"
+                                }
+                              ],
+                              "type": "struct",
+                              "type_name": "binder_objects_AIXCC_FUZZ_binder_objects"
+                            },
+                            "name": "buffer",
+                            "type": "ptr"
+                          },
+                          {
+                            "elem": {
+                              "fields": [
+                                {
+                                  "name": "off0",
+                                  "offset": true,
+                                  "size": 8,
+                                  "sizeof": "binder_transaction_data",
+                                  "type": "len"
+                                },
+                                {
+                                  "name": "off1",
+                                  "offset": true,
+                                  "size": 8,
+                                  "sizeof": "binder_transaction_data",
+                                  "type": "len"
+                                },
+                                {
+                                  "name": "off2",
+                                  "offset": true,
+                                  "size": 8,
+                                  "sizeof": "binder_transaction_data",
+                                  "type": "len"
+                                }
+                              ],
+                              "size": 24,
+                              "type": "struct",
+                              "type_name": "binder_offsets_AIXCC_FUZZ_binder_offsets"
+                            },
+                            "name": "offsets",
+                            "type": "ptr"
+                          }
+                        ],
+                        "name": "data",
+                        "size": 64,
+                        "type": "struct",
+                        "type_name": "binder_transaction_data_AIXCC_FUZZ_binder_transaction_data"
+                      }
+                    ],
+                    "name": "transaction",
+                    "size": 68,
+                    "type": "struct",
+                    "type_name": "binder_cmd_transaction_AIXCC_FUZZ_binder_cmd_transaction"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "cmd",
+                        "size": 4,
+                        "type": "const",
+                        "value": 1077961473
+                      },
+                      {
+                        "name": "data",
+                        "size": 64,
+                        "type": "struct",
+                        "type_name": "binder_transaction_data_AIXCC_FUZZ_binder_transaction_data"
+                      }
+                    ],
+                    "name": "reply",
+                    "size": 68,
+                    "type": "struct",
+                    "type_name": "binder_cmd_reply_AIXCC_FUZZ_binder_cmd_reply"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "cmd",
+                        "size": 4,
+                        "type": "const",
+                        "value": 1078485777
+                      },
+                      {
+                        "name": "data",
+                        "size": 64,
+                        "type": "struct",
+                        "type_name": "binder_transaction_data_AIXCC_FUZZ_binder_transaction_data"
+                      },
+                      {
+                        "name": "buffers_size",
+                        "size": 8,
+                        "type": "flags",
+                        "values": [
+                          0,
+                          64,
+                          1024,
+                          4096
+                        ]
+                      }
+                    ],
+                    "name": "transaction_sg",
+                    "size": 76,
+                    "type": "struct",
+                    "type_name": "binder_cmd_transaction_sg_AIXCC_FUZZ_binder_cmd_transaction_sg"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "cmd",
+                        "size": 4,
+                        "type": "const",
+                        "value": 1078485778
+                      },
+                      {
+                        "name": "data",
+                        "size": 64,
+                        "type": "struct",
+                        "type_name": "binder_transaction_data_AIXCC_FUZZ_binder_transaction_data"
+                      },
+                      {
+                        "name": "buffers_size",
+                        "size": 8,
+                        "type": "flags",
+                        "values": [
+                          0,
+                          64,
+                          1024,
+                          4096
+                        ]
+                      }
+                    ],
+                    "name": "reply_sg",
+                    "size": 76,
+                    "type": "struct",
+                    "type_name": "binder_cmd_reply_sg_AIXCC_FUZZ_binder_cmd_reply_sg"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "cmd",
+                        "size": 4,
+                        "type": "const",
+                        "value": 1074291459
+                      },
+                      {
+                        "name": "ptr",
+                        "resource_ctors": [],
+                        "resource_type_name": "binder_ptr",
+                        "size": 8,
+                        "type": "resource"
+                      }
+                    ],
+                    "name": "free_buffer",
+                    "size": 12,
+                    "type": "struct",
+                    "type_name": "binder_cmd_free_buffer_AIXCC_FUZZ_binder_cmd_free_buffer"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "cmd",
+                        "size": 4,
+                        "type": "const",
+                        "value": 1074029316
+                      },
+                      {
+                        "name": "ref",
+                        "size": 4,
+                        "type": "int"
+                      }
+                    ],
+                    "name": "increfs",
+                    "size": 8,
+                    "type": "struct",
+                    "type_name": "binder_cmd_increfs_AIXCC_FUZZ_binder_cmd_increfs"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "cmd",
+                        "size": 4,
+                        "type": "const",
+                        "value": 1074029317
+                      },
+                      {
+                        "name": "ref",
+                        "size": 4,
+                        "type": "int"
+                      }
+                    ],
+                    "name": "acquire",
+                    "size": 8,
+                    "type": "struct",
+                    "type_name": "binder_cmd_acquire_AIXCC_FUZZ_binder_cmd_acquire"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "cmd",
+                        "size": 4,
+                        "type": "const",
+                        "value": 1074029318
+                      },
+                      {
+                        "name": "ref",
+                        "size": 4,
+                        "type": "int"
+                      }
+                    ],
+                    "name": "release",
+                    "size": 8,
+                    "type": "struct",
+                    "type_name": "binder_cmd_release_AIXCC_FUZZ_binder_cmd_release"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "cmd",
+                        "size": 4,
+                        "type": "const",
+                        "value": 1074029319
+                      },
+                      {
+                        "name": "ref",
+                        "size": 4,
+                        "type": "int"
+                      }
+                    ],
+                    "name": "decrefs",
+                    "size": 8,
+                    "type": "struct",
+                    "type_name": "binder_cmd_decrefs_AIXCC_FUZZ_binder_cmd_decrefs"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "cmd",
+                        "size": 4,
+                        "type": "const",
+                        "value": 1074815752
+                      },
+                      {
+                        "name": "ptr",
+                        "size": 8,
+                        "type": "int"
+                      },
+                      {
+                        "name": "cookie",
+                        "size": 8,
+                        "type": "const",
+                        "value": 0
+                      }
+                    ],
+                    "name": "increfs_done",
+                    "size": 20,
+                    "type": "struct",
+                    "type_name": "binder_cmd_increfs_done_AIXCC_FUZZ_binder_cmd_increfs_done"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "cmd",
+                        "size": 4,
+                        "type": "const",
+                        "value": 1074815753
+                      },
+                      {
+                        "name": "ptr",
+                        "size": 8,
+                        "type": "int"
+                      },
+                      {
+                        "name": "cookie",
+                        "size": 8,
+                        "type": "const",
+                        "value": 0
+                      }
+                    ],
+                    "name": "acquire_done",
+                    "size": 20,
+                    "type": "struct",
+                    "type_name": "binder_cmd_acquire_done_AIXCC_FUZZ_binder_cmd_acquire_done"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "cmd",
+                        "size": 4,
+                        "type": "const",
+                        "value": 25355
+                      }
+                    ],
+                    "name": "register_looper",
+                    "size": 4,
+                    "type": "struct",
+                    "type_name": "binder_cmd_register_looper_AIXCC_FUZZ_binder_cmd_register_looper"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "cmd",
+                        "size": 4,
+                        "type": "const",
+                        "value": 25356
+                      }
+                    ],
+                    "name": "enter_looper",
+                    "size": 4,
+                    "type": "struct",
+                    "type_name": "binder_cmd_enter_looper_AIXCC_FUZZ_binder_cmd_enter_looper"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "cmd",
+                        "size": 4,
+                        "type": "const",
+                        "value": 25357
+                      }
+                    ],
+                    "name": "exit_looper",
+                    "size": 4,
+                    "type": "struct",
+                    "type_name": "binder_cmd_exit_looper_AIXCC_FUZZ_binder_cmd_exit_looper"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "cmd",
+                        "size": 4,
+                        "type": "const",
+                        "value": 1074553614
+                      },
+                      {
+                        "name": "handle",
+                        "size": 4,
+                        "type": "int"
+                      },
+                      {
+                        "name": "cookie",
+                        "size": 8,
+                        "type": "const",
+                        "value": 0
+                      }
+                    ],
+                    "name": "request_death",
+                    "size": 16,
+                    "type": "struct",
+                    "type_name": "binder_cmd_request_death_AIXCC_FUZZ_binder_cmd_request_death"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "cmd",
+                        "size": 4,
+                        "type": "const",
+                        "value": 1074553615
+                      },
+                      {
+                        "name": "handle",
+                        "size": 4,
+                        "type": "int"
+                      },
+                      {
+                        "name": "cookie",
+                        "size": 8,
+                        "type": "const",
+                        "value": 0
+                      }
+                    ],
+                    "name": "clear_death",
+                    "size": 16,
+                    "type": "struct",
+                    "type_name": "binder_cmd_clear_death_AIXCC_FUZZ_binder_cmd_clear_death"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "cmd",
+                        "size": 4,
+                        "type": "const",
+                        "value": 1074291472
+                      },
+                      {
+                        "name": "cookie",
+                        "size": 8,
+                        "type": "const",
+                        "value": 0
+                      }
+                    ],
+                    "name": "dead_binder_done",
+                    "size": 12,
+                    "type": "struct",
+                    "type_name": "binder_cmd_dead_binder_done_AIXCC_FUZZ_binder_cmd_dead_binder_done"
+                  }
+                ],
+                "type": "union",
+                "type_name": "binder_write_cmd_AIXCC_FUZZ_binder_write_cmd"
+              },
+              "type": "array"
+            },
+            "name": "write_buffer",
+            "type": "ptr"
+          },
+          {
+            "name": "read_size",
+            "offset": false,
+            "size": 8,
+            "sizeof": "read_buffer",
+            "type": "len"
+          },
+          {
+            "name": "read_consumed",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "size": -1,
+              "type": "buffer"
+            },
+            "name": "read_buffer",
+            "type": "ptr"
+          }
+        ],
+        "size": 48,
+        "type": "struct",
+        "type_name": "binder_write_read_AIXCC_FUZZ_binder_write_read"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$BINDER_WRITE_READ"
+}

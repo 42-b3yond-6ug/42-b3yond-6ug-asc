@@ -1,0 +1,145 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 17,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/usb/hiddev#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$hiddev"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 17,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/usb/hiddev#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$hiddev"
+                }
+            ],
+            "resource_type_name": "fd_hiddev",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 3491514387
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "fields": [
+                            {
+                                "name": "report_type",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "report_id",
+                                "size": 4,
+                                "type": "flags",
+                                "values": [
+                                    1,
+                                    2,
+                                    3,
+                                    256,
+                                    512,
+                                    4294967295
+                                ]
+                            },
+                            {
+                                "name": "field_index",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "usage_index",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "usage_code",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "value",
+                                "size": 4,
+                                "type": "int"
+                            }
+                        ],
+                        "name": "uref",
+                        "size": 24,
+                        "type": "struct",
+                        "type_name": "hiddev_usage_ref_AIXCC_FUZZ_hiddev_usage_ref"
+                    },
+                    {
+                        "name": "num_values",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "elem": {
+                            "size": 4,
+                            "type": "int"
+                        },
+                        "name": "values",
+                        "type": "array"
+                    }
+                ],
+                "size": 4124,
+                "type": "struct",
+                "type_name": "hiddev_usage_ref_multi_AIXCC_FUZZ_hiddev_usage_ref_multi"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$HIDIOCGUSAGES"
+}

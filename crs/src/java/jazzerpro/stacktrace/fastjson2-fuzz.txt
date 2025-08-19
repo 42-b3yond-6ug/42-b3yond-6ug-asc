@@ -1,0 +1,33 @@
+== Java Exception: com.code_intelligence.jazzer.api.FuzzerSecurityIssueLow: Regular Expression Injection
+CWE-1333: Inefficient Regular Expression Complexity
+
+Regular expression patterns that contain unescaped untrusted input can consume
+arbitrary amounts of CPU time. To properly escape the input, wrap it with
+Pattern.quote(...).
+	at com.code_intelligence.jazzer.sanitizers.RegexInjection.hookInternal(RegexInjection.kt:153)
+	at com.code_intelligence.jazzer.sanitizers.RegexInjection.patternHook(RegexInjection.kt:74)
+	at com.alibaba.fastjson2.JSONPathParser.parseFilter(JSONPathParser.java:616)
+	at com.alibaba.fastjson2.JSONPathParser.parse(JSONPathParser.java:103)
+	at com.alibaba.fastjson2.JSONPath.of(JSONPath.java:434)
+	at com.alibaba.fastjson2.reader.ObjectReaderImplList.readObject(ObjectReaderImplList.java:532)
+	at com.alibaba.fastjson2.JSONReader.read(JSONReader.java:1647)
+	at com.alibaba.fastjson2.reader.ObjectReaderImplObject.readObject(ObjectReaderImplObject.java:220)
+	at com.alibaba.fastjson2.JSONReader.read(JSONReader.java:1647)
+	at com.alibaba.fastjson2.JSONReader.readAny(JSONReader.java:1854)
+	at com.alibaba.fastjson2.JSONReader.read(JSONReader.java:1410)
+	at com.alibaba.fastjson2.reader.ObjectReaderImplObject.readObject(ObjectReaderImplObject.java:283)
+	at com.alibaba.fastjson2.JSON.parse(JSON.java:74)
+	at fuzz.Main.fuzzerTestOneInput(Main.java:9)
+Caused by: java.util.regex.PatternSyntaxException: Unclosed character class near index 3
+Ь[А
+   ^
+	at java.base/java.util.regex.Pattern.error(Pattern.java:2028)
+	at java.base/java.util.regex.Pattern.clazz(Pattern.java:2690)
+	at java.base/java.util.regex.Pattern.sequence(Pattern.java:2139)
+	at java.base/java.util.regex.Pattern.expr(Pattern.java:2069)
+	at java.base/java.util.regex.Pattern.compile(Pattern.java:1783)
+	at java.base/java.util.regex.Pattern.<init>(Pattern.java:1430)
+	at java.base/java.util.regex.Pattern.compile(Pattern.java:1069)
+	at java.base/java.lang.invoke.MethodHandle.invokeWithArguments(MethodHandle.java:732)
+	at com.code_intelligence.jazzer.sanitizers.RegexInjection.hookInternal(RegexInjection.kt:144)
+	... 13 more

@@ -1,0 +1,302 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 10,
+                "type": "buffer",
+                "values": [
+                  "/dev/cuse\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$cuse"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 10,
+                "type": "buffer",
+                "values": [
+                  "/dev/cuse\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$cuse"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 10,
+                "type": "buffer",
+                "values": [
+                  "/dev/fuse\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$fuse"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 10,
+                "type": "buffer",
+                "values": [
+                  "/dev/fuse\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$fuse"
+        }
+      ],
+      "resource_type_name": "fd_fuse",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 2147804416
+    },
+    {
+      "elem": {
+        "resource_ctors": [
+          {
+            "args": [
+              {
+                "name": "fd",
+                "size": 8,
+                "type": "const",
+                "value": 18446744073709551516
+              },
+              {
+                "elem": {
+                  "size": 10,
+                  "type": "buffer",
+                  "values": [
+                    "/dev/cuse\u0000"
+                  ]
+                },
+                "name": "file",
+                "type": "ptr"
+              },
+              {
+                "name": "flags",
+                "size": 8,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "mode",
+                "size": 8,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "openat$cuse"
+          },
+          {
+            "args": [
+              {
+                "name": "fd",
+                "size": 8,
+                "type": "const",
+                "value": 18446744073709551516
+              },
+              {
+                "elem": {
+                  "size": 10,
+                  "type": "buffer",
+                  "values": [
+                    "/dev/cuse\u0000"
+                  ]
+                },
+                "name": "file",
+                "type": "ptr"
+              },
+              {
+                "name": "flags",
+                "size": 8,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "mode",
+                "size": 8,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "openat$cuse"
+          },
+          {
+            "args": [
+              {
+                "name": "fd",
+                "size": 8,
+                "type": "const",
+                "value": 18446744073709551516
+              },
+              {
+                "elem": {
+                  "size": 10,
+                  "type": "buffer",
+                  "values": [
+                    "/dev/fuse\u0000"
+                  ]
+                },
+                "name": "file",
+                "type": "ptr"
+              },
+              {
+                "name": "flags",
+                "size": 8,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "mode",
+                "size": 8,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "openat$fuse"
+          },
+          {
+            "args": [
+              {
+                "name": "fd",
+                "size": 8,
+                "type": "const",
+                "value": 18446744073709551516
+              },
+              {
+                "elem": {
+                  "size": 10,
+                  "type": "buffer",
+                  "values": [
+                    "/dev/fuse\u0000"
+                  ]
+                },
+                "name": "file",
+                "type": "ptr"
+              },
+              {
+                "name": "flags",
+                "size": 8,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "mode",
+                "size": 8,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "openat$fuse"
+          }
+        ],
+        "resource_type_name": "fd_fuse",
+        "size": 4,
+        "type": "resource"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$FUSE_DEV_IOC_CLONE"
+}

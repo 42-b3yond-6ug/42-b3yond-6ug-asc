@@ -1,0 +1,51 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_fscontext",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer",
+        "values": [
+          "dirsync\u0000",
+          "lazytime\u0000",
+          "mand\u0000",
+          "posixacl\u0000",
+          "ro\u0000",
+          "sync\u0000",
+          "async\u0000",
+          "nolazytime\u0000",
+          "nomand\u0000",
+          "rw\u0000",
+          "silent\u0000"
+        ]
+      },
+      "name": "key",
+      "type": "ptr"
+    },
+    {
+      "name": "value",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "name": "aux",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    }
+  ],
+  "name": "fsconfig$FSCONFIG_SET_FLAG"
+}

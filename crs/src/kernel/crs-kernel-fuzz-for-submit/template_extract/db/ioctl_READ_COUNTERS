@@ -1,0 +1,238 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/uverbs0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uverbs0"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 24,
+                "type": "buffer",
+                "values": [
+                  "/dev/infiniband/uverbs0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$uverbs0"
+        }
+      ],
+      "resource_type_name": "fd_rdma",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3222805249
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "length",
+            "offset": false,
+            "size": 2,
+            "sizeof": "ib_uverbs_read_counters_cmd",
+            "type": "len"
+          },
+          {
+            "name": "object_id",
+            "size": 2,
+            "type": "const",
+            "value": 15
+          },
+          {
+            "name": "method_id",
+            "size": 2,
+            "type": "const",
+            "value": 2
+          },
+          {
+            "name": "num_attrs",
+            "size": 2,
+            "type": "const",
+            "value": 3
+          },
+          {
+            "name": "reserved0",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "driver_id",
+            "size": 4,
+            "type": "const",
+            "value": 1
+          },
+          {
+            "name": "reserved1",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "attr_id0",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "len0",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "flags0",
+            "size": 2,
+            "type": "flags"
+          },
+          {
+            "name": "reserved2",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "vcontext_handle",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "more_data0",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "attr_id1",
+            "size": 2,
+            "type": "const",
+            "value": 1
+          },
+          {
+            "name": "len1",
+            "offset": false,
+            "size": 2,
+            "sizeof": "data",
+            "type": "len"
+          },
+          {
+            "name": "flags1",
+            "size": 2,
+            "type": "flags"
+          },
+          {
+            "name": "reserved3",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "size": -1,
+              "type": "buffer"
+            },
+            "name": "data",
+            "type": "ptr"
+          },
+          {
+            "name": "attr_id2",
+            "size": 2,
+            "type": "const",
+            "value": 2
+          },
+          {
+            "name": "len2",
+            "size": 2,
+            "type": "const",
+            "value": 4
+          },
+          {
+            "name": "flags2",
+            "size": 2,
+            "type": "flags"
+          },
+          {
+            "name": "reserved4",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "more_data1",
+            "size": 4,
+            "type": "int"
+          }
+        ],
+        "size": 72,
+        "type": "struct",
+        "type_name": "ib_uverbs_read_counters_cmd_AIXCC_FUZZ_ib_uverbs_read_counters_cmd"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$READ_COUNTERS"
+}

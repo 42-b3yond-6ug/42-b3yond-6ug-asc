@@ -1,0 +1,60 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_sync_file",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3224387075
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "name",
+            "size": 32,
+            "type": "buffer"
+          },
+          {
+            "name": "fd2",
+            "resource_ctors": [],
+            "resource_type_name": "fd_sync_file",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "fence",
+            "resource_ctors": [],
+            "resource_type_name": "fd_sync_file",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "pad",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 48,
+        "type": "struct",
+        "type_name": "sync_merge_data_AIXCC_FUZZ_sync_merge_data"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$SYNC_IOC_MERGE"
+}

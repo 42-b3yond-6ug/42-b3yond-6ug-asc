@@ -1,0 +1,179 @@
+{
+  "args": [
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 16
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "candidates": [
+              {
+                "name": "cgroup",
+                "resource_ctors": [],
+                "resource_type_name": "fd_cgroup",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "map",
+                "resource_ctors": [],
+                "resource_type_name": "fd_bpf_map",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "ifindex",
+                "resource_ctors": [],
+                "resource_type_name": "ifindex",
+                "size": 4,
+                "type": "resource"
+              }
+            ],
+            "name": "target_fd",
+            "size": 4,
+            "type": "union",
+            "type_name": "bpf_attach_targets_AIXCC_FUZZ_bpf_attach_targets"
+          },
+          {
+            "name": "attach_type",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              29,
+              30,
+              31,
+              32,
+              34,
+              36,
+              38,
+              43,
+              46,
+              47,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55
+            ]
+          },
+          {
+            "name": "query_flags",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "attach_flags",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "elem": {
+              "elem": {
+                "size": 4,
+                "type": "int"
+              },
+              "type": "array"
+            },
+            "name": "prog_ids",
+            "type": "ptr"
+          },
+          {
+            "name": "prog_cnt",
+            "offset": false,
+            "size": 4,
+            "sizeof": "prog_ids",
+            "type": "len"
+          },
+          {
+            "name": "pad",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "elem": {
+                "size": 4,
+                "type": "int"
+              },
+              "type": "array"
+            },
+            "name": "prog_attach_flags",
+            "type": "ptr"
+          },
+          {
+            "elem": {
+              "elem": {
+                "size": 4,
+                "type": "int"
+              },
+              "type": "array"
+            },
+            "name": "link_ids",
+            "type": "ptr"
+          },
+          {
+            "elem": {
+              "elem": {
+                "size": 4,
+                "type": "int"
+              },
+              "type": "array"
+            },
+            "name": "link_attach_flags",
+            "type": "ptr"
+          },
+          {
+            "name": "revision",
+            "resource_ctors": [],
+            "resource_type_name": "bpf_revision",
+            "size": 8,
+            "type": "resource"
+          }
+        ],
+        "size": 64,
+        "type": "struct",
+        "type_name": "bpf_prog_query_AIXCC_FUZZ_bpf_prog_query"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "arg",
+      "type": "len"
+    }
+  ],
+  "name": "bpf$BPF_PROG_QUERY"
+}

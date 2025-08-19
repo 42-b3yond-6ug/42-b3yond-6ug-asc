@@ -1,0 +1,22 @@
+{
+  "args": [
+    {
+      "name": "domain",
+      "size": 8,
+      "type": "const",
+      "value": 37
+    },
+    {
+      "name": "type",
+      "size": 8,
+      "type": "const",
+      "value": 5
+    },
+    {
+      "name": "proto",
+      "size": 4,
+      "type": "int"
+    }
+  ],
+  "name": "socket$caif_seqpacket"
+}

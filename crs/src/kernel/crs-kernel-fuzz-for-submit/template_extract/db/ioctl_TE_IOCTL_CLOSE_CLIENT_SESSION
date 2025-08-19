@@ -1,0 +1,133 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 16,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/tlk_device\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "flags"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$tlk_device"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 16,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/tlk_device\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "flags"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$tlk_device"
+                }
+            ],
+            "resource_type_name": "fd_tlk",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 3224925201
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "session_id",
+                        "resource_ctors": [],
+                        "resource_type_name": "te_session_id",
+                        "size": 4,
+                        "type": "resource"
+                    },
+                    {
+                        "name": "",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "elem": {
+                            "fields": [
+                                {
+                                    "name": "result",
+                                    "size": 4,
+                                    "type": "int"
+                                },
+                                {
+                                    "name": "session_id",
+                                    "resource_ctors": [],
+                                    "resource_type_name": "te_session_id",
+                                    "size": 4,
+                                    "type": "resource"
+                                },
+                                {
+                                    "name": "result_origin",
+                                    "size": 4,
+                                    "type": "int"
+                                }
+                            ],
+                            "size": 12,
+                            "type": "struct",
+                            "type_name": "te_answer_AIXCC_FUZZ_te_answer"
+                        },
+                        "name": "answer",
+                        "type": "ptr"
+                    }
+                ],
+                "size": 16,
+                "type": "struct",
+                "type_name": "te_closesession_AIXCC_FUZZ_te_closesession"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$TE_IOCTL_CLOSE_CLIENT_SESSION"
+}

@@ -1,0 +1,339 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 9,
+                "type": "buffer",
+                "values": [
+                  "/dev/msm\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$msm"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 9,
+                "type": "buffer",
+                "values": [
+                  "/dev/msm\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$msm"
+        }
+      ],
+      "resource_type_name": "fd_msm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3225969734
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              16,
+              33554432,
+              67108864,
+              134217728,
+              268435456,
+              536870912,
+              1073741824,
+              2147483648
+            ]
+          },
+          {
+            "name": "fence",
+            "resource_ctors": [],
+            "resource_type_name": "msm_fence_id",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "nr_bos",
+            "offset": false,
+            "size": 4,
+            "sizeof": "bos",
+            "type": "len"
+          },
+          {
+            "name": "nr_cmds",
+            "offset": false,
+            "size": 4,
+            "sizeof": "cmds",
+            "type": "len"
+          },
+          {
+            "elem": {
+              "elem": {
+                "fields": [
+                  {
+                    "name": "flags",
+                    "size": 4,
+                    "type": "flags"
+                  },
+                  {
+                    "name": "handle",
+                    "resource_ctors": [],
+                    "resource_type_name": "drm_gem_handle",
+                    "size": 4,
+                    "type": "resource"
+                  },
+                  {
+                    "name": "presumed",
+                    "size": 8,
+                    "type": "int"
+                  }
+                ],
+                "size": 16,
+                "type": "struct",
+                "type_name": "drm_msm_gem_submit_bo_AIXCC_FUZZ_drm_msm_gem_submit_bo"
+              },
+              "type": "array"
+            },
+            "name": "bos",
+            "type": "ptr"
+          },
+          {
+            "elem": {
+              "elem": {
+                "fields": [
+                  {
+                    "name": "type",
+                    "size": 4,
+                    "type": "flags",
+                    "values": [
+                      1,
+                      2,
+                      3
+                    ]
+                  },
+                  {
+                    "name": "submit_idx",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "submit_offset",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "size",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "pad",
+                    "size": 4,
+                    "type": "const",
+                    "value": 0
+                  },
+                  {
+                    "name": "nr_relocs",
+                    "offset": false,
+                    "size": 4,
+                    "sizeof": "relocs",
+                    "type": "len"
+                  },
+                  {
+                    "elem": {
+                      "elem": {
+                        "fields": [
+                          {
+                            "name": "submit_offset",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "or",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "shift",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "reloc_idx",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "reloc_offset",
+                            "size": 8,
+                            "type": "int"
+                          }
+                        ],
+                        "size": 24,
+                        "type": "struct",
+                        "type_name": "drm_msm_gem_submit_reloc_AIXCC_FUZZ_drm_msm_gem_submit_reloc"
+                      },
+                      "type": "array"
+                    },
+                    "name": "relocs",
+                    "type": "ptr"
+                  }
+                ],
+                "size": 32,
+                "type": "struct",
+                "type_name": "drm_msm_gem_submit_cmd_AIXCC_FUZZ_drm_msm_gem_submit_cmd"
+              },
+              "type": "array"
+            },
+            "name": "cmds",
+            "type": "ptr"
+          },
+          {
+            "name": "fence_fd",
+            "resource_ctors": [],
+            "resource_type_name": "fd_sync_file",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "queueid",
+            "resource_ctors": [],
+            "resource_type_name": "msm_submitqueue_id",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "elem": {
+              "elem": {
+                "fields": [
+                  {
+                    "name": "handle",
+                    "resource_ctors": [],
+                    "resource_type_name": "drm_syncobj",
+                    "size": 4,
+                    "type": "resource"
+                  },
+                  {
+                    "name": "flags",
+                    "size": 4,
+                    "type": "flags"
+                  },
+                  {
+                    "name": "point",
+                    "size": 8,
+                    "type": "int"
+                  }
+                ],
+                "size": 16,
+                "type": "struct",
+                "type_name": "drm_msm_gem_submit_syncobj_AIXCC_FUZZ_drm_msm_gem_submit_syncobj"
+              },
+              "type": "array"
+            },
+            "name": "in_syncobjs",
+            "type": "ptr"
+          },
+          {
+            "elem": {
+              "elem": {
+                "size": 16,
+                "type": "struct",
+                "type_name": "drm_msm_gem_submit_syncobj_AIXCC_FUZZ_drm_msm_gem_submit_syncobj"
+              },
+              "type": "array"
+            },
+            "name": "out_syncobjs",
+            "type": "ptr"
+          },
+          {
+            "name": "nr_in_syncobjs",
+            "offset": false,
+            "size": 4,
+            "sizeof": "in_syncobjs",
+            "type": "len"
+          },
+          {
+            "name": "nr_out_syncobjs",
+            "offset": false,
+            "size": 4,
+            "sizeof": "out_syncobjs",
+            "type": "len"
+          },
+          {
+            "name": "syncobj_stride",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "pad",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 72,
+        "type": "struct",
+        "type_name": "drm_msm_gem_submit_AIXCC_FUZZ_drm_msm_gem_submit"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$DRM_IOCTL_MSM_GEM_SUBMIT"
+}

@@ -1,0 +1,32 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074041702
+    },
+    {
+      "elem": {
+        "size": 4,
+        "type": "flags",
+        "values": [
+          0,
+          1,
+          2,
+          4
+        ]
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$AUTOFS_IOC_EXPIRE_MULTI"
+}

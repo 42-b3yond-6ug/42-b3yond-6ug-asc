@@ -1,0 +1,50 @@
+{
+    "commons-configuration-fuzz": {
+        "gen": "oss-fuzz/commons-configuration-fuzz/grammar_generator-xmtebbatrb",
+        "lib": "oss-fuzz/commons-configuration-fuzz/libgrammarmutator-xmtebbatrb.so"
+    },
+    "commons-jxpath-fuzz": {
+        "gen": "oss-fuzz/commons-jxpath-fuzz/grammar_generator-qwxfcyhkpf",
+        "lib": "oss-fuzz/commons-jxpath-fuzz/libgrammarmutator-qwxfcyhkpf.so"
+    },
+    "commons-lang-fuzz": {
+        "gen": "oss-fuzz/commons-lang-fuzz/grammar_generator-vricrmhrti",
+        "lib": "oss-fuzz/commons-lang-fuzz/libgrammarmutator-vricrmhrti.so"
+    },
+    "commons-text-fuzz": {
+        "gen": "oss-fuzz/commons-text-fuzz/grammar_generator-ubjvcqbike",
+        "lib": "oss-fuzz/commons-text-fuzz/libgrammarmutator-ubjvcqbike.so"
+    },
+    "hibernate-validator-fuzz": {
+        "gen": "oss-fuzz/hibernate-validator-fuzz/grammar_generator-payztozenf",
+        "lib": "oss-fuzz/hibernate-validator-fuzz/libgrammarmutator-payztozenf.so"
+    },
+    "hikaricp-fuzz": {
+        "gen": "oss-fuzz/hikaricp-fuzz/grammar_generator-strjpsnasa",
+        "lib": "oss-fuzz/hikaricp-fuzz/libgrammarmutator-strjpsnasa.so"
+    },
+    "jackson-databind-fuzz": {
+        "gen": "oss-fuzz/jackson-databind-fuzz/grammar_generator-sclvewwsxa",
+        "lib": "oss-fuzz/jackson-databind-fuzz/libgrammarmutator-sclvewwsxa.so"
+    },
+    "jackson-datatypes-collections-fuzz": {
+        "gen": "oss-fuzz/jackson-datatypes-collections-fuzz/grammar_generator-ttvvynkqdg",
+        "lib": "oss-fuzz/jackson-datatypes-collections-fuzz/libgrammarmutator-ttvvynkqdg.so"
+    },
+    "jedis-fuzz": {
+        "gen": "oss-fuzz/jedis-fuzz/grammar_generator-easiakfvzh",
+        "lib": "oss-fuzz/jedis-fuzz/libgrammarmutator-easiakfvzh.so"
+    },
+    "log4j-fuzz": {
+        "gen": "oss-fuzz/log4j-fuzz/grammar_generator-fnadugczeb",
+        "lib": "oss-fuzz/log4j-fuzz/libgrammarmutator-fnadugczeb.so"
+    },
+    "logback-fuzz": {
+        "gen": "oss-fuzz/logback-fuzz/grammar_generator-xypsempckd",
+        "lib": "oss-fuzz/logback-fuzz/libgrammarmutator-xypsempckd.so"
+    },
+    "maven-model-fuzz": {
+        "gen": "oss-fuzz/maven-model-fuzz/grammar_generator-lcncjuvydt",
+        "lib": "oss-fuzz/maven-model-fuzz/libgrammarmutator-lcncjuvydt.so"
+    }
+}

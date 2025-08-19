@@ -1,0 +1,133 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "size": 20,
+        "type": "buffer",
+        "values": [
+          "security.capability\u0000"
+        ]
+      },
+      "name": "name",
+      "type": "ptr"
+    },
+    {
+      "elem": {
+        "candidates": [
+          {
+            "fields": [
+              {
+                "name": "magic_etc",
+                "size": 4,
+                "type": "const",
+                "value": 16777216
+              },
+              {
+                "elem": {
+                  "fields": [
+                    {
+                      "name": "permitted",
+                      "size": 4,
+                      "type": "int"
+                    },
+                    {
+                      "name": "inheritable",
+                      "size": 4,
+                      "type": "int"
+                    }
+                  ],
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "vfs_cap_elem_AIXCC_FUZZ_vfs_cap_elem"
+                },
+                "name": "data",
+                "type": "array"
+              }
+            ],
+            "name": "v1",
+            "size": 12,
+            "type": "struct",
+            "type_name": "vfs_cap_data_v1_AIXCC_FUZZ_vfs_cap_data_v1"
+          },
+          {
+            "fields": [
+              {
+                "name": "magic_etc",
+                "size": 4,
+                "type": "const",
+                "value": 33554432
+              },
+              {
+                "elem": {
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "vfs_cap_elem_AIXCC_FUZZ_vfs_cap_elem"
+                },
+                "name": "data",
+                "type": "array"
+              }
+            ],
+            "name": "v2",
+            "size": 20,
+            "type": "struct",
+            "type_name": "vfs_cap_data_AIXCC_FUZZ_vfs_cap_data"
+          },
+          {
+            "fields": [
+              {
+                "name": "magic_etc",
+                "size": 4,
+                "type": "const",
+                "value": 50331648
+              },
+              {
+                "elem": {
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "vfs_cap_elem_AIXCC_FUZZ_vfs_cap_elem"
+                },
+                "name": "data",
+                "type": "array"
+              },
+              {
+                "name": "rootid",
+                "resource_ctors": [],
+                "resource_type_name": "uid",
+                "size": 4,
+                "type": "resource"
+              }
+            ],
+            "name": "v3",
+            "size": 24,
+            "type": "struct",
+            "type_name": "vfs_ns_cap_data_AIXCC_FUZZ_vfs_ns_cap_data"
+          }
+        ],
+        "type": "union",
+        "type_name": "vfs_cap_data_u_AIXCC_FUZZ_vfs_cap_data_u"
+      },
+      "name": "val",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "val",
+      "type": "len"
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "flags"
+    }
+  ],
+  "name": "fsetxattr$security_capability"
+}

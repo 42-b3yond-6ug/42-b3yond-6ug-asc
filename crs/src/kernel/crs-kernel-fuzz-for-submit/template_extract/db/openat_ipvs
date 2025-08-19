@@ -1,0 +1,61 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "size": 8,
+      "type": "const",
+      "value": 18446744073709551516
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer",
+        "values": [
+          "/proc/sys/net/ipv4/vs/sync_qlen_max\u0000",
+          "/proc/sys/net/ipv4/vs/sync_refresh_period\u0000",
+          "/proc/sys/net/ipv4/vs/sync_retries\u0000",
+          "/proc/sys/net/ipv4/vs/sync_sock_size\u0000",
+          "/proc/sys/net/ipv4/vs/sync_threshold\u0000",
+          "/proc/sys/net/ipv4/vs/sync_version\u0000",
+          "/proc/sys/net/ipv4/vs/am_droprate\u0000",
+          "/proc/sys/net/ipv4/vs/amemthresh\u0000",
+          "/proc/sys/net/ipv4/vs/backup_only\u0000",
+          "/proc/sys/net/ipv4/vs/cache_bypass\u0000",
+          "/proc/sys/net/ipv4/vs/conn_reuse_mode\u0000",
+          "/proc/sys/net/ipv4/vs/conntrack\u0000",
+          "/proc/sys/net/ipv4/vs/drop_entry\u0000",
+          "/proc/sys/net/ipv4/vs/drop_packet\u0000",
+          "/proc/sys/net/ipv4/vs/expire_nodest_conn\u0000",
+          "/proc/sys/net/ipv4/vs/expire_quiescent_template\u0000",
+          "/proc/sys/net/ipv4/vs/ignore_tunneled\u0000",
+          "/proc/sys/net/ipv4/vs/lblc_expiration\u0000",
+          "/proc/sys/net/ipv4/vs/lblcr_expiration\u0000",
+          "/proc/sys/net/ipv4/vs/nat_icmp_send\u0000",
+          "/proc/sys/net/ipv4/vs/pmtu_disc\u0000",
+          "/proc/sys/net/ipv4/vs/schedule_icmp\u0000",
+          "/proc/sys/net/ipv4/vs/secure_tcp\u0000",
+          "/proc/sys/net/ipv4/vs/sloppy_sctp\u0000",
+          "/proc/sys/net/ipv4/vs/sloppy_tcp\u0000",
+          "/proc/sys/net/ipv4/vs/snat_reroute\u0000",
+          "/proc/sys/net/ipv4/vs/sync_persist_mode\u0000",
+          "/proc/sys/net/ipv4/vs/sync_ports\u0000"
+        ]
+      },
+      "name": "file",
+      "type": "ptr"
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "const",
+      "value": 2
+    },
+    {
+      "name": "mode",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    }
+  ],
+  "name": "openat$ipvs"
+}

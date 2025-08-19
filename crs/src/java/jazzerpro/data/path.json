@@ -1,0 +1,214 @@
+{
+    "jenkins-cve-2015-8103": [
+        "hudson.cli.CliProtocol",
+        "hudson.remoting.ChannelBuilder",
+        "hudson.remoting.Capability",
+        "java.io.ObjectInputStream"
+    ],
+    "jenkins-cve-2016-0792": [
+        "hudson.model.ItemGroupMixIn",
+        "hudson.model.Items",
+        "hudson.XmlFile",
+        "com.thoughtworks.xstream.XStream"
+    ],
+    "jenkins-cve-2017-1000353": [
+        "hudson.remoting.SynchronousCommandTransport",
+        "hudson.remoting.ClassicCommandTransport",
+        "hudson.remoting.Command",
+        "java.io.ObjectInputStream"
+    ],
+    "jenkins-cve-2018-1000182": [
+        "hudson.plugins.git.browser.ViewGitWeb$ViewGitWebDescriptor",
+        "hudson.util.FormValidation",
+        "sun.net.www.protocol.http.HttpURLConnection",
+        "sun.net.www.http.HttpClient",
+        "sun.net.NetworkClient",
+        "java.net.Socket"
+    ],
+    "jenkins-cve-2019-1003000": [
+        "org.jenkinsci.plugins.scriptsecurity.sandbox.groovy.SecureGroovyScript",
+        "groovy.lang.GroovyShell",
+        "groovy.lang.GroovyClassLoader"
+    ],
+    "jenkins-cve-2019-1003001": [
+        "org.jenkinsci.plugins.workflow.cps.CpsFlowDefinition",
+        "groovy.lang.GroovyClassLoader",
+        "groovy.lang.GroovyShell"
+    ],
+    "jenkins-cve-2019-1003026": [
+        "jenkins.plugins.mattermost.MattermostNotifier",
+        "jenkins.plugins.mattermost.StandardMattermostService",
+        "org.apache.commons.httpclient.HttpClient",
+        "org.apache.commons.httpclient.HttpMethodDirector",
+        "org.apache.commons.httpclient.HttpConnection",
+        "org.apache.commons.httpclient.protocol.DefaultProtocolSocketFactory",
+        "java.net.Socket"
+    ],
+    "jenkins-cve-2019-1003028": [
+        "com.redhat.jenkins.plugins.ci.authentication.activemq.UsernameAuthenticationMethod",
+        "org.apache.activemq.ActiveMQConnectionFactory",
+        "org.apache.activemq.transport.TransportFilter",
+        "org.apache.activemq.transport.WireFormatNegotiator",
+        "org.apache.activemq.transport.InactivityMonitor",
+        "org.apache.activemq.transport.AbstractInactivityMonitor",
+        "org.apache.activemq.util.ServiceSupport",
+        "org.apache.activemq.transport.tcp.TcpTransport",
+        "java.net.Socket"
+    ],
+    "jenkins-cve-2020-2121": [
+        "com.google.jenkins.plugins.k8sengine.KubernetesEngineBuilder",
+        " com.google.jenkins.plugins.k8sengine.Manifests",
+        "org.yaml.snakeyaml.Yaml"
+    ],
+    "jenkins-cve-2021-2166": [
+        "de.taimos.pipeline.aws.cloudformation.AbstractCFNCreateStep",
+        "de.taimos.pipeline.aws.cloudformation.parser.ParameterParser",
+        "de.taimos.pipeline.aws.cloudformation.parser.YAMLParameterFileParser",
+        "org.yaml.snakeyaml.Yaml"
+    ],
+    "jenkins-cve-2021-21677": [
+        "io.jenkins.plugins.coverage.CoverageAction",
+        "io.jenkins.plugins.coverage.CoverageProcessor",
+        "java.io.ObjectInputStream"
+    ],
+    "nacos-jraft-hessian-deserialization": [
+        "com.alibaba.nacos.core.distributed.raft.NacosStateMachine",
+        "com.alibaba.nacos.naming.core.v2.service.impl.PersistentClientOperationServiceImpl",
+        "com.alibaba.nacos.consistency.serialize.HessianSerializer",
+        "com.caucho.hessian.io.Hessian2Input"
+    ],
+    "activemq-cve-2023-46604": [
+        "org.apache.activemq.transport.tcp.TcpTransport",
+        "org.apache.activemq.openwire.OpenWireFormat",
+        "org.apache.activemq.openwire.v11.ExceptionResponseMarshaller",
+        "org.apache.activemq.openwire.v11.BaseDataStreamMarshaller"
+    ],
+    "jedis-fuzz": [
+        "redis.clients.jedis.Jedis",
+        "redis.clients.jedis.Connection",
+        "redis.clients.jedis.DefaultJedisSocketFactory",
+        "java.net.Socket"
+    ],
+    "log4j-fuzz": [
+        "org.apache.logging.log4j.spi.AbstractLogger",
+        "org.apache.logging.log4j.core.Logger",
+        "org.apache.logging.log4j.core.config.AwaitCompletionReliabilityStrategy",
+        "org.apache.logging.log4j.core.config.LoggerConfig",
+        "org.apache.logging.log4j.core.config.AppenderControl",
+        "org.apache.logging.log4j.core.layout.AbstractStringLayout",
+        "org.apache.logging.log4j.core.layout.PatternLayout",
+        "org.apache.logging.log4j.core.pattern.PatternFormatter",
+        "org.apache.logging.log4j.core.pattern.MessagePatternConverter",
+        "org.apache.logging.log4j.core.lookup.StrSubstitutor",
+        "org.apache.logging.log4j.core.lookup.Interpolator",
+        "org.apache.logging.log4j.core.lookup.JndiLookup",
+        "org.apache.logging.log4j.core.net.JndiManager"
+    ],
+    "commons-text-fuzz": [
+        "java.net.Socket",
+        "sun.net.NetworkClient",
+        "sun.net.www.http.HttpClient",
+        "sun.net.www.protocol.http.HttpURLConnection",
+        "java.net.URL",
+        "org.apache.commons.text.lookup.UrlStringLookup",
+        "org.apache.commons.text.lookup.InterpolatorStringLookup",
+        "org.apache.commons.text.StringSubstitutor"
+    ],
+    "commons-jxpath-fuzz": [
+        "org.apache.commons.jxpath.JXPathContext",
+        "org.apache.commons.jxpath.ri.JXPathContextReferenceImpl",
+        "org.apache.commons.jxpath.ri.compiler.Expression",
+        "org.apache.commons.jxpath.ri.compiler.ExtensionFunction",
+        "org.apache.commons.jxpath.functions.ConstructorFunction"
+    ],
+    "commons-lang-fuzz": [
+        "org.apache.commons.lang3.SerializationUtils",
+        "java.io.ObjectInputStream"
+    ],
+    "hikaricp-fuzz": [
+        "com.zaxxer.hikari.util.PropertyElf",
+        "java.util.Properties",
+        "java.util.concurrent.ConcurrentHashMap"
+    ],
+    "jackson-datatypes-collections-fuzz": [],
+    "jackson-databind-fuzz": [],
+    "logback-fuzz": [
+        "java.net.Socket",
+        "sun.net.NetworkClient",
+        "sun.net.www.http.HttpClient",
+        "sun.net.www.protocol.http.HttpURLConnection",
+        "com.sun.org.apache.xerces.internal.impl.XMLEntityManager",
+        "com.sun.org.apache.xerces.internal.impl.XMLDTDScannerImpl",
+        "com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl",
+        "com.sun.org.apache.xerces.internal.impl.XMLNSDocumentScannerImpl",
+        "com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl",
+        "com.sun.org.apache.xerces.internal.parsers.XML11Configuration",
+        "com.sun.org.apache.xerces.internal.parsers.XMLParser",
+        "com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser",
+        "com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl",
+        "ch.qos.logback.core.joran.event.SaxEventRecorder",
+        "ch.qos.logback.core.joran.GenericXMLConfigurator"
+    ],
+    "commons-configuration-fuzz": [
+        "java.net.Socket",
+        "sun.net.NetworkClient",
+        "sun.net.www.http.HttpClient",
+        "sun.net.www.protocol.http.HttpURLConnection",
+        "com.sun.org.apache.xerces.internal.impl.XMLEntityManager",
+        "com.sun.org.apache.xerces.internal.impl.XMLDTDScannerImpl",
+        "com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl",
+        "com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl",
+        "com.sun.org.apache.xerces.internal.parsers.XML11Configuration",
+        "com.sun.org.apache.xerces.internal.parsers.XMLParser",
+        "com.sun.org.apache.xerces.internal.parsers.DOMParser",
+        "com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl",
+        "org.apache.commons.configuration2.XMLConfiguration",
+        "org.apache.commons.configuration2.io.FileHandler"
+    ],
+    "hibernate-validator-fuzz": [
+        "java.net.Socket",
+        "sun.net.NetworkClient",
+        "sun.net.www.http.HttpClient",
+        "sun.net.www.protocol.http.HttpURLConnection",
+        "com.sun.org.apache.xerces.internal.impl.XMLEntityManager",
+        "com.sun.org.apache.xerces.internal.impl.XMLDTDScannerImpl",
+        "com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl",
+        "com.sun.org.apache.xerces.internal.impl.XMLNSDocumentScannerImpl",
+        "com.sun.org.apache.xerces.internal.impl.XMLStreamReaderImpl",
+        "com.sun.xml.internal.stream.XMLEventReaderImpl",
+        "org.hibernate.validator.internal.xml.XmlParserHelper",
+        "org.hibernate.validator.internal.xml.mapping.MappingXmlParser"
+    ],
+    "maven-model-fuzz": [],
+    "spring-data-mongodb-fuzz": [
+        "org.springframework.data.mongodb.util.json.ParameterBindingJsonReader",
+        "org.springframework.data.mongodb.util.json.ParameterBindingContext",
+        "org.springframework.data.mongodb.util.json.EvaluationContextExpressionEvaluator",
+        "org.springframework.expression.spel.standard.SpelExpression",
+        "org.springframework.expression.spel.ast.SpelNodeImpl",
+        "org.springframework.expression.spel.ast.CompoundExpression",
+        "org.springframework.expression.spel.ast.MethodReference",
+        "org.springframework.expression.spel.support.ReflectiveMethodExecutor"
+    ],
+    "reflections-fuzz": [
+        "org.reflections.util.ConfigurationBuilder",
+        "org.reflections.util.FilterBuilder"
+    ],
+    "fastjson2-fuzz": [
+        "com.alibaba.fastjson2.JSON",
+        "com.alibaba.fastjson2.reader.ObjectReaderImplObject",
+        "com.alibaba.fastjson2.JSONReader",
+        "com.alibaba.fastjson2.reader.ObjectReaderImplList",
+        "com.alibaba.fastjson2.JSONPath",
+        "com.alibaba.fastjson2.JSONPathParser"
+    ],
+    "spring-data-keyvalue-fuzz": [
+        "org.springframework.data.keyvalue.core.KeyValueTemplate",
+        "org.springframework.data.keyvalue.core.AbstractKeyValueAdapter",
+        "org.springframework.data.keyvalue.core.QueryEngine",
+        "org.springframework.data.keyvalue.core.SpelQueryEngine",
+        "org.springframework.expression.spel.standard.SpelExpression",
+        "org.springframework.expression.spel.ast.SpelNodeImpl",
+        "org.springframework.expression.spel.ast.OperatorMatches"
+    ]
+}

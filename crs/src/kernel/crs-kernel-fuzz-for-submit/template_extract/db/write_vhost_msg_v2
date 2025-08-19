@@ -1,0 +1,175 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 15,
+                "type": "buffer",
+                "values": [
+                  "/dev/vhost-net\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$vnet"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 15,
+                "type": "buffer",
+                "values": [
+                  "/dev/vhost-net\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$vnet"
+        }
+      ],
+      "resource_type_name": "vhost_net",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "type",
+            "size": 4,
+            "type": "const",
+            "value": 2
+          },
+          {
+            "name": "reserved",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "fields": [
+              {
+                "elem": {
+                  "size": -1,
+                  "type": "buffer"
+                },
+                "name": "iova",
+                "type": "ptr"
+              },
+              {
+                "name": "size",
+                "offset": false,
+                "size": 8,
+                "sizeof": "iova",
+                "type": "len"
+              },
+              {
+                "elem": {
+                  "size": -1,
+                  "type": "buffer"
+                },
+                "name": "uaddr",
+                "type": "ptr"
+              },
+              {
+                "name": "perm",
+                "size": 1,
+                "type": "flags",
+                "values": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "name": "type",
+                "size": 1,
+                "type": "flags",
+                "values": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "name": "",
+                "size": 6,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "iotlb",
+            "size": 32,
+            "type": "struct",
+            "type_name": "vhost_iotlb_msg_AIXCC_FUZZ_vhost_iotlb_msg"
+          },
+          {
+            "name": "",
+            "size": 32,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 72,
+        "type": "struct",
+        "type_name": "vhost_msg_v2_AIXCC_FUZZ_vhost_msg_v2"
+      },
+      "name": "buf",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    }
+  ],
+  "name": "write$vhost_msg_v2"
+}

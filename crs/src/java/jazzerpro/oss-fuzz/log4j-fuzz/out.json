@@ -1,0 +1,142 @@
+{
+    "<START>": [
+        [
+            "<LOG_PAYLOAD>"
+        ]
+    ],
+    "<LOG_PAYLOAD>": [
+        [
+            "${",
+            "<LOG_CONTENT>",
+            "}"
+        ]
+    ],
+    "<LOG_CONTENT>": [
+        [
+            "jndi:",
+            "<LOG_PROTOCOL>",
+            ":",
+            "<LOG_URI>"
+        ],
+        [
+            "lower:",
+            "<LOG_MISC>"
+        ],
+        [
+            "upper:",
+            "<LOG_MISC>"
+        ],
+        [
+            "sys:",
+            "<LOG_SYS_PROP>"
+        ],
+        [
+            "env:",
+            "<LOG_ENV_VAR>"
+        ]
+    ],
+    "<LOG_PROTOCOL>": [
+        [
+            "ldap"
+        ],
+        [
+            "rmi"
+        ],
+        [
+            "dns"
+        ],
+        [
+            "iiop"
+        ],
+        [
+            "http"
+        ]
+    ],
+    "<LOG_URI>": [
+        [
+            "//",
+            "<HOST>",
+            "/",
+            "<RESOURCE>"
+        ],
+        [
+            "<HOST>",
+            "/",
+            "<RESOURCE>"
+        ]
+    ],
+    "<HOST>": [
+        [
+            "localhost"
+        ],
+        [
+            "example.com"
+        ],
+        [
+            "127.0.0.1"
+        ]
+    ],
+    "<RESOURCE>": [
+        [
+            "<PATH>"
+        ],
+        [
+            "<FILE>"
+        ]
+    ],
+    "<PATH>": [
+        [
+            "/path/to/resource"
+        ],
+        [
+            "/malicious"
+        ],
+        [
+            "/innocent"
+        ]
+    ],
+    "<FILE>": [
+        [
+            "resource"
+        ],
+        [
+            "payload"
+        ],
+        [
+            "data"
+        ]
+    ],
+    "<LOG_MISC>": [
+        [
+            "${java:version}"
+        ],
+        [
+            "${java:runtime}"
+        ],
+        [
+            "${java:os}"
+        ]
+    ],
+    "<LOG_SYS_PROP>": [
+        [
+            "${java:version}"
+        ],
+        [
+            "${java:runtime}"
+        ],
+        [
+            "${java:os}"
+        ]
+    ],
+    "<LOG_ENV_VAR>": [
+        [
+            "USER"
+        ],
+        [
+            "PATH"
+        ],
+        [
+            "HOME"
+        ]
+    ]
+}

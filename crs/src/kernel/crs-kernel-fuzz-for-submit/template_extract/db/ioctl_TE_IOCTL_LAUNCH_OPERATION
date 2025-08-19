@@ -1,0 +1,224 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 16,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/tlk_device\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "flags"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$tlk_device"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 16,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/tlk_device\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "flags"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$tlk_device"
+                }
+            ],
+            "resource_type_name": "fd_tlk",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 3224925204
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "session_id",
+                        "resource_ctors": [],
+                        "resource_type_name": "te_session_id",
+                        "size": 4,
+                        "type": "resource"
+                    },
+                    {
+                        "name": "",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "fields": [
+                            {
+                                "name": "unused_command",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "status",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "elem": {
+                                    "fields": [
+                                        {
+                                            "name": "index",
+                                            "size": 4,
+                                            "type": "int"
+                                        },
+                                        {
+                                            "name": "type",
+                                            "size": 4,
+                                            "type": "flags",
+                                            "values": [
+                                                0,
+                                                1,
+                                                2,
+                                                3,
+                                                4,
+                                                256,
+                                                257,
+                                                2147483648
+                                            ]
+                                        },
+                                        {
+                                            "candidates": [
+                                                {
+                                                    "name": "int",
+                                                    "size": 4,
+                                                    "type": "int"
+                                                },
+                                                {
+                                                    "fields": [
+                                                        {
+                                                            "name": "base",
+                                                            "size": 8,
+                                                            "type": "vma"
+                                                        },
+                                                        {
+                                                            "name": "len",
+                                                            "size": 4,
+                                                            "type": "int"
+                                                        },
+                                                        {
+                                                            "name": "",
+                                                            "size": 4,
+                                                            "type": "const",
+                                                            "value": 0
+                                                        }
+                                                    ],
+                                                    "name": "Mem",
+                                                    "size": 16,
+                                                    "type": "struct",
+                                                    "type_name": "te_mem_AIXCC_FUZZ_te_mem"
+                                                }
+                                            ],
+                                            "name": "u",
+                                            "size": 16,
+                                            "type": "union",
+                                            "type_name": "te_int_mem_union_AIXCC_FUZZ_te_int_mem_union"
+                                        },
+                                        {
+                                            "elem": {
+                                                "size": 32,
+                                                "type": "struct",
+                                                "type_name": "te_oper_param_AIXCC_FUZZ_te_oper_param"
+                                            },
+                                            "name": "next_ptr_user",
+                                            "type": "ptr"
+                                        }
+                                    ],
+                                    "size": 32,
+                                    "type": "struct",
+                                    "type_name": "te_oper_param_AIXCC_FUZZ_te_oper_param"
+                                },
+                                "name": "list_head",
+                                "type": "ptr"
+                            },
+                            {
+                                "elem": {
+                                    "size": 32,
+                                    "type": "struct",
+                                    "type_name": "te_oper_param_AIXCC_FUZZ_te_oper_param"
+                                },
+                                "name": "unused_list_tail",
+                                "type": "ptr"
+                            },
+                            {
+                                "name": "list_count",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "unused_interface_side",
+                                "size": 4,
+                                "type": "int"
+                            }
+                        ],
+                        "name": "operation",
+                        "size": 32,
+                        "type": "struct",
+                        "type_name": "te_operation_AIXCC_FUZZ_te_operation"
+                    },
+                    {
+                        "name": "answer",
+                        "size": 8,
+                        "type": "int"
+                    }
+                ],
+                "size": 48,
+                "type": "struct",
+                "type_name": "te_launchop_AIXCC_FUZZ_te_launchop"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$TE_IOCTL_LAUNCH_OPERATION"
+}

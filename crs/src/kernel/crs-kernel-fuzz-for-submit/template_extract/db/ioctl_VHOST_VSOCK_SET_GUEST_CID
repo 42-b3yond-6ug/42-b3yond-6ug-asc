@@ -1,0 +1,141 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 17,
+                "type": "buffer",
+                "values": [
+                  "/dev/vhost-vsock\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$vhost_vsock"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 17,
+                "type": "buffer",
+                "values": [
+                  "/dev/vhost-vsock\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$vhost_vsock"
+        }
+      ],
+      "resource_type_name": "vhost_vsock",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074311008
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "candidates": [
+              {
+                "name": "any",
+                "size": 4,
+                "type": "const",
+                "value": 4294967295
+              },
+              {
+                "name": "hyper",
+                "size": 4,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "local",
+                "size": 4,
+                "type": "const",
+                "value": 1
+              },
+              {
+                "name": "host",
+                "size": 4,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "my",
+                "size": 4,
+                "type": "proc"
+              }
+            ],
+            "name": "cid",
+            "size": 4,
+            "type": "union",
+            "type_name": "vmaddr_cid_AIXCC_FUZZ_vmaddr_cid"
+          },
+          {
+            "name": "pad",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 8,
+        "type": "struct",
+        "type_name": "vmaddr_cid64_AIXCC_FUZZ_vmaddr_cid64"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$VHOST_VSOCK_SET_GUEST_CID"
+}

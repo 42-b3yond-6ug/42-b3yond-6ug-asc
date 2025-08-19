@@ -1,0 +1,30 @@
+{
+  "args": [
+    {
+      "name": "req",
+      "size": 8,
+      "type": "const",
+      "value": 30
+    },
+    {
+      "name": "pid",
+      "resource_ctors": [],
+      "resource_type_name": "pid",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "arg",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 16388
+    }
+  ],
+  "name": "ptrace$ARCH_FORCE_TAGGED_SVA"
+}

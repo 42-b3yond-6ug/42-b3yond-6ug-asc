@@ -1,0 +1,231 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "sock_algconn",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "addr",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "addrlen",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "elem": {
+                "fields": [
+                  {
+                    "elem": {
+                      "size": -1,
+                      "type": "buffer"
+                    },
+                    "name": "addr",
+                    "type": "ptr"
+                  },
+                  {
+                    "name": "len",
+                    "offset": false,
+                    "size": 8,
+                    "sizeof": "addr",
+                    "type": "len"
+                  }
+                ],
+                "size": 16,
+                "type": "struct",
+                "type_name": "iovec_AIXCC_FUZZ_iovec_in__array_int8__"
+              },
+              "type": "array"
+            },
+            "name": "vec",
+            "type": "ptr"
+          },
+          {
+            "name": "vlen",
+            "offset": false,
+            "size": 8,
+            "sizeof": "vec",
+            "type": "len"
+          },
+          {
+            "elem": {
+              "elem": {
+                "candidates": [
+                  {
+                    "fields": [
+                      {
+                        "name": "len",
+                        "offset": false,
+                        "size": 8,
+                        "sizeof": "parent",
+                        "type": "len"
+                      },
+                      {
+                        "name": "level",
+                        "size": 4,
+                        "type": "const",
+                        "value": 279
+                      },
+                      {
+                        "name": "type",
+                        "size": 4,
+                        "type": "const",
+                        "value": 2
+                      },
+                      {
+                        "name": "ivlen",
+                        "offset": false,
+                        "size": 4,
+                        "sizeof": "iv",
+                        "type": "len"
+                      },
+                      {
+                        "name": "iv",
+                        "size": -1,
+                        "type": "buffer"
+                      }
+                    ],
+                    "name": "iv",
+                    "type": "struct",
+                    "type_name": "cmsghdr_alg_iv_AIXCC_FUZZ_cmsghdr_alg_iv"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "len",
+                        "offset": false,
+                        "size": 8,
+                        "sizeof": "parent",
+                        "type": "len"
+                      },
+                      {
+                        "name": "level",
+                        "size": 4,
+                        "type": "const",
+                        "value": 279
+                      },
+                      {
+                        "name": "type",
+                        "size": 4,
+                        "type": "const",
+                        "value": 3
+                      },
+                      {
+                        "name": "op",
+                        "size": 4,
+                        "type": "flags",
+                        "values": [
+                          0,
+                          1
+                        ]
+                      },
+                      {
+                        "name": "",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                      }
+                    ],
+                    "name": "op",
+                    "size": 24,
+                    "type": "struct",
+                    "type_name": "cmsghdr_alg_op_AIXCC_FUZZ_cmsghdr_alg_op"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "len",
+                        "offset": false,
+                        "size": 8,
+                        "sizeof": "parent",
+                        "type": "len"
+                      },
+                      {
+                        "name": "level",
+                        "size": 4,
+                        "type": "const",
+                        "value": 279
+                      },
+                      {
+                        "name": "type",
+                        "size": 4,
+                        "type": "const",
+                        "value": 4
+                      },
+                      {
+                        "name": "assoc",
+                        "size": 4,
+                        "type": "int"
+                      },
+                      {
+                        "name": "",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                      }
+                    ],
+                    "name": "assoc",
+                    "size": 24,
+                    "type": "struct",
+                    "type_name": "cmsghdr_alg_assoc_AIXCC_FUZZ_cmsghdr_alg_assoc"
+                  }
+                ],
+                "type": "union",
+                "type_name": "cmsghdr_alg_AIXCC_FUZZ_cmsghdr_alg"
+              },
+              "type": "array"
+            },
+            "name": "ctrl",
+            "type": "ptr"
+          },
+          {
+            "name": "ctrllen",
+            "offset": false,
+            "size": 8,
+            "sizeof": "ctrl",
+            "type": "len"
+          },
+          {
+            "name": "f",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 56,
+        "type": "struct",
+        "type_name": "msghdr_alg_AIXCC_FUZZ_msghdr_alg"
+      },
+      "name": "msg",
+      "type": "ptr"
+    },
+    {
+      "name": "f",
+      "size": 8,
+      "type": "flags"
+    }
+  ],
+  "name": "sendmsg$alg"
+}

@@ -1,0 +1,514 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 15,
+                "type": "buffer",
+                "values": [
+                  "/dev/img-rogue\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$img_rogue"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 15,
+                "type": "buffer",
+                "values": [
+                  "/dev/img-rogue\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$img_rogue"
+        }
+      ],
+      "resource_type_name": "fd_rogue",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3223348288
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "bridge_id",
+            "size": 4,
+            "type": "const",
+            "value": 130
+          },
+          {
+            "name": "bridge_func_id",
+            "size": 4,
+            "type": "const",
+            "value": 13
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "hRenderContext",
+                  "resource_ctors": [],
+                  "resource_type_name": "IMG_HANDLE",
+                  "size": 8,
+                  "type": "resource"
+                },
+                {
+                  "name": "ui32ClientCacheOpSeqNum",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "ui32ClientTAFenceCount",
+                  "offset": false,
+                  "size": 4,
+                  "sizeof": "phClientTAFenceSyncPrimBlock",
+                  "type": "len"
+                },
+                {
+                  "elem": {
+                    "elem": {
+                      "resource_ctors": [],
+                      "resource_type_name": "IMG_HANDLE",
+                      "size": 8,
+                      "type": "resource"
+                    },
+                    "type": "array"
+                  },
+                  "name": "phClientTAFenceSyncPrimBlock",
+                  "type": "ptr"
+                },
+                {
+                  "elem": {
+                    "elem": {
+                      "size": 4,
+                      "type": "int"
+                    },
+                    "type": "array"
+                  },
+                  "name": "pui32ClientTAFenceSyncOffset",
+                  "type": "ptr"
+                },
+                {
+                  "elem": {
+                    "elem": {
+                      "size": 4,
+                      "type": "int"
+                    },
+                    "type": "array"
+                  },
+                  "name": "pui32ClientTAFenceValue",
+                  "type": "ptr"
+                },
+                {
+                  "name": "ui32ClientTAUpdateCount",
+                  "offset": false,
+                  "size": 4,
+                  "sizeof": "phClientTAUpdateSyncPrimBlock",
+                  "type": "len"
+                },
+                {
+                  "elem": {
+                    "elem": {
+                      "resource_ctors": [],
+                      "resource_type_name": "IMG_HANDLE",
+                      "size": 8,
+                      "type": "resource"
+                    },
+                    "type": "array"
+                  },
+                  "name": "phClientTAUpdateSyncPrimBlock",
+                  "type": "ptr"
+                },
+                {
+                  "elem": {
+                    "elem": {
+                      "size": 4,
+                      "type": "int"
+                    },
+                    "type": "array"
+                  },
+                  "name": "pui32ClientTAUpdateSyncOffset",
+                  "type": "ptr"
+                },
+                {
+                  "elem": {
+                    "elem": {
+                      "size": 4,
+                      "type": "int"
+                    },
+                    "type": "array"
+                  },
+                  "name": "pui32ClientTAUpdateValue",
+                  "type": "ptr"
+                },
+                {
+                  "name": "ui32Client3DUpdateCount",
+                  "offset": false,
+                  "size": 4,
+                  "sizeof": "phClient3DUpdateSyncPrimBlock",
+                  "type": "len"
+                },
+                {
+                  "elem": {
+                    "elem": {
+                      "resource_ctors": [],
+                      "resource_type_name": "IMG_HANDLE",
+                      "size": 8,
+                      "type": "resource"
+                    },
+                    "type": "array"
+                  },
+                  "name": "phClient3DUpdateSyncPrimBlock",
+                  "type": "ptr"
+                },
+                {
+                  "elem": {
+                    "elem": {
+                      "size": 4,
+                      "type": "int"
+                    },
+                    "type": "array"
+                  },
+                  "name": "pui32Client3DUpdateSyncOffset",
+                  "type": "ptr"
+                },
+                {
+                  "elem": {
+                    "elem": {
+                      "size": 4,
+                      "type": "int"
+                    },
+                    "type": "array"
+                  },
+                  "name": "pui32Client3DUpdateValue",
+                  "type": "ptr"
+                },
+                {
+                  "name": "hPRFenceUFOSyncPrimBlock",
+                  "resource_ctors": [],
+                  "resource_type_name": "IMG_HANDLE",
+                  "size": 8,
+                  "type": "resource"
+                },
+                {
+                  "name": "ui32FRFenceUFOSyncOffset",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "ui32FRFenceValue",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "hCheckFence",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "hUpdateTimeline",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "elem": {
+                    "size": -1,
+                    "type": "buffer"
+                  },
+                  "name": "puiUpdateFenceName",
+                  "type": "ptr"
+                },
+                {
+                  "name": "hCheckFence3D",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "hUpdateTimeline3D",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "elem": {
+                    "size": -1,
+                    "type": "buffer"
+                  },
+                  "name": "puiUpdateFenceName3D",
+                  "type": "ptr"
+                },
+                {
+                  "name": "ui32TACmdSize",
+                  "offset": false,
+                  "size": 4,
+                  "sizeof": "psTACmd",
+                  "type": "len"
+                },
+                {
+                  "elem": {
+                    "size": -1,
+                    "type": "buffer"
+                  },
+                  "name": "psTACmd",
+                  "type": "ptr"
+                },
+                {
+                  "name": "ui323DPRCmdSize",
+                  "offset": false,
+                  "size": 4,
+                  "sizeof": "ps3DPRCmd",
+                  "type": "len"
+                },
+                {
+                  "elem": {
+                    "size": -1,
+                    "type": "buffer"
+                  },
+                  "name": "ps3DPRCmd",
+                  "type": "ptr"
+                },
+                {
+                  "name": "ui323DCmdSize",
+                  "offset": false,
+                  "size": 4,
+                  "sizeof": "ps3DCmd",
+                  "type": "len"
+                },
+                {
+                  "elem": {
+                    "size": -1,
+                    "type": "buffer"
+                  },
+                  "name": "ps3DCmd",
+                  "type": "ptr"
+                },
+                {
+                  "name": "ui32ExtJobRef",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "bbKickTA",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "bbKickPR",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "bbKick3D",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "bbAbort",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "ui32PDumpFlags",
+                  "size": 4,
+                  "type": "flags",
+                  "values": [
+                    0,
+                    1,
+                    2,
+                    4,
+                    65536,
+                    134217728,
+                    268435456,
+                    536870912,
+                    1073741824,
+                    2147483648
+                  ]
+                },
+                {
+                  "name": "hKMHWRTDataSet",
+                  "resource_ctors": [],
+                  "resource_type_name": "IMG_HANDLE",
+                  "size": 8,
+                  "type": "resource"
+                },
+                {
+                  "name": "hZSBuffer",
+                  "resource_ctors": [],
+                  "resource_type_name": "IMG_HANDLE",
+                  "size": 8,
+                  "type": "resource"
+                },
+                {
+                  "name": "hMSAAScratchBuffer",
+                  "resource_ctors": [],
+                  "resource_type_name": "IMG_HANDLE",
+                  "size": 8,
+                  "type": "resource"
+                },
+                {
+                  "name": "ui32SyncPMRCount",
+                  "offset": false,
+                  "size": 4,
+                  "sizeof": "pui32SyncPMRFlags",
+                  "type": "len"
+                },
+                {
+                  "elem": {
+                    "elem": {
+                      "size": 4,
+                      "type": "int"
+                    },
+                    "type": "array"
+                  },
+                  "name": "pui32SyncPMRFlags",
+                  "type": "ptr"
+                },
+                {
+                  "elem": {
+                    "elem": {
+                      "resource_ctors": [],
+                      "resource_type_name": "IMG_HANDLE",
+                      "size": 8,
+                      "type": "resource"
+                    },
+                    "type": "array"
+                  },
+                  "name": "phSyncPMRs",
+                  "type": "ptr"
+                },
+                {
+                  "name": "ui32RenderTargetSize",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "ui32NumberOfDrawCalls",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "ui32NumberOfIndices",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "ui32NumberOfMRTs",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "ui64Deadline",
+                  "size": 8,
+                  "type": "int"
+                }
+              ],
+              "size": 272,
+              "type": "struct",
+              "type_name": "PVRSRV_BRIDGE_IN_RGXKICKTA3D2_AIXCC_FUZZ_PVRSRV_BRIDGE_IN_RGXKICKTA3D2"
+            },
+            "name": "in_data_ptr",
+            "type": "ptr"
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "hUpdateFence",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "hUpdateFence3D",
+                  "size": 4,
+                  "type": "int"
+                },
+                {
+                  "name": "eError",
+                  "size": 4,
+                  "type": "int"
+                }
+              ],
+              "size": 12,
+              "type": "struct",
+              "type_name": "PVRSRV_BRIDGE_OUT_RGXKICKTA3D2_AIXCC_FUZZ_PVRSRV_BRIDGE_OUT_RGXKICKTA3D2"
+            },
+            "name": "out_data_ptr",
+            "type": "ptr"
+          },
+          {
+            "name": "in_data_size",
+            "offset": false,
+            "size": 4,
+            "sizeof": "in_data_ptr",
+            "type": "len"
+          },
+          {
+            "name": "out_data_size",
+            "offset": false,
+            "size": 4,
+            "sizeof": "out_data_ptr",
+            "type": "len"
+          }
+        ],
+        "size": 32,
+        "type": "struct",
+        "type_name": "drm_pvr_srvkm_cmd_AIXCC_FUZZ_drm_pvr_srvkm_cmd_PVRSRV_BRIDGE_RGXTA3D__PVRSRV_BRIDGE_RGXTA3D_RGXKICKTA3D2__PVRSRV_BRIDGE_IN_RGXKICKTA3D2__PVRSRV_BRIDGE_OUT_RGXKICKTA3D2_"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$DRM_IOCTL_PVR_SRVKM_CMD_PVRSRV_BRIDGE_RGXTA3D_RGXKICKTA3D2"
+}

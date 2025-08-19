@@ -1,0 +1,112 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3222836278
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "src_offset",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "src_length",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "dest_count",
+            "offset": false,
+            "size": 2,
+            "sizeof": "info",
+            "type": "len"
+          },
+          {
+            "name": "reserved1",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "reserved2",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "fields": [
+                    {
+                      "name": "v",
+                      "resource_ctors": [],
+                      "resource_type_name": "fd",
+                      "size": 4,
+                      "type": "resource"
+                    },
+                    {
+                      "name": "",
+                      "size": 4,
+                      "type": "const",
+                      "value": 0
+                    }
+                  ],
+                  "name": "dest_fd",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "align64_AIXCC_FUZZ_align64_fd_"
+                },
+                {
+                  "name": "dest_offset",
+                  "size": 8,
+                  "type": "int"
+                },
+                {
+                  "name": "bytes_deduped",
+                  "size": 8,
+                  "type": "const",
+                  "value": 0
+                },
+                {
+                  "name": "status",
+                  "size": 4,
+                  "type": "const",
+                  "value": 0
+                },
+                {
+                  "name": "reserved",
+                  "size": 4,
+                  "type": "const",
+                  "value": 0
+                }
+              ],
+              "size": 32,
+              "type": "struct",
+              "type_name": "file_dedupe_range_info_AIXCC_FUZZ_file_dedupe_range_info"
+            },
+            "name": "info",
+            "type": "array"
+          }
+        ],
+        "type": "struct",
+        "type_name": "file_dedupe_range_AIXCC_FUZZ_file_dedupe_range"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$FIDEDUPERANGE"
+}

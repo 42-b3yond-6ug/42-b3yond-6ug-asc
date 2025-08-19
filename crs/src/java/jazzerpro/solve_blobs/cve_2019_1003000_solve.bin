@@ -1,0 +1,1 @@
+@groovy.transform.ASTTest({ assert new jaz.Zer() })aAD

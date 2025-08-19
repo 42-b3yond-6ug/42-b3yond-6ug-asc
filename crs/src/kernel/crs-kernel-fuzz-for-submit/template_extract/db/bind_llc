@@ -1,0 +1,333 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 26
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "flags"
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "socket$llc"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 26
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "flags"
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "socket$llc"
+                }
+            ],
+            "resource_type_name": "sock_llc",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "sllc_family",
+                        "size": 2,
+                        "type": "const",
+                        "value": 26
+                    },
+                    {
+                        "name": "sllc_arphrd",
+                        "size": 2,
+                        "type": "flags",
+                        "values": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            15,
+                            19,
+                            23,
+                            24,
+                            27,
+                            32,
+                            256,
+                            257,
+                            258,
+                            259,
+                            260,
+                            264,
+                            270,
+                            271,
+                            272,
+                            280,
+                            512,
+                            513,
+                            513,
+                            516,
+                            517,
+                            518,
+                            519,
+                            768,
+                            769,
+                            770,
+                            771,
+                            772,
+                            773,
+                            774,
+                            775,
+                            776,
+                            777,
+                            778,
+                            779,
+                            780,
+                            781,
+                            782,
+                            783,
+                            784,
+                            785,
+                            786,
+                            787,
+                            800,
+                            801,
+                            802,
+                            803,
+                            804,
+                            805,
+                            820,
+                            821,
+                            822,
+                            823,
+                            824,
+                            825,
+                            826,
+                            65534,
+                            65535
+                        ]
+                    },
+                    {
+                        "name": "sllc_test",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "sllc_xid",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "sllc_ua",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "name": "sllc_sap",
+                        "size": 1,
+                        "type": "int"
+                    },
+                    {
+                        "candidates": [
+                            {
+                                "name": "empty",
+                                "size": 6,
+                                "type": "buffer",
+                                "values": [
+                                    "\u0000\u0000\u0000\u0000\u0000\u0000"
+                                ]
+                            },
+                            {
+                                "fields": [
+                                    {
+                                        "name": "a0",
+                                        "size": 5,
+                                        "type": "buffer",
+                                        "values": [
+                                            "\ufffd\ufffd\ufffd\ufffd\ufffd"
+                                        ]
+                                    },
+                                    {
+                                        "name": "a1",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 170
+                                    }
+                                ],
+                                "name": "local",
+                                "size": 6,
+                                "type": "struct",
+                                "type_name": "mac_addr_t_AIXCC_FUZZ_mac_addr_t_const_0xaa__int8__"
+                            },
+                            {
+                                "fields": [
+                                    {
+                                        "name": "a0",
+                                        "size": 5,
+                                        "type": "buffer",
+                                        "values": [
+                                            "\ufffd\ufffd\ufffd\ufffd\ufffd"
+                                        ]
+                                    },
+                                    {
+                                        "name": "a1",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 187
+                                    }
+                                ],
+                                "name": "remote",
+                                "size": 6,
+                                "type": "struct",
+                                "type_name": "mac_addr_t_AIXCC_FUZZ_mac_addr_t_const_0xbb__int8__"
+                            },
+                            {
+                                "fields": [
+                                    {
+                                        "name": "a0",
+                                        "size": 5,
+                                        "type": "buffer",
+                                        "values": [
+                                            "\ufffd\ufffd\ufffd\ufffd\ufffd"
+                                        ]
+                                    },
+                                    {
+                                        "name": "a1",
+                                        "size": 1,
+                                        "type": "int"
+                                    }
+                                ],
+                                "name": "dev",
+                                "size": 6,
+                                "type": "struct",
+                                "type_name": "mac_addr_t_AIXCC_FUZZ_mac_addr_t_netdev_addr_id_"
+                            },
+                            {
+                                "name": "broadcast",
+                                "size": 6,
+                                "type": "buffer",
+                                "values": [
+                                    "\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd"
+                                ]
+                            },
+                            {
+                                "name": "multicast",
+                                "size": 6,
+                                "type": "buffer",
+                                "values": [
+                                    "\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd"
+                                ]
+                            },
+                            {
+                                "fields": [
+                                    {
+                                        "name": "a0",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 1
+                                    },
+                                    {
+                                        "name": "a1",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 128
+                                    },
+                                    {
+                                        "name": "a2",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 194
+                                    },
+                                    {
+                                        "name": "a3",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 0
+                                    },
+                                    {
+                                        "name": "a4",
+                                        "size": 1,
+                                        "type": "const",
+                                        "value": 0
+                                    },
+                                    {
+                                        "name": "a5",
+                                        "size": 1,
+                                        "type": "flags",
+                                        "values": [
+                                            0,
+                                            1,
+                                            2,
+                                            3,
+                                            14
+                                        ]
+                                    }
+                                ],
+                                "name": "link_local",
+                                "size": 6,
+                                "type": "struct",
+                                "type_name": "mac_addr_link_local_AIXCC_FUZZ_mac_addr_link_local"
+                            },
+                            {
+                                "name": "random",
+                                "size": 6,
+                                "type": "buffer"
+                            }
+                        ],
+                        "name": "sll_addr",
+                        "size": 6,
+                        "type": "union",
+                        "type_name": "mac_addr_AIXCC_FUZZ_mac_addr"
+                    },
+                    {
+                        "name": "",
+                        "size": 2,
+                        "type": "const",
+                        "value": 0
+                    }
+                ],
+                "size": 16,
+                "type": "struct",
+                "type_name": "sockaddr_llc_AIXCC_FUZZ_sockaddr_llc"
+            },
+            "name": "addr",
+            "type": "ptr"
+        },
+        {
+            "name": "addrlen",
+            "offset": false,
+            "size": 8,
+            "sizeof": "addr",
+            "type": "len"
+        }
+    ],
+    "name": "bind$llc"
+}

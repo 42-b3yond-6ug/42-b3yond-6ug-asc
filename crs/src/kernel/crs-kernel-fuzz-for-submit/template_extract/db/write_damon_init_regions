@@ -1,0 +1,145 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 37,
+                "type": "buffer",
+                "values": [
+                  "/sys/kernel/debug/damon/init_regions\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "flags"
+            }
+          ],
+          "name": "openat$damon_init_regions"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 37,
+                "type": "buffer",
+                "values": [
+                  "/sys/kernel/debug/damon/init_regions\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "flags"
+            }
+          ],
+          "name": "openat$damon_init_regions"
+        }
+      ],
+      "resource_type_name": "fd_damon_init_regions",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "fields": [
+              {
+                "name": "space",
+                "size": 1,
+                "type": "buffer",
+                "values": [
+                  " "
+                ]
+              },
+              {
+                "name": "pid",
+                "resource_ctors": [],
+                "resource_type_name": "pid",
+                "size": 20,
+                "type": "resource"
+              }
+            ],
+            "name": "target",
+            "size": 21,
+            "type": "struct",
+            "type_name": "damon_target_pid_AIXCC_FUZZ_damon_target_pid"
+          },
+          {
+            "fields": [
+              {
+                "name": "space",
+                "size": 1,
+                "type": "buffer",
+                "values": [
+                  " "
+                ]
+              },
+              {
+                "name": "val",
+                "size": 20,
+                "type": "int"
+              }
+            ],
+            "name": "start",
+            "size": 21,
+            "type": "struct",
+            "type_name": "damon_addr_AIXCC_FUZZ_damon_addr"
+          },
+          {
+            "name": "end",
+            "size": 21,
+            "type": "struct",
+            "type_name": "damon_addr_AIXCC_FUZZ_damon_addr"
+          }
+        ],
+        "size": 63,
+        "type": "struct",
+        "type_name": "damon_init_regions_AIXCC_FUZZ_damon_init_regions"
+      },
+      "name": "buf",
+      "type": "ptr"
+    },
+    {
+      "name": "count",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    }
+  ],
+  "name": "write$damon_init_regions"
+}

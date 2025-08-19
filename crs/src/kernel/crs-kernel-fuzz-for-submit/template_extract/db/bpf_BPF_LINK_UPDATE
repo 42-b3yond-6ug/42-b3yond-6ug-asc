@@ -1,0 +1,55 @@
+{
+  "args": [
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 29
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "link_fd",
+            "resource_ctors": [],
+            "resource_type_name": "fd_bpf_link",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "new_prog_fd",
+            "resource_ctors": [],
+            "resource_type_name": "fd_bpf_prog",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "old_prog_fd",
+            "resource_ctors": [],
+            "resource_type_name": "fd_bpf_prog",
+            "size": 4,
+            "type": "resource"
+          }
+        ],
+        "size": 16,
+        "type": "struct",
+        "type_name": "bpf_link_update_arg_AIXCC_FUZZ_bpf_link_update_arg"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "arg",
+      "type": "len"
+    }
+  ],
+  "name": "bpf$BPF_LINK_UPDATE"
+}

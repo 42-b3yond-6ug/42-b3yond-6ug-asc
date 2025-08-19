@@ -1,0 +1,39 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmvm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3221794407
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "irq",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "level",
+            "size": 4,
+            "type": "int"
+          }
+        ],
+        "size": 8,
+        "type": "struct",
+        "type_name": "kvm_irq_level_AIXCC_FUZZ_kvm_irq_level"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_IRQ_LINE_STATUS"
+}

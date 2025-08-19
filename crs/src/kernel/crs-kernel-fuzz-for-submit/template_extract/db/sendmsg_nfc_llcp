@@ -1,0 +1,292 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 39
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "flags",
+                            "values": [
+                                1,
+                                2,
+                                3
+                            ]
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 1
+                        }
+                    ],
+                    "name": "socket$nfc_llcp"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 39
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "flags",
+                            "values": [
+                                1,
+                                2,
+                                3
+                            ]
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 1
+                        }
+                    ],
+                    "name": "socket$nfc_llcp"
+                }
+            ],
+            "resource_type_name": "sock_nfc_llcp",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "elem": {
+                            "fields": [
+                                {
+                                    "name": "family",
+                                    "size": 2,
+                                    "type": "const",
+                                    "value": 39
+                                },
+                                {
+                                    "name": "",
+                                    "size": 2,
+                                    "type": "const",
+                                    "value": 0
+                                },
+                                {
+                                    "name": "devidx",
+                                    "resource_ctors": [],
+                                    "resource_type_name": "nfc_dev_id",
+                                    "size": 4,
+                                    "type": "resource"
+                                },
+                                {
+                                    "name": "target",
+                                    "size": 4,
+                                    "type": "int"
+                                },
+                                {
+                                    "name": "nfc_protocol",
+                                    "size": 4,
+                                    "type": "flags",
+                                    "values": [
+                                        1,
+                                        2,
+                                        3,
+                                        4,
+                                        5,
+                                        6,
+                                        7
+                                    ]
+                                },
+                                {
+                                    "name": "dsap",
+                                    "size": 1,
+                                    "type": "int"
+                                },
+                                {
+                                    "name": "ssap",
+                                    "size": 1,
+                                    "type": "int"
+                                },
+                                {
+                                    "name": "service_name",
+                                    "size": 63,
+                                    "type": "buffer"
+                                },
+                                {
+                                    "name": "",
+                                    "size": 7,
+                                    "type": "const",
+                                    "value": 0
+                                },
+                                {
+                                    "name": "servlen",
+                                    "size": 8,
+                                    "type": "int"
+                                }
+                            ],
+                            "size": 96,
+                            "type": "struct",
+                            "type_name": "sockaddr_nfc_llcp_AIXCC_FUZZ_sockaddr_nfc_llcp"
+                        },
+                        "name": "addr",
+                        "type": "ptr"
+                    },
+                    {
+                        "name": "addrlen",
+                        "offset": false,
+                        "size": 4,
+                        "sizeof": "addr",
+                        "type": "len"
+                    },
+                    {
+                        "name": "",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    },
+                    {
+                        "elem": {
+                            "elem": {
+                                "fields": [
+                                    {
+                                        "elem": {
+                                            "size": -1,
+                                            "type": "buffer"
+                                        },
+                                        "name": "addr",
+                                        "type": "ptr"
+                                    },
+                                    {
+                                        "name": "len",
+                                        "offset": false,
+                                        "size": 8,
+                                        "sizeof": "addr",
+                                        "type": "len"
+                                    }
+                                ],
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "iovec_AIXCC_FUZZ_iovec_in__array_int8__"
+                            },
+                            "type": "array"
+                        },
+                        "name": "vec",
+                        "type": "ptr"
+                    },
+                    {
+                        "name": "vlen",
+                        "offset": false,
+                        "size": 8,
+                        "sizeof": "vec",
+                        "type": "len"
+                    },
+                    {
+                        "elem": {
+                            "fields": [
+                                {
+                                    "name": "cmsg_len",
+                                    "offset": false,
+                                    "size": 8,
+                                    "sizeof": "parent",
+                                    "type": "len"
+                                },
+                                {
+                                    "name": "cmsg_level",
+                                    "size": 4,
+                                    "type": "flags",
+                                    "values": [
+                                        0,
+                                        1,
+                                        1,
+                                        6,
+                                        17,
+                                        41,
+                                        58,
+                                        132,
+                                        136,
+                                        255,
+                                        257,
+                                        258,
+                                        259,
+                                        260,
+                                        263,
+                                        264,
+                                        265,
+                                        266,
+                                        267,
+                                        268,
+                                        269,
+                                        270,
+                                        271,
+                                        272,
+                                        273,
+                                        274,
+                                        275,
+                                        276,
+                                        277,
+                                        278,
+                                        279,
+                                        280,
+                                        281
+                                    ]
+                                },
+                                {
+                                    "name": "cmsg_type",
+                                    "size": 4,
+                                    "type": "int"
+                                },
+                                {
+                                    "name": "data",
+                                    "size": -1,
+                                    "type": "buffer"
+                                }
+                            ],
+                            "type": "struct",
+                            "type_name": "cmsghdr_AIXCC_FUZZ_cmsghdr"
+                        },
+                        "name": "ctrl",
+                        "type": "ptr"
+                    },
+                    {
+                        "name": "ctrllen",
+                        "offset": false,
+                        "size": 8,
+                        "sizeof": "ctrl",
+                        "type": "len"
+                    },
+                    {
+                        "name": "f",
+                        "size": 4,
+                        "type": "flags"
+                    },
+                    {
+                        "name": "",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                    }
+                ],
+                "size": 56,
+                "type": "struct",
+                "type_name": "nfc_llcp_send_msghdr_AIXCC_FUZZ_nfc_llcp_send_msghdr"
+            },
+            "name": "msg",
+            "type": "ptr"
+        },
+        {
+            "name": "f",
+            "size": 8,
+            "type": "flags"
+        }
+    ],
+    "name": "sendmsg$nfc_llcp"
+}

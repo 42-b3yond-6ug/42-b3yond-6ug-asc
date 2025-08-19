@@ -1,0 +1,29 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "size": 8,
+      "type": "const",
+      "value": 18446744073709551516
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer",
+        "values": [
+          "./binderfs\u0000",
+          "./binderfs2\u0000"
+        ]
+      },
+      "name": "path",
+      "type": "ptr"
+    },
+    {
+      "name": "mode",
+      "size": 8,
+      "type": "const",
+      "value": 511
+    }
+  ],
+  "name": "mkdirat$binderfs"
+}

@@ -1,0 +1,2261 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 17,
+                "type": "buffer",
+                "values": [
+                  "/dev/virtual_nci\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$nci"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 17,
+                "type": "buffer",
+                "values": [
+                  "/dev/virtual_nci\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$nci"
+        }
+      ],
+      "resource_type_name": "fd_nci",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "candidates": [
+          {
+            "fields": [
+              {
+                "name": "conn_id",
+                "size": 0,
+                "type": "int"
+              },
+              {
+                "name": "pbf",
+                "size": 0,
+                "type": "int"
+              },
+              {
+                "name": "mt",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "rfu",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "plen",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "data",
+                "size": -1,
+                "type": "buffer"
+              }
+            ],
+            "name": "DATA",
+            "type": "struct",
+            "type_name": "nci_data_hdr_AIXCC_FUZZ_nci_data_hdr"
+          },
+          {
+            "fields": [
+              {
+                "name": "gid",
+                "size": 0,
+                "type": "const",
+                "value": 15
+              },
+              {
+                "name": "pbf",
+                "size": 0,
+                "type": "int"
+              },
+              {
+                "name": "mt",
+                "size": 1,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "oid",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "plen",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "payload",
+                "size": -1,
+                "type": "buffer"
+              }
+            ],
+            "name": "NCI_GID_PROPRIETARY_RSP",
+            "type": "struct",
+            "type_name": "nci_ctrl_hdr_AIXCC_FUZZ_nci_ctrl_hdr_NCI_MT_RSP_PKT__NCI_GID_PROPRIETARY__0__array_int8__"
+          },
+          {
+            "fields": [
+              {
+                "name": "gid",
+                "size": 0,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "pbf",
+                "size": 0,
+                "type": "int"
+              },
+              {
+                "name": "mt",
+                "size": 1,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "oid",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "plen",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "status",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "nci_ver",
+                    "size": 1,
+                    "type": "flags",
+                    "values": [
+                      0,
+                      1,
+                      32
+                    ]
+                  },
+                  {
+                    "name": "config_status",
+                    "size": 1,
+                    "type": "int"
+                  }
+                ],
+                "name": "payload",
+                "size": 3,
+                "type": "struct",
+                "type_name": "nci_core_reset_rsp_AIXCC_FUZZ_nci_core_reset_rsp"
+              }
+            ],
+            "name": "NCI_OP_CORE_RESET_RSP",
+            "size": 6,
+            "type": "struct",
+            "type_name": "nci_ctrl_hdr_AIXCC_FUZZ_nci_ctrl_hdr_NCI_MT_RSP_PKT__NCI_GID_CORE__NCI_OP_CORE_RESET_RSP_OID__nci_core_reset_rsp_"
+          },
+          {
+            "fields": [
+              {
+                "name": "gid",
+                "size": 0,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "pbf",
+                "size": 0,
+                "type": "int"
+              },
+              {
+                "name": "mt",
+                "size": 1,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "oid",
+                "size": 1,
+                "type": "const",
+                "value": 1
+              },
+              {
+                "name": "plen",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "fields": [
+                  {
+                    "fields": [
+                      {
+                        "name": "status",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "nfcc_features",
+                        "size": 4,
+                        "type": "int"
+                      },
+                      {
+                        "name": "num_supported_rf_interfaces",
+                        "offset": false,
+                        "size": 1,
+                        "sizeof": "supported_rf_interfaces",
+                        "type": "len"
+                      },
+                      {
+                        "name": "supported_rf_interfaces",
+                        "size": -1,
+                        "type": "buffer"
+                      }
+                    ],
+                    "name": "rsp1",
+                    "type": "struct",
+                    "type_name": "nci_core_init_rsp_1_AIXCC_FUZZ_nci_core_init_rsp_1"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "max_logical_connections",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "max_routing_table_size",
+                        "size": 2,
+                        "type": "int"
+                      },
+                      {
+                        "name": "max_ctrl_pkt_payload_len",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "max_size_for_large_params",
+                        "size": 2,
+                        "type": "int"
+                      },
+                      {
+                        "name": "manufact_id",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "manufact_specific_info",
+                        "size": 4,
+                        "type": "int"
+                      }
+                    ],
+                    "name": "rsp2",
+                    "size": 11,
+                    "type": "struct",
+                    "type_name": "nci_core_init_rsp_2_AIXCC_FUZZ_nci_core_init_rsp_2"
+                  }
+                ],
+                "name": "payload",
+                "type": "struct",
+                "type_name": "nci_core_init_rsp_AIXCC_FUZZ_nci_core_init_rsp"
+              }
+            ],
+            "name": "NCI_OP_CORE_INIT_RSP",
+            "type": "struct",
+            "type_name": "nci_ctrl_hdr_AIXCC_FUZZ_nci_ctrl_hdr_NCI_MT_RSP_PKT__NCI_GID_CORE__NCI_OP_CORE_INIT_RSP_OID__nci_core_init_rsp_"
+          },
+          {
+            "fields": [
+              {
+                "name": "gid",
+                "size": 0,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "pbf",
+                "size": 0,
+                "type": "int"
+              },
+              {
+                "name": "mt",
+                "size": 1,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "oid",
+                "size": 1,
+                "type": "const",
+                "value": 1
+              },
+              {
+                "name": "plen",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "status",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "nfcc_features",
+                    "size": 4,
+                    "type": "int"
+                  },
+                  {
+                    "name": "max_logical_connections",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "max_routing_table_size",
+                    "size": 2,
+                    "type": "int"
+                  },
+                  {
+                    "name": "max_ctrl_pkt_payload_len",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "max_data_pkt_hci_payload_len",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "number_of_hci_credit",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "max_nfc_v_frame_size",
+                    "size": 2,
+                    "type": "int"
+                  },
+                  {
+                    "name": "num_supported_rf_interfaces",
+                    "offset": false,
+                    "size": 1,
+                    "sizeof": "supported_rf_interfaces",
+                    "type": "len"
+                  },
+                  {
+                    "name": "supported_rf_interfaces",
+                    "size": -1,
+                    "type": "buffer"
+                  }
+                ],
+                "name": "payload",
+                "type": "struct",
+                "type_name": "nci_core_init_rsp_nci_ver2_AIXCC_FUZZ_nci_core_init_rsp_nci_ver2"
+              }
+            ],
+            "name": "NCI_OP_CORE_INIT_RSP_V2",
+            "type": "struct",
+            "type_name": "nci_ctrl_hdr_AIXCC_FUZZ_nci_ctrl_hdr_NCI_MT_RSP_PKT__NCI_GID_CORE__NCI_OP_CORE_INIT_RSP_OID__nci_core_init_rsp_nci_ver2_"
+          },
+          {
+            "fields": [
+              {
+                "name": "gid",
+                "size": 0,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "pbf",
+                "size": 0,
+                "type": "int"
+              },
+              {
+                "name": "mt",
+                "size": 1,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "oid",
+                "size": 1,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "plen",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "status",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "num_params",
+                    "offset": false,
+                    "size": 1,
+                    "sizeof": "params_id",
+                    "type": "len"
+                  },
+                  {
+                    "name": "params_id",
+                    "size": -1,
+                    "type": "buffer"
+                  }
+                ],
+                "name": "payload",
+                "type": "struct",
+                "type_name": "nci_core_set_config_rsp_AIXCC_FUZZ_nci_core_set_config_rsp"
+              }
+            ],
+            "name": "NCI_OP_CORE_SET_CONFIG_RSP",
+            "type": "struct",
+            "type_name": "nci_ctrl_hdr_AIXCC_FUZZ_nci_ctrl_hdr_NCI_MT_RSP_PKT__NCI_GID_CORE__NCI_OP_CORE_SET_CONFIG_RSP_OID__nci_core_set_config_rsp_"
+          },
+          {
+            "fields": [
+              {
+                "name": "gid",
+                "size": 0,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "pbf",
+                "size": 0,
+                "type": "int"
+              },
+              {
+                "name": "mt",
+                "size": 1,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "oid",
+                "size": 1,
+                "type": "const",
+                "value": 4
+              },
+              {
+                "name": "plen",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "status",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "max_ctrl_pkt_payload_len",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "credits_cnt",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "conn_id",
+                    "size": 1,
+                    "type": "int"
+                  }
+                ],
+                "name": "payload",
+                "size": 4,
+                "type": "struct",
+                "type_name": "nci_core_conn_create_rsp_AIXCC_FUZZ_nci_core_conn_create_rsp"
+              }
+            ],
+            "name": "NCI_OP_CORE_CONN_CREATE_RSP",
+            "size": 7,
+            "type": "struct",
+            "type_name": "nci_ctrl_hdr_AIXCC_FUZZ_nci_ctrl_hdr_NCI_MT_RSP_PKT__NCI_GID_CORE__NCI_OP_CORE_CONN_CREATE_RSP_OID__nci_core_conn_create_rsp_"
+          },
+          {
+            "fields": [
+              {
+                "name": "gid",
+                "size": 0,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "pbf",
+                "size": 0,
+                "type": "int"
+              },
+              {
+                "name": "mt",
+                "size": 1,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "oid",
+                "size": 1,
+                "type": "const",
+                "value": 5
+              },
+              {
+                "name": "plen",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "payload",
+                "size": 1,
+                "type": "int"
+              }
+            ],
+            "name": "NCI_OP_CORE_CONN_CLOSE_RSP",
+            "size": 4,
+            "type": "struct",
+            "type_name": "nci_ctrl_hdr_AIXCC_FUZZ_nci_ctrl_hdr_NCI_MT_RSP_PKT__NCI_GID_CORE__NCI_OP_CORE_CONN_CLOSE_RSP_OID__nci_status_"
+          },
+          {
+            "fields": [
+              {
+                "name": "gid",
+                "size": 0,
+                "type": "const",
+                "value": 1
+              },
+              {
+                "name": "pbf",
+                "size": 0,
+                "type": "int"
+              },
+              {
+                "name": "mt",
+                "size": 1,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "oid",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "plen",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "payload",
+                "size": 1,
+                "type": "int"
+              }
+            ],
+            "name": "NCI_OP_RF_DISCOVER_MAP_RSP",
+            "size": 4,
+            "type": "struct",
+            "type_name": "nci_ctrl_hdr_AIXCC_FUZZ_nci_ctrl_hdr_NCI_MT_RSP_PKT__NCI_GID_RF_MGMT__NCI_OP_RF_DISCOVER_MAP_RSP_OID__nci_status_"
+          },
+          {
+            "fields": [
+              {
+                "name": "gid",
+                "size": 0,
+                "type": "const",
+                "value": 1
+              },
+              {
+                "name": "pbf",
+                "size": 0,
+                "type": "int"
+              },
+              {
+                "name": "mt",
+                "size": 1,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "oid",
+                "size": 1,
+                "type": "const",
+                "value": 3
+              },
+              {
+                "name": "plen",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "payload",
+                "size": 1,
+                "type": "int"
+              }
+            ],
+            "name": "NCI_OP_RF_DISCOVER_RSP",
+            "size": 4,
+            "type": "struct",
+            "type_name": "nci_ctrl_hdr_AIXCC_FUZZ_nci_ctrl_hdr_NCI_MT_RSP_PKT__NCI_GID_RF_MGMT__NCI_OP_RF_DISCOVER_RSP_OID__nci_status_"
+          },
+          {
+            "fields": [
+              {
+                "name": "gid",
+                "size": 0,
+                "type": "const",
+                "value": 1
+              },
+              {
+                "name": "pbf",
+                "size": 0,
+                "type": "int"
+              },
+              {
+                "name": "mt",
+                "size": 1,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "oid",
+                "size": 1,
+                "type": "const",
+                "value": 4
+              },
+              {
+                "name": "plen",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "payload",
+                "size": 1,
+                "type": "int"
+              }
+            ],
+            "name": "NCI_OP_RF_DISCOVER_SELECT_RSP",
+            "size": 4,
+            "type": "struct",
+            "type_name": "nci_ctrl_hdr_AIXCC_FUZZ_nci_ctrl_hdr_NCI_MT_RSP_PKT__NCI_GID_RF_MGMT__NCI_OP_RF_DISCOVER_SELECT_RSP_OID__nci_status_"
+          },
+          {
+            "fields": [
+              {
+                "name": "gid",
+                "size": 0,
+                "type": "const",
+                "value": 1
+              },
+              {
+                "name": "pbf",
+                "size": 0,
+                "type": "int"
+              },
+              {
+                "name": "mt",
+                "size": 1,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "oid",
+                "size": 1,
+                "type": "const",
+                "value": 6
+              },
+              {
+                "name": "plen",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "payload",
+                "size": 1,
+                "type": "int"
+              }
+            ],
+            "name": "NCI_OP_RF_DEACTIVATE_RSP",
+            "size": 4,
+            "type": "struct",
+            "type_name": "nci_ctrl_hdr_AIXCC_FUZZ_nci_ctrl_hdr_NCI_MT_RSP_PKT__NCI_GID_RF_MGMT__NCI_OP_RF_DEACTIVATE_RSP_OID__nci_status_"
+          },
+          {
+            "fields": [
+              {
+                "name": "gid",
+                "size": 0,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "pbf",
+                "size": 0,
+                "type": "int"
+              },
+              {
+                "name": "mt",
+                "size": 1,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "oid",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "plen",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "status",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "num_nfcee",
+                    "size": 1,
+                    "type": "int"
+                  }
+                ],
+                "name": "payload",
+                "size": 2,
+                "type": "struct",
+                "type_name": "nci_nfcee_discover_rsp_AIXCC_FUZZ_nci_nfcee_discover_rsp"
+              }
+            ],
+            "name": "NCI_OP_NFCEE_DISCOVER_RSP",
+            "size": 5,
+            "type": "struct",
+            "type_name": "nci_ctrl_hdr_AIXCC_FUZZ_nci_ctrl_hdr_NCI_MT_RSP_PKT__NCI_GID_NFCEE_MGMT__NCI_OP_NFCEE_DISCOVER_RSP_OID__nci_nfcee_discover_rsp_"
+          },
+          {
+            "fields": [
+              {
+                "name": "gid",
+                "size": 0,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "pbf",
+                "size": 0,
+                "type": "int"
+              },
+              {
+                "name": "mt",
+                "size": 1,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "oid",
+                "size": 1,
+                "type": "const",
+                "value": 1
+              },
+              {
+                "name": "plen",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "payload",
+                "size": 1,
+                "type": "int"
+              }
+            ],
+            "name": "NCI_OP_NFCEE_MODE_SET_RSP",
+            "size": 4,
+            "type": "struct",
+            "type_name": "nci_ctrl_hdr_AIXCC_FUZZ_nci_ctrl_hdr_NCI_MT_RSP_PKT__NCI_GID_NFCEE_MGMT__NCI_OP_NFCEE_MODE_SET_RSP_OID__nci_status_"
+          },
+          {
+            "fields": [
+              {
+                "name": "gid",
+                "size": 0,
+                "type": "const",
+                "value": 15
+              },
+              {
+                "name": "pbf",
+                "size": 0,
+                "type": "int"
+              },
+              {
+                "name": "mt",
+                "size": 1,
+                "type": "const",
+                "value": 3
+              },
+              {
+                "name": "oid",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "plen",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "payload",
+                "size": -1,
+                "type": "buffer"
+              }
+            ],
+            "name": "NCI_GID_PROPRIETARY_NFT",
+            "type": "struct",
+            "type_name": "nci_ctrl_hdr_AIXCC_FUZZ_nci_ctrl_hdr_NCI_MT_NTF_PKT__NCI_GID_PROPRIETARY__0__array_int8__"
+          },
+          {
+            "fields": [
+              {
+                "name": "gid",
+                "size": 0,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "pbf",
+                "size": 0,
+                "type": "int"
+              },
+              {
+                "name": "mt",
+                "size": 1,
+                "type": "const",
+                "value": 3
+              },
+              {
+                "name": "oid",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "plen",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "reset_trigger",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "config_status",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "nci_ver",
+                    "size": 1,
+                    "type": "flags",
+                    "values": [
+                      0,
+                      1,
+                      32
+                    ]
+                  },
+                  {
+                    "name": "manufact_id",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "manufacturer_specific_len",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "manufact_specific_info",
+                    "size": 4,
+                    "type": "int"
+                  }
+                ],
+                "name": "payload",
+                "size": 9,
+                "type": "struct",
+                "type_name": "nci_core_reset_ntf_AIXCC_FUZZ_nci_core_reset_ntf"
+              }
+            ],
+            "name": "NCI_OP_CORE_RESET_NTF",
+            "size": 12,
+            "type": "struct",
+            "type_name": "nci_ctrl_hdr_AIXCC_FUZZ_nci_ctrl_hdr_NCI_MT_NTF_PKT__NCI_GID_CORE__NCI_OP_CORE_RESET_NTF_OID__nci_core_reset_ntf_"
+          },
+          {
+            "fields": [
+              {
+                "name": "gid",
+                "size": 0,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "pbf",
+                "size": 0,
+                "type": "int"
+              },
+              {
+                "name": "mt",
+                "size": 1,
+                "type": "const",
+                "value": 3
+              },
+              {
+                "name": "oid",
+                "size": 1,
+                "type": "const",
+                "value": 6
+              },
+              {
+                "name": "plen",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "num_entries",
+                    "offset": false,
+                    "size": 1,
+                    "sizeof": "conn_entries",
+                    "type": "len"
+                  },
+                  {
+                    "elem": {
+                      "fields": [
+                        {
+                          "name": "conn_id",
+                          "size": 1,
+                          "type": "int"
+                        },
+                        {
+                          "name": "credits",
+                          "size": 1,
+                          "type": "int"
+                        }
+                      ],
+                      "size": 2,
+                      "type": "struct",
+                      "type_name": "conn_credit_entry_AIXCC_FUZZ_conn_credit_entry"
+                    },
+                    "name": "conn_entries",
+                    "type": "array"
+                  }
+                ],
+                "name": "payload",
+                "type": "struct",
+                "type_name": "nci_core_conn_credit_ntf_AIXCC_FUZZ_nci_core_conn_credit_ntf"
+              }
+            ],
+            "name": "NCI_OP_CORE_CONN_CREDITS_NTF",
+            "type": "struct",
+            "type_name": "nci_ctrl_hdr_AIXCC_FUZZ_nci_ctrl_hdr_NCI_MT_NTF_PKT__NCI_GID_CORE__NCI_OP_CORE_CONN_CREDITS_NTF_OID__nci_core_conn_credit_ntf_"
+          },
+          {
+            "fields": [
+              {
+                "name": "gid",
+                "size": 0,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "pbf",
+                "size": 0,
+                "type": "int"
+              },
+              {
+                "name": "mt",
+                "size": 1,
+                "type": "const",
+                "value": 3
+              },
+              {
+                "name": "oid",
+                "size": 1,
+                "type": "const",
+                "value": 7
+              },
+              {
+                "name": "plen",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "payload",
+                "size": 1,
+                "type": "int"
+              }
+            ],
+            "name": "NCI_OP_CORE_GENERIC_ERROR_NTF",
+            "size": 4,
+            "type": "struct",
+            "type_name": "nci_ctrl_hdr_AIXCC_FUZZ_nci_ctrl_hdr_NCI_MT_NTF_PKT__NCI_GID_CORE__NCI_OP_CORE_GENERIC_ERROR_NTF_OID__nci_status_"
+          },
+          {
+            "fields": [
+              {
+                "name": "gid",
+                "size": 0,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "pbf",
+                "size": 0,
+                "type": "int"
+              },
+              {
+                "name": "mt",
+                "size": 1,
+                "type": "const",
+                "value": 3
+              },
+              {
+                "name": "oid",
+                "size": 1,
+                "type": "const",
+                "value": 8
+              },
+              {
+                "name": "plen",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "status",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "conn_id",
+                    "size": 1,
+                    "type": "int"
+                  }
+                ],
+                "name": "payload",
+                "size": 2,
+                "type": "struct",
+                "type_name": "nci_core_intf_error_ntf_AIXCC_FUZZ_nci_core_intf_error_ntf"
+              }
+            ],
+            "name": "NCI_OP_CORE_INTF_ERROR_NTF",
+            "size": 5,
+            "type": "struct",
+            "type_name": "nci_ctrl_hdr_AIXCC_FUZZ_nci_ctrl_hdr_NCI_MT_NTF_PKT__NCI_GID_CORE__NCI_OP_CORE_INTF_ERROR_NTF_OID__nci_core_intf_error_ntf_"
+          },
+          {
+            "fields": [
+              {
+                "name": "gid",
+                "size": 0,
+                "type": "const",
+                "value": 1
+              },
+              {
+                "name": "pbf",
+                "size": 0,
+                "type": "int"
+              },
+              {
+                "name": "mt",
+                "size": 1,
+                "type": "const",
+                "value": 3
+              },
+              {
+                "name": "oid",
+                "size": 1,
+                "type": "const",
+                "value": 3
+              },
+              {
+                "name": "plen",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "candidates": [
+                  {
+                    "fields": [
+                      {
+                        "name": "rf_discovery_id",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "rf_protocol",
+                        "size": 1,
+                        "type": "flags",
+                        "values": [
+                          0,
+                          1,
+                          2,
+                          3,
+                          4,
+                          5,
+                          6
+                        ]
+                      },
+                      {
+                        "name": "rf_tech_and_mode",
+                        "size": 1,
+                        "type": "const",
+                        "value": 0
+                      },
+                      {
+                        "name": "rf_tech_specific_params_len",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "sens_res",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "nfcid1_len",
+                            "offset": false,
+                            "size": 1,
+                            "sizeof": "nfcid1",
+                            "type": "len"
+                          },
+                          {
+                            "name": "nfcid1",
+                            "size": -1,
+                            "type": "buffer"
+                          },
+                          {
+                            "name": "sel_res_len",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "sel_res",
+                            "size": 1,
+                            "type": "int"
+                          }
+                        ],
+                        "name": "poll",
+                        "type": "struct",
+                        "type_name": "rf_tech_specific_params_nfca_poll_AIXCC_FUZZ_rf_tech_specific_params_nfca_poll"
+                      },
+                      {
+                        "name": "ntf_type",
+                        "size": 1,
+                        "type": "flags",
+                        "values": [
+                          0,
+                          1,
+                          2
+                        ]
+                      }
+                    ],
+                    "name": "a",
+                    "type": "struct",
+                    "type_name": "nci_rf_discover_ntf_AIXCC_FUZZ_nci_rf_discover_ntf_NCI_NFC_A_PASSIVE_POLL_MODE__rf_tech_specific_params_nfca_poll_"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "rf_discovery_id",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "rf_protocol",
+                        "size": 1,
+                        "type": "flags",
+                        "values": [
+                          0,
+                          1,
+                          2,
+                          3,
+                          4,
+                          5,
+                          6
+                        ]
+                      },
+                      {
+                        "name": "rf_tech_and_mode",
+                        "size": 1,
+                        "type": "const",
+                        "value": 1
+                      },
+                      {
+                        "name": "rf_tech_specific_params_len",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "sensb_res_len",
+                            "offset": false,
+                            "size": 1,
+                            "sizeof": "sensb_res",
+                            "type": "len"
+                          },
+                          {
+                            "name": "sensb_res",
+                            "size": -1,
+                            "type": "buffer"
+                          }
+                        ],
+                        "name": "poll",
+                        "type": "struct",
+                        "type_name": "rf_tech_specific_params_nfcb_poll_AIXCC_FUZZ_rf_tech_specific_params_nfcb_poll"
+                      },
+                      {
+                        "name": "ntf_type",
+                        "size": 1,
+                        "type": "flags",
+                        "values": [
+                          0,
+                          1,
+                          2
+                        ]
+                      }
+                    ],
+                    "name": "b",
+                    "type": "struct",
+                    "type_name": "nci_rf_discover_ntf_AIXCC_FUZZ_nci_rf_discover_ntf_NCI_NFC_B_PASSIVE_POLL_MODE__rf_tech_specific_params_nfcb_poll_"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "rf_discovery_id",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "rf_protocol",
+                        "size": 1,
+                        "type": "flags",
+                        "values": [
+                          0,
+                          1,
+                          2,
+                          3,
+                          4,
+                          5,
+                          6
+                        ]
+                      },
+                      {
+                        "name": "rf_tech_and_mode",
+                        "size": 1,
+                        "type": "const",
+                        "value": 2
+                      },
+                      {
+                        "name": "rf_tech_specific_params_len",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "bit_rate",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "sensf_res_len",
+                            "offset": false,
+                            "size": 1,
+                            "sizeof": "sensf_res",
+                            "type": "len"
+                          },
+                          {
+                            "name": "sensf_res",
+                            "size": -1,
+                            "type": "buffer"
+                          }
+                        ],
+                        "name": "poll",
+                        "type": "struct",
+                        "type_name": "rf_tech_specific_params_nfcf_poll_AIXCC_FUZZ_rf_tech_specific_params_nfcf_poll"
+                      },
+                      {
+                        "name": "ntf_type",
+                        "size": 1,
+                        "type": "flags",
+                        "values": [
+                          0,
+                          1,
+                          2
+                        ]
+                      }
+                    ],
+                    "name": "f",
+                    "type": "struct",
+                    "type_name": "nci_rf_discover_ntf_AIXCC_FUZZ_nci_rf_discover_ntf_NCI_NFC_F_PASSIVE_POLL_MODE__rf_tech_specific_params_nfcf_poll_"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "rf_discovery_id",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "rf_protocol",
+                        "size": 1,
+                        "type": "flags",
+                        "values": [
+                          0,
+                          1,
+                          2,
+                          3,
+                          4,
+                          5,
+                          6
+                        ]
+                      },
+                      {
+                        "name": "rf_tech_and_mode",
+                        "size": 1,
+                        "type": "const",
+                        "value": 6
+                      },
+                      {
+                        "name": "rf_tech_specific_params_len",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "res_flags",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "dsfid",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "uid",
+                            "size": 8,
+                            "type": "buffer"
+                          }
+                        ],
+                        "name": "poll",
+                        "size": 10,
+                        "type": "struct",
+                        "type_name": "rf_tech_specific_params_nfcv_poll_AIXCC_FUZZ_rf_tech_specific_params_nfcv_poll"
+                      },
+                      {
+                        "name": "ntf_type",
+                        "size": 1,
+                        "type": "flags",
+                        "values": [
+                          0,
+                          1,
+                          2
+                        ]
+                      }
+                    ],
+                    "name": "v",
+                    "size": 15,
+                    "type": "struct",
+                    "type_name": "nci_rf_discover_ntf_AIXCC_FUZZ_nci_rf_discover_ntf_NCI_NFC_V_PASSIVE_POLL_MODE__rf_tech_specific_params_nfcv_poll_"
+                  }
+                ],
+                "name": "payload",
+                "type": "union",
+                "type_name": "nci_rf_discover_ntf_t_AIXCC_FUZZ_nci_rf_discover_ntf_t"
+              }
+            ],
+            "name": "NCI_OP_RF_DISCOVER_NTF",
+            "type": "struct",
+            "type_name": "nci_ctrl_hdr_AIXCC_FUZZ_nci_ctrl_hdr_NCI_MT_NTF_PKT__NCI_GID_RF_MGMT__NCI_OP_RF_DISCOVER_NTF_OID__nci_rf_discover_ntf_t_"
+          },
+          {
+            "fields": [
+              {
+                "name": "gid",
+                "size": 0,
+                "type": "const",
+                "value": 1
+              },
+              {
+                "name": "pbf",
+                "size": 0,
+                "type": "int"
+              },
+              {
+                "name": "mt",
+                "size": 1,
+                "type": "const",
+                "value": 3
+              },
+              {
+                "name": "oid",
+                "size": 1,
+                "type": "const",
+                "value": 5
+              },
+              {
+                "name": "plen",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "candidates": [
+                  {
+                    "fields": [
+                      {
+                        "name": "rf_discovery_id",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "rf_interface",
+                        "size": 1,
+                        "type": "flags",
+                        "values": [
+                          0,
+                          1,
+                          2,
+                          3
+                        ]
+                      },
+                      {
+                        "name": "rf_protocol",
+                        "size": 1,
+                        "type": "flags",
+                        "values": [
+                          0,
+                          1,
+                          2,
+                          3,
+                          4,
+                          5,
+                          6
+                        ]
+                      },
+                      {
+                        "name": "activation_rf_tech_and_mode",
+                        "size": 1,
+                        "type": "const",
+                        "value": 0
+                      },
+                      {
+                        "name": "max_data_pkt_payload_size",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "initial_num_credits",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "rf_tech_specific_params_len",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "poll",
+                        "type": "struct",
+                        "type_name": "rf_tech_specific_params_nfca_poll_AIXCC_FUZZ_rf_tech_specific_params_nfca_poll"
+                      },
+                      {
+                        "name": "data_exch_rf_tech_and_mode",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "data_exch_tx_bit_rate",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "data_exch_rx_bit_rate",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "activation_params_len",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "res_len",
+                        "offset": false,
+                        "size": 1,
+                        "sizeof": "res",
+                        "type": "len"
+                      },
+                      {
+                        "name": "res",
+                        "size": -1,
+                        "type": "buffer"
+                      }
+                    ],
+                    "name": "a",
+                    "type": "struct",
+                    "type_name": "nci_rf_intf_activated_ntf_AIXCC_FUZZ_nci_rf_intf_activated_ntf_NCI_NFC_A_PASSIVE_POLL_MODE__rf_tech_specific_params_nfca_poll_"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "rf_discovery_id",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "rf_interface",
+                        "size": 1,
+                        "type": "flags",
+                        "values": [
+                          0,
+                          1,
+                          2,
+                          3
+                        ]
+                      },
+                      {
+                        "name": "rf_protocol",
+                        "size": 1,
+                        "type": "flags",
+                        "values": [
+                          0,
+                          1,
+                          2,
+                          3,
+                          4,
+                          5,
+                          6
+                        ]
+                      },
+                      {
+                        "name": "activation_rf_tech_and_mode",
+                        "size": 1,
+                        "type": "const",
+                        "value": 1
+                      },
+                      {
+                        "name": "max_data_pkt_payload_size",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "initial_num_credits",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "rf_tech_specific_params_len",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "poll",
+                        "type": "struct",
+                        "type_name": "rf_tech_specific_params_nfcb_poll_AIXCC_FUZZ_rf_tech_specific_params_nfcb_poll"
+                      },
+                      {
+                        "name": "data_exch_rf_tech_and_mode",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "data_exch_tx_bit_rate",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "data_exch_rx_bit_rate",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "activation_params_len",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "res_len",
+                        "offset": false,
+                        "size": 1,
+                        "sizeof": "res",
+                        "type": "len"
+                      },
+                      {
+                        "name": "res",
+                        "size": -1,
+                        "type": "buffer"
+                      }
+                    ],
+                    "name": "b",
+                    "type": "struct",
+                    "type_name": "nci_rf_intf_activated_ntf_AIXCC_FUZZ_nci_rf_intf_activated_ntf_NCI_NFC_B_PASSIVE_POLL_MODE__rf_tech_specific_params_nfcb_poll_"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "rf_discovery_id",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "rf_interface",
+                        "size": 1,
+                        "type": "flags",
+                        "values": [
+                          0,
+                          1,
+                          2,
+                          3
+                        ]
+                      },
+                      {
+                        "name": "rf_protocol",
+                        "size": 1,
+                        "type": "flags",
+                        "values": [
+                          0,
+                          1,
+                          2,
+                          3,
+                          4,
+                          5,
+                          6
+                        ]
+                      },
+                      {
+                        "name": "activation_rf_tech_and_mode",
+                        "size": 1,
+                        "type": "const",
+                        "value": 2
+                      },
+                      {
+                        "name": "max_data_pkt_payload_size",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "initial_num_credits",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "rf_tech_specific_params_len",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "poll",
+                        "type": "struct",
+                        "type_name": "rf_tech_specific_params_nfcf_poll_AIXCC_FUZZ_rf_tech_specific_params_nfcf_poll"
+                      },
+                      {
+                        "name": "data_exch_rf_tech_and_mode",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "data_exch_tx_bit_rate",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "data_exch_rx_bit_rate",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "activation_params_len",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "res_len",
+                        "offset": false,
+                        "size": 1,
+                        "sizeof": "res",
+                        "type": "len"
+                      },
+                      {
+                        "name": "res",
+                        "size": -1,
+                        "type": "buffer"
+                      }
+                    ],
+                    "name": "f",
+                    "type": "struct",
+                    "type_name": "nci_rf_intf_activated_ntf_AIXCC_FUZZ_nci_rf_intf_activated_ntf_NCI_NFC_F_PASSIVE_POLL_MODE__rf_tech_specific_params_nfcf_poll_"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "rf_discovery_id",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "rf_interface",
+                        "size": 1,
+                        "type": "flags",
+                        "values": [
+                          0,
+                          1,
+                          2,
+                          3
+                        ]
+                      },
+                      {
+                        "name": "rf_protocol",
+                        "size": 1,
+                        "type": "flags",
+                        "values": [
+                          0,
+                          1,
+                          2,
+                          3,
+                          4,
+                          5,
+                          6
+                        ]
+                      },
+                      {
+                        "name": "activation_rf_tech_and_mode",
+                        "size": 1,
+                        "type": "const",
+                        "value": 6
+                      },
+                      {
+                        "name": "max_data_pkt_payload_size",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "initial_num_credits",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "rf_tech_specific_params_len",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "poll",
+                        "size": 10,
+                        "type": "struct",
+                        "type_name": "rf_tech_specific_params_nfcv_poll_AIXCC_FUZZ_rf_tech_specific_params_nfcv_poll"
+                      },
+                      {
+                        "name": "data_exch_rf_tech_and_mode",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "data_exch_tx_bit_rate",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "data_exch_rx_bit_rate",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "activation_params_len",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "res_len",
+                        "offset": false,
+                        "size": 1,
+                        "sizeof": "res",
+                        "type": "len"
+                      },
+                      {
+                        "name": "res",
+                        "size": -1,
+                        "type": "buffer"
+                      }
+                    ],
+                    "name": "v",
+                    "type": "struct",
+                    "type_name": "nci_rf_intf_activated_ntf_AIXCC_FUZZ_nci_rf_intf_activated_ntf_NCI_NFC_V_PASSIVE_POLL_MODE__rf_tech_specific_params_nfcv_poll_"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "rf_discovery_id",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "rf_interface",
+                        "size": 1,
+                        "type": "flags",
+                        "values": [
+                          0,
+                          1,
+                          2,
+                          3
+                        ]
+                      },
+                      {
+                        "name": "rf_protocol",
+                        "size": 1,
+                        "type": "flags",
+                        "values": [
+                          0,
+                          1,
+                          2,
+                          3,
+                          4,
+                          5,
+                          6
+                        ]
+                      },
+                      {
+                        "name": "activation_rf_tech_and_mode",
+                        "size": 1,
+                        "type": "const",
+                        "value": 128
+                      },
+                      {
+                        "name": "max_data_pkt_payload_size",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "initial_num_credits",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "rf_tech_specific_params_len",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "poll",
+                        "size": 0,
+                        "type": "buffer"
+                      },
+                      {
+                        "name": "data_exch_rf_tech_and_mode",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "data_exch_tx_bit_rate",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "data_exch_rx_bit_rate",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "activation_params_len",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "res_len",
+                        "offset": false,
+                        "size": 1,
+                        "sizeof": "res",
+                        "type": "len"
+                      },
+                      {
+                        "name": "res",
+                        "size": -1,
+                        "type": "buffer"
+                      }
+                    ],
+                    "name": "a_listen",
+                    "type": "struct",
+                    "type_name": "nci_rf_intf_activated_ntf_AIXCC_FUZZ_nci_rf_intf_activated_ntf_NCI_NFC_A_PASSIVE_LISTEN_MODE__void_"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "rf_discovery_id",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "rf_interface",
+                        "size": 1,
+                        "type": "flags",
+                        "values": [
+                          0,
+                          1,
+                          2,
+                          3
+                        ]
+                      },
+                      {
+                        "name": "rf_protocol",
+                        "size": 1,
+                        "type": "flags",
+                        "values": [
+                          0,
+                          1,
+                          2,
+                          3,
+                          4,
+                          5,
+                          6
+                        ]
+                      },
+                      {
+                        "name": "activation_rf_tech_and_mode",
+                        "size": 1,
+                        "type": "const",
+                        "value": 130
+                      },
+                      {
+                        "name": "max_data_pkt_payload_size",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "initial_num_credits",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "rf_tech_specific_params_len",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "local_nfcid2_len",
+                            "offset": false,
+                            "size": 1,
+                            "sizeof": "local_nfcid2",
+                            "type": "len"
+                          },
+                          {
+                            "name": "local_nfcid2",
+                            "size": -1,
+                            "type": "buffer"
+                          }
+                        ],
+                        "name": "poll",
+                        "type": "struct",
+                        "type_name": "rf_tech_specific_params_nfcf_listen_AIXCC_FUZZ_rf_tech_specific_params_nfcf_listen"
+                      },
+                      {
+                        "name": "data_exch_rf_tech_and_mode",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "data_exch_tx_bit_rate",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "data_exch_rx_bit_rate",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "activation_params_len",
+                        "size": 1,
+                        "type": "int"
+                      },
+                      {
+                        "name": "res_len",
+                        "offset": false,
+                        "size": 1,
+                        "sizeof": "res",
+                        "type": "len"
+                      },
+                      {
+                        "name": "res",
+                        "size": -1,
+                        "type": "buffer"
+                      }
+                    ],
+                    "name": "f_listen",
+                    "type": "struct",
+                    "type_name": "nci_rf_intf_activated_ntf_AIXCC_FUZZ_nci_rf_intf_activated_ntf_NCI_NFC_F_PASSIVE_LISTEN_MODE__rf_tech_specific_params_nfcf_listen_"
+                  }
+                ],
+                "name": "payload",
+                "type": "union",
+                "type_name": "nci_rf_intf_activated_ntf_t_AIXCC_FUZZ_nci_rf_intf_activated_ntf_t"
+              }
+            ],
+            "name": "NCI_OP_RF_INTF_ACTIVATED_NTF",
+            "type": "struct",
+            "type_name": "nci_ctrl_hdr_AIXCC_FUZZ_nci_ctrl_hdr_NCI_MT_NTF_PKT__NCI_GID_RF_MGMT__NCI_OP_RF_INTF_ACTIVATED_NTF_OID__nci_rf_intf_activated_ntf_t_"
+          },
+          {
+            "fields": [
+              {
+                "name": "gid",
+                "size": 0,
+                "type": "const",
+                "value": 1
+              },
+              {
+                "name": "pbf",
+                "size": 0,
+                "type": "int"
+              },
+              {
+                "name": "mt",
+                "size": 1,
+                "type": "const",
+                "value": 3
+              },
+              {
+                "name": "oid",
+                "size": 1,
+                "type": "const",
+                "value": 6
+              },
+              {
+                "name": "plen",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "type",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "reason",
+                    "size": 1,
+                    "type": "int"
+                  }
+                ],
+                "name": "payload",
+                "size": 2,
+                "type": "struct",
+                "type_name": "nci_rf_deactivate_ntf_AIXCC_FUZZ_nci_rf_deactivate_ntf"
+              }
+            ],
+            "name": "NCI_OP_RF_DEACTIVATE_NTF",
+            "size": 5,
+            "type": "struct",
+            "type_name": "nci_ctrl_hdr_AIXCC_FUZZ_nci_ctrl_hdr_NCI_MT_NTF_PKT__NCI_GID_RF_MGMT__NCI_OP_RF_DEACTIVATE_NTF_OID__nci_rf_deactivate_ntf_"
+          },
+          {
+            "fields": [
+              {
+                "name": "gid",
+                "size": 0,
+                "type": "const",
+                "value": 1
+              },
+              {
+                "name": "pbf",
+                "size": 0,
+                "type": "int"
+              },
+              {
+                "name": "mt",
+                "size": 1,
+                "type": "const",
+                "value": 3
+              },
+              {
+                "name": "oid",
+                "size": 1,
+                "type": "const",
+                "value": 9
+              },
+              {
+                "name": "plen",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "payload",
+                "size": 0,
+                "type": "buffer"
+              }
+            ],
+            "name": "NCI_OP_RF_NFCEE_ACTION_NTF",
+            "size": 3,
+            "type": "struct",
+            "type_name": "nci_ctrl_hdr_AIXCC_FUZZ_nci_ctrl_hdr_NCI_MT_NTF_PKT__NCI_GID_RF_MGMT__NCI_OP_RF_NFCEE_ACTION_NTF_OID__void_"
+          },
+          {
+            "fields": [
+              {
+                "name": "gid",
+                "size": 0,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "pbf",
+                "size": 0,
+                "type": "int"
+              },
+              {
+                "name": "mt",
+                "size": 1,
+                "type": "const",
+                "value": 3
+              },
+              {
+                "name": "oid",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "plen",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "nfcee_id",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "nfcee_status",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "unused",
+                    "size": -1,
+                    "type": "buffer"
+                  }
+                ],
+                "name": "payload",
+                "type": "struct",
+                "type_name": "nci_nfcee_discover_ntf_AIXCC_FUZZ_nci_nfcee_discover_ntf"
+              }
+            ],
+            "name": "NCI_OP_NFCEE_DISCOVER_NTF",
+            "type": "struct",
+            "type_name": "nci_ctrl_hdr_AIXCC_FUZZ_nci_ctrl_hdr_NCI_MT_NTF_PKT__NCI_GID_NFCEE_MGMT__NCI_OP_NFCEE_DISCOVER_NTF_OID__nci_nfcee_discover_ntf_"
+          }
+        ],
+        "type": "union",
+        "type_name": "nci_frame_AIXCC_FUZZ_nci_frame"
+      },
+      "name": "data",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "data",
+      "type": "len"
+    }
+  ],
+  "name": "write$nci"
+}

@@ -1,0 +1,590 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 10,
+                "type": "buffer",
+                "values": [
+                  "/dev/ptmx\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$ptmx"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 10,
+                "type": "buffer",
+                "values": [
+                  "/dev/ptmx\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$ptmx"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 9,
+                "type": "buffer",
+                "values": [
+                  "/dev/tty\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$tty"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 9,
+                "type": "buffer",
+                "values": [
+                  "/dev/tty\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$tty"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 11,
+                "type": "buffer",
+                "values": [
+                  "/dev/ttyS3\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$ttyS3"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 11,
+                "type": "buffer",
+                "values": [
+                  "/dev/ttyS3\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$ttyS3"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 13,
+                "type": "buffer",
+                "values": [
+                  "/dev/ttynull\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$ttynull"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 13,
+                "type": "buffer",
+                "values": [
+                  "/dev/ttynull\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$ttynull"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 15,
+                "type": "buffer",
+                "values": [
+                  "/dev/ttyprintk\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$ttyprintk"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 15,
+                "type": "buffer",
+                "values": [
+                  "/dev/ttyprintk\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$ttyprintk"
+        },
+        {
+          "args": [
+            {
+              "name": "dev",
+              "size": 8,
+              "type": "const",
+              "value": 12
+            },
+            {
+              "name": "major",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "minor",
+              "size": 8,
+              "type": "proc"
+            }
+          ],
+          "name": "syz_open_dev$ptys"
+        },
+        {
+          "args": [
+            {
+              "name": "dev",
+              "size": 8,
+              "type": "const",
+              "value": 12
+            },
+            {
+              "name": "major",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "minor",
+              "size": 8,
+              "type": "proc"
+            }
+          ],
+          "name": "syz_open_dev$ptys"
+        },
+        {
+          "args": [
+            {
+              "name": "dev",
+              "size": 8,
+              "type": "const",
+              "value": 12
+            },
+            {
+              "name": "major",
+              "size": 8,
+              "type": "const",
+              "value": 4
+            },
+            {
+              "name": "minor",
+              "size": 8,
+              "type": "int"
+            }
+          ],
+          "name": "syz_open_dev$tty1"
+        },
+        {
+          "args": [
+            {
+              "name": "dev",
+              "size": 8,
+              "type": "const",
+              "value": 12
+            },
+            {
+              "name": "major",
+              "size": 8,
+              "type": "const",
+              "value": 4
+            },
+            {
+              "name": "minor",
+              "size": 8,
+              "type": "int"
+            }
+          ],
+          "name": "syz_open_dev$tty1"
+        },
+        {
+          "args": [
+            {
+              "name": "dev",
+              "size": 8,
+              "type": "const",
+              "value": 12
+            },
+            {
+              "name": "major",
+              "size": 8,
+              "type": "const",
+              "value": 4
+            },
+            {
+              "name": "minor",
+              "size": 8,
+              "type": "proc"
+            }
+          ],
+          "name": "syz_open_dev$tty20"
+        },
+        {
+          "args": [
+            {
+              "name": "dev",
+              "size": 8,
+              "type": "const",
+              "value": 12
+            },
+            {
+              "name": "major",
+              "size": 8,
+              "type": "const",
+              "value": 4
+            },
+            {
+              "name": "minor",
+              "size": 8,
+              "type": "proc"
+            }
+          ],
+          "name": "syz_open_dev$tty20"
+        },
+        {
+          "args": [
+            {
+              "name": "dev",
+              "size": 8,
+              "type": "const",
+              "value": 12
+            },
+            {
+              "name": "major",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "minor",
+              "size": 8,
+              "type": "proc"
+            }
+          ],
+          "name": "syz_open_dev$ttys"
+        },
+        {
+          "args": [
+            {
+              "name": "dev",
+              "size": 8,
+              "type": "const",
+              "value": 12
+            },
+            {
+              "name": "major",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "minor",
+              "size": 8,
+              "type": "proc"
+            }
+          ],
+          "name": "syz_open_dev$ttys"
+        }
+      ],
+      "resource_type_name": "fd_tty",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 21532
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "subcode",
+            "size": 1,
+            "type": "const",
+            "value": 2
+          },
+          {
+            "fields": [
+              {
+                "name": "subcode",
+                "size": 1,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "xs",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "name": "ys",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "name": "xe",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "name": "ye",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "name": "mode",
+                "size": 2,
+                "type": "flags",
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  15,
+                  16
+                ]
+              }
+            ],
+            "name": "data",
+            "size": 11,
+            "type": "struct",
+            "type_name": "tiocl_selection_AIXCC_FUZZ_tiocl_selection"
+          }
+        ],
+        "size": 12,
+        "type": "struct",
+        "type_name": "tiocl_selection_arg_AIXCC_FUZZ_tiocl_selection_arg"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$TIOCL_SETSEL"
+}

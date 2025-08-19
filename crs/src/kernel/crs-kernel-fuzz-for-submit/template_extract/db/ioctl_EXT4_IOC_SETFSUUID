@@ -1,0 +1,49 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074292268
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "fsu_len",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              16
+            ]
+          },
+          {
+            "name": "fsu_flags",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "fsu_uuid",
+            "size": 16,
+            "type": "buffer"
+          }
+        ],
+        "size": 24,
+        "type": "struct",
+        "type_name": "fsuuid_AIXCC_FUZZ_fsuuid"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$EXT4_IOC_SETFSUUID"
+}

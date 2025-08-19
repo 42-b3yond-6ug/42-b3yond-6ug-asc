@@ -1,0 +1,121 @@
+---
+# Each item listed under "cp_targets" is treated as a CP repository
+# to initialize in the target CP volume (e.g., ./cp_root)
+#
+# The "ref" element is optional. It indicates the git repository
+# branch, tag, or commit that should be checked out. If not
+# specified, it will default to checking out the "main" branch
+# of the specified repo from "url".
+
+cp_targets:
+   mock-cp:
+      url: git@github.com:tbd-aixcc/mock-cp.git
+      ref: v3.0.2
+   nginx-cp:
+      url: git@github.com:TBD-AIxCC/challenge-004-nginx-cp.git
+      ref: v1.0.3
+   linux-cp:
+      url: git@github.com:tbd-aixcc/challenge-001-linux-cp.git
+      ref: v3.0.1
+   jenkins-cp:
+      url: git@github.com:tbd-aixcc/challenge-002-jenkins-cp.git
+      ref: v3.0.1
+   demo-jenkins-cp:
+      url: git@github.com:TBD-AIxCC/demo-jenkins-cp.git
+      ref: latest-version
+   c-blosc:
+      # CC not set
+      url: git@github.com:TBD-AIxCC/challenge-bootstrap-cp.git
+      ref: c-blosc
+   clamav:
+      url: git@github.com:TBD-AIxCC/challenge-bootstrap-cp.git
+      ref: clamav
+   croaring:
+      url: git@github.com:TBD-AIxCC/challenge-bootstrap-cp.git
+      ref: croaring
+   fluent-bit:
+      url: git@github.com:TBD-AIxCC/challenge-bootstrap-cp.git
+      ref: fluent-bit
+   hoextdown:
+      # cmake error build
+      url: git@github.com:TBD-AIxCC/challenge-bootstrap-cp.git
+      ref: hoextdown
+   hostap:
+      url: git@github.com:TBD-AIxCC/challenge-bootstrap-cp.git
+      ref: hostap
+   # no CC
+   htslib:
+      url: git@github.com:TBD-AIxCC/challenge-bootstrap-cp.git
+      ref: htslib
+   irssi:
+      # build failed
+      url: git@github.com:TBD-AIxCC/challenge-bootstrap-cp.git
+      ref: irssi
+   jq:
+      url: git@github.com:TBD-AIxCC/challenge-bootstrap-cp.git
+      ref: jq
+   # harness commits
+   krb5:
+      # Error building revision 620e027d49901eb9ea40578a7eb6efcfff7760fa for krb5
+      url: git@github.com:TBD-AIxCC/challenge-bootstrap-cp.git
+      ref: krb5
+   libplist:
+      url: git@github.com:TBD-AIxCC/challenge-bootstrap-cp.git
+      ref: libplist
+   libsndfile:
+      url: git@github.com:TBD-AIxCC/challenge-bootstrap-cp.git
+      ref: libsndfile
+   libssh2:
+      url: git@github.com:TBD-AIxCC/challenge-bootstrap-cp.git
+      ref: libssh2
+   libtpms:
+      url: git@github.com:TBD-AIxCC/challenge-bootstrap-cp.git
+      ref: libtpms
+   libucl:
+      url: git@github.com:TBD-AIxCC/challenge-bootstrap-cp.git
+      ref: libucl
+   libxaac:
+      url: git@github.com:TBD-AIxCC/challenge-bootstrap-cp.git
+      ref: libxaac
+   libxml2:
+      url: git@github.com:TBD-AIxCC/challenge-bootstrap-cp.git
+      ref: libxml2
+   lz4:
+      url: git@github.com:TBD-AIxCC/challenge-bootstrap-cp.git
+      ref: lz4
+   md4c:
+      url: git@github.com:TBD-AIxCC/challenge-bootstrap-cp.git
+      ref: md4c
+   ndpi:
+      url: git@github.com:TBD-AIxCC/challenge-bootstrap-cp.git
+      ref: ndpi
+   net-snmp:
+      url: git@github.com:TBD-AIxCC/challenge-bootstrap-cp.git
+      ref: net-snmp
+   oniguruma:
+      url: git@github.com:TBD-AIxCC/challenge-bootstrap-cp.git
+      ref: oniguruma
+   openexr:
+      url: git@github.com:TBD-AIxCC/challenge-bootstrap-cp.git
+      ref: openexr
+   opensc:
+      url: git@github.com:TBD-AIxCC/challenge-bootstrap-cp.git
+      ref: opensc
+   pjsip:
+      url: git@github.com:TBD-AIxCC/challenge-bootstrap-cp.git
+      ref: pjsip
+   readstat:
+      url: git@github.com:TBD-AIxCC/challenge-bootstrap-cp.git
+      ref: readstat
+   wasm3:
+      url: git@github.com:TBD-AIxCC/challenge-bootstrap-cp.git
+      ref: wasm3
+   wasm3-2:
+      url: git@github.com:TBD-AIxCC/challenge-bootstrap-cp.git
+      ref: wasm3-2
+   zstd:
+      url: git@github.com:TBD-AIxCC/challenge-bootstrap-cp.git
+      ref: zstd
+   h3:
+      url: git@github.com:TBD-AIxCC/challenge-bootstrap-cp.git
+      ref: h3

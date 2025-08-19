@@ -1,0 +1,43 @@
+{
+  "args": [
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 22
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "in",
+            "resource_ctors": [],
+            "resource_type_name": "fd_bpf_const_str",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "out",
+            "resource_ctors": [],
+            "resource_type_name": "bpf_frozen_const_str",
+            "size": 4,
+            "type": "resource"
+          }
+        ],
+        "size": 4,
+        "type": "struct",
+        "type_name": "bpf_map_const_str_freeze_AIXCC_FUZZ_bpf_map_const_str_freeze"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "arg",
+      "type": "len"
+    }
+  ],
+  "name": "bpf$BPF_MAP_CONST_STR_FREEZE"
+}

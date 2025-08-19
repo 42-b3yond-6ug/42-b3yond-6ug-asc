@@ -1,0 +1,110 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 9
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 5
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "socket$x25"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 9
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 5
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "socket$x25"
+                }
+            ],
+            "resource_type_name": "sock_x25",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 35298
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "winsize_in",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "winsize_out",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "pacsize_in",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "pacsize_out",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "throughput",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "reverse",
+                        "size": 4,
+                        "type": "flags",
+                        "values": [
+                            0,
+                            129
+                        ]
+                    }
+                ],
+                "size": 24,
+                "type": "struct",
+                "type_name": "x25_facilities_AIXCC_FUZZ_x25_facilities"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$SIOCX25GFACILITIES"
+}

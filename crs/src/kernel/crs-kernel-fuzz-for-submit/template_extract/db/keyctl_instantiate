@@ -1,0 +1,246 @@
+{
+  "args": [
+    {
+      "name": "code",
+      "size": 8,
+      "type": "const",
+      "value": 12
+    },
+    {
+      "name": "key",
+      "resource_ctors": [],
+      "resource_type_name": "key",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "candidates": [
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 4,
+                "type": "buffer",
+                "values": [
+                  "new "
+                ]
+              },
+              {
+                "name": "format",
+                "size": -1,
+                "type": "buffer",
+                "values": [
+                  "ecryptfs",
+                  "default"
+                ]
+              },
+              {
+                "name": "sp0",
+                "size": 1,
+                "type": "const",
+                "value": 32
+              },
+              {
+                "name": "key_type",
+                "size": -1,
+                "type": "buffer",
+                "values": [
+                  "trusted:",
+                  "user:"
+                ]
+              },
+              {
+                "name": "key_desc",
+                "size": -1,
+                "type": "buffer"
+              },
+              {
+                "name": "sp1",
+                "size": 1,
+                "type": "const",
+                "value": 32
+              },
+              {
+                "name": "datalen",
+                "size": 20,
+                "type": "int"
+              },
+              {
+                "name": "z",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "encrypted_new",
+            "type": "struct",
+            "type_name": "key_encrypted_new_AIXCC_FUZZ_key_encrypted_new"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 5,
+                "type": "buffer",
+                "values": [
+                  "load "
+                ]
+              },
+              {
+                "name": "format",
+                "size": -1,
+                "type": "buffer",
+                "values": [
+                  "ecryptfs",
+                  "default"
+                ]
+              },
+              {
+                "name": "sp0",
+                "size": 1,
+                "type": "const",
+                "value": 32
+              },
+              {
+                "name": "key_type",
+                "size": -1,
+                "type": "buffer",
+                "values": [
+                  "trusted:",
+                  "user:"
+                ]
+              },
+              {
+                "name": "key_desc",
+                "size": -1,
+                "type": "buffer"
+              },
+              {
+                "name": "sp1",
+                "size": 1,
+                "type": "const",
+                "value": 32
+              },
+              {
+                "name": "datalen",
+                "size": 20,
+                "type": "int"
+              },
+              {
+                "name": "sp2",
+                "size": 1,
+                "type": "const",
+                "value": 32
+              },
+              {
+                "elem": {
+                  "size": 1,
+                  "type": "flags",
+                  "values": [
+                    48,
+                    49,
+                    50,
+                    51,
+                    52,
+                    53,
+                    54,
+                    55,
+                    56,
+                    57,
+                    97,
+                    98,
+                    99,
+                    100,
+                    101,
+                    102
+                  ]
+                },
+                "name": "iv_data",
+                "type": "array"
+              },
+              {
+                "name": "z",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "encrypted_load",
+            "type": "struct",
+            "type_name": "key_encrypted_load_AIXCC_FUZZ_key_encrypted_load"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 7,
+                "type": "buffer",
+                "values": [
+                  "update "
+                ]
+              },
+              {
+                "name": "format",
+                "size": -1,
+                "type": "buffer",
+                "values": [
+                  "ecryptfs",
+                  "default"
+                ]
+              },
+              {
+                "name": "sp0",
+                "size": 1,
+                "type": "const",
+                "value": 32
+              },
+              {
+                "name": "key_type",
+                "size": -1,
+                "type": "buffer",
+                "values": [
+                  "trusted:",
+                  "user:"
+                ]
+              },
+              {
+                "name": "key_desc",
+                "size": -1,
+                "type": "buffer"
+              },
+              {
+                "name": "z",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "encrypted_update",
+            "type": "struct",
+            "type_name": "key_encrypted_update_AIXCC_FUZZ_key_encrypted_update"
+          }
+        ],
+        "type": "union",
+        "type_name": "key_instantiate_payload_AIXCC_FUZZ_key_instantiate_payload"
+      },
+      "name": "payload",
+      "type": "ptr"
+    },
+    {
+      "name": "paylen",
+      "offset": false,
+      "size": 8,
+      "sizeof": "payload",
+      "type": "len"
+    },
+    {
+      "name": "keyring",
+      "resource_ctors": [],
+      "resource_type_name": "keyring",
+      "size": 4,
+      "type": "resource"
+    }
+  ],
+  "name": "keyctl$instantiate"
+}

@@ -1,0 +1,80 @@
+services:
+  crs-static-analysis:
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-static-analysis:v2.0.4
+    restart: on-failure
+    build:
+      context: .
+      dockerfile: Dockerfile
+      labels:
+        org.opencontainers.image.source: "https://github.com/aixcc-sc/asc-crs-42-b3yond-6ug"
+        org.opencontainers.image.description: "CRS"
+        org.opencontainers.image.licenses: "MIT"
+    command: [ "./runme.sh" ]
+    volumes:
+      - type: bind
+        source: ${PWD}/crs_scratch
+        target: /crs_scratch
+        bind:
+          propagation: rshared
+      - ${PWD}/cp_root:/cp_root
+    environment:
+      - DOCKER_HOST=tcp://dind:2375
+      - AIXCC_LITELLM_HOSTNAME=http://litellm
+      - AIXCC_API_HOSTNAME=http://iapi:8080
+      - AIXCC_CP_ROOT=/cp_root
+      - AIXCC_CRS_SCRATCH_SPACE=/crs_scratch
+      - LITELLM_KEY=sk-1234
+      - MYDB_HOST=tcp://mydb:3306
+  mydb:
+    image: ghcr.io/aixcc-sc/asc-crs-42-b3yond-6ug/crs-mysql:v5.7.0
+    restart: always
+    environment:
+      MYSQL_DATABASE: 'db'
+      # So you don't have to use root, but you can if you like
+      MYSQL_USER: 'user'
+      # You can use whatever password you like
+      MYSQL_PASSWORD: 'password'
+      # Password for root access
+      MYSQL_ROOT_PASSWORD: 'password'
+    expose:
+      # Opens port 3306 on the container
+      - '3306'
+      # Where our data will be persisted
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "mysqladmin",
+          "ping",
+          "-h",
+          "localhost",
+          "-uuser",
+          "-ppassword"
+        ]
+      timeout: 20s
+      retries: 10
+  dind:
+    expose:
+      - "2375"
+    image: docker:24-dind
+    command: ["dockerd", "-H", "tcp://0.0.0.0:2375", "--tls=false", "--storage-driver=overlay2"]
+    restart: always
+    privileged: true  # This must run with privlege to support nested virtualization within the public Linux CP for `virtme-ng`
+    environment:
+      - DOCKER_TLS_CERTDIR  # intentionally blank to optimize runtime
+    volumes:
+      - type: bind
+        source: /var/run/docker.sock
+        target: /var/run/docker.sock
+        bind:
+          propagation: rshared
+      - type: bind
+        source: ${PWD}/crs_scratch
+        target: /crs_scratch
+        bind:
+          propagation: rshared
+      - type: bind
+        source: ${PWD}/dind_cache
+        target: /var/lib/docker
+        bind:
+          propagation: rprivate

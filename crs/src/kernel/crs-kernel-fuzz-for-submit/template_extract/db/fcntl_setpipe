@@ -1,0 +1,23 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 1031
+    },
+    {
+      "name": "sz",
+      "size": 8,
+      "type": "int"
+    }
+  ],
+  "name": "fcntl$setpipe"
+}

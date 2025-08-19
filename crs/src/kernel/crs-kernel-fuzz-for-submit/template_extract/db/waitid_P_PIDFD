@@ -1,0 +1,310 @@
+{
+  "args": [
+    {
+      "name": "which",
+      "size": 8,
+      "type": "const",
+      "value": 3
+    },
+    {
+      "name": "pidfd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 11,
+                "type": "buffer",
+                "values": [
+                  "/proc/self\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$pidfd"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 11,
+                "type": "buffer",
+                "values": [
+                  "/proc/self\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$pidfd"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 18,
+                "type": "buffer",
+                "values": [
+                  "/proc/thread-self\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$thread_pidfd"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 18,
+                "type": "buffer",
+                "values": [
+                  "/proc/thread-self\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$thread_pidfd"
+        }
+      ],
+      "resource_type_name": "fd_pidfd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "signo",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "errno",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "code",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "",
+            "size": 116,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 128,
+        "type": "struct",
+        "type_name": "siginfo_AIXCC_FUZZ_siginfo"
+      },
+      "name": "infop",
+      "type": "ptr"
+    },
+    {
+      "name": "options",
+      "size": 8,
+      "type": "flags",
+      "values": [
+        1,
+        1,
+        2,
+        2,
+        4,
+        8,
+        8,
+        16777216,
+        536870912,
+        1073741824,
+        2147483648
+      ]
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "fields": [
+              {
+                "name": "sec",
+                "resource_ctors": [],
+                "resource_type_name": "time_sec",
+                "size": 8,
+                "type": "resource"
+              },
+              {
+                "name": "usec",
+                "resource_ctors": [],
+                "resource_type_name": "time_usec",
+                "size": 8,
+                "type": "resource"
+              }
+            ],
+            "name": "utime",
+            "size": 16,
+            "type": "struct",
+            "type_name": "timeval_AIXCC_FUZZ_timeval"
+          },
+          {
+            "name": "stime",
+            "size": 16,
+            "type": "struct",
+            "type_name": "timeval_AIXCC_FUZZ_timeval"
+          },
+          {
+            "name": "maxrss",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "ixrss",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "idrss",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "isrss",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "minflt",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "majflt",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "nswap",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "inblock",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "oublock",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "msgsnd",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "msgrcv",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "signals",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "nvcsw",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "nivcsw",
+            "size": 8,
+            "type": "int"
+          }
+        ],
+        "size": 144,
+        "type": "struct",
+        "type_name": "rusage_AIXCC_FUZZ_rusage"
+      },
+      "name": "ru",
+      "type": "ptr"
+    }
+  ],
+  "name": "waitid$P_PIDFD"
+}

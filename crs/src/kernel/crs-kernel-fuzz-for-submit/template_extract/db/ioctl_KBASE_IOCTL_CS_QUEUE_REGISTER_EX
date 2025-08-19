@@ -1,0 +1,224 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 13,
+                "type": "buffer",
+                "values": [
+                  "/dev/bifrost\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$bifrost"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 13,
+                "type": "buffer",
+                "values": [
+                  "/dev/bifrost\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$bifrost"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 11,
+                "type": "buffer",
+                "values": [
+                  "/dev/mali0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$mali"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 11,
+                "type": "buffer",
+                "values": [
+                  "/dev/mali0\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$mali"
+        }
+      ],
+      "resource_type_name": "fd_bifrost",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1076396072
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "buffer_gpu_addr",
+            "resource_ctors": [],
+            "resource_type_name": "gpu_addr",
+            "size": 8,
+            "type": "resource"
+          },
+          {
+            "name": "buffer_size",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "priority",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "padding",
+            "size": 3,
+            "type": "buffer",
+            "values": [
+              "\u0000\u0000\u0000"
+            ]
+          },
+          {
+            "name": "ex_offset_var_addr",
+            "resource_ctors": [],
+            "resource_type_name": "gpu_addr",
+            "size": 8,
+            "type": "resource"
+          },
+          {
+            "name": "ex_buffer_base",
+            "resource_ctors": [],
+            "resource_type_name": "gpu_addr",
+            "size": 8,
+            "type": "resource"
+          },
+          {
+            "name": "ex_buffer_size",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "ex_event_size",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "ex_event_state",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "ex_padding",
+            "size": 2,
+            "type": "buffer",
+            "values": [
+              "\u0000\u0000"
+            ]
+          }
+        ],
+        "size": 40,
+        "type": "struct",
+        "type_name": "kbase_ioctl_cs_queue_register_ex_AIXCC_FUZZ_kbase_ioctl_cs_queue_register_ex"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KBASE_IOCTL_CS_QUEUE_REGISTER_EX"
+}

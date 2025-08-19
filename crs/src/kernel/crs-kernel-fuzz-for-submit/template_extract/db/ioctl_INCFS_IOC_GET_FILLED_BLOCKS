@@ -1,0 +1,84 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 2150131490
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "elem": {
+              "size": -1,
+              "type": "buffer"
+            },
+            "name": "range_buffer",
+            "type": "ptr"
+          },
+          {
+            "name": "range_buffer_size",
+            "offset": false,
+            "size": 4,
+            "sizeof": "range_buffer",
+            "type": "len"
+          },
+          {
+            "name": "start_index",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "end_index",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "total_blocks_out",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "data_blocks_out",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "range_buffer_size_out",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "index_out",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 40,
+        "type": "struct",
+        "type_name": "incfs_get_filled_blocks_args_AIXCC_FUZZ_incfs_get_filled_blocks_args"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$INCFS_IOC_GET_FILLED_BLOCKS"
+}

@@ -1,0 +1,99 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 12,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/media#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$media"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 12,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/media#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$media"
+                }
+            ],
+            "resource_type_name": "fd_media",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 3238034433
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "id",
+                        "resource_ctors": [],
+                        "resource_type_name": "media_entity_id",
+                        "size": 4,
+                        "type": "resource"
+                    },
+                    {
+                        "name": "",
+                        "size": 252,
+                        "type": "const",
+                        "value": 0
+                    }
+                ],
+                "size": 256,
+                "type": "struct",
+                "type_name": "media_entity_desc_AIXCC_FUZZ_media_entity_desc"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$MEDIA_IOC_ENUM_ENTITIES"
+}

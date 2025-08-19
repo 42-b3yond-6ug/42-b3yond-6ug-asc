@@ -1,0 +1,85 @@
+{
+  "args": [
+    {
+      "name": "code",
+      "size": 8,
+      "type": "const",
+      "value": 10
+    },
+    {
+      "name": "key",
+      "resource_ctors": [],
+      "resource_type_name": "key",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer",
+        "values": [
+          "asymmetric\u0000",
+          "big_key\u0000",
+          "blacklist\u0000",
+          "ceph\u0000",
+          "cifs.idmap\u0000",
+          "cifs.spnego\u0000",
+          ".dead\u0000",
+          "dns_resolver\u0000",
+          "encrypted\u0000",
+          "id_legacy\u0000",
+          "id_resolver\u0000",
+          "keyring\u0000",
+          "logon\u0000",
+          "pkcs7_test\u0000",
+          ".request_key_auth\u0000",
+          "rxrpc\u0000",
+          "rxrpc_s\u0000",
+          "syzkaller\u0000",
+          "trusted\u0000",
+          "user\u0000"
+        ]
+      },
+      "name": "type",
+      "type": "ptr"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "prefix",
+            "size": 3,
+            "type": "buffer",
+            "values": [
+              "syz"
+            ]
+          },
+          {
+            "name": "id",
+            "size": 1,
+            "type": "proc"
+          },
+          {
+            "name": "z",
+            "size": 1,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 5,
+        "type": "struct",
+        "type_name": "key_desc_AIXCC_FUZZ_key_desc"
+      },
+      "name": "desc",
+      "type": "ptr"
+    },
+    {
+      "name": "destination",
+      "resource_ctors": [],
+      "resource_type_name": "keyring",
+      "size": 4,
+      "type": "resource"
+    }
+  ],
+  "name": "keyctl$search"
+}

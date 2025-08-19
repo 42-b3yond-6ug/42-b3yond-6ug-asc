@@ -1,0 +1,2030 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 13,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/video36\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "const",
+                            "value": 2
+                        },
+                        {
+                            "name": "mode",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "openat$vicodec0"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 13,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/video36\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "const",
+                            "value": 2
+                        },
+                        {
+                            "name": "mode",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "openat$vicodec0"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 13,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/video37\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "const",
+                            "value": 2
+                        },
+                        {
+                            "name": "mode",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "openat$vicodec1"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 13,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/video37\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "const",
+                            "value": 2
+                        },
+                        {
+                            "name": "mode",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "openat$vicodec1"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 12,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/video0\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "const",
+                            "value": 2
+                        },
+                        {
+                            "name": "mode",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "openat$vimc0"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 12,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/video0\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "const",
+                            "value": 2
+                        },
+                        {
+                            "name": "mode",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "openat$vimc0"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 12,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/video1\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "const",
+                            "value": 2
+                        },
+                        {
+                            "name": "mode",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "openat$vimc1"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 12,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/video1\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "const",
+                            "value": 2
+                        },
+                        {
+                            "name": "mode",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "openat$vimc1"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 12,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/video2\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "const",
+                            "value": 2
+                        },
+                        {
+                            "name": "mode",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "openat$vimc2"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "fd",
+                            "size": 8,
+                            "type": "const",
+                            "value": 18446744073709551516
+                        },
+                        {
+                            "elem": {
+                                "size": 12,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/video2\u0000"
+                                ]
+                            },
+                            "name": "file",
+                            "type": "ptr"
+                        },
+                        {
+                            "name": "flags",
+                            "size": 8,
+                            "type": "const",
+                            "value": 2
+                        },
+                        {
+                            "name": "mode",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "openat$vimc2"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 12,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/radio#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$radio"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 12,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/radio#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$radio"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 14,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/swradio#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$swradio"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 14,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/swradio#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$swradio"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 10,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/vbi#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$vbi"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 10,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/vbi#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$vbi"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 12,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/video#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$video"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 12,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/video#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$video"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 17,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/v4l-subdev#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$video4linux"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 17,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/v4l-subdev#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$video4linux"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 12,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/video#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$vivid"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 12,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/video#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$vivid"
+                }
+            ],
+            "resource_type_name": "fd_video",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 3227014665
+        },
+        {
+            "elem": {
+                "candidates": [
+                    {
+                        "fields": [
+                            {
+                                "name": "index",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "type",
+                                "size": 4,
+                                "type": "flags",
+                                "values": [
+                                    1,
+                                    2,
+                                    3,
+                                    4,
+                                    5,
+                                    6,
+                                    7,
+                                    8,
+                                    9,
+                                    10,
+                                    11,
+                                    12
+                                ]
+                            },
+                            {
+                                "name": "bytesused",
+                                "offset": false,
+                                "size": 4,
+                                "sizeof": "type",
+                                "type": "len"
+                            },
+                            {
+                                "name": "flags",
+                                "size": 4,
+                                "type": "flags",
+                                "values": [
+                                    0,
+                                    0,
+                                    1,
+                                    2,
+                                    4,
+                                    8,
+                                    16,
+                                    32,
+                                    64,
+                                    256,
+                                    1024,
+                                    2048,
+                                    4096,
+                                    8192,
+                                    16384,
+                                    57344,
+                                    65536,
+                                    458752,
+                                    1048576
+                                ]
+                            },
+                            {
+                                "name": "field",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "fields": [
+                                    {
+                                        "name": "sec",
+                                        "resource_ctors": [],
+                                        "resource_type_name": "time_sec",
+                                        "size": 8,
+                                        "type": "resource"
+                                    },
+                                    {
+                                        "name": "usec",
+                                        "resource_ctors": [],
+                                        "resource_type_name": "time_usec",
+                                        "size": 8,
+                                        "type": "resource"
+                                    }
+                                ],
+                                "name": "timestamp",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "timeval_AIXCC_FUZZ_timeval"
+                            },
+                            {
+                                "fields": [
+                                    {
+                                        "name": "type",
+                                        "size": 4,
+                                        "type": "flags",
+                                        "values": [
+                                            1,
+                                            2,
+                                            3,
+                                            4,
+                                            5
+                                        ]
+                                    },
+                                    {
+                                        "name": "flags",
+                                        "size": 4,
+                                        "type": "flags",
+                                        "values": [
+                                            0,
+                                            1,
+                                            2,
+                                            8,
+                                            12
+                                        ]
+                                    },
+                                    {
+                                        "name": "frames",
+                                        "size": 1,
+                                        "type": "int"
+                                    },
+                                    {
+                                        "name": "seconds",
+                                        "size": 1,
+                                        "type": "int"
+                                    },
+                                    {
+                                        "name": "minutes",
+                                        "size": 1,
+                                        "type": "int"
+                                    },
+                                    {
+                                        "name": "hours",
+                                        "size": 1,
+                                        "type": "int"
+                                    },
+                                    {
+                                        "name": "userbits",
+                                        "size": 4,
+                                        "type": "buffer"
+                                    }
+                                ],
+                                "name": "timecode",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "v4l2_timecode_AIXCC_FUZZ_v4l2_timecode"
+                            },
+                            {
+                                "name": "sequence",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "memory",
+                                "size": 4,
+                                "type": "const",
+                                "value": 1
+                            },
+                            {
+                                "fields": [
+                                    {
+                                        "name": "v",
+                                        "size": 8,
+                                        "type": "int"
+                                    }
+                                ],
+                                "name": "m",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "alignptr_AIXCC_FUZZ_alignptr_intptr_"
+                            },
+                            {
+                                "name": "length",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "reserved2",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "name": "request_fd",
+                                "resource_ctors": [],
+                                "resource_type_name": "fd_request",
+                                "size": 4,
+                                "type": "resource"
+                            },
+                            {
+                                "name": "",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                            }
+                        ],
+                        "name": "mmap",
+                        "size": 88,
+                        "type": "struct",
+                        "type_name": "v4l2_buffer_AIXCC_FUZZ_v4l2_buffer_v4l2_buf_type__V4L2_MEMORY_MMAP__intptr_"
+                    },
+                    {
+                        "fields": [
+                            {
+                                "name": "index",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "type",
+                                "size": 4,
+                                "type": "flags",
+                                "values": [
+                                    1,
+                                    2,
+                                    3,
+                                    4,
+                                    5,
+                                    6,
+                                    7,
+                                    8,
+                                    9,
+                                    10,
+                                    11,
+                                    12
+                                ]
+                            },
+                            {
+                                "name": "bytesused",
+                                "offset": false,
+                                "size": 4,
+                                "sizeof": "type",
+                                "type": "len"
+                            },
+                            {
+                                "name": "flags",
+                                "size": 4,
+                                "type": "flags",
+                                "values": [
+                                    0,
+                                    0,
+                                    1,
+                                    2,
+                                    4,
+                                    8,
+                                    16,
+                                    32,
+                                    64,
+                                    256,
+                                    1024,
+                                    2048,
+                                    4096,
+                                    8192,
+                                    16384,
+                                    57344,
+                                    65536,
+                                    458752,
+                                    1048576
+                                ]
+                            },
+                            {
+                                "name": "field",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "name": "timestamp",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "timeval_AIXCC_FUZZ_timeval"
+                            },
+                            {
+                                "name": "timecode",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "v4l2_timecode_AIXCC_FUZZ_v4l2_timecode"
+                            },
+                            {
+                                "name": "sequence",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "memory",
+                                "size": 4,
+                                "type": "const",
+                                "value": 2
+                            },
+                            {
+                                "fields": [
+                                    {
+                                        "elem": {
+                                            "size": 1,
+                                            "type": "int"
+                                        },
+                                        "name": "v",
+                                        "type": "ptr"
+                                    }
+                                ],
+                                "name": "m",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "alignptr_AIXCC_FUZZ_alignptr_ptr_out__int8__"
+                            },
+                            {
+                                "name": "length",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "reserved2",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "name": "request_fd",
+                                "resource_ctors": [],
+                                "resource_type_name": "fd_request",
+                                "size": 4,
+                                "type": "resource"
+                            },
+                            {
+                                "name": "",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                            }
+                        ],
+                        "name": "userptr",
+                        "size": 88,
+                        "type": "struct",
+                        "type_name": "v4l2_buffer_AIXCC_FUZZ_v4l2_buffer_v4l2_buf_type__V4L2_MEMORY_USERPTR__ptr_out__int8__"
+                    },
+                    {
+                        "fields": [
+                            {
+                                "name": "index",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "type",
+                                "size": 4,
+                                "type": "flags",
+                                "values": [
+                                    1,
+                                    2,
+                                    3,
+                                    4,
+                                    5,
+                                    6,
+                                    7,
+                                    8,
+                                    9,
+                                    10,
+                                    11,
+                                    12
+                                ]
+                            },
+                            {
+                                "name": "bytesused",
+                                "offset": false,
+                                "size": 4,
+                                "sizeof": "type",
+                                "type": "len"
+                            },
+                            {
+                                "name": "flags",
+                                "size": 4,
+                                "type": "flags",
+                                "values": [
+                                    0,
+                                    0,
+                                    1,
+                                    2,
+                                    4,
+                                    8,
+                                    16,
+                                    32,
+                                    64,
+                                    256,
+                                    1024,
+                                    2048,
+                                    4096,
+                                    8192,
+                                    16384,
+                                    57344,
+                                    65536,
+                                    458752,
+                                    1048576
+                                ]
+                            },
+                            {
+                                "name": "field",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "name": "timestamp",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "timeval_AIXCC_FUZZ_timeval"
+                            },
+                            {
+                                "name": "timecode",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "v4l2_timecode_AIXCC_FUZZ_v4l2_timecode"
+                            },
+                            {
+                                "name": "sequence",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "memory",
+                                "size": 4,
+                                "type": "const",
+                                "value": 3
+                            },
+                            {
+                                "fields": [
+                                    {
+                                        "name": "v",
+                                        "size": 4,
+                                        "type": "int"
+                                    },
+                                    {
+                                        "name": "",
+                                        "size": 4,
+                                        "type": "const",
+                                        "value": 0
+                                    }
+                                ],
+                                "name": "m",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "alignptr_AIXCC_FUZZ_alignptr_int32_"
+                            },
+                            {
+                                "name": "length",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "reserved2",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "name": "request_fd",
+                                "resource_ctors": [],
+                                "resource_type_name": "fd_request",
+                                "size": 4,
+                                "type": "resource"
+                            },
+                            {
+                                "name": "",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                            }
+                        ],
+                        "name": "overlay",
+                        "size": 88,
+                        "type": "struct",
+                        "type_name": "v4l2_buffer_AIXCC_FUZZ_v4l2_buffer_v4l2_buf_type__V4L2_MEMORY_OVERLAY__int32_"
+                    },
+                    {
+                        "fields": [
+                            {
+                                "name": "index",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "type",
+                                "size": 4,
+                                "type": "flags",
+                                "values": [
+                                    1,
+                                    2,
+                                    3,
+                                    4,
+                                    5,
+                                    6,
+                                    7,
+                                    8,
+                                    9,
+                                    10,
+                                    11,
+                                    12
+                                ]
+                            },
+                            {
+                                "name": "bytesused",
+                                "offset": false,
+                                "size": 4,
+                                "sizeof": "type",
+                                "type": "len"
+                            },
+                            {
+                                "name": "flags",
+                                "size": 4,
+                                "type": "flags",
+                                "values": [
+                                    0,
+                                    0,
+                                    1,
+                                    2,
+                                    4,
+                                    8,
+                                    16,
+                                    32,
+                                    64,
+                                    256,
+                                    1024,
+                                    2048,
+                                    4096,
+                                    8192,
+                                    16384,
+                                    57344,
+                                    65536,
+                                    458752,
+                                    1048576
+                                ]
+                            },
+                            {
+                                "name": "field",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "name": "timestamp",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "timeval_AIXCC_FUZZ_timeval"
+                            },
+                            {
+                                "name": "timecode",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "v4l2_timecode_AIXCC_FUZZ_v4l2_timecode"
+                            },
+                            {
+                                "name": "sequence",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "memory",
+                                "size": 4,
+                                "type": "const",
+                                "value": 4
+                            },
+                            {
+                                "fields": [
+                                    {
+                                        "name": "v",
+                                        "resource_ctors": [],
+                                        "resource_type_name": "fd_v4l2_buffer",
+                                        "size": 4,
+                                        "type": "resource"
+                                    },
+                                    {
+                                        "name": "",
+                                        "size": 4,
+                                        "type": "const",
+                                        "value": 0
+                                    }
+                                ],
+                                "name": "m",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "alignptr_AIXCC_FUZZ_alignptr_fd_v4l2_buffer_opt__"
+                            },
+                            {
+                                "name": "length",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "reserved2",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "name": "request_fd",
+                                "resource_ctors": [],
+                                "resource_type_name": "fd_request",
+                                "size": 4,
+                                "type": "resource"
+                            },
+                            {
+                                "name": "",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                            }
+                        ],
+                        "name": "fd",
+                        "size": 88,
+                        "type": "struct",
+                        "type_name": "v4l2_buffer_AIXCC_FUZZ_v4l2_buffer_v4l2_buf_type__V4L2_MEMORY_DMABUF__fd_v4l2_buffer_opt__"
+                    },
+                    {
+                        "fields": [
+                            {
+                                "name": "index",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "type",
+                                "size": 4,
+                                "type": "flags",
+                                "values": [
+                                    1,
+                                    2,
+                                    3,
+                                    4,
+                                    5,
+                                    6,
+                                    7,
+                                    8,
+                                    9,
+                                    10,
+                                    11,
+                                    12
+                                ]
+                            },
+                            {
+                                "name": "bytesused",
+                                "offset": false,
+                                "size": 4,
+                                "sizeof": "type",
+                                "type": "len"
+                            },
+                            {
+                                "name": "flags",
+                                "size": 4,
+                                "type": "flags",
+                                "values": [
+                                    0,
+                                    0,
+                                    1,
+                                    2,
+                                    4,
+                                    8,
+                                    16,
+                                    32,
+                                    64,
+                                    256,
+                                    1024,
+                                    2048,
+                                    4096,
+                                    8192,
+                                    16384,
+                                    57344,
+                                    65536,
+                                    458752,
+                                    1048576
+                                ]
+                            },
+                            {
+                                "name": "field",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "name": "timestamp",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "timeval_AIXCC_FUZZ_timeval"
+                            },
+                            {
+                                "name": "timecode",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "v4l2_timecode_AIXCC_FUZZ_v4l2_timecode"
+                            },
+                            {
+                                "name": "sequence",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "memory",
+                                "size": 4,
+                                "type": "const",
+                                "value": 1
+                            },
+                            {
+                                "fields": [
+                                    {
+                                        "elem": {
+                                            "elem": {
+                                                "fields": [
+                                                    {
+                                                        "name": "bytesused",
+                                                        "size": 4,
+                                                        "type": "int"
+                                                    },
+                                                    {
+                                                        "name": "length",
+                                                        "size": 4,
+                                                        "type": "int"
+                                                    },
+                                                    {
+                                                        "name": "m",
+                                                        "size": 8,
+                                                        "type": "struct",
+                                                        "type_name": "alignptr_AIXCC_FUZZ_alignptr_intptr_"
+                                                    },
+                                                    {
+                                                        "name": "data_offset",
+                                                        "size": 4,
+                                                        "type": "int"
+                                                    },
+                                                    {
+                                                        "name": "reserved",
+                                                        "size": 44,
+                                                        "type": "buffer",
+                                                        "values": [
+                                                            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                                        ]
+                                                    }
+                                                ],
+                                                "size": 64,
+                                                "type": "struct",
+                                                "type_name": "v4l2_plane_AIXCC_FUZZ_v4l2_plane_intptr_"
+                                            },
+                                            "type": "array"
+                                        },
+                                        "name": "v",
+                                        "type": "ptr"
+                                    }
+                                ],
+                                "name": "m",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "alignptr_AIXCC_FUZZ_alignptr_ptr_inout__array_v4l2_plane_intptr___2___"
+                            },
+                            {
+                                "name": "length",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "reserved2",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "name": "request_fd",
+                                "resource_ctors": [],
+                                "resource_type_name": "fd_request",
+                                "size": 4,
+                                "type": "resource"
+                            },
+                            {
+                                "name": "",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                            }
+                        ],
+                        "name": "multiplanar_mmap",
+                        "size": 88,
+                        "type": "struct",
+                        "type_name": "v4l2_buffer_AIXCC_FUZZ_v4l2_buffer_v4l2_buf_type__V4L2_MEMORY_MMAP__ptr_inout__array_v4l2_plane_intptr___2___"
+                    },
+                    {
+                        "fields": [
+                            {
+                                "name": "index",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "type",
+                                "size": 4,
+                                "type": "flags",
+                                "values": [
+                                    1,
+                                    2,
+                                    3,
+                                    4,
+                                    5,
+                                    6,
+                                    7,
+                                    8,
+                                    9,
+                                    10,
+                                    11,
+                                    12
+                                ]
+                            },
+                            {
+                                "name": "bytesused",
+                                "offset": false,
+                                "size": 4,
+                                "sizeof": "type",
+                                "type": "len"
+                            },
+                            {
+                                "name": "flags",
+                                "size": 4,
+                                "type": "flags",
+                                "values": [
+                                    0,
+                                    0,
+                                    1,
+                                    2,
+                                    4,
+                                    8,
+                                    16,
+                                    32,
+                                    64,
+                                    256,
+                                    1024,
+                                    2048,
+                                    4096,
+                                    8192,
+                                    16384,
+                                    57344,
+                                    65536,
+                                    458752,
+                                    1048576
+                                ]
+                            },
+                            {
+                                "name": "field",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "name": "timestamp",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "timeval_AIXCC_FUZZ_timeval"
+                            },
+                            {
+                                "name": "timecode",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "v4l2_timecode_AIXCC_FUZZ_v4l2_timecode"
+                            },
+                            {
+                                "name": "sequence",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "memory",
+                                "size": 4,
+                                "type": "const",
+                                "value": 2
+                            },
+                            {
+                                "fields": [
+                                    {
+                                        "elem": {
+                                            "elem": {
+                                                "fields": [
+                                                    {
+                                                        "name": "bytesused",
+                                                        "size": 4,
+                                                        "type": "int"
+                                                    },
+                                                    {
+                                                        "name": "length",
+                                                        "size": 4,
+                                                        "type": "int"
+                                                    },
+                                                    {
+                                                        "name": "m",
+                                                        "size": 8,
+                                                        "type": "struct",
+                                                        "type_name": "alignptr_AIXCC_FUZZ_alignptr_ptr_out__int8__"
+                                                    },
+                                                    {
+                                                        "name": "data_offset",
+                                                        "size": 4,
+                                                        "type": "int"
+                                                    },
+                                                    {
+                                                        "name": "reserved",
+                                                        "size": 44,
+                                                        "type": "buffer",
+                                                        "values": [
+                                                            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                                        ]
+                                                    }
+                                                ],
+                                                "size": 64,
+                                                "type": "struct",
+                                                "type_name": "v4l2_plane_AIXCC_FUZZ_v4l2_plane_ptr_out__int8__"
+                                            },
+                                            "type": "array"
+                                        },
+                                        "name": "v",
+                                        "type": "ptr"
+                                    }
+                                ],
+                                "name": "m",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "alignptr_AIXCC_FUZZ_alignptr_ptr_inout__array_v4l2_plane_ptr_out__int8____2___"
+                            },
+                            {
+                                "name": "length",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "reserved2",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "name": "request_fd",
+                                "resource_ctors": [],
+                                "resource_type_name": "fd_request",
+                                "size": 4,
+                                "type": "resource"
+                            },
+                            {
+                                "name": "",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                            }
+                        ],
+                        "name": "multiplanar_userptr",
+                        "size": 88,
+                        "type": "struct",
+                        "type_name": "v4l2_buffer_AIXCC_FUZZ_v4l2_buffer_v4l2_buf_type__V4L2_MEMORY_USERPTR__ptr_inout__array_v4l2_plane_ptr_out__int8____2___"
+                    },
+                    {
+                        "fields": [
+                            {
+                                "name": "index",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "type",
+                                "size": 4,
+                                "type": "flags",
+                                "values": [
+                                    1,
+                                    2,
+                                    3,
+                                    4,
+                                    5,
+                                    6,
+                                    7,
+                                    8,
+                                    9,
+                                    10,
+                                    11,
+                                    12
+                                ]
+                            },
+                            {
+                                "name": "bytesused",
+                                "offset": false,
+                                "size": 4,
+                                "sizeof": "type",
+                                "type": "len"
+                            },
+                            {
+                                "name": "flags",
+                                "size": 4,
+                                "type": "flags",
+                                "values": [
+                                    0,
+                                    0,
+                                    1,
+                                    2,
+                                    4,
+                                    8,
+                                    16,
+                                    32,
+                                    64,
+                                    256,
+                                    1024,
+                                    2048,
+                                    4096,
+                                    8192,
+                                    16384,
+                                    57344,
+                                    65536,
+                                    458752,
+                                    1048576
+                                ]
+                            },
+                            {
+                                "name": "field",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "name": "timestamp",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "timeval_AIXCC_FUZZ_timeval"
+                            },
+                            {
+                                "name": "timecode",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "v4l2_timecode_AIXCC_FUZZ_v4l2_timecode"
+                            },
+                            {
+                                "name": "sequence",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "memory",
+                                "size": 4,
+                                "type": "const",
+                                "value": 3
+                            },
+                            {
+                                "fields": [
+                                    {
+                                        "elem": {
+                                            "elem": {
+                                                "fields": [
+                                                    {
+                                                        "name": "bytesused",
+                                                        "size": 4,
+                                                        "type": "int"
+                                                    },
+                                                    {
+                                                        "name": "length",
+                                                        "size": 4,
+                                                        "type": "int"
+                                                    },
+                                                    {
+                                                        "name": "m",
+                                                        "size": 8,
+                                                        "type": "struct",
+                                                        "type_name": "alignptr_AIXCC_FUZZ_alignptr_int32_"
+                                                    },
+                                                    {
+                                                        "name": "data_offset",
+                                                        "size": 4,
+                                                        "type": "int"
+                                                    },
+                                                    {
+                                                        "name": "reserved",
+                                                        "size": 44,
+                                                        "type": "buffer",
+                                                        "values": [
+                                                            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                                        ]
+                                                    }
+                                                ],
+                                                "size": 64,
+                                                "type": "struct",
+                                                "type_name": "v4l2_plane_AIXCC_FUZZ_v4l2_plane_int32_"
+                                            },
+                                            "type": "array"
+                                        },
+                                        "name": "v",
+                                        "type": "ptr"
+                                    }
+                                ],
+                                "name": "m",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "alignptr_AIXCC_FUZZ_alignptr_ptr_inout__array_v4l2_plane_int32___2___"
+                            },
+                            {
+                                "name": "length",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "reserved2",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "name": "request_fd",
+                                "resource_ctors": [],
+                                "resource_type_name": "fd_request",
+                                "size": 4,
+                                "type": "resource"
+                            },
+                            {
+                                "name": "",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                            }
+                        ],
+                        "name": "multiplanar_overlay",
+                        "size": 88,
+                        "type": "struct",
+                        "type_name": "v4l2_buffer_AIXCC_FUZZ_v4l2_buffer_v4l2_buf_type__V4L2_MEMORY_OVERLAY__ptr_inout__array_v4l2_plane_int32___2___"
+                    },
+                    {
+                        "fields": [
+                            {
+                                "name": "index",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "type",
+                                "size": 4,
+                                "type": "flags",
+                                "values": [
+                                    1,
+                                    2,
+                                    3,
+                                    4,
+                                    5,
+                                    6,
+                                    7,
+                                    8,
+                                    9,
+                                    10,
+                                    11,
+                                    12
+                                ]
+                            },
+                            {
+                                "name": "bytesused",
+                                "offset": false,
+                                "size": 4,
+                                "sizeof": "type",
+                                "type": "len"
+                            },
+                            {
+                                "name": "flags",
+                                "size": 4,
+                                "type": "flags",
+                                "values": [
+                                    0,
+                                    0,
+                                    1,
+                                    2,
+                                    4,
+                                    8,
+                                    16,
+                                    32,
+                                    64,
+                                    256,
+                                    1024,
+                                    2048,
+                                    4096,
+                                    8192,
+                                    16384,
+                                    57344,
+                                    65536,
+                                    458752,
+                                    1048576
+                                ]
+                            },
+                            {
+                                "name": "field",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "name": "timestamp",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "timeval_AIXCC_FUZZ_timeval"
+                            },
+                            {
+                                "name": "timecode",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "v4l2_timecode_AIXCC_FUZZ_v4l2_timecode"
+                            },
+                            {
+                                "name": "sequence",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "memory",
+                                "size": 4,
+                                "type": "const",
+                                "value": 4
+                            },
+                            {
+                                "fields": [
+                                    {
+                                        "elem": {
+                                            "elem": {
+                                                "fields": [
+                                                    {
+                                                        "name": "bytesused",
+                                                        "size": 4,
+                                                        "type": "int"
+                                                    },
+                                                    {
+                                                        "name": "length",
+                                                        "size": 4,
+                                                        "type": "int"
+                                                    },
+                                                    {
+                                                        "name": "m",
+                                                        "size": 8,
+                                                        "type": "struct",
+                                                        "type_name": "alignptr_AIXCC_FUZZ_alignptr_fd_v4l2_buffer_opt__"
+                                                    },
+                                                    {
+                                                        "name": "data_offset",
+                                                        "size": 4,
+                                                        "type": "int"
+                                                    },
+                                                    {
+                                                        "name": "reserved",
+                                                        "size": 44,
+                                                        "type": "buffer",
+                                                        "values": [
+                                                            "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                                                        ]
+                                                    }
+                                                ],
+                                                "size": 64,
+                                                "type": "struct",
+                                                "type_name": "v4l2_plane_AIXCC_FUZZ_v4l2_plane_fd_v4l2_buffer_opt__"
+                                            },
+                                            "type": "array"
+                                        },
+                                        "name": "v",
+                                        "type": "ptr"
+                                    }
+                                ],
+                                "name": "m",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "alignptr_AIXCC_FUZZ_alignptr_ptr_inout__array_v4l2_plane_fd_v4l2_buffer_opt____2___"
+                            },
+                            {
+                                "name": "length",
+                                "size": 4,
+                                "type": "int"
+                            },
+                            {
+                                "name": "reserved2",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                            },
+                            {
+                                "name": "request_fd",
+                                "resource_ctors": [],
+                                "resource_type_name": "fd_request",
+                                "size": 4,
+                                "type": "resource"
+                            },
+                            {
+                                "name": "",
+                                "size": 4,
+                                "type": "const",
+                                "value": 0
+                            }
+                        ],
+                        "name": "multiplanar_fd",
+                        "size": 88,
+                        "type": "struct",
+                        "type_name": "v4l2_buffer_AIXCC_FUZZ_v4l2_buffer_v4l2_buf_type__V4L2_MEMORY_DMABUF__ptr_inout__array_v4l2_plane_fd_v4l2_buffer_opt____2___"
+                    }
+                ],
+                "size": 88,
+                "type": "union",
+                "type_name": "v4l2_buffer_t_AIXCC_FUZZ_v4l2_buffer_t_v4l2_buf_type_"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$VIDIOC_QUERYBUF"
+}

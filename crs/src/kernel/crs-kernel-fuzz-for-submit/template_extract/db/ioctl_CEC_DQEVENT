@@ -1,0 +1,153 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 10,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/cec#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$cec"
+                },
+                {
+                    "args": [
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "elem": {
+                                "size": 10,
+                                "type": "buffer",
+                                "values": [
+                                    "/dev/cec#\u0000"
+                                ]
+                            },
+                            "name": "dev",
+                            "type": "ptr"
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        },
+                        {
+                            "type": "int",
+                            "size": 8
+                        }
+                    ],
+                    "name": "openat$cec"
+                }
+            ],
+            "resource_type_name": "fd_cec",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "cmd",
+            "size": 4,
+            "type": "const",
+            "value": 3226493191
+        },
+        {
+            "elem": {
+                "fields": [
+                    {
+                        "name": "ts",
+                        "size": 8,
+                        "type": "int"
+                    },
+                    {
+                        "name": "event",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "name": "flags",
+                        "size": 4,
+                        "type": "int"
+                    },
+                    {
+                        "candidates": [
+                            {
+                                "fields": [
+                                    {
+                                        "name": "phys_addr",
+                                        "size": 2,
+                                        "type": "int"
+                                    },
+                                    {
+                                        "name": "log_addr_mask",
+                                        "size": 2,
+                                        "type": "int"
+                                    },
+                                    {
+                                        "name": "have_conn_info",
+                                        "size": 2,
+                                        "type": "int"
+                                    }
+                                ],
+                                "name": "state_change",
+                                "size": 6,
+                                "type": "struct",
+                                "type_name": "cec_event_state_change_AIXCC_FUZZ_cec_event_state_change"
+                            },
+                            {
+                                "fields": [
+                                    {
+                                        "name": "lost_msgs",
+                                        "size": 4,
+                                        "type": "int"
+                                    }
+                                ],
+                                "name": "lost_msgs",
+                                "size": 4,
+                                "type": "struct",
+                                "type_name": "cec_event_lost_msgs_AIXCC_FUZZ_cec_event_lost_msgs"
+                            },
+                            {
+                                "elem": {
+                                    "size": 4,
+                                    "type": "int"
+                                },
+                                "name": "raw",
+                                "type": "array"
+                            }
+                        ],
+                        "name": "union",
+                        "size": 64,
+                        "type": "union",
+                        "type_name": "cec_event_union_AIXCC_FUZZ_cec_event_union"
+                    }
+                ],
+                "size": 80,
+                "type": "struct",
+                "type_name": "cec_event_AIXCC_FUZZ_cec_event"
+            },
+            "name": "arg",
+            "type": "ptr"
+        }
+    ],
+    "name": "ioctl$CEC_DQEVENT"
+}

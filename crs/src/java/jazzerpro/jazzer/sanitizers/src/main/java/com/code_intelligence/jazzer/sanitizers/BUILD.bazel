@@ -1,0 +1,221 @@
+load("@bazel_skylib//rules:write_file.bzl", "write_file")
+load("@io_bazel_rules_kotlin//kotlin:jvm.bzl", "kt_jvm_library")
+load("//bazel:kotlin.bzl", "ktlint")
+load("//sanitizers:sanitizers.bzl", "SANITIZER_CLASSES")
+
+kt_jvm_library(
+    name = "utils_kt",
+    srcs = ["Utils.kt"],
+    visibility = [
+        "//sanitizers/src/main/java/com/code_intelligence/jazzer/sanitizers:__pkg__",
+    ],
+    deps = [
+        "//src/main/java/com/code_intelligence/jazzer/api:hooks",
+    ],
+)
+
+java_library(
+    name = "clojure_lang_hooks",
+    srcs = ["ClojureLangHooks.java"],
+    deps = ["//src/main/java/com/code_intelligence/jazzer/api:hooks"],
+)
+
+java_library(
+    name = "file_read_write",
+    srcs = ["FileReadWrite.java"],
+    deps = ["//src/main/java/com/code_intelligence/jazzer/api:hooks"],
+)
+
+java_library(
+    name = "file_system_traversal",
+    srcs = ["FileSystemTraversal.java"],
+    deps = ["//src/main/java/com/code_intelligence/jazzer/api:hooks"],
+)
+
+java_library(
+    name = "integer_overflow_underflow",
+    srcs = ["IntegerOverflow.java"],
+    deps = ["//src/main/java/com/code_intelligence/jazzer/api:hooks"],
+)
+
+java_library(
+    name = "os_command_injection",
+    srcs = ["OsCommandInjection.java"],
+    deps = ["//src/main/java/com/code_intelligence/jazzer/api:hooks"],
+)
+
+java_library(
+    name = "regex_roadblocks",
+    srcs = ["RegexRoadblocks.java"],
+    deps = [
+        "//sanitizers/src/main/java/com/code_intelligence/jazzer/sanitizers/utils:reflection_utils",
+        "//src/main/java/com/code_intelligence/jazzer/api:hooks",
+        "//src/main/java/com/code_intelligence/jazzer/utils:unsafe_provider",
+    ],
+)
+
+java_library(
+    name = "server_side_request_forgery",
+    srcs = ["ServerSideRequestForgery.java"],
+    deps = ["//src/main/java/com/code_intelligence/jazzer/api:hooks"],
+)
+
+java_library(
+    name = "sql_injection",
+    srcs = ["SqlInjection.java"],
+    deps = [
+        "//src/main/java/com/code_intelligence/jazzer/api:hooks",
+        "@com_github_jsqlparser_jsqlparser//jar",
+    ],
+)
+
+java_library(
+    name = "script_engine_injection",
+    srcs = ["ScriptEngineInjection.java"],
+    deps = [
+        "//src/main/java/com/code_intelligence/jazzer/api:hooks",
+    ],
+)
+
+java_library(
+    name = "spel_injection",
+    srcs = ["SpELInjection.java"],
+    deps = [
+        "//src/main/java/com/code_intelligence/jazzer/api:hooks",
+    ],
+)
+
+java_library(
+    name = "yaml_deserialization",
+    srcs = ["YamlDeserialization.java"],
+    deps = [
+        "//sanitizers/src/main/java/com/code_intelligence/jazzer/sanitizers:utils_kt",
+        "//sanitizers/src/main/java/com/code_intelligence/jazzer/sanitizers/utils:reflection_utils",
+        "//src/main/java/com/code_intelligence/jazzer/api:hooks",
+    ],
+)
+
+java_library(
+    name = "xmldecoder_deserialization",
+    srcs = ["XMLDecoderDeserialization.java"],
+    deps = [
+        "//sanitizers/src/main/java/com/code_intelligence/jazzer/sanitizers:utils_kt",
+        "//src/main/java/com/code_intelligence/jazzer/api:hooks",
+    ],
+)
+
+java_library(
+    name = "ognl_injection",
+    srcs = ["OgnlInjection.java"],
+    deps = [
+        "//src/main/java/com/code_intelligence/jazzer/api:hooks",
+    ],
+)
+
+java_library(
+    name = "velocity_injection",
+    srcs = ["VelocityInjection.java"],
+    deps = [
+        "//sanitizers/src/main/java/com/code_intelligence/jazzer/sanitizers:utils_kt",
+        "//src/main/java/com/code_intelligence/jazzer/api:hooks",
+    ],
+)
+
+java_library(
+    name = "freemarker_injection",
+    srcs = ["FreeMarkerInjection.java"],
+    deps = [
+        "//sanitizers/src/main/java/com/code_intelligence/jazzer/sanitizers/utils:reflection_utils",
+        "//src/main/java/com/code_intelligence/jazzer/api:hooks",
+    ],
+)
+
+java_library(
+    name = "groovy_lang",
+    srcs = ["GroovyLang.java"],
+    deps = [
+        "//sanitizers/src/main/java/com/code_intelligence/jazzer/sanitizers/utils:reflection_utils",
+        "//src/main/java/com/code_intelligence/jazzer/api:hooks",
+    ],
+)
+
+java_library(
+    name = "xstream_deserialization",
+    srcs = ["XStreamDeserialization.java"],
+    deps = [
+        "//sanitizers/src/main/java/com/code_intelligence/jazzer/sanitizers:utils_kt",
+        "//sanitizers/src/main/java/com/code_intelligence/jazzer/sanitizers/utils:reflection_utils",
+        "//src/main/java/com/code_intelligence/jazzer/api:hooks",
+    ],
+)
+
+java_library(
+    name = "mvel_injection",
+    srcs = ["MVELInjection.java"],
+    deps = [
+        "//sanitizers/src/main/java/com/code_intelligence/jazzer/sanitizers/utils:reflection_utils",
+        "//src/main/java/com/code_intelligence/jazzer/api:hooks",
+    ],
+)
+
+kt_jvm_library(
+    name = "sanitizers",
+    srcs = [
+        "Deserialization.kt",
+        "ExpressionLanguageInjection.kt",
+        "HessianDeserialization.kt",
+        "KryoDeserialization.kt",
+        "LdapInjection.kt",
+        "NamingContextLookup.kt",
+        "ReflectiveCall.kt",
+        "RegexInjection.kt",
+        "Utils.kt",
+        "XPathInjection.kt",
+    ],
+    visibility = ["//sanitizers:__pkg__"],
+    runtime_deps = [
+        ":clojure_lang_hooks",
+        ":file_read_write",
+        ":file_system_traversal",
+        ":freemarker_injection",
+        ":groovy_lang",
+        ":integer_overflow_underflow",
+        ":mvel_injection",
+        ":ognl_injection",
+        ":os_command_injection",
+        ":regex_roadblocks",
+        ":script_engine_injection",
+        ":server_side_request_forgery",
+        ":spel_injection",
+        ":sql_injection",
+        ":velocity_injection",
+        ":xmldecoder_deserialization",
+        ":xstream_deserialization",
+        ":yaml_deserialization",
+    ],
+    deps = [
+        "//sanitizers/src/main/java/com/code_intelligence/jazzer/sanitizers/utils:reflection_utils",
+        "//src/main/java/com/code_intelligence/jazzer/api:hooks",
+    ],
+)
+
+java_library(
+    name = "constants",
+    srcs = [":constants_java"],
+    visibility = ["//visibility:public"],
+)
+
+write_file(
+    name = "constants_java",
+    out = "Constants.java",
+    content = [
+        "package com.code_intelligence.jazzer.sanitizers;",
+        "import java.util.Arrays;",
+        "import java.util.List;",
+        "public final class Constants {",
+        "  public static final List<String> SANITIZER_HOOK_NAMES = Arrays.asList(%s);" % ", ".join(["\"%s\"" % name for name in SANITIZER_CLASSES]),
+        "}",
+    ],
+)
+
+ktlint()

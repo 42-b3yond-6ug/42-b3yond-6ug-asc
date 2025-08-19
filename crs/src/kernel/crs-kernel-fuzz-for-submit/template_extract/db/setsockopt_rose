@@ -1,0 +1,94 @@
+{
+    "args": [
+        {
+            "name": "fd",
+            "resource_ctors": [
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 11
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 5
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "socket$rose"
+                },
+                {
+                    "args": [
+                        {
+                            "name": "domain",
+                            "size": 8,
+                            "type": "const",
+                            "value": 11
+                        },
+                        {
+                            "name": "type",
+                            "size": 8,
+                            "type": "const",
+                            "value": 5
+                        },
+                        {
+                            "name": "proto",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                        }
+                    ],
+                    "name": "socket$rose"
+                }
+            ],
+            "resource_type_name": "sock_rose",
+            "size": 4,
+            "type": "resource"
+        },
+        {
+            "name": "level",
+            "size": 4,
+            "type": "const",
+            "value": 260
+        },
+        {
+            "name": "opt",
+            "size": 4,
+            "type": "flags",
+            "values": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+            ]
+        },
+        {
+            "elem": {
+                "size": 4,
+                "type": "int"
+            },
+            "name": "arg",
+            "type": "ptr"
+        },
+        {
+            "name": "arglen",
+            "offset": false,
+            "size": 8,
+            "sizeof": "arg",
+            "type": "len"
+        }
+    ],
+    "name": "setsockopt$rose"
+}

@@ -1,0 +1,12 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_v4l2_buffer",
+      "size": 4,
+      "type": "resource"
+    }
+  ],
+  "name": "close$fd_v4l2_buffer"
+}

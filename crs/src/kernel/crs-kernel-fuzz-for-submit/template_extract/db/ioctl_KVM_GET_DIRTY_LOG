@@ -1,0 +1,65 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmvm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074835010
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "slot",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              509,
+              510,
+              511,
+              10000,
+              65536,
+              65537,
+              65538,
+              65539,
+              65540,
+              66047,
+              66048,
+              66049
+            ]
+          },
+          {
+            "name": "pad",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "bitmap",
+            "size": 8,
+            "type": "vma"
+          }
+        ],
+        "size": 16,
+        "type": "struct",
+        "type_name": "kvm_dirty_log_AIXCC_FUZZ_kvm_dirty_log"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_GET_DIRTY_LOG"
+}

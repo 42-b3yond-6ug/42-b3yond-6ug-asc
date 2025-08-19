@@ -1,0 +1,37 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmcpu",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1342221989
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "elem": {
+              "size": 4,
+              "type": "int"
+            },
+            "name": "region",
+            "type": "array"
+          }
+        ],
+        "size": 4096,
+        "type": "struct",
+        "type_name": "kvm_xsave_AIXCC_FUZZ_kvm_xsave"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_SET_XSAVE"
+}

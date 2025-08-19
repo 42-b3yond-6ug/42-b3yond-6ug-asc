@@ -1,0 +1,175 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 10,
+                "type": "buffer",
+                "values": [
+                  "/dev/i915\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$i915"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 10,
+                "type": "buffer",
+                "values": [
+                  "/dev/i915\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$i915"
+        }
+      ],
+      "resource_type_name": "fd_i915",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3224134760
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              1,
+              2,
+              2,
+              3,
+              4,
+              255,
+              256,
+              512,
+              768,
+              1024,
+              4096,
+              8192,
+              12288,
+              65280,
+              65536,
+              131072,
+              196608,
+              16711680,
+              16777216,
+              4278190080
+            ]
+          },
+          {
+            "name": "color_key",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "brightness",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "contrast",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "saturation",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "gamma0",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "gamma1",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "gamma2",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "gamma3",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "gamma4",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "gamma5",
+            "size": 4,
+            "type": "int"
+          }
+        ],
+        "size": 44,
+        "type": "struct",
+        "type_name": "drm_intel_overlay_attrs_AIXCC_FUZZ_drm_intel_overlay_attrs"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$DRM_IOCTL_I915_OVERLAY_ATTRS"
+}

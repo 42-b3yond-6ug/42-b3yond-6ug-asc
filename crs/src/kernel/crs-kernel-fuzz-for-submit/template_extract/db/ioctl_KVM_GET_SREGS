@@ -1,0 +1,315 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmcpu",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 2167975555
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "fields": [
+              {
+                "name": "base",
+                "size": 8,
+                "type": "flags",
+                "values": [
+                  0,
+                  1,
+                  2,
+                  4,
+                  4096,
+                  8192,
+                  12288,
+                  16384,
+                  20480,
+                  24576,
+                  53248,
+                  61440,
+                  65536,
+                  1048576
+                ]
+              },
+              {
+                "name": "limit",
+                "size": 4,
+                "type": "flags",
+                "values": [
+                  0,
+                  1,
+                  2,
+                  4,
+                  4096,
+                  8192,
+                  12288,
+                  16384,
+                  20480,
+                  24576,
+                  53248,
+                  61440,
+                  65536,
+                  1048576
+                ]
+              },
+              {
+                "name": "select",
+                "size": 2,
+                "type": "flags",
+                "values": [
+                  0,
+                  3,
+                  4,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16
+                ]
+              },
+              {
+                "name": "type",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "present",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "dpl",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "db",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "s",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "l",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "g",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "avl",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "unusabl",
+                "size": 1,
+                "type": "int"
+              },
+              {
+                "name": "padding",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "cs",
+            "size": 24,
+            "type": "struct",
+            "type_name": "kvm_segment_AIXCC_FUZZ_kvm_segment"
+          },
+          {
+            "name": "ds",
+            "size": 24,
+            "type": "struct",
+            "type_name": "kvm_segment_AIXCC_FUZZ_kvm_segment"
+          },
+          {
+            "name": "es",
+            "size": 24,
+            "type": "struct",
+            "type_name": "kvm_segment_AIXCC_FUZZ_kvm_segment"
+          },
+          {
+            "name": "fs",
+            "size": 24,
+            "type": "struct",
+            "type_name": "kvm_segment_AIXCC_FUZZ_kvm_segment"
+          },
+          {
+            "name": "gs",
+            "size": 24,
+            "type": "struct",
+            "type_name": "kvm_segment_AIXCC_FUZZ_kvm_segment"
+          },
+          {
+            "name": "ss",
+            "size": 24,
+            "type": "struct",
+            "type_name": "kvm_segment_AIXCC_FUZZ_kvm_segment"
+          },
+          {
+            "name": "tr",
+            "size": 24,
+            "type": "struct",
+            "type_name": "kvm_segment_AIXCC_FUZZ_kvm_segment"
+          },
+          {
+            "name": "ldt",
+            "size": 24,
+            "type": "struct",
+            "type_name": "kvm_segment_AIXCC_FUZZ_kvm_segment"
+          },
+          {
+            "fields": [
+              {
+                "name": "base",
+                "size": 8,
+                "type": "flags",
+                "values": [
+                  0,
+                  1,
+                  2,
+                  4,
+                  4096,
+                  8192,
+                  12288,
+                  16384,
+                  20480,
+                  24576,
+                  53248,
+                  61440,
+                  65536,
+                  1048576
+                ]
+              },
+              {
+                "name": "limit",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "name": "pad",
+                "size": 6,
+                "type": "buffer",
+                "values": [
+                  "\u0000\u0000\u0000\u0000\u0000\u0000"
+                ]
+              }
+            ],
+            "name": "gdt",
+            "size": 16,
+            "type": "struct",
+            "type_name": "kvm_dtable_AIXCC_FUZZ_kvm_dtable"
+          },
+          {
+            "name": "idt",
+            "size": 16,
+            "type": "struct",
+            "type_name": "kvm_dtable_AIXCC_FUZZ_kvm_dtable"
+          },
+          {
+            "name": "cr0",
+            "size": 8,
+            "type": "flags"
+          },
+          {
+            "name": "cr2",
+            "size": 8,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "cr3",
+            "size": 8,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              4,
+              4096,
+              8192,
+              12288,
+              16384,
+              20480,
+              24576,
+              53248,
+              61440,
+              65536,
+              1048576
+            ]
+          },
+          {
+            "name": "cr4",
+            "size": 8,
+            "type": "flags"
+          },
+          {
+            "name": "cr8",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "efer",
+            "size": 8,
+            "type": "flags"
+          },
+          {
+            "name": "apic",
+            "size": 8,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              4,
+              4096,
+              8192,
+              12288,
+              16384,
+              20480,
+              24576,
+              53248,
+              61440,
+              65536,
+              1048576
+            ]
+          },
+          {
+            "elem": {
+              "size": 8,
+              "type": "int"
+            },
+            "name": "intr",
+            "type": "array"
+          }
+        ],
+        "size": 312,
+        "type": "struct",
+        "type_name": "kvm_sregs_AIXCC_FUZZ_kvm_sregs"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_GET_SREGS"
+}

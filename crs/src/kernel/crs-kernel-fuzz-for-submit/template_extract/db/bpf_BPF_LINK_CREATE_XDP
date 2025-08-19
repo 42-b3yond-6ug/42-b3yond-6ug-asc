@@ -1,0 +1,639 @@
+{
+  "args": [
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 28
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "prog_fd",
+            "resource_ctors": [],
+            "resource_type_name": "fd_bpf_prog_xdp",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "target_fd",
+            "resource_ctors": [],
+            "resource_type_name": "ifindex",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "attach_type",
+            "size": 4,
+            "type": "const",
+            "value": 37
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "candidates": [
+              {
+                "candidates": [
+                  {
+                    "name": "target_btf_id",
+                    "resource_ctors": [],
+                    "resource_type_name": "bpf_btf_id",
+                    "size": 4,
+                    "type": "resource"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "elem": {
+                          "candidates": [
+                            {
+                              "name": "map_fd",
+                              "resource_ctors": [],
+                              "resource_type_name": "fd_bpf_map",
+                              "size": 4,
+                              "type": "resource"
+                            },
+                            {
+                              "fields": [
+                                {
+                                  "name": "order",
+                                  "size": 4,
+                                  "type": "flags",
+                                  "values": [
+                                    1,
+                                    2,
+                                    3,
+                                    4
+                                  ]
+                                },
+                                {
+                                  "name": "cgroup_fd",
+                                  "resource_ctors": [],
+                                  "resource_type_name": "fd_cgroup",
+                                  "size": 4,
+                                  "type": "resource"
+                                },
+                                {
+                                  "name": "cgroup_id",
+                                  "size": 8,
+                                  "type": "int"
+                                }
+                              ],
+                              "name": "cgroup",
+                              "size": 16,
+                              "type": "struct",
+                              "type_name": "bpf_iter_link_cgroup_AIXCC_FUZZ_bpf_iter_link_cgroup"
+                            },
+                            {
+                              "fields": [
+                                {
+                                  "name": "tid",
+                                  "resource_ctors": [],
+                                  "resource_type_name": "pid",
+                                  "size": 4,
+                                  "type": "resource"
+                                },
+                                {
+                                  "name": "pid",
+                                  "resource_ctors": [],
+                                  "resource_type_name": "pid",
+                                  "size": 4,
+                                  "type": "resource"
+                                },
+                                {
+                                  "name": "pid_fd",
+                                  "resource_ctors": [
+                                    {
+                                      "args": [
+                                        {
+                                          "name": "fd",
+                                          "size": 8,
+                                          "type": "const",
+                                          "value": 18446744073709551516
+                                        },
+                                        {
+                                          "elem": {
+                                            "size": 11,
+                                            "type": "buffer",
+                                            "values": [
+                                              "/proc/self\u0000"
+                                            ]
+                                          },
+                                          "name": "file",
+                                          "type": "ptr"
+                                        },
+                                        {
+                                          "name": "flags",
+                                          "size": 8,
+                                          "type": "flags"
+                                        },
+                                        {
+                                          "name": "mode",
+                                          "size": 8,
+                                          "type": "const",
+                                          "value": 0
+                                        }
+                                      ],
+                                      "name": "openat$pidfd"
+                                    },
+                                    {
+                                      "args": [
+                                        {
+                                          "name": "fd",
+                                          "size": 8,
+                                          "type": "const",
+                                          "value": 18446744073709551516
+                                        },
+                                        {
+                                          "elem": {
+                                            "size": 11,
+                                            "type": "buffer",
+                                            "values": [
+                                              "/proc/self\u0000"
+                                            ]
+                                          },
+                                          "name": "file",
+                                          "type": "ptr"
+                                        },
+                                        {
+                                          "name": "flags",
+                                          "size": 8,
+                                          "type": "flags"
+                                        },
+                                        {
+                                          "name": "mode",
+                                          "size": 8,
+                                          "type": "const",
+                                          "value": 0
+                                        }
+                                      ],
+                                      "name": "openat$pidfd"
+                                    },
+                                    {
+                                      "args": [
+                                        {
+                                          "name": "fd",
+                                          "size": 8,
+                                          "type": "const",
+                                          "value": 18446744073709551516
+                                        },
+                                        {
+                                          "elem": {
+                                            "size": 18,
+                                            "type": "buffer",
+                                            "values": [
+                                              "/proc/thread-self\u0000"
+                                            ]
+                                          },
+                                          "name": "file",
+                                          "type": "ptr"
+                                        },
+                                        {
+                                          "name": "flags",
+                                          "size": 8,
+                                          "type": "flags"
+                                        },
+                                        {
+                                          "name": "mode",
+                                          "size": 8,
+                                          "type": "const",
+                                          "value": 0
+                                        }
+                                      ],
+                                      "name": "openat$thread_pidfd"
+                                    },
+                                    {
+                                      "args": [
+                                        {
+                                          "name": "fd",
+                                          "size": 8,
+                                          "type": "const",
+                                          "value": 18446744073709551516
+                                        },
+                                        {
+                                          "elem": {
+                                            "size": 18,
+                                            "type": "buffer",
+                                            "values": [
+                                              "/proc/thread-self\u0000"
+                                            ]
+                                          },
+                                          "name": "file",
+                                          "type": "ptr"
+                                        },
+                                        {
+                                          "name": "flags",
+                                          "size": 8,
+                                          "type": "flags"
+                                        },
+                                        {
+                                          "name": "mode",
+                                          "size": 8,
+                                          "type": "const",
+                                          "value": 0
+                                        }
+                                      ],
+                                      "name": "openat$thread_pidfd"
+                                    }
+                                  ],
+                                  "resource_type_name": "fd_pidfd",
+                                  "size": 4,
+                                  "type": "resource"
+                                }
+                              ],
+                              "name": "task",
+                              "size": 12,
+                              "type": "struct",
+                              "type_name": "bpf_iter_link_task_AIXCC_FUZZ_bpf_iter_link_task"
+                            }
+                          ],
+                          "size": 16,
+                          "type": "union",
+                          "type_name": "bpf_iter_link_info_AIXCC_FUZZ_bpf_iter_link_info"
+                        },
+                        "name": "iter_info",
+                        "type": "ptr"
+                      },
+                      {
+                        "name": "iter_info_len",
+                        "offset": false,
+                        "size": 4,
+                        "sizeof": "iter_info",
+                        "type": "len"
+                      },
+                      {
+                        "name": "",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                      }
+                    ],
+                    "name": "iter",
+                    "size": 16,
+                    "type": "struct",
+                    "type_name": "link_create_iter_AIXCC_FUZZ_link_create_iter"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "bpf_cookie",
+                        "size": 8,
+                        "type": "int"
+                      }
+                    ],
+                    "name": "perf_event",
+                    "size": 8,
+                    "type": "struct",
+                    "type_name": "link_create_perf_event_AIXCC_FUZZ_link_create_perf_event"
+                  },
+                  {
+                    "candidates": [
+                      {
+                        "fields": [
+                          {
+                            "name": "flags",
+                            "size": 4,
+                            "type": "flags"
+                          },
+                          {
+                            "name": "cnt",
+                            "offset": false,
+                            "size": 4,
+                            "sizeof": "addrs",
+                            "type": "len"
+                          },
+                          {
+                            "name": "syms",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                          },
+                          {
+                            "elem": {
+                              "elem": {
+                                "size": 8,
+                                "type": "int"
+                              },
+                              "type": "array"
+                            },
+                            "name": "addrs",
+                            "type": "ptr"
+                          },
+                          {
+                            "name": "cookies",
+                            "size": 8,
+                            "type": "int"
+                          }
+                        ],
+                        "name": "addrs",
+                        "size": 32,
+                        "type": "struct",
+                        "type_name": "link_create_kprobe_multi_addrs_AIXCC_FUZZ_link_create_kprobe_multi_addrs"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "flags",
+                            "size": 4,
+                            "type": "flags"
+                          },
+                          {
+                            "name": "cnt",
+                            "offset": false,
+                            "size": 4,
+                            "sizeof": "syms",
+                            "type": "len"
+                          },
+                          {
+                            "elem": {
+                              "elem": {
+                                "elem": {
+                                  "size": -1,
+                                  "type": "buffer"
+                                },
+                                "type": "ptr"
+                              },
+                              "type": "array"
+                            },
+                            "name": "syms",
+                            "type": "ptr"
+                          },
+                          {
+                            "name": "addrs",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                          },
+                          {
+                            "name": "cookies",
+                            "size": 8,
+                            "type": "int"
+                          }
+                        ],
+                        "name": "syms",
+                        "size": 32,
+                        "type": "struct",
+                        "type_name": "link_create_kprobe_multi_symbols_AIXCC_FUZZ_link_create_kprobe_multi_symbols"
+                      }
+                    ],
+                    "name": "kprobe_multi",
+                    "size": 32,
+                    "type": "union",
+                    "type_name": "link_create_kprobe_multi_AIXCC_FUZZ_link_create_kprobe_multi"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "target_btf_id",
+                        "resource_ctors": [],
+                        "resource_type_name": "bpf_btf_id",
+                        "size": 4,
+                        "type": "resource"
+                      },
+                      {
+                        "name": "",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                      },
+                      {
+                        "name": "cookie",
+                        "size": 8,
+                        "type": "int"
+                      }
+                    ],
+                    "name": "tracing",
+                    "size": 16,
+                    "type": "struct",
+                    "type_name": "link_create_tracing_AIXCC_FUZZ_link_create_tracing"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "pf",
+                        "size": 4,
+                        "type": "flags",
+                        "values": [
+                          0,
+                          1,
+                          2,
+                          3,
+                          5,
+                          7,
+                          10
+                        ]
+                      },
+                      {
+                        "name": "hooknum",
+                        "size": 4,
+                        "type": "flags",
+                        "values": [
+                          0,
+                          1
+                        ]
+                      },
+                      {
+                        "name": "priority",
+                        "size": 4,
+                        "type": "int"
+                      },
+                      {
+                        "name": "flags",
+                        "size": 4,
+                        "type": "flags"
+                      }
+                    ],
+                    "name": "netfilter",
+                    "size": 16,
+                    "type": "struct",
+                    "type_name": "link_create_netfilter_AIXCC_FUZZ_link_create_netfilter"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "candidates": [
+                          {
+                            "name": "link_fd",
+                            "resource_ctors": [],
+                            "resource_type_name": "fd_bpf_link",
+                            "size": 4,
+                            "type": "resource"
+                          },
+                          {
+                            "name": "prog_fd",
+                            "resource_ctors": [],
+                            "resource_type_name": "fd_bpf_prog",
+                            "size": 4,
+                            "type": "resource"
+                          },
+                          {
+                            "name": "link_id",
+                            "resource_ctors": [],
+                            "resource_type_name": "bpf_link_id",
+                            "size": 4,
+                            "type": "resource"
+                          },
+                          {
+                            "name": "prog_id",
+                            "resource_ctors": [],
+                            "resource_type_name": "bpf_prog_id",
+                            "size": 4,
+                            "type": "resource"
+                          }
+                        ],
+                        "name": "relative",
+                        "size": 4,
+                        "type": "union",
+                        "type_name": "id_or_fd_AIXCC_FUZZ_id_or_fd"
+                      },
+                      {
+                        "name": "",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                      },
+                      {
+                        "name": "exp_revision",
+                        "resource_ctors": [],
+                        "resource_type_name": "bpf_revision",
+                        "size": 8,
+                        "type": "resource"
+                      }
+                    ],
+                    "name": "tcx",
+                    "size": 16,
+                    "type": "struct",
+                    "type_name": "link_create_tcx_AIXCC_FUZZ_link_create_tcx"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "elem": {
+                          "size": -1,
+                          "type": "buffer"
+                        },
+                        "name": "path",
+                        "type": "ptr"
+                      },
+                      {
+                        "elem": {
+                          "elem": {
+                            "size": 8,
+                            "type": "int"
+                          },
+                          "type": "array"
+                        },
+                        "name": "offsets",
+                        "type": "ptr"
+                      },
+                      {
+                        "elem": {
+                          "elem": {
+                            "size": 8,
+                            "type": "int"
+                          },
+                          "type": "array"
+                        },
+                        "name": "ref_ctr_offsets",
+                        "type": "ptr"
+                      },
+                      {
+                        "name": "cookies",
+                        "size": 8,
+                        "type": "int"
+                      },
+                      {
+                        "name": "cnt",
+                        "offset": false,
+                        "size": 4,
+                        "sizeof": "offsets",
+                        "type": "len"
+                      },
+                      {
+                        "name": "flags",
+                        "size": 4,
+                        "type": "flags"
+                      },
+                      {
+                        "name": "pid",
+                        "resource_ctors": [],
+                        "resource_type_name": "pid",
+                        "size": 4,
+                        "type": "resource"
+                      },
+                      {
+                        "name": "",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                      }
+                    ],
+                    "name": "uprobe_multi",
+                    "size": 48,
+                    "type": "struct",
+                    "type_name": "link_create_uprobe_multi_AIXCC_FUZZ_link_create_uprobe_multi"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "relative",
+                        "size": 4,
+                        "type": "union",
+                        "type_name": "id_or_fd_AIXCC_FUZZ_id_or_fd"
+                      },
+                      {
+                        "name": "",
+                        "size": 4,
+                        "type": "const",
+                        "value": 0
+                      },
+                      {
+                        "name": "exp_revision",
+                        "resource_ctors": [],
+                        "resource_type_name": "bpf_revision",
+                        "size": 8,
+                        "type": "resource"
+                      }
+                    ],
+                    "name": "netkit",
+                    "size": 16,
+                    "type": "struct",
+                    "type_name": "link_create_netkit_AIXCC_FUZZ_link_create_netkit"
+                  }
+                ],
+                "name": "val",
+                "size": 48,
+                "type": "union",
+                "type_name": "link_create_arg_extra_AIXCC_FUZZ_link_create_arg_extra"
+              },
+              {
+                "name": "void",
+                "size": 0,
+                "type": "buffer"
+              }
+            ],
+            "name": "extra",
+            "type": "union",
+            "type_name": "optional_AIXCC_FUZZ_optional_link_create_arg_extra_"
+          }
+        ],
+        "type": "struct",
+        "type_name": "bpf_link_create_arg_t_AIXCC_FUZZ_bpf_link_create_arg_t_fd_bpf_prog_xdp__ifindex__const_BPF_XDP__int32___flags_xdp_flags__int32__"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "arg",
+      "type": "len"
+    }
+  ],
+  "name": "bpf$BPF_LINK_CREATE_XDP"
+}

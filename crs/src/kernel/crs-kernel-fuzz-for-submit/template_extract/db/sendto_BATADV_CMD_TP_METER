@@ -1,0 +1,1209 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 16
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 16
+            }
+          ],
+          "name": "socket$nl_generic"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 16
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 16
+            }
+          ],
+          "name": "socket$nl_generic"
+        }
+      ],
+      "resource_type_name": "sock_nl_generic",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "len",
+            "offset": false,
+            "size": 4,
+            "sizeof": "parent",
+            "type": "len"
+          },
+          {
+            "name": "type",
+            "resource_ctors": [],
+            "resource_type_name": "genl_batadv_family_id",
+            "size": 2,
+            "type": "resource"
+          },
+          {
+            "name": "flags",
+            "size": 2,
+            "type": "flags",
+            "values": [
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              256,
+              256,
+              512,
+              512,
+              768,
+              1024,
+              1024,
+              2048
+            ]
+          },
+          {
+            "name": "seq",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "pid",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "fields": [
+              {
+                "name": "cmd",
+                "size": 1,
+                "type": "const",
+                "value": 2
+              },
+              {
+                "name": "version",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "reserved",
+                "size": 2,
+                "type": "const",
+                "value": 0
+              }
+            ],
+            "name": "payload",
+            "size": 4,
+            "type": "struct",
+            "type_name": "genlmsghdr_t_AIXCC_FUZZ_genlmsghdr_t_BATADV_CMD_TP_METER_"
+          },
+          {
+            "elem": {
+              "candidates": [
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 3
+                    },
+                    {
+                      "name": "payload",
+                      "resource_ctors": [],
+                      "resource_type_name": "batadv_mesh_ifindex",
+                      "size": 4,
+                      "type": "resource"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "BATADV_ATTR_MESH_IFINDEX",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_BATADV_ATTR_MESH_IFINDEX__int16___batadv_mesh_ifindex_"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 6
+                    },
+                    {
+                      "name": "payload",
+                      "resource_ctors": [],
+                      "resource_type_name": "batadv_hard_ifindex",
+                      "size": 4,
+                      "type": "resource"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "BATADV_ATTR_HARD_IFINDEX",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_BATADV_ATTR_HARD_IFINDEX__int16___batadv_hard_ifindex_"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 9
+                    },
+                    {
+                      "candidates": [
+                        {
+                          "name": "empty",
+                          "size": 6,
+                          "type": "buffer",
+                          "values": [
+                            "\u0000\u0000\u0000\u0000\u0000\u0000"
+                          ]
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "a0",
+                              "size": 5,
+                              "type": "buffer",
+                              "values": [
+                                "\ufffd\ufffd\ufffd\ufffd\ufffd"
+                              ]
+                            },
+                            {
+                              "name": "a1",
+                              "size": 1,
+                              "type": "const",
+                              "value": 170
+                            }
+                          ],
+                          "name": "local",
+                          "size": 6,
+                          "type": "struct",
+                          "type_name": "mac_addr_t_AIXCC_FUZZ_mac_addr_t_const_0xaa__int8__"
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "a0",
+                              "size": 5,
+                              "type": "buffer",
+                              "values": [
+                                "\ufffd\ufffd\ufffd\ufffd\ufffd"
+                              ]
+                            },
+                            {
+                              "name": "a1",
+                              "size": 1,
+                              "type": "const",
+                              "value": 187
+                            }
+                          ],
+                          "name": "remote",
+                          "size": 6,
+                          "type": "struct",
+                          "type_name": "mac_addr_t_AIXCC_FUZZ_mac_addr_t_const_0xbb__int8__"
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "a0",
+                              "size": 5,
+                              "type": "buffer",
+                              "values": [
+                                "\ufffd\ufffd\ufffd\ufffd\ufffd"
+                              ]
+                            },
+                            {
+                              "name": "a1",
+                              "size": 1,
+                              "type": "int"
+                            }
+                          ],
+                          "name": "dev",
+                          "size": 6,
+                          "type": "struct",
+                          "type_name": "mac_addr_t_AIXCC_FUZZ_mac_addr_t_netdev_addr_id_"
+                        },
+                        {
+                          "name": "broadcast",
+                          "size": 6,
+                          "type": "buffer",
+                          "values": [
+                            "\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd"
+                          ]
+                        },
+                        {
+                          "name": "multicast",
+                          "size": 6,
+                          "type": "buffer",
+                          "values": [
+                            "\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd"
+                          ]
+                        },
+                        {
+                          "fields": [
+                            {
+                              "name": "a0",
+                              "size": 1,
+                              "type": "const",
+                              "value": 1
+                            },
+                            {
+                              "name": "a1",
+                              "size": 1,
+                              "type": "const",
+                              "value": 128
+                            },
+                            {
+                              "name": "a2",
+                              "size": 1,
+                              "type": "const",
+                              "value": 194
+                            },
+                            {
+                              "name": "a3",
+                              "size": 1,
+                              "type": "const",
+                              "value": 0
+                            },
+                            {
+                              "name": "a4",
+                              "size": 1,
+                              "type": "const",
+                              "value": 0
+                            },
+                            {
+                              "name": "a5",
+                              "size": 1,
+                              "type": "flags",
+                              "values": [
+                                0,
+                                1,
+                                2,
+                                3,
+                                14
+                              ]
+                            }
+                          ],
+                          "name": "link_local",
+                          "size": 6,
+                          "type": "struct",
+                          "type_name": "mac_addr_link_local_AIXCC_FUZZ_mac_addr_link_local"
+                        },
+                        {
+                          "name": "random",
+                          "size": 6,
+                          "type": "buffer"
+                        }
+                      ],
+                      "name": "payload",
+                      "size": 6,
+                      "type": "union",
+                      "type_name": "mac_addr_AIXCC_FUZZ_mac_addr"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    },
+                    {
+                      "name": "",
+                      "size": 2,
+                      "type": "const",
+                      "value": 0
+                    }
+                  ],
+                  "name": "BATADV_ATTR_ORIG_ADDRESS",
+                  "size": 12,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_BATADV_ATTR_ORIG_ADDRESS__int16___mac_addr_"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 11
+                    },
+                    {
+                      "name": "payload",
+                      "size": 4,
+                      "type": "int"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "BATADV_ATTR_TPMETER_TEST_TIME",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_BATADV_ATTR_TPMETER_TEST_TIME__int16___int32_"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 40
+                    },
+                    {
+                      "name": "payload",
+                      "size": 2,
+                      "type": "int"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    },
+                    {
+                      "name": "",
+                      "size": 2,
+                      "type": "const",
+                      "value": 0
+                    }
+                  ],
+                  "name": "BATADV_ATTR_VLANID",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_BATADV_ATTR_VLANID__int16___int16_0_4__"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 41
+                    },
+                    {
+                      "name": "payload",
+                      "size": 1,
+                      "type": "int"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    },
+                    {
+                      "name": "",
+                      "size": 3,
+                      "type": "const",
+                      "value": 0
+                    }
+                  ],
+                  "name": "BATADV_ATTR_AGGREGATED_OGMS_ENABLED",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_BATADV_ATTR_AGGREGATED_OGMS_ENABLED__int16___bool8_"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 42
+                    },
+                    {
+                      "name": "payload",
+                      "size": 1,
+                      "type": "int"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    },
+                    {
+                      "name": "",
+                      "size": 3,
+                      "type": "const",
+                      "value": 0
+                    }
+                  ],
+                  "name": "BATADV_ATTR_AP_ISOLATION_ENABLED",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_BATADV_ATTR_AP_ISOLATION_ENABLED__int16___bool8_"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 43
+                    },
+                    {
+                      "name": "payload",
+                      "size": 4,
+                      "type": "int"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "BATADV_ATTR_ISOLATION_MARK",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_BATADV_ATTR_ISOLATION_MARK__int16___int32_"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 44
+                    },
+                    {
+                      "name": "payload",
+                      "size": 4,
+                      "type": "int"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "BATADV_ATTR_ISOLATION_MASK",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_BATADV_ATTR_ISOLATION_MASK__int16___int32_"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 45
+                    },
+                    {
+                      "name": "payload",
+                      "size": 1,
+                      "type": "int"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    },
+                    {
+                      "name": "",
+                      "size": 3,
+                      "type": "const",
+                      "value": 0
+                    }
+                  ],
+                  "name": "BATADV_ATTR_BONDING_ENABLED",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_BATADV_ATTR_BONDING_ENABLED__int16___bool8_"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 46
+                    },
+                    {
+                      "name": "payload",
+                      "size": 1,
+                      "type": "int"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    },
+                    {
+                      "name": "",
+                      "size": 3,
+                      "type": "const",
+                      "value": 0
+                    }
+                  ],
+                  "name": "BATADV_ATTR_BRIDGE_LOOP_AVOIDANCE_ENABLED",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_BATADV_ATTR_BRIDGE_LOOP_AVOIDANCE_ENABLED__int16___bool8_"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 47
+                    },
+                    {
+                      "name": "payload",
+                      "size": 1,
+                      "type": "int"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    },
+                    {
+                      "name": "",
+                      "size": 3,
+                      "type": "const",
+                      "value": 0
+                    }
+                  ],
+                  "name": "BATADV_ATTR_DISTRIBUTED_ARP_TABLE_ENABLED",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_BATADV_ATTR_DISTRIBUTED_ARP_TABLE_ENABLED__int16___bool8_"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 48
+                    },
+                    {
+                      "name": "payload",
+                      "size": 1,
+                      "type": "int"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    },
+                    {
+                      "name": "",
+                      "size": 3,
+                      "type": "const",
+                      "value": 0
+                    }
+                  ],
+                  "name": "BATADV_ATTR_FRAGMENTATION_ENABLED",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_BATADV_ATTR_FRAGMENTATION_ENABLED__int16___bool8_"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 49
+                    },
+                    {
+                      "name": "payload",
+                      "size": 4,
+                      "type": "int"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "BATADV_ATTR_GW_BANDWIDTH_DOWN",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_BATADV_ATTR_GW_BANDWIDTH_DOWN__int16___int32_"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 50
+                    },
+                    {
+                      "name": "payload",
+                      "size": 4,
+                      "type": "int"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "BATADV_ATTR_GW_BANDWIDTH_UP",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_BATADV_ATTR_GW_BANDWIDTH_UP__int16___int32_"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 51
+                    },
+                    {
+                      "name": "payload",
+                      "size": 1,
+                      "type": "flags",
+                      "values": [
+                        0,
+                        1,
+                        2
+                      ]
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    },
+                    {
+                      "name": "",
+                      "size": 3,
+                      "type": "const",
+                      "value": 0
+                    }
+                  ],
+                  "name": "BATADV_ATTR_GW_MODE",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_BATADV_ATTR_GW_MODE__int16___flags_batadv_gw_modes__int8__"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 52
+                    },
+                    {
+                      "name": "payload",
+                      "size": 4,
+                      "type": "int"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "BATADV_ATTR_GW_SEL_CLASS",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_BATADV_ATTR_GW_SEL_CLASS__int16___int32_"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 53
+                    },
+                    {
+                      "name": "payload",
+                      "size": 1,
+                      "type": "int"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    },
+                    {
+                      "name": "",
+                      "size": 3,
+                      "type": "const",
+                      "value": 0
+                    }
+                  ],
+                  "name": "BATADV_ATTR_HOP_PENALTY",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_BATADV_ATTR_HOP_PENALTY__int16___int8_"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 55
+                    },
+                    {
+                      "name": "payload",
+                      "size": 1,
+                      "type": "int"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    },
+                    {
+                      "name": "",
+                      "size": 3,
+                      "type": "const",
+                      "value": 0
+                    }
+                  ],
+                  "name": "BATADV_ATTR_MULTICAST_FORCEFLOOD_ENABLED",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_BATADV_ATTR_MULTICAST_FORCEFLOOD_ENABLED__int16___bool8_"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 60
+                    },
+                    {
+                      "name": "payload",
+                      "size": 4,
+                      "type": "int"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "BATADV_ATTR_MULTICAST_FANOUT",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_BATADV_ATTR_MULTICAST_FANOUT__int16___int32_"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 56
+                    },
+                    {
+                      "name": "payload",
+                      "size": 1,
+                      "type": "int"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    },
+                    {
+                      "name": "",
+                      "size": 3,
+                      "type": "const",
+                      "value": 0
+                    }
+                  ],
+                  "name": "BATADV_ATTR_NETWORK_CODING_ENABLED",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_BATADV_ATTR_NETWORK_CODING_ENABLED__int16___bool8_"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 57
+                    },
+                    {
+                      "name": "payload",
+                      "size": 4,
+                      "type": "int"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "BATADV_ATTR_ORIG_INTERVAL",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_BATADV_ATTR_ORIG_INTERVAL__int16___int32_"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 58
+                    },
+                    {
+                      "name": "payload",
+                      "size": 4,
+                      "type": "int"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "BATADV_ATTR_ELP_INTERVAL",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_BATADV_ATTR_ELP_INTERVAL__int16___int32_"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 59
+                    },
+                    {
+                      "name": "payload",
+                      "size": 4,
+                      "type": "int"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "BATADV_ATTR_THROUGHPUT_OVERRIDE",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_BATADV_ATTR_THROUGHPUT_OVERRIDE__int16___int32_"
+                }
+              ],
+              "type": "union",
+              "type_name": "batadv_netlink_policy_AIXCC_FUZZ_batadv_netlink_policy"
+            },
+            "name": "attrs",
+            "type": "array"
+          }
+        ],
+        "type": "struct",
+        "type_name": "netlink_msg_t_AIXCC_FUZZ_netlink_msg_t_genl_batadv_family_id__genlmsghdr_t_BATADV_CMD_TP_METER___batadv_netlink_policy_"
+      },
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    },
+    {
+      "name": "f",
+      "size": 8,
+      "type": "flags"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "nl_family",
+            "size": 2,
+            "type": "const",
+            "value": 16
+          },
+          {
+            "name": "nl_pad",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "nl_pid",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "nl_groups",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              64,
+              128,
+              256,
+              512,
+              1024,
+              2048,
+              4096,
+              8192,
+              16384,
+              32768,
+              65536,
+              131072,
+              262144,
+              524288,
+              1048576,
+              2097152,
+              4194304,
+              8388608,
+              16777216,
+              33554432,
+              67108864,
+              134217728,
+              268435456,
+              536870912,
+              1073741824,
+              2147483648
+            ]
+          }
+        ],
+        "size": 12,
+        "type": "struct",
+        "type_name": "sockaddr_nl_t_AIXCC_FUZZ_sockaddr_nl_t_AF_NETLINK__const_0__int32___flags_netlink_group_bitmap__int32__"
+      },
+      "name": "addr",
+      "type": "ptr"
+    },
+    {
+      "name": "addrlen",
+      "offset": false,
+      "size": 8,
+      "sizeof": "addr",
+      "type": "len"
+    }
+  ],
+  "name": "sendto$BATADV_CMD_TP_METER"
+}

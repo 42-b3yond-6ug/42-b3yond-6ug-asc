@@ -1,0 +1,50 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmcpu",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074310812
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "banks",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "flags",
+            "size": 1,
+            "type": "flags"
+          },
+          {
+            "name": "count",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "pad",
+            "size": 1,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 4,
+        "type": "struct",
+        "type_name": "kvm_mce_cap_AIXCC_FUZZ_kvm_mce_cap"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_X86_SETUP_MCE"
+}

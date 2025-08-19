@@ -1,0 +1,183 @@
+{
+  "args": [
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 8
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "candidates": [
+              {
+                "name": "cgroup",
+                "resource_ctors": [],
+                "resource_type_name": "fd_cgroup",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "map",
+                "resource_ctors": [],
+                "resource_type_name": "fd_bpf_map",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "ifindex",
+                "resource_ctors": [],
+                "resource_type_name": "ifindex",
+                "size": 4,
+                "type": "resource"
+              }
+            ],
+            "name": "target",
+            "size": 4,
+            "type": "union",
+            "type_name": "bpf_attach_targets_AIXCC_FUZZ_bpf_attach_targets"
+          },
+          {
+            "name": "attach_bpf_fd",
+            "resource_ctors": [],
+            "resource_type_name": "fd_bpf_prog",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "type",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55
+            ]
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "replace_bpf_fd",
+            "resource_ctors": [],
+            "resource_type_name": "fd_bpf_prog",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "candidates": [
+              {
+                "name": "link_fd",
+                "resource_ctors": [],
+                "resource_type_name": "fd_bpf_link",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "prog_fd",
+                "resource_ctors": [],
+                "resource_type_name": "fd_bpf_prog",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "link_id",
+                "resource_ctors": [],
+                "resource_type_name": "bpf_link_id",
+                "size": 4,
+                "type": "resource"
+              },
+              {
+                "name": "prog_id",
+                "resource_ctors": [],
+                "resource_type_name": "bpf_prog_id",
+                "size": 4,
+                "type": "resource"
+              }
+            ],
+            "name": "relative_obj",
+            "size": 4,
+            "type": "union",
+            "type_name": "id_or_fd_AIXCC_FUZZ_id_or_fd"
+          },
+          {
+            "name": "exp_revision",
+            "resource_ctors": [],
+            "resource_type_name": "bpf_revision",
+            "size": 8,
+            "type": "resource"
+          }
+        ],
+        "size": 32,
+        "type": "struct",
+        "type_name": "bpf_attach_arg_AIXCC_FUZZ_bpf_attach_arg"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "size",
+      "offset": false,
+      "size": 8,
+      "sizeof": "arg",
+      "type": "len"
+    }
+  ],
+  "name": "bpf$BPF_PROG_ATTACH"
+}

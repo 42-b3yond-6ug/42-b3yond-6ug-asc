@@ -1,0 +1,44 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_hwcnt",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1074839073
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "timestamp",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "event_id",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "buffer_idx",
+            "size": 4,
+            "type": "int"
+          }
+        ],
+        "size": 16,
+        "type": "struct",
+        "type_name": "kbase_hwcnt_reader_metadata_AIXCC_FUZZ_kbase_hwcnt_reader_metadata"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KBASE_HWCNT_READER_PUT_BUFFER"
+}

@@ -1,0 +1,29 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "size": 8,
+      "type": "const",
+      "value": 18446744073709551516
+    },
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer"
+      },
+      "name": "file",
+      "type": "ptr"
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "flags"
+    },
+    {
+      "name": "mode",
+      "size": 8,
+      "type": "flags"
+    }
+  ],
+  "name": "openat$dir"
+}

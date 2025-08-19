@@ -1,0 +1,35 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "size": 8,
+      "type": "const",
+      "value": 18446744073709551516
+    },
+    {
+      "elem": {
+        "size": 28,
+        "type": "buffer",
+        "values": [
+          "/proc/sys/net/ipv4/tcp_rmem\u0000",
+          "/proc/sys/net/ipv4/tcp_wmem\u0000"
+        ]
+      },
+      "name": "file",
+      "type": "ptr"
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "const",
+      "value": 1
+    },
+    {
+      "name": "mode",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    }
+  ],
+  "name": "openat$tcp_mem"
+}

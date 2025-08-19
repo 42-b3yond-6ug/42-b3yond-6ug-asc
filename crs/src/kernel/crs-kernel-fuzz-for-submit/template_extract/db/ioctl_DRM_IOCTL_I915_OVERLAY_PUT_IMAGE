@@ -1,0 +1,202 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 10,
+                "type": "buffer",
+                "values": [
+                  "/dev/i915\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$i915"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 10,
+                "type": "buffer",
+                "values": [
+                  "/dev/i915\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$i915"
+        }
+      ],
+      "resource_type_name": "fd_i915",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1076651111
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              1,
+              2,
+              2,
+              3,
+              4,
+              255,
+              256,
+              512,
+              768,
+              1024,
+              4096,
+              8192,
+              12288,
+              65280,
+              65536,
+              131072,
+              196608,
+              16711680,
+              16777216,
+              4278190080
+            ]
+          },
+          {
+            "name": "bo_handle",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "stride_Y",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "stride_UV",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "offset_Y",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "offset_U",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "offset_V",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "src_width",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "src_height",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "src_scan_width",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "src_scan_height",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "crtc_id",
+            "resource_ctors": [],
+            "resource_type_name": "drm_crtc_id",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "dst_x",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "dst_y",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "dst_width",
+            "size": 2,
+            "type": "int"
+          },
+          {
+            "name": "dst_height",
+            "size": 2,
+            "type": "int"
+          }
+        ],
+        "size": 44,
+        "type": "struct",
+        "type_name": "drm_intel_overlay_put_image_AIXCC_FUZZ_drm_intel_overlay_put_image"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$DRM_IOCTL_I915_OVERLAY_PUT_IMAGE"
+}

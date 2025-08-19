@@ -1,0 +1,2003 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 16
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 12
+            }
+          ],
+          "name": "socket$nl_netfilter"
+        },
+        {
+          "args": [
+            {
+              "name": "domain",
+              "size": 8,
+              "type": "const",
+              "value": 16
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "const",
+              "value": 3
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 12
+            }
+          ],
+          "name": "socket$nl_netfilter"
+        }
+      ],
+      "resource_type_name": "sock_nl_netfilter",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "len",
+            "offset": false,
+            "size": 4,
+            "sizeof": "parent",
+            "type": "len"
+          },
+          {
+            "name": "type",
+            "size": 1,
+            "type": "const",
+            "value": 2
+          },
+          {
+            "name": "subsys",
+            "size": 1,
+            "type": "const",
+            "value": 8
+          },
+          {
+            "name": "flags",
+            "size": 2,
+            "type": "flags",
+            "values": [
+              3,
+              5,
+              257,
+              257,
+              513,
+              513,
+              769,
+              1025,
+              2049
+            ]
+          },
+          {
+            "name": "seq",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "pid",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "fields": [
+              {
+                "name": "nfgen_family",
+                "size": 1,
+                "type": "flags",
+                "values": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  5,
+                  7,
+                  10
+                ]
+              },
+              {
+                "name": "version",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "res_id",
+                "size": 2,
+                "type": "int"
+              }
+            ],
+            "name": "hdr",
+            "size": 4,
+            "type": "struct",
+            "type_name": "nfgenmsg_AIXCC_FUZZ_nfgenmsg"
+          },
+          {
+            "elem": {
+              "candidates": [
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 1
+                    },
+                    {
+                      "name": "payload",
+                      "size": 5,
+                      "type": "buffer",
+                      "values": [
+                        "syz0\u0000",
+                        "syz1\u0000"
+                      ]
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    },
+                    {
+                      "name": "",
+                      "size": 3,
+                      "type": "const",
+                      "value": 0
+                    }
+                  ],
+                  "name": "CTA_TIMEOUT_NAME",
+                  "size": 12,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_CTA_TIMEOUT_NAME__int16___string_cttimeout_names__"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 1,
+                      "type": "const",
+                      "value": 2
+                    },
+                    {
+                      "name": "NLA_F_NET_BYTEORDER",
+                      "size": 0,
+                      "type": "const",
+                      "value": 1
+                    },
+                    {
+                      "name": "NLA_F_NESTED",
+                      "size": 1,
+                      "type": "const",
+                      "value": 0
+                    },
+                    {
+                      "name": "payload",
+                      "size": 2,
+                      "type": "flags",
+                      "values": [
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        12,
+                        13,
+                        16,
+                        17,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        96,
+                        245,
+                        246,
+                        247,
+                        248,
+                        249,
+                        512,
+                        513,
+                        1536,
+                        2048,
+                        2053,
+                        2054,
+                        2560,
+                        2561,
+                        8939,
+                        8944,
+                        17157,
+                        24576,
+                        24577,
+                        24578,
+                        24579,
+                        24580,
+                        24581,
+                        24582,
+                        24583,
+                        25944,
+                        32821,
+                        32923,
+                        33011,
+                        33024,
+                        34525,
+                        34824,
+                        34825,
+                        34878,
+                        34887,
+                        34888,
+                        34892,
+                        34915,
+                        34916,
+                        34924,
+                        34948,
+                        34958,
+                        34978,
+                        34984,
+                        34997,
+                        35006,
+                        35018,
+                        35045,
+                        35047,
+                        35061,
+                        35063,
+                        35064,
+                        35067,
+                        35078,
+                        35085,
+                        35092,
+                        35095,
+                        35119,
+                        36864,
+                        37120,
+                        37376,
+                        37632,
+                        56026,
+                        64507
+                      ]
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    },
+                    {
+                      "name": "",
+                      "size": 2,
+                      "type": "const",
+                      "value": 0
+                    }
+                  ],
+                  "name": "CTA_TIMEOUT_L3PROTO",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_L3PROTO__int16_14___1__0__flags_ether_types__int16be__"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 2,
+                      "type": "const",
+                      "value": 3
+                    },
+                    {
+                      "name": "payload",
+                      "size": 1,
+                      "type": "flags",
+                      "values": [
+                        1,
+                        6,
+                        17,
+                        33,
+                        47,
+                        58,
+                        132,
+                        136
+                      ]
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    },
+                    {
+                      "name": "",
+                      "size": 3,
+                      "type": "const",
+                      "value": 0
+                    }
+                  ],
+                  "name": "CTA_TIMEOUT_L4PROTO",
+                  "size": 8,
+                  "type": "struct",
+                  "type_name": "nlattr_t_AIXCC_FUZZ_nlattr_t_const_CTA_TIMEOUT_L4PROTO__int16___flags_conntrack_proto__int8__"
+                },
+                {
+                  "fields": [
+                    {
+                      "name": "nla_len",
+                      "offset": true,
+                      "size": 2,
+                      "sizeof": "size",
+                      "type": "len"
+                    },
+                    {
+                      "name": "nla_type",
+                      "size": 1,
+                      "type": "const",
+                      "value": 4
+                    },
+                    {
+                      "name": "NLA_F_NET_BYTEORDER",
+                      "size": 0,
+                      "type": "const",
+                      "value": 0
+                    },
+                    {
+                      "name": "NLA_F_NESTED",
+                      "size": 1,
+                      "type": "const",
+                      "value": 1
+                    },
+                    {
+                      "candidates": [
+                        {
+                          "elem": {
+                            "candidates": [
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_UDP_UNREPLIED",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_UDP_UNREPLIED__int16_14___1__0__int32be_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 2
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_UDP_REPLIED",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_UDP_REPLIED__int16_14___1__0__int32be_"
+                              }
+                            ],
+                            "type": "union",
+                            "type_name": "udp_timeout_nla_policy_AIXCC_FUZZ_udp_timeout_nla_policy"
+                          },
+                          "name": "udp",
+                          "type": "array"
+                        },
+                        {
+                          "elem": {
+                            "candidates": [
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_TCP_SYN_SENT",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_TCP_SYN_SENT__int16_14___1__0__int32be_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 2
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_TCP_SYN_RECV",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_TCP_SYN_RECV__int16_14___1__0__int32be_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 3
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_TCP_ESTABLISHED",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_TCP_ESTABLISHED__int16_14___1__0__int32be_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 4
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_TCP_FIN_WAIT",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_TCP_FIN_WAIT__int16_14___1__0__int32be_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 5
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_TCP_CLOSE_WAIT",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_TCP_CLOSE_WAIT__int16_14___1__0__int32be_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 6
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_TCP_LAST_ACK",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_TCP_LAST_ACK__int16_14___1__0__int32be_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 7
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_TCP_TIME_WAIT",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_TCP_TIME_WAIT__int16_14___1__0__int32be_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 8
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_TCP_CLOSE",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_TCP_CLOSE__int16_14___1__0__int32be_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 9
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_TCP_SYN_SENT2",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_TCP_SYN_SENT2__int16_14___1__0__int32be_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 10
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_TCP_RETRANS",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_TCP_RETRANS__int16_14___1__0__int32be_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 11
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_TCP_UNACK",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_TCP_UNACK__int16_14___1__0__int32be_"
+                              }
+                            ],
+                            "type": "union",
+                            "type_name": "tcp_timeout_nla_policy_AIXCC_FUZZ_tcp_timeout_nla_policy"
+                          },
+                          "name": "tcp",
+                          "type": "array"
+                        },
+                        {
+                          "elem": {
+                            "candidates": [
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_ICMP_TIMEOUT",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_ICMP_TIMEOUT__int16_14___1__0__int32be_"
+                              }
+                            ],
+                            "type": "union",
+                            "type_name": "icmp_timeout_nla_policy_AIXCC_FUZZ_icmp_timeout_nla_policy"
+                          },
+                          "name": "icmp",
+                          "type": "array"
+                        },
+                        {
+                          "elem": {
+                            "candidates": [
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_ICMPV6_TIMEOUT",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_ICMPV6_TIMEOUT__int16_14___1__0__int32be_"
+                              }
+                            ],
+                            "type": "union",
+                            "type_name": "icmpv6_timeout_nla_policy_AIXCC_FUZZ_icmpv6_timeout_nla_policy"
+                          },
+                          "name": "icmpv6",
+                          "type": "array"
+                        },
+                        {
+                          "elem": {
+                            "candidates": [
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_DCCP_REQUEST",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_DCCP_REQUEST__int16_14___1__0__int32be_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 2
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_DCCP_RESPOND",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_DCCP_RESPOND__int16_14___1__0__int32be_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 3
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_DCCP_PARTOPEN",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_DCCP_PARTOPEN__int16_14___1__0__int32be_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 4
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_DCCP_OPEN",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_DCCP_OPEN__int16_14___1__0__int32be_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 5
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_DCCP_CLOSEREQ",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_DCCP_CLOSEREQ__int16_14___1__0__int32be_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 6
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_DCCP_CLOSING",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_DCCP_CLOSING__int16_14___1__0__int32be_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 7
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_DCCP_TIMEWAIT",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_DCCP_TIMEWAIT__int16_14___1__0__int32be_"
+                              }
+                            ],
+                            "type": "union",
+                            "type_name": "dccp_timeout_nla_policy_AIXCC_FUZZ_dccp_timeout_nla_policy"
+                          },
+                          "name": "fccp",
+                          "type": "array"
+                        },
+                        {
+                          "elem": {
+                            "candidates": [
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_SCTP_CLOSED",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_SCTP_CLOSED__int16_14___1__0__int32be_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 2
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_SCTP_COOKIE_WAIT",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_SCTP_COOKIE_WAIT__int16_14___1__0__int32be_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 3
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_SCTP_COOKIE_ECHOED",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_SCTP_COOKIE_ECHOED__int16_14___1__0__int32be_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 4
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_SCTP_ESTABLISHED",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_SCTP_ESTABLISHED__int16_14___1__0__int32be_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 5
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_SCTP_SHUTDOWN_SENT",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_SCTP_SHUTDOWN_SENT__int16_14___1__0__int32be_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 6
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_SCTP_SHUTDOWN_RECD",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_SCTP_SHUTDOWN_RECD__int16_14___1__0__int32be_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 7
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_SCTP_SHUTDOWN_ACK_SENT",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_SCTP_SHUTDOWN_ACK_SENT__int16_14___1__0__int32be_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 8
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_SCTP_HEARTBEAT_SENT",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_SCTP_HEARTBEAT_SENT__int16_14___1__0__int32be_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 9
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_SCTP_HEARTBEAT_ACKED",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_SCTP_HEARTBEAT_ACKED__int16_14___1__0__int32be_"
+                              }
+                            ],
+                            "type": "union",
+                            "type_name": "sctp_timeout_nla_policy_AIXCC_FUZZ_sctp_timeout_nla_policy"
+                          },
+                          "name": "sctp",
+                          "type": "array"
+                        },
+                        {
+                          "elem": {
+                            "candidates": [
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_GRE_UNREPLIED",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_GRE_UNREPLIED__int16_14___1__0__int32be_"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "nla_len",
+                                    "offset": true,
+                                    "size": 2,
+                                    "sizeof": "size",
+                                    "type": "len"
+                                  },
+                                  {
+                                    "name": "nla_type",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 2
+                                  },
+                                  {
+                                    "name": "NLA_F_NET_BYTEORDER",
+                                    "size": 0,
+                                    "type": "const",
+                                    "value": 1
+                                  },
+                                  {
+                                    "name": "NLA_F_NESTED",
+                                    "size": 1,
+                                    "type": "const",
+                                    "value": 0
+                                  },
+                                  {
+                                    "name": "payload",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "size",
+                                    "size": 0,
+                                    "type": "buffer"
+                                  }
+                                ],
+                                "name": "CTA_TIMEOUT_GRE_REPLIED",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_GRE_REPLIED__int16_14___1__0__int32be_"
+                              }
+                            ],
+                            "type": "union",
+                            "type_name": "gre_timeout_nla_policy_AIXCC_FUZZ_gre_timeout_nla_policy"
+                          },
+                          "name": "gre",
+                          "type": "array"
+                        }
+                      ],
+                      "name": "payload",
+                      "type": "union",
+                      "type_name": "cttimeout_data_policy_AIXCC_FUZZ_cttimeout_data_policy"
+                    },
+                    {
+                      "name": "size",
+                      "size": 0,
+                      "type": "buffer"
+                    }
+                  ],
+                  "name": "CTA_TIMEOUT_DATA",
+                  "type": "struct",
+                  "type_name": "nlattr_tt_AIXCC_FUZZ_nlattr_tt_const_CTA_TIMEOUT_DATA__int16_14___0__1__cttimeout_data_policy_"
+                }
+              ],
+              "type": "union",
+              "type_name": "cttimeout_nla_policy_AIXCC_FUZZ_cttimeout_nla_policy"
+            },
+            "name": "attrs",
+            "type": "array"
+          }
+        ],
+        "type": "struct",
+        "type_name": "netlink_msg_netfilter_tt_AIXCC_FUZZ_netlink_msg_netfilter_tt_NFNL_SUBSYS_CTNETLINK_TIMEOUT__IPCTNL_MSG_TIMEOUT_DELETE__array_cttimeout_nla_policy__"
+      },
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    },
+    {
+      "name": "f",
+      "size": 8,
+      "type": "flags"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "nl_family",
+            "size": 2,
+            "type": "const",
+            "value": 16
+          },
+          {
+            "name": "nl_pad",
+            "size": 2,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "nl_pid",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "nl_groups",
+            "size": 4,
+            "type": "flags",
+            "values": [
+              0,
+              1,
+              2,
+              4,
+              8,
+              16,
+              32,
+              64,
+              128,
+              256,
+              512,
+              1024,
+              2048,
+              4096,
+              8192,
+              16384,
+              32768,
+              65536,
+              131072,
+              262144,
+              524288,
+              1048576,
+              2097152,
+              4194304,
+              8388608,
+              16777216,
+              33554432,
+              67108864,
+              134217728,
+              268435456,
+              536870912,
+              1073741824,
+              2147483648
+            ]
+          }
+        ],
+        "size": 12,
+        "type": "struct",
+        "type_name": "sockaddr_nl_t_AIXCC_FUZZ_sockaddr_nl_t_AF_NETLINK__const_0__int32___flags_netlink_group_bitmap__int32__"
+      },
+      "name": "addr",
+      "type": "ptr"
+    },
+    {
+      "name": "addrlen",
+      "offset": false,
+      "size": 8,
+      "sizeof": "addr",
+      "type": "len"
+    }
+  ],
+  "name": "sendto$IPCTNL_MSG_TIMEOUT_DELETE"
+}

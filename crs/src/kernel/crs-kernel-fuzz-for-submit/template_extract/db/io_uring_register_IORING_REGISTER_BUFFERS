@@ -1,0 +1,54 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_io_uring",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "opcode",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "elem": {
+        "elem": {
+          "fields": [
+            {
+              "elem": {
+                "size": -1,
+                "type": "buffer"
+              },
+              "name": "addr",
+              "type": "ptr"
+            },
+            {
+              "name": "len",
+              "offset": false,
+              "size": 8,
+              "sizeof": "addr",
+              "type": "len"
+            }
+          ],
+          "size": 16,
+          "type": "struct",
+          "type_name": "iovec_AIXCC_FUZZ_iovec_out__array_int8__"
+        },
+        "type": "array"
+      },
+      "name": "arg",
+      "type": "ptr"
+    },
+    {
+      "name": "nr_args",
+      "offset": false,
+      "size": 8,
+      "sizeof": "arg",
+      "type": "len"
+    }
+  ],
+  "name": "io_uring_register$IORING_REGISTER_BUFFERS"
+}

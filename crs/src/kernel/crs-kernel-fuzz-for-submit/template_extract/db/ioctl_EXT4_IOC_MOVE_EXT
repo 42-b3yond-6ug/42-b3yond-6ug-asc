@@ -1,0 +1,62 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 3223873039
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "reserved",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "donor_fd",
+            "resource_ctors": [],
+            "resource_type_name": "fd",
+            "size": 4,
+            "type": "resource"
+          },
+          {
+            "name": "orig_start",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "donor_start",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "len",
+            "size": 8,
+            "type": "int"
+          },
+          {
+            "name": "moved_len",
+            "size": 8,
+            "type": "int"
+          }
+        ],
+        "size": 40,
+        "type": "struct",
+        "type_name": "move_extent_AIXCC_FUZZ_move_extent"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$EXT4_IOC_MOVE_EXT"
+}

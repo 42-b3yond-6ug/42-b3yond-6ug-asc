@@ -1,0 +1,136 @@
+{
+    "<START>": [
+        [
+            "<XML>"
+        ]
+    ],
+    "<XML>": [
+        [
+            "<PROLOG>",
+            "<ELEMENTS>"
+        ]
+    ],
+    "<PROLOG>": [
+        [
+            "<?xml version=\"1.0\"?>",
+            "<CONFIGURATION>"
+        ]
+    ],
+    "<ELEMENTS>": [
+        [
+            "<SINGLE_ELEMENT>"
+        ],
+        [
+            "<SINGLE_ELEMENT>",
+            "<ELEMENTS>"
+        ]
+    ],
+    "<SINGLE_ELEMENT>": [
+        [
+            "<LOGGER>"
+        ],
+        [
+            "<APPENDER>"
+        ],
+        [
+            "<ROOT>"
+        ]
+    ],
+    "<LOGGER>": [
+        [
+            "<LOGGER_BEGIN>",
+            "<LOGGER_BODY>",
+            "<LOGGER_END>"
+        ]
+    ],
+    "<LOGGER_BEGIN>": [
+        [
+            "<logger name=\""
+        ],
+        [
+            "<logger level=\""
+        ]
+    ],
+    "<LOGGER_BODY>": [
+        [
+            "<NAME>",
+            "\">"
+        ],
+        [
+            "<LEVEL>",
+            "\"><appender-ref ref=\""
+        ],
+        [
+            "<LEVEL>",
+            "\"><app-ender-ref="
+        ]
+    ],
+    "<LOGGER_END>": [
+        [
+            "</logger>"
+        ]
+    ],
+    "<NAME>": [
+        [
+            "com.somecompany.project.Component"
+        ],
+        [
+            "org.someframework"
+        ]
+    ],
+    "<LEVEL>": [
+        [
+            "TRACE"
+        ],
+        [
+            "DEBUG"
+        ],
+        [
+            "INFO"
+        ],
+        [
+            "WARN"
+        ],
+        [
+            "ERROR"
+        ]
+    ],
+    "<APPENDER>": [
+        [
+            "<app-ender name=\""
+        ],
+        [
+            "<appender name=\"STDOUT\" class=\""
+        ]
+    ],
+    "<APPENDER_NAME>": [
+        [
+            "FILE"
+        ],
+        [
+            "STDOUT"
+        ]
+    ],
+    "<APPENDER_CLASS>": [
+        [
+            "ch.qos.logback.core.ConsoleAppender"
+        ],
+        [
+            "ch.qos.logback.core.FileAppender"
+        ]
+    ],
+    "<ROOT>": [
+        [
+            "<root level=\"",
+            "<LEVEL>",
+            "\">"
+        ]
+    ],
+    "<CONFIGURATION>": [
+        [
+            "<configuration>",
+            "<ELEMENTS>",
+            "</configuration>"
+        ]
+    ]
+}

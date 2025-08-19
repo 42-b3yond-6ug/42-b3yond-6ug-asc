@@ -1,0 +1,145 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fam",
+              "size": 8,
+              "type": "const",
+              "value": 31
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                1,
+                3
+              ]
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 3
+            }
+          ],
+          "name": "socket$bt_rfcomm"
+        },
+        {
+          "args": [
+            {
+              "name": "fam",
+              "size": 8,
+              "type": "const",
+              "value": 31
+            },
+            {
+              "name": "type",
+              "size": 8,
+              "type": "flags",
+              "values": [
+                1,
+                3
+              ]
+            },
+            {
+              "name": "proto",
+              "size": 4,
+              "type": "const",
+              "value": 3
+            }
+          ],
+          "name": "socket$bt_rfcomm"
+        }
+      ],
+      "resource_type_name": "sock_bt_rfcomm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "fam",
+            "size": 2,
+            "type": "const",
+            "value": 31
+          },
+          {
+            "candidates": [
+              {
+                "name": "any",
+                "size": 6,
+                "type": "buffer",
+                "values": [
+                  "\u0000\u0000\u0000\u0000\u0000\u0000"
+                ]
+              },
+              {
+                "name": "none",
+                "size": 6,
+                "type": "buffer",
+                "values": [
+                  "\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd"
+                ]
+              },
+              {
+                "fields": [
+                  {
+                    "name": "b",
+                    "size": 5,
+                    "type": "buffer",
+                    "values": [
+                      "\ufffd\ufffd\ufffd\ufffd\ufffd"
+                    ]
+                  },
+                  {
+                    "name": "a",
+                    "size": 1,
+                    "type": "int"
+                  }
+                ],
+                "name": "fixed",
+                "size": 6,
+                "type": "struct",
+                "type_name": "bdaddr_fixed_AIXCC_FUZZ_bdaddr_fixed"
+              }
+            ],
+            "name": "addr",
+            "size": 6,
+            "type": "union",
+            "type_name": "bdaddr_t_AIXCC_FUZZ_bdaddr_t"
+          },
+          {
+            "name": "chan",
+            "size": 1,
+            "type": "int"
+          },
+          {
+            "name": "",
+            "size": 1,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "size": 10,
+        "type": "struct",
+        "type_name": "sockaddr_rc_AIXCC_FUZZ_sockaddr_rc"
+      },
+      "name": "addr",
+      "type": "ptr"
+    },
+    {
+      "name": "addrlen",
+      "offset": false,
+      "size": 8,
+      "sizeof": "addr",
+      "type": "len"
+    }
+  ],
+  "name": "bind$bt_rfcomm"
+}

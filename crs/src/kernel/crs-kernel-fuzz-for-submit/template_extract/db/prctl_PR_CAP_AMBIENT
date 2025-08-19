@@ -1,0 +1,27 @@
+{
+  "args": [
+    {
+      "name": "option",
+      "size": 8,
+      "type": "const",
+      "value": 47
+    },
+    {
+      "name": "arg2",
+      "size": 8,
+      "type": "flags",
+      "values": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "arg3",
+      "size": 8,
+      "type": "int"
+    }
+  ],
+  "name": "prctl$PR_CAP_AMBIENT"
+}

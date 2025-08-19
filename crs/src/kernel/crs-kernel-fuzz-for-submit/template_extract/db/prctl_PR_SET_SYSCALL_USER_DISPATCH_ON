@@ -1,0 +1,35 @@
+{
+  "args": [
+    {
+      "name": "option",
+      "size": 8,
+      "type": "const",
+      "value": 59
+    },
+    {
+      "name": "mode",
+      "size": 8,
+      "type": "const",
+      "value": 1
+    },
+    {
+      "name": "offset",
+      "size": 8,
+      "type": "int"
+    },
+    {
+      "name": "len",
+      "size": 8,
+      "type": "int"
+    },
+    {
+      "elem": {
+        "size": 1,
+        "type": "int"
+      },
+      "name": "selector",
+      "type": "ptr"
+    }
+  ],
+  "name": "prctl$PR_SET_SYSCALL_USER_DISPATCH_ON"
+}

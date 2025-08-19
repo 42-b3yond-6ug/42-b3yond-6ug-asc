@@ -1,0 +1,16 @@
+{
+  "args": [
+    {
+      "name": "cmd",
+      "size": 8,
+      "type": "const",
+      "value": 16386
+    },
+    {
+      "name": "arg",
+      "size": 8,
+      "type": "int"
+    }
+  ],
+  "name": "arch_prctl$ARCH_ENABLE_TAGGED_ADDR"
+}

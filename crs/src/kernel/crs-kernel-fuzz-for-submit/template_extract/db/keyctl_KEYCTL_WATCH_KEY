@@ -1,0 +1,30 @@
+{
+  "args": [
+    {
+      "name": "code",
+      "size": 8,
+      "type": "const",
+      "value": 32
+    },
+    {
+      "name": "id",
+      "resource_ctors": [],
+      "resource_type_name": "key",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "watch_queue_fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_watch_queue",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "watch_id",
+      "size": 8,
+      "type": "int"
+    }
+  ],
+  "name": "keyctl$KEYCTL_WATCH_KEY"
+}

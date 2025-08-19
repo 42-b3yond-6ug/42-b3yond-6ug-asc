@@ -1,0 +1,140 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 35,
+                "type": "buffer",
+                "values": [
+                  "/sys/kernel/debug/damon/target_ids\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "flags"
+            }
+          ],
+          "name": "openat$damon_target_ids"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 35,
+                "type": "buffer",
+                "values": [
+                  "/sys/kernel/debug/damon/target_ids\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "flags"
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "flags"
+            }
+          ],
+          "name": "openat$damon_target_ids"
+        }
+      ],
+      "resource_type_name": "fd_damon_target_ids",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "candidates": [
+              {
+                "name": "val",
+                "size": 8,
+                "type": "buffer",
+                "values": [
+                  "paddr\\n\u0000"
+                ]
+              },
+              {
+                "name": "void",
+                "size": 0,
+                "type": "buffer"
+              }
+            ],
+            "name": "paddr",
+            "type": "union",
+            "type_name": "optional_AIXCC_FUZZ_optional_string__paddr_n___"
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "space",
+                  "size": 1,
+                  "type": "buffer",
+                  "values": [
+                    " "
+                  ]
+                },
+                {
+                  "name": "pid",
+                  "resource_ctors": [],
+                  "resource_type_name": "pid",
+                  "size": 20,
+                  "type": "resource"
+                }
+              ],
+              "size": 21,
+              "type": "struct",
+              "type_name": "damon_target_pid_AIXCC_FUZZ_damon_target_pid"
+            },
+            "name": "pids",
+            "type": "array"
+          }
+        ],
+        "type": "struct",
+        "type_name": "damon_target_id_input_AIXCC_FUZZ_damon_target_id_input"
+      },
+      "name": "buf",
+      "type": "ptr"
+    },
+    {
+      "name": "count",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    }
+  ],
+  "name": "write$damon_target_ids"
+}

@@ -1,0 +1,2516 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "nvme_sock",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "candidates": [
+          {
+            "fields": [
+              {
+                "fields": [
+                  {
+                    "name": "type",
+                    "size": 1,
+                    "type": "const",
+                    "value": 0
+                  },
+                  {
+                    "name": "flags",
+                    "size": 1,
+                    "type": "flags"
+                  },
+                  {
+                    "name": "hlen",
+                    "size": 1,
+                    "type": "const",
+                    "value": 128
+                  },
+                  {
+                    "name": "pdo",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "plen",
+                    "size": 4,
+                    "type": "const",
+                    "value": 128
+                  }
+                ],
+                "name": "hdr",
+                "size": 8,
+                "type": "struct",
+                "type_name": "nvme_tcp_hdr_t_const_plen_AIXCC_FUZZ_nvme_tcp_hdr_t_const_plen_nvme_tcp_icreq__NVME_TCP_ICREQ_PDU_SIZE__NVME_TCP_ICREQ_PDU_SIZE_"
+              },
+              {
+                "name": "pfv",
+                "size": 2,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "hpda",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "digest",
+                "size": 1,
+                "type": "flags"
+              },
+              {
+                "name": "maxr2t",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "rsvd",
+                "size": 112,
+                "type": "buffer",
+                "values": [
+                  "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                ]
+              }
+            ],
+            "name": "icreq",
+            "size": 128,
+            "type": "struct",
+            "type_name": "nvme_tcp_icreq_pdu_AIXCC_FUZZ_nvme_tcp_icreq_pdu"
+          },
+          {
+            "fields": [
+              {
+                "fields": [
+                  {
+                    "name": "type",
+                    "size": 1,
+                    "type": "const",
+                    "value": 1
+                  },
+                  {
+                    "name": "flags",
+                    "size": 1,
+                    "type": "flags"
+                  },
+                  {
+                    "name": "hlen",
+                    "size": 1,
+                    "type": "const",
+                    "value": 128
+                  },
+                  {
+                    "name": "pdo",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "plen",
+                    "size": 4,
+                    "type": "int"
+                  }
+                ],
+                "name": "hdr",
+                "size": 8,
+                "type": "struct",
+                "type_name": "nvme_tcp_hdr_t_const_AIXCC_FUZZ_nvme_tcp_hdr_t_const_nvme_tcp_icresp__NVME_TCP_ICRESP_PDU_SIZE_"
+              },
+              {
+                "name": "pfv",
+                "size": 2,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "cpda",
+                "size": 1,
+                "type": "const",
+                "value": 0
+              },
+              {
+                "name": "digest",
+                "size": 1,
+                "type": "flags"
+              },
+              {
+                "name": "maxdata",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "rsvd",
+                "size": 112,
+                "type": "buffer",
+                "values": [
+                  "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                ]
+              }
+            ],
+            "name": "icresp",
+            "size": 128,
+            "type": "struct",
+            "type_name": "nvme_tcp_icresp_pdu_AIXCC_FUZZ_nvme_tcp_icresp_pdu"
+          },
+          {
+            "fields": [
+              {
+                "fields": [
+                  {
+                    "name": "type",
+                    "size": 1,
+                    "type": "const",
+                    "value": 4
+                  },
+                  {
+                    "name": "flags",
+                    "size": 1,
+                    "type": "flags"
+                  },
+                  {
+                    "name": "hlen",
+                    "size": 1,
+                    "type": "const",
+                    "value": 72
+                  },
+                  {
+                    "name": "pdo",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "plen",
+                    "size": 4,
+                    "type": "const",
+                    "value": 72
+                  }
+                ],
+                "name": "hdr",
+                "size": 8,
+                "type": "struct",
+                "type_name": "nvme_tcp_hdr_t_const_plen_AIXCC_FUZZ_nvme_tcp_hdr_t_const_plen_nvme_tcp_cmd__NVME_TCP_CMD_PDU_SIZE__NVME_TCP_CMD_PDU_SIZE_"
+              },
+              {
+                "fields": [
+                  {
+                    "candidates": [
+                      {
+                        "fields": [
+                          {
+                            "name": "opcode",
+                            "size": 1,
+                            "type": "flags",
+                            "values": [
+                              0,
+                              0,
+                              1,
+                              2,
+                              2,
+                              6,
+                              8,
+                              8,
+                              9,
+                              9,
+                              10,
+                              12,
+                              12,
+                              14,
+                              24,
+                              127,
+                              129,
+                              130
+                            ]
+                          },
+                          {
+                            "name": "flags",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "command_id",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "nsid",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "elem": {
+                              "size": 4,
+                              "type": "int"
+                            },
+                            "name": "cdw2",
+                            "type": "array"
+                          },
+                          {
+                            "name": "metadata",
+                            "size": 8,
+                            "type": "int"
+                          },
+                          {
+                            "candidates": [
+                              {
+                                "fields": [
+                                  {
+                                    "name": "prp1",
+                                    "size": 8,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "prp2",
+                                    "size": 8,
+                                    "type": "int"
+                                  }
+                                ],
+                                "name": "anon_struct",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "nvme_data_ptr_anon_struct_AIXCC_FUZZ_nvme_data_ptr_anon_struct"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "addr",
+                                    "size": 8,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "length",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "rsvd",
+                                    "size": 3,
+                                    "type": "buffer",
+                                    "values": [
+                                      "\u0000\u0000\u0000"
+                                    ]
+                                  },
+                                  {
+                                    "name": "type",
+                                    "size": 1,
+                                    "type": "int"
+                                  }
+                                ],
+                                "name": "sgl",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "nvme_sgl_desc_AIXCC_FUZZ_nvme_sgl_desc"
+                              },
+                              {
+                                "fields": [
+                                  {
+                                    "name": "addr",
+                                    "size": 8,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "length",
+                                    "size": 3,
+                                    "type": "buffer"
+                                  },
+                                  {
+                                    "name": "key",
+                                    "size": 4,
+                                    "type": "buffer"
+                                  },
+                                  {
+                                    "name": "type",
+                                    "size": 1,
+                                    "type": "int"
+                                  }
+                                ],
+                                "name": "ksgl",
+                                "size": 16,
+                                "type": "struct",
+                                "type_name": "nvme_keyed_sgl_desc_AIXCC_FUZZ_nvme_keyed_sgl_desc"
+                              }
+                            ],
+                            "name": "dptr",
+                            "size": 16,
+                            "type": "union",
+                            "type_name": "nvme_data_ptr_AIXCC_FUZZ_nvme_data_ptr"
+                          },
+                          {
+                            "candidates": [
+                              {
+                                "fields": [
+                                  {
+                                    "name": "cdw10",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "cdw11",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "cdw12",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "cdw13",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "cdw14",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "cdw15",
+                                    "size": 4,
+                                    "type": "int"
+                                  }
+                                ],
+                                "name": "cdws_anon",
+                                "size": 24,
+                                "type": "struct",
+                                "type_name": "cdws_anon_struct_AIXCC_FUZZ_cdws_anon_struct"
+                              },
+                              {
+                                "name": "cdws",
+                                "size": 24,
+                                "type": "struct",
+                                "type_name": "cdws_anon_struct_AIXCC_FUZZ_cdws_anon_struct"
+                              }
+                            ],
+                            "name": "cdws",
+                            "size": 24,
+                            "type": "union",
+                            "type_name": "cdws_struct_group_AIXCC_FUZZ_cdws_struct_group"
+                          }
+                        ],
+                        "name": "common",
+                        "size": 64,
+                        "type": "struct",
+                        "type_name": "nvme_common_command_AIXCC_FUZZ_nvme_common_command"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "opcode",
+                            "size": 1,
+                            "type": "flags",
+                            "values": [
+                              1,
+                              2,
+                              125
+                            ]
+                          },
+                          {
+                            "name": "flags",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "command_id",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "nsid",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "cdw2",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "cdw3",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "metadata",
+                            "size": 8,
+                            "type": "int"
+                          },
+                          {
+                            "name": "dptr",
+                            "size": 16,
+                            "type": "union",
+                            "type_name": "nvme_data_ptr_AIXCC_FUZZ_nvme_data_ptr"
+                          },
+                          {
+                            "name": "slba",
+                            "size": 8,
+                            "type": "int"
+                          },
+                          {
+                            "name": "length",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "control",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "dsmgmt",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "reftag",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "apptag",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "appmask",
+                            "size": 2,
+                            "type": "int"
+                          }
+                        ],
+                        "name": "rw",
+                        "size": 64,
+                        "type": "struct",
+                        "type_name": "nvme_rw_command_AIXCC_FUZZ_nvme_rw_command"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "opcode",
+                            "size": 1,
+                            "type": "const",
+                            "value": 6
+                          },
+                          {
+                            "name": "flags",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "command_id",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "nsid",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd2",
+                            "size": 16,
+                            "type": "buffer",
+                            "values": [
+                              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                            ]
+                          },
+                          {
+                            "name": "dptr",
+                            "size": 16,
+                            "type": "union",
+                            "type_name": "nvme_data_ptr_AIXCC_FUZZ_nvme_data_ptr"
+                          },
+                          {
+                            "name": "cns",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd3",
+                            "size": 1,
+                            "type": "const",
+                            "value": 0
+                          },
+                          {
+                            "name": "ctrlid",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd11",
+                            "size": 3,
+                            "type": "buffer",
+                            "values": [
+                              "\u0000\u0000\u0000"
+                            ]
+                          },
+                          {
+                            "name": "csi",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd12",
+                            "size": 16,
+                            "type": "buffer",
+                            "values": [
+                              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                            ]
+                          }
+                        ],
+                        "name": "identify",
+                        "size": 64,
+                        "type": "struct",
+                        "type_name": "nvme_identify_AIXCC_FUZZ_nvme_identify"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "opcode",
+                            "size": 1,
+                            "type": "flags",
+                            "values": [
+                              9,
+                              10
+                            ]
+                          },
+                          {
+                            "name": "flags",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "command_id",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "nsid",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd2",
+                            "size": 16,
+                            "type": "buffer",
+                            "values": [
+                              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                            ]
+                          },
+                          {
+                            "name": "dptr",
+                            "size": 16,
+                            "type": "union",
+                            "type_name": "nvme_data_ptr_AIXCC_FUZZ_nvme_data_ptr"
+                          },
+                          {
+                            "name": "fid",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "dword11",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "dword12",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "dword13",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "dword14",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "dword15",
+                            "size": 4,
+                            "type": "int"
+                          }
+                        ],
+                        "name": "features",
+                        "size": 64,
+                        "type": "struct",
+                        "type_name": "nvme_features_AIXCC_FUZZ_nvme_features"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "opcode",
+                            "size": 1,
+                            "type": "const",
+                            "value": 5
+                          },
+                          {
+                            "name": "flags",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "command_id",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd1",
+                            "size": 20,
+                            "type": "buffer",
+                            "values": [
+                              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                            ]
+                          },
+                          {
+                            "name": "prp1",
+                            "size": 8,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd8",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                          },
+                          {
+                            "name": "cqid",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "qsize",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "cq_flags",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "irq_vector",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd12",
+                            "size": 16,
+                            "type": "buffer",
+                            "values": [
+                              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                            ]
+                          }
+                        ],
+                        "name": "create_cq",
+                        "size": 64,
+                        "type": "struct",
+                        "type_name": "nvme_create_cq_AIXCC_FUZZ_nvme_create_cq"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "opcode",
+                            "size": 1,
+                            "type": "const",
+                            "value": 1
+                          },
+                          {
+                            "name": "flags",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "command_id",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd1",
+                            "size": 20,
+                            "type": "buffer",
+                            "values": [
+                              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                            ]
+                          },
+                          {
+                            "name": "prp1",
+                            "size": 8,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd8",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                          },
+                          {
+                            "name": "sqid",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "qsize",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "sq_flags",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "cqid",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd12",
+                            "size": 16,
+                            "type": "buffer",
+                            "values": [
+                              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                            ]
+                          }
+                        ],
+                        "name": "create_sq",
+                        "size": 64,
+                        "type": "struct",
+                        "type_name": "nvme_create_sq_AIXCC_FUZZ_nvme_create_sq"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "opcode",
+                            "size": 1,
+                            "type": "const",
+                            "value": 4
+                          },
+                          {
+                            "name": "flags",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "command_id",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd1",
+                            "size": 36,
+                            "type": "buffer",
+                            "values": [
+                              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                            ]
+                          },
+                          {
+                            "name": "qid",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd10",
+                            "size": 2,
+                            "type": "const",
+                            "value": 0
+                          },
+                          {
+                            "name": "rsvd11",
+                            "size": 20,
+                            "type": "buffer",
+                            "values": [
+                              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                            ]
+                          }
+                        ],
+                        "name": "delete_queue",
+                        "size": 64,
+                        "type": "struct",
+                        "type_name": "nvme_delete_queue_AIXCC_FUZZ_nvme_delete_queue"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "opcode",
+                            "size": 1,
+                            "type": "const",
+                            "value": 17
+                          },
+                          {
+                            "name": "flags",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "command_id",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd1",
+                            "size": 20,
+                            "type": "buffer",
+                            "values": [
+                              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                            ]
+                          },
+                          {
+                            "name": "dptr",
+                            "size": 16,
+                            "type": "union",
+                            "type_name": "nvme_data_ptr_AIXCC_FUZZ_nvme_data_ptr"
+                          },
+                          {
+                            "name": "numd",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "offset",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd12",
+                            "size": 16,
+                            "type": "buffer",
+                            "values": [
+                              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                            ]
+                          }
+                        ],
+                        "name": "dlfw",
+                        "size": 64,
+                        "type": "struct",
+                        "type_name": "nvme_download_firmware_AIXCC_FUZZ_nvme_download_firmware"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "opcode",
+                            "size": 1,
+                            "type": "const",
+                            "value": 128
+                          },
+                          {
+                            "name": "flags",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "command_id",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "nsid",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd2",
+                            "size": 32,
+                            "type": "buffer",
+                            "values": [
+                              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                            ]
+                          },
+                          {
+                            "name": "cdw10",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd11",
+                            "size": 20,
+                            "type": "buffer",
+                            "values": [
+                              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                            ]
+                          }
+                        ],
+                        "name": "format",
+                        "size": 64,
+                        "type": "struct",
+                        "type_name": "nvme_format_cmd_AIXCC_FUZZ_nvme_format_cmd"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "opcode",
+                            "size": 1,
+                            "type": "const",
+                            "value": 9
+                          },
+                          {
+                            "name": "flags",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "command_id",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "nsid",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd2",
+                            "size": 16,
+                            "type": "buffer",
+                            "values": [
+                              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                            ]
+                          },
+                          {
+                            "name": "dptr",
+                            "size": 16,
+                            "type": "union",
+                            "type_name": "nvme_data_ptr_AIXCC_FUZZ_nvme_data_ptr"
+                          },
+                          {
+                            "name": "nr",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "attributes",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd12",
+                            "size": 16,
+                            "type": "buffer",
+                            "values": [
+                              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                            ]
+                          }
+                        ],
+                        "name": "dsm",
+                        "size": 64,
+                        "type": "struct",
+                        "type_name": "nvme_dsm_cmd_AIXCC_FUZZ_nvme_dsm_cmd"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "opcode",
+                            "size": 1,
+                            "type": "const",
+                            "value": 8
+                          },
+                          {
+                            "name": "flags",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "command_id",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "nsid",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd2",
+                            "size": 8,
+                            "type": "const",
+                            "value": 0
+                          },
+                          {
+                            "name": "metadata",
+                            "size": 8,
+                            "type": "int"
+                          },
+                          {
+                            "name": "dptr",
+                            "size": 16,
+                            "type": "union",
+                            "type_name": "nvme_data_ptr_AIXCC_FUZZ_nvme_data_ptr"
+                          },
+                          {
+                            "name": "slba",
+                            "size": 8,
+                            "type": "int"
+                          },
+                          {
+                            "name": "length",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "control",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "dsmgmt",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "reftag",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "apptag",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "appmask",
+                            "size": 2,
+                            "type": "int"
+                          }
+                        ],
+                        "name": "write_zeroes",
+                        "size": 64,
+                        "type": "struct",
+                        "type_name": "nvme_write_zeroes_cmd_AIXCC_FUZZ_nvme_write_zeroes_cmd"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "opcode",
+                            "size": 1,
+                            "type": "const",
+                            "value": 121
+                          },
+                          {
+                            "name": "flags",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "command_id",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "nsid",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "elem": {
+                              "size": 4,
+                              "type": "int"
+                            },
+                            "name": "cdw2",
+                            "type": "array"
+                          },
+                          {
+                            "name": "metadata",
+                            "size": 8,
+                            "type": "int"
+                          },
+                          {
+                            "name": "dptr",
+                            "size": 16,
+                            "type": "union",
+                            "type_name": "nvme_data_ptr_AIXCC_FUZZ_nvme_data_ptr"
+                          },
+                          {
+                            "name": "slba",
+                            "size": 8,
+                            "type": "int"
+                          },
+                          {
+                            "name": "cdw12",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "zsa",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "select_all",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd13",
+                            "size": 2,
+                            "type": "buffer",
+                            "values": [
+                              "\u0000\u0000"
+                            ]
+                          },
+                          {
+                            "elem": {
+                              "size": 4,
+                              "type": "int"
+                            },
+                            "name": "cdw14",
+                            "type": "array"
+                          }
+                        ],
+                        "name": "zms",
+                        "size": 64,
+                        "type": "struct",
+                        "type_name": "nvme_zone_mgmt_send_cmd_AIXCC_FUZZ_nvme_zone_mgmt_send_cmd"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "opcode",
+                            "size": 1,
+                            "type": "const",
+                            "value": 122
+                          },
+                          {
+                            "name": "flags",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "command_id",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "nsid",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd2",
+                            "size": 16,
+                            "type": "buffer",
+                            "values": [
+                              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                            ]
+                          },
+                          {
+                            "name": "dptr",
+                            "size": 16,
+                            "type": "union",
+                            "type_name": "nvme_data_ptr_AIXCC_FUZZ_nvme_data_ptr"
+                          },
+                          {
+                            "name": "slba",
+                            "size": 8,
+                            "type": "int"
+                          },
+                          {
+                            "name": "numd",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "zra",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "zrasf",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "pr",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd13",
+                            "size": 1,
+                            "type": "const",
+                            "value": 0
+                          },
+                          {
+                            "elem": {
+                              "size": 4,
+                              "type": "int"
+                            },
+                            "name": "cdw14",
+                            "type": "array"
+                          }
+                        ],
+                        "name": "zmr",
+                        "size": 64,
+                        "type": "struct",
+                        "type_name": "nvme_zone_mgmt_recv_cmd_AIXCC_FUZZ_nvme_zone_mgmt_recv_cmd"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "opcode",
+                            "size": 1,
+                            "type": "const",
+                            "value": 8
+                          },
+                          {
+                            "name": "flags",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "command_id",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd1",
+                            "size": 36,
+                            "type": "buffer",
+                            "values": [
+                              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                            ]
+                          },
+                          {
+                            "name": "sqid",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "cid",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd11",
+                            "size": 20,
+                            "type": "buffer",
+                            "values": [
+                              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                            ]
+                          }
+                        ],
+                        "name": "abort",
+                        "size": 64,
+                        "type": "struct",
+                        "type_name": "nvme_abort_cmd_AIXCC_FUZZ_nvme_abort_cmd"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "opcode",
+                            "size": 1,
+                            "type": "const",
+                            "value": 127
+                          },
+                          {
+                            "name": "resv1",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "command_id",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "fctype",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "resv2",
+                            "size": 35,
+                            "type": "buffer"
+                          },
+                          {
+                            "name": "ts",
+                            "size": 24,
+                            "type": "buffer"
+                          }
+                        ],
+                        "name": "fabrics",
+                        "size": 64,
+                        "type": "struct",
+                        "type_name": "nvmf_common_command_AIXCC_FUZZ_nvmf_common_command"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "opcode",
+                            "size": 1,
+                            "type": "const",
+                            "value": 127
+                          },
+                          {
+                            "name": "resv1",
+                            "size": 1,
+                            "type": "const",
+                            "value": 64
+                          },
+                          {
+                            "name": "command_id",
+                            "size": 2,
+                            "type": "const",
+                            "value": 0
+                          },
+                          {
+                            "name": "fctype",
+                            "size": 1,
+                            "type": "const",
+                            "value": 1
+                          },
+                          {
+                            "name": "resv2",
+                            "size": 19,
+                            "type": "buffer"
+                          },
+                          {
+                            "name": "dptr",
+                            "size": 16,
+                            "type": "union",
+                            "type_name": "nvme_data_ptr_AIXCC_FUZZ_nvme_data_ptr"
+                          },
+                          {
+                            "name": "recfmt",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "qid",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "sqsize",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "cattr",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "resv3",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "kato",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "resv4",
+                            "size": 12,
+                            "type": "buffer"
+                          }
+                        ],
+                        "name": "connect",
+                        "size": 64,
+                        "type": "struct",
+                        "type_name": "nvmf_connect_command_AIXCC_FUZZ_nvmf_connect_command"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "opcode",
+                            "size": 1,
+                            "type": "const",
+                            "value": 127
+                          },
+                          {
+                            "name": "resv1",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "command_id",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "fctype",
+                            "size": 1,
+                            "type": "const",
+                            "value": 0
+                          },
+                          {
+                            "name": "resv2",
+                            "size": 35,
+                            "type": "buffer"
+                          },
+                          {
+                            "name": "attrib",
+                            "size": 1,
+                            "type": "const",
+                            "value": 0
+                          },
+                          {
+                            "name": "resv3",
+                            "size": 3,
+                            "type": "buffer"
+                          },
+                          {
+                            "name": "offset",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "value",
+                            "size": 8,
+                            "type": "int"
+                          },
+                          {
+                            "name": "resv4",
+                            "size": 8,
+                            "type": "buffer"
+                          }
+                        ],
+                        "name": "prop_set",
+                        "size": 64,
+                        "type": "struct",
+                        "type_name": "nvmf_property_set_command_AIXCC_FUZZ_nvmf_property_set_command"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "opcode",
+                            "size": 1,
+                            "type": "const",
+                            "value": 127
+                          },
+                          {
+                            "name": "resv1",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "command_id",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "fctype",
+                            "size": 1,
+                            "type": "const",
+                            "value": 4
+                          },
+                          {
+                            "name": "resv2",
+                            "size": 35,
+                            "type": "buffer"
+                          },
+                          {
+                            "name": "attrib",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "resv3",
+                            "size": 3,
+                            "type": "buffer"
+                          },
+                          {
+                            "name": "offset",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "resv4",
+                            "size": 16,
+                            "type": "buffer"
+                          }
+                        ],
+                        "name": "prop_get",
+                        "size": 64,
+                        "type": "struct",
+                        "type_name": "nvmf_property_get_command_AIXCC_FUZZ_nvmf_property_get_command"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "opcode",
+                            "size": 1,
+                            "type": "const",
+                            "value": 127
+                          },
+                          {
+                            "name": "resv1",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "command_id",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "fctype",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "resv2",
+                            "size": 19,
+                            "type": "buffer"
+                          },
+                          {
+                            "name": "dptr",
+                            "size": 16,
+                            "type": "union",
+                            "type_name": "nvme_data_ptr_AIXCC_FUZZ_nvme_data_ptr"
+                          },
+                          {
+                            "name": "resv3",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "spsp0",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "spsp1",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "secp",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "al_tl",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "resv4",
+                            "size": 16,
+                            "type": "buffer"
+                          }
+                        ],
+                        "name": "auth_common",
+                        "size": 64,
+                        "type": "struct",
+                        "type_name": "nvmf_auth_common_command_AIXCC_FUZZ_nvmf_auth_common_command"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "opcode",
+                            "size": 1,
+                            "type": "const",
+                            "value": 127
+                          },
+                          {
+                            "name": "resv1",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "command_id",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "fctype",
+                            "size": 1,
+                            "type": "const",
+                            "value": 5
+                          },
+                          {
+                            "name": "resv2",
+                            "size": 19,
+                            "type": "buffer"
+                          },
+                          {
+                            "name": "dptr",
+                            "size": 16,
+                            "type": "union",
+                            "type_name": "nvme_data_ptr_AIXCC_FUZZ_nvme_data_ptr"
+                          },
+                          {
+                            "name": "resv3",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "spsp0",
+                            "size": 1,
+                            "type": "flags"
+                          },
+                          {
+                            "name": "spsp1",
+                            "size": 1,
+                            "type": "flags"
+                          },
+                          {
+                            "name": "secp",
+                            "size": 1,
+                            "type": "flags",
+                            "values": [
+                              0,
+                              233
+                            ]
+                          },
+                          {
+                            "name": "tl",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "resv4",
+                            "size": 16,
+                            "type": "buffer"
+                          }
+                        ],
+                        "name": "auth_send",
+                        "size": 64,
+                        "type": "struct",
+                        "type_name": "nvmf_auth_send_command_AIXCC_FUZZ_nvmf_auth_send_command"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "opcode",
+                            "size": 1,
+                            "type": "const",
+                            "value": 127
+                          },
+                          {
+                            "name": "resv1",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "command_id",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "fctype",
+                            "size": 1,
+                            "type": "const",
+                            "value": 6
+                          },
+                          {
+                            "name": "resv2",
+                            "size": 19,
+                            "type": "buffer"
+                          },
+                          {
+                            "name": "dptr",
+                            "size": 16,
+                            "type": "union",
+                            "type_name": "nvme_data_ptr_AIXCC_FUZZ_nvme_data_ptr"
+                          },
+                          {
+                            "name": "resv3",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "spsp0",
+                            "size": 1,
+                            "type": "flags"
+                          },
+                          {
+                            "name": "spsp1",
+                            "size": 1,
+                            "type": "flags"
+                          },
+                          {
+                            "name": "secp",
+                            "size": 1,
+                            "type": "flags",
+                            "values": [
+                              0,
+                              233
+                            ]
+                          },
+                          {
+                            "name": "al",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "resv4",
+                            "size": 16,
+                            "type": "buffer"
+                          }
+                        ],
+                        "name": "auth_receive",
+                        "size": 64,
+                        "type": "struct",
+                        "type_name": "nvmf_auth_receive_command_AIXCC_FUZZ_nvmf_auth_receive_command"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "opcode",
+                            "size": 1,
+                            "type": "const",
+                            "value": 124
+                          },
+                          {
+                            "name": "flags",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "command_id",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd1",
+                            "size": 20,
+                            "type": "buffer",
+                            "values": [
+                              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                            ]
+                          },
+                          {
+                            "name": "prp1",
+                            "size": 8,
+                            "type": "int"
+                          },
+                          {
+                            "name": "prp2",
+                            "size": 8,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd12",
+                            "size": 24,
+                            "type": "buffer",
+                            "values": [
+                              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                            ]
+                          }
+                        ],
+                        "name": "dbbuf",
+                        "size": 64,
+                        "type": "struct",
+                        "type_name": "nvme_dbbuf_AIXCC_FUZZ_nvme_dbbuf"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "opcode",
+                            "size": 1,
+                            "type": "flags",
+                            "values": [
+                              25,
+                              26
+                            ]
+                          },
+                          {
+                            "name": "flags",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "command_id",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "nsid",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd2",
+                            "size": 16,
+                            "type": "buffer",
+                            "values": [
+                              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                            ]
+                          },
+                          {
+                            "name": "dptr",
+                            "size": 16,
+                            "type": "union",
+                            "type_name": "nvme_data_ptr_AIXCC_FUZZ_nvme_data_ptr"
+                          },
+                          {
+                            "name": "numd",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "doper",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "dtype",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "dspec",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "endir",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "tdtype",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd15",
+                            "size": 2,
+                            "type": "const",
+                            "value": 0
+                          },
+                          {
+                            "elem": {
+                              "size": 4,
+                              "type": "int"
+                            },
+                            "name": "rsvd16",
+                            "type": "array"
+                          }
+                        ],
+                        "name": "directive",
+                        "size": 64,
+                        "type": "struct",
+                        "type_name": "nvme_directive_cmd_AIXCC_FUZZ_nvme_directive_cmd"
+                      },
+                      {
+                        "fields": [
+                          {
+                            "name": "opcode",
+                            "size": 1,
+                            "type": "const",
+                            "value": 2
+                          },
+                          {
+                            "name": "flags",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "command_id",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "nsid",
+                            "size": 4,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd2",
+                            "size": 16,
+                            "type": "buffer",
+                            "values": [
+                              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+                            ]
+                          },
+                          {
+                            "name": "dptr",
+                            "size": 16,
+                            "type": "union",
+                            "type_name": "nvme_data_ptr_AIXCC_FUZZ_nvme_data_ptr"
+                          },
+                          {
+                            "name": "lid",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "lsp",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "numdl",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "numdu",
+                            "size": 2,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd11",
+                            "size": 2,
+                            "type": "const",
+                            "value": 0
+                          },
+                          {
+                            "candidates": [
+                              {
+                                "fields": [
+                                  {
+                                    "name": "lpol",
+                                    "size": 4,
+                                    "type": "int"
+                                  },
+                                  {
+                                    "name": "lpou",
+                                    "size": 4,
+                                    "type": "int"
+                                  }
+                                ],
+                                "name": "anon_struct",
+                                "size": 8,
+                                "type": "struct",
+                                "type_name": "nvme_get_log_page_command_anon_union_anon_struct_AIXCC_FUZZ_nvme_get_log_page_command_anon_union_anon_struct"
+                              },
+                              {
+                                "name": "lpo",
+                                "size": 8,
+                                "type": "int"
+                              }
+                            ],
+                            "name": "anon_union",
+                            "size": 8,
+                            "type": "union",
+                            "type_name": "nvme_get_log_page_command_anon_union_AIXCC_FUZZ_nvme_get_log_page_command_anon_union"
+                          },
+                          {
+                            "name": "rsvd14",
+                            "size": 3,
+                            "type": "buffer",
+                            "values": [
+                              "\u0000\u0000\u0000"
+                            ]
+                          },
+                          {
+                            "name": "csi",
+                            "size": 1,
+                            "type": "int"
+                          },
+                          {
+                            "name": "rsvd15",
+                            "size": 4,
+                            "type": "const",
+                            "value": 0
+                          }
+                        ],
+                        "name": "get_log_page",
+                        "size": 64,
+                        "type": "struct",
+                        "type_name": "nvme_get_log_page_command_AIXCC_FUZZ_nvme_get_log_page_command"
+                      }
+                    ],
+                    "name": "anon_union",
+                    "size": 64,
+                    "type": "union",
+                    "type_name": "nvme_command_union_AIXCC_FUZZ_nvme_command_union"
+                  }
+                ],
+                "name": "cmd",
+                "size": 64,
+                "type": "struct",
+                "type_name": "nvme_command_AIXCC_FUZZ_nvme_command"
+              }
+            ],
+            "name": "cmd",
+            "size": 72,
+            "type": "struct",
+            "type_name": "nvme_tcp_cmd_pdu_AIXCC_FUZZ_nvme_tcp_cmd_pdu"
+          },
+          {
+            "fields": [
+              {
+                "fields": [
+                  {
+                    "name": "type",
+                    "size": 1,
+                    "type": "const",
+                    "value": 5
+                  },
+                  {
+                    "name": "flags",
+                    "size": 1,
+                    "type": "flags"
+                  },
+                  {
+                    "name": "hlen",
+                    "size": 1,
+                    "type": "const",
+                    "value": 24
+                  },
+                  {
+                    "name": "pdo",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "plen",
+                    "size": 4,
+                    "type": "int"
+                  }
+                ],
+                "name": "hdr",
+                "size": 8,
+                "type": "struct",
+                "type_name": "nvme_tcp_hdr_t_const_AIXCC_FUZZ_nvme_tcp_hdr_t_const_nvme_tcp_rsp__NVME_TCP_DATA_PDU_SIZE_"
+              },
+              {
+                "fields": [
+                  {
+                    "candidates": [
+                      {
+                        "name": "u16",
+                        "size": 2,
+                        "type": "int"
+                      },
+                      {
+                        "name": "u32",
+                        "size": 4,
+                        "type": "int"
+                      },
+                      {
+                        "name": "u64",
+                        "size": 8,
+                        "type": "int"
+                      }
+                    ],
+                    "name": "result",
+                    "size": 8,
+                    "type": "union",
+                    "type_name": "nvme_result_AIXCC_FUZZ_nvme_result"
+                  },
+                  {
+                    "name": "sq_head",
+                    "size": 2,
+                    "type": "int"
+                  },
+                  {
+                    "name": "sq_id",
+                    "size": 2,
+                    "type": "int"
+                  },
+                  {
+                    "name": "command_id",
+                    "size": 2,
+                    "type": "int"
+                  },
+                  {
+                    "name": "status",
+                    "size": 2,
+                    "type": "flags",
+                    "values": [
+                      0,
+                      1,
+                      2,
+                      3,
+                      4,
+                      5,
+                      5,
+                      6
+                    ]
+                  }
+                ],
+                "name": "cqe",
+                "size": 16,
+                "type": "struct",
+                "type_name": "nvme_completion_AIXCC_FUZZ_nvme_completion"
+              }
+            ],
+            "name": "rsp",
+            "size": 24,
+            "type": "struct",
+            "type_name": "nvme_tcp_rsp_pdu_AIXCC_FUZZ_nvme_tcp_rsp_pdu"
+          },
+          {
+            "fields": [
+              {
+                "fields": [
+                  {
+                    "name": "type",
+                    "size": 1,
+                    "type": "const",
+                    "value": 9
+                  },
+                  {
+                    "name": "flags",
+                    "size": 1,
+                    "type": "flags"
+                  },
+                  {
+                    "name": "hlen",
+                    "size": 1,
+                    "type": "const",
+                    "value": 24
+                  },
+                  {
+                    "name": "pdo",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "plen",
+                    "size": 4,
+                    "type": "int"
+                  }
+                ],
+                "name": "hdr",
+                "size": 8,
+                "type": "struct",
+                "type_name": "nvme_tcp_hdr_t_const_AIXCC_FUZZ_nvme_tcp_hdr_t_const_nvme_tcp_r2t__NVME_TCP_DATA_PDU_SIZE_"
+              },
+              {
+                "name": "command_id",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "name": "ttag",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "name": "r2t_offset",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "r2t_length",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "rsvd",
+                "size": 4,
+                "type": "buffer",
+                "values": [
+                  "\u0000\u0000\u0000\u0000"
+                ]
+              }
+            ],
+            "name": "r2t",
+            "size": 24,
+            "type": "struct",
+            "type_name": "nvme_tcp_r2t_pdu_AIXCC_FUZZ_nvme_tcp_r2t_pdu"
+          },
+          {
+            "fields": [
+              {
+                "fields": [
+                  {
+                    "name": "type",
+                    "size": 1,
+                    "type": "const",
+                    "value": 6
+                  },
+                  {
+                    "name": "flags",
+                    "size": 1,
+                    "type": "flags"
+                  },
+                  {
+                    "name": "hlen",
+                    "size": 1,
+                    "type": "const",
+                    "value": 24
+                  },
+                  {
+                    "name": "pdo",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "plen",
+                    "size": 4,
+                    "type": "int"
+                  }
+                ],
+                "name": "hdr",
+                "size": 8,
+                "type": "struct",
+                "type_name": "nvme_tcp_hdr_t_const_AIXCC_FUZZ_nvme_tcp_hdr_t_const_nvme_tcp_h2c_data__NVME_TCP_DATA_PDU_SIZE_"
+              },
+              {
+                "name": "command_id",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "name": "ttag",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "name": "data_offset",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "data_length",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "rsvd",
+                "size": 4,
+                "type": "buffer"
+              }
+            ],
+            "name": "data_h2c",
+            "size": 24,
+            "type": "struct",
+            "type_name": "nvme_tcp_data_pdu_AIXCC_FUZZ_nvme_tcp_data_pdu_nvme_tcp_hdr_data_pdu_h2c_"
+          },
+          {
+            "fields": [
+              {
+                "fields": [
+                  {
+                    "name": "type",
+                    "size": 1,
+                    "type": "const",
+                    "value": 6
+                  },
+                  {
+                    "name": "flags",
+                    "size": 1,
+                    "type": "flags"
+                  },
+                  {
+                    "name": "hlen",
+                    "size": 1,
+                    "type": "const",
+                    "value": 24
+                  },
+                  {
+                    "name": "pdo",
+                    "size": 1,
+                    "type": "const",
+                    "value": 28
+                  },
+                  {
+                    "name": "plen",
+                    "size": 4,
+                    "type": "int"
+                  }
+                ],
+                "name": "hdr",
+                "size": 8,
+                "type": "struct",
+                "type_name": "nvme_tcp_hdr_t_const_pdo_AIXCC_FUZZ_nvme_tcp_hdr_t_const_pdo_nvme_tcp_h2c_data__NVME_TCP_DATA_PDU_SIZE__NVME_TCP_HDR_H2C_DIGEST_PDO_HDIGEST_"
+              },
+              {
+                "name": "command_id",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "name": "ttag",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "name": "data_offset",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "data_length",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "rsvd",
+                "size": 4,
+                "type": "buffer"
+              }
+            ],
+            "name": "data_h2c_hdigest",
+            "size": 24,
+            "type": "struct",
+            "type_name": "nvme_tcp_data_pdu_AIXCC_FUZZ_nvme_tcp_data_pdu_nvme_tcp_hdr_data_pdu_h2c_hdigest_"
+          },
+          {
+            "fields": [
+              {
+                "fields": [
+                  {
+                    "name": "type",
+                    "size": 1,
+                    "type": "const",
+                    "value": 6
+                  },
+                  {
+                    "name": "flags",
+                    "size": 1,
+                    "type": "flags"
+                  },
+                  {
+                    "name": "hlen",
+                    "size": 1,
+                    "type": "const",
+                    "value": 24
+                  },
+                  {
+                    "name": "pdo",
+                    "size": 1,
+                    "type": "const",
+                    "value": 24
+                  },
+                  {
+                    "name": "plen",
+                    "size": 4,
+                    "type": "int"
+                  }
+                ],
+                "name": "hdr",
+                "size": 8,
+                "type": "struct",
+                "type_name": "nvme_tcp_hdr_t_const_pdo_AIXCC_FUZZ_nvme_tcp_hdr_t_const_pdo_nvme_tcp_h2c_data__NVME_TCP_DATA_PDU_SIZE__NVME_TCP_HDR_H2C_DIGEST_PDO_NO_HDIGEST_"
+              },
+              {
+                "name": "command_id",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "name": "ttag",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "name": "data_offset",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "data_length",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "rsvd",
+                "size": 4,
+                "type": "buffer"
+              }
+            ],
+            "name": "data_h2c_no_hdigest",
+            "size": 24,
+            "type": "struct",
+            "type_name": "nvme_tcp_data_pdu_AIXCC_FUZZ_nvme_tcp_data_pdu_nvme_tcp_hdr_data_pdu_h2c_no_hdigest_"
+          },
+          {
+            "fields": [
+              {
+                "fields": [
+                  {
+                    "name": "type",
+                    "size": 1,
+                    "type": "const",
+                    "value": 7
+                  },
+                  {
+                    "name": "flags",
+                    "size": 1,
+                    "type": "flags"
+                  },
+                  {
+                    "name": "hlen",
+                    "size": 1,
+                    "type": "const",
+                    "value": 24
+                  },
+                  {
+                    "name": "pdo",
+                    "size": 1,
+                    "type": "int"
+                  },
+                  {
+                    "name": "plen",
+                    "size": 4,
+                    "type": "int"
+                  }
+                ],
+                "name": "hdr",
+                "size": 8,
+                "type": "struct",
+                "type_name": "nvme_tcp_hdr_t_const_AIXCC_FUZZ_nvme_tcp_hdr_t_const_nvme_tcp_c2h_data__NVME_TCP_DATA_PDU_SIZE_"
+              },
+              {
+                "name": "command_id",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "name": "ttag",
+                "size": 2,
+                "type": "int"
+              },
+              {
+                "name": "data_offset",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "data_length",
+                "size": 4,
+                "type": "int"
+              },
+              {
+                "name": "rsvd",
+                "size": 4,
+                "type": "buffer"
+              }
+            ],
+            "name": "data_c2h",
+            "size": 24,
+            "type": "struct",
+            "type_name": "nvme_tcp_data_pdu_AIXCC_FUZZ_nvme_tcp_data_pdu_nvme_tcp_hdr_data_pdu_c2h_"
+          }
+        ],
+        "size": 128,
+        "type": "union",
+        "type_name": "nvme_tcp_pdu_AIXCC_FUZZ_nvme_tcp_pdu"
+      },
+      "name": "pdu",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "pdu",
+      "type": "len"
+    },
+    {
+      "name": "f",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "name": "addr",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    },
+    {
+      "name": "addrlen",
+      "size": 8,
+      "type": "const",
+      "value": 0
+    }
+  ],
+  "name": "sendto$inet_nvme_pdu"
+}

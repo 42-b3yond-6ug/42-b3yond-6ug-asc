@@ -1,0 +1,23 @@
+{
+  "args": [
+    {
+      "elem": {
+        "size": -1,
+        "type": "buffer"
+      },
+      "name": "file",
+      "type": "ptr"
+    },
+    {
+      "name": "flags",
+      "size": 8,
+      "type": "flags"
+    },
+    {
+      "name": "mode",
+      "size": 8,
+      "type": "flags"
+    }
+  ],
+  "name": "open$dir"
+}

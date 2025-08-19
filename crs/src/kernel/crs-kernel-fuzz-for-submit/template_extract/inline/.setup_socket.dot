@@ -1,0 +1,15 @@
+digraph "CFG for 'setup_socket' function" {
+	label="CFG for 'setup_socket' function";
+
+	Node0x563f317ecac0 [shape=record,color="#b70d28ff", style=filled, fillcolor="#b70d2870",label="{%4:\l  %5 = zext i16 %3 to i32\l  %6 = tail call i32 (i8*, ...) @printf(i8* nonnull dereferenceable(1)\l... getelementptr inbounds ([70 x i8], [70 x i8]* @.str, i64 0, i64 0), i32 %0,\l... i32 %1, i32 %2, i32 %5)\l  %7 = tail call i32 @socket(i32 %0, i32 %1, i32 %2) #9\l  store i32 %7, i32* @g_sockfd, align 4, !tbaa !2\l  %8 = icmp slt i32 %7, 0\l  br i1 %8, label %17, label %9\l|{<s0>T|<s1>F}}"];
+	Node0x563f317ecac0:s0 -> Node0x563f317ecb50;
+	Node0x563f317ecac0:s1 -> Node0x563f317ed620;
+	Node0x563f317ed620 [shape=record,color="#b70d28ff", style=filled, fillcolor="#e36c5570",label="{%9:\l9:                                                \l  tail call void @llvm.memset.p0i8.i64(i8* nonnull align 4 dereferenceable(16)\l... bitcast (i32* getelementptr inbounds (%struct.sockaddr_in,\l... %struct.sockaddr_in* @g_sockaddr, i64 0, i32 2, i32 0) to i8*), i8 0, i64 12,\l... i1 false)\l  %10 = trunc i32 %0 to i16\l  store i16 %10, i16* getelementptr inbounds (%struct.sockaddr_in,\l... %struct.sockaddr_in* @g_sockaddr, i64 0, i32 0), align 4, !tbaa !6\l  %11 = tail call i16 @llvm.bswap.i16(i16 %3) #9\l  store i16 %11, i16* getelementptr inbounds (%struct.sockaddr_in,\l... %struct.sockaddr_in* @g_sockaddr, i64 0, i32 1), align 2, !tbaa !10\l  %12 = tail call i32 @inet_aton(i8* getelementptr inbounds ([10 x i8], [10 x\l... i8]* @.str.1, i64 0, i64 0), %struct.in_addr* getelementptr inbounds\l... (%struct.sockaddr_in, %struct.sockaddr_in* @g_sockaddr, i64 0, i32 2)) #9\l  %13 = icmp eq i32 %12, 0\l  br i1 %13, label %14, label %18\l|{<s0>T|<s1>F}}"];
+	Node0x563f317ed620:s0 -> Node0x563f31807660;
+	Node0x563f317ed620:s1 -> Node0x563f318076f0;
+	Node0x563f31807660 [shape=record,color="#3d50c3ff", style=filled, fillcolor="#efcebd70",label="{%14:\l14:                                               \l  %15 = load i32, i32* @g_sockfd, align 4, !tbaa !2\l  %16 = tail call i32 @close(i32 %15) #9\l  br label %17\l}"];
+	Node0x563f31807660 -> Node0x563f317ecb50;
+	Node0x563f317ecb50 [shape=record,color="#b70d28ff", style=filled, fillcolor="#e5705870",label="{%17:\l17:                                               \l  store i32 -1, i32* @g_sockfd, align 4, !tbaa !2\l  br label %18\l}"];
+	Node0x563f317ecb50 -> Node0x563f318076f0;
+	Node0x563f318076f0 [shape=record,color="#b70d28ff", style=filled, fillcolor="#b70d2870",label="{%18:\l18:                                               \l  %19 = phi i32 [ 0, %9 ], [ -1, %17 ]\l  ret i32 %19\l}"];
+}

@@ -1,0 +1,58 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [],
+      "resource_type_name": "fd_kvmvm",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "name": "cmd",
+      "size": 4,
+      "type": "const",
+      "value": 1077980784
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "assigned_dev_id",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "host_irq",
+            "size": 4,
+            "type": "const",
+            "value": 0
+          },
+          {
+            "name": "guest_irq",
+            "size": 4,
+            "type": "int"
+          },
+          {
+            "name": "flags",
+            "size": 4,
+            "type": "flags"
+          },
+          {
+            "name": "reserved",
+            "size": 48,
+            "type": "buffer",
+            "values": [
+              "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+            ]
+          }
+        ],
+        "size": 64,
+        "type": "struct",
+        "type_name": "kvm_assigned_irq_AIXCC_FUZZ_kvm_assigned_irq"
+      },
+      "name": "arg",
+      "type": "ptr"
+    }
+  ],
+  "name": "ioctl$KVM_ASSIGN_DEV_IRQ"
+}

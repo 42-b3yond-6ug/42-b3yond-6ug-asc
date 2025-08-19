@@ -1,0 +1,163 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": -1,
+                "type": "buffer",
+                "values": [
+                  "/sys/fs/smackfs/cipso\u0000",
+                  "/sys/fs/smackfs/cipso2\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$smackfs_cipso"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": -1,
+                "type": "buffer",
+                "values": [
+                  "/sys/fs/smackfs/cipso\u0000",
+                  "/sys/fs/smackfs/cipso2\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$smackfs_cipso"
+        }
+      ],
+      "resource_type_name": "fd_smackfs_cipso",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "fields": [
+          {
+            "name": "label",
+            "size": -1,
+            "type": "buffer"
+          },
+          {
+            "name": "sp0",
+            "size": 1,
+            "type": "const",
+            "value": 32
+          },
+          {
+            "name": "level",
+            "size": 20,
+            "type": "int"
+          },
+          {
+            "name": "sp1",
+            "size": 1,
+            "type": "const",
+            "value": 32
+          },
+          {
+            "name": "num",
+            "offset": false,
+            "size": 20,
+            "sizeof": "cats",
+            "type": "len"
+          },
+          {
+            "name": "sp2",
+            "size": 1,
+            "type": "const",
+            "value": 32
+          },
+          {
+            "elem": {
+              "fields": [
+                {
+                  "name": "cat",
+                  "size": 20,
+                  "type": "int"
+                },
+                {
+                  "name": "sp",
+                  "size": 1,
+                  "type": "const",
+                  "value": 32
+                }
+              ],
+              "size": 21,
+              "type": "struct",
+              "type_name": "smackfs_cipso_category_AIXCC_FUZZ_smackfs_cipso_category"
+            },
+            "name": "cats",
+            "type": "array"
+          },
+          {
+            "name": "z",
+            "size": 1,
+            "type": "const",
+            "value": 0
+          }
+        ],
+        "type": "struct",
+        "type_name": "smackfs_cipso_AIXCC_FUZZ_smackfs_cipso"
+      },
+      "name": "buf",
+      "type": "ptr"
+    },
+    {
+      "name": "count",
+      "offset": false,
+      "size": 8,
+      "sizeof": "buf",
+      "type": "len"
+    }
+  ],
+  "name": "write$smackfs_cipso"
+}

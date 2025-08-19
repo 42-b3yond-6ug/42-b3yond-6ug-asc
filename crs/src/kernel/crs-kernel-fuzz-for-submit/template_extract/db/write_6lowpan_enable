@@ -1,0 +1,100 @@
+{
+  "args": [
+    {
+      "name": "fd",
+      "resource_ctors": [
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 43,
+                "type": "buffer",
+                "values": [
+                  "/sys/kernel/debug/bluetooth/6lowpan_enable\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$6lowpan_enable"
+        },
+        {
+          "args": [
+            {
+              "name": "fd",
+              "size": 8,
+              "type": "const",
+              "value": 18446744073709551516
+            },
+            {
+              "elem": {
+                "size": 43,
+                "type": "buffer",
+                "values": [
+                  "/sys/kernel/debug/bluetooth/6lowpan_enable\u0000"
+                ]
+              },
+              "name": "file",
+              "type": "ptr"
+            },
+            {
+              "name": "flags",
+              "size": 8,
+              "type": "const",
+              "value": 2
+            },
+            {
+              "name": "mode",
+              "size": 8,
+              "type": "const",
+              "value": 0
+            }
+          ],
+          "name": "openat$6lowpan_enable"
+        }
+      ],
+      "resource_type_name": "fd_6lowpan_enable",
+      "size": 4,
+      "type": "resource"
+    },
+    {
+      "elem": {
+        "size": 1,
+        "type": "buffer",
+        "values": [
+          "0",
+          "1"
+        ]
+      },
+      "name": "data",
+      "type": "ptr"
+    },
+    {
+      "name": "len",
+      "offset": false,
+      "size": 8,
+      "sizeof": "data",
+      "type": "len"
+    }
+  ],
+  "name": "write$6lowpan_enable"
+}
